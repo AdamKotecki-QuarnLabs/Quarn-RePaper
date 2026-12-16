@@ -2,7 +2,9 @@
 
 Projekt badawczy QuarnLabs. Badamy, jak odtwarzać dokumenty z fragmentów papieru i jak wskazać, które części wyniku da się potwierdzić na skanach. Każde połączenie powinno dać się sprawdzić w materiale źródłowym. Brakująca treść pozostaje luką.
 
-**S01 · v0.2.0 · 16 grudnia 2026** — działa generator ścinków i pomiar poprawności połączeń. Próba na papierze jest otwarta. Samodzielne odtwarzanie dokumentów pozostaje kolejnym etapem.
+**S01b · v0.2.1 · 16 grudnia 2026** — gotowe arkusze kalibracyjne i cyfrowa kontrola odczytu położenia z rewersu. Trwa oczekiwanie na pierwszy skan fizyczny. Hipoteza o śladzie mechanicznym pozostaje otwarta.
+
+[Wyniki S01b i wpływ skali wydruku](docs/S01b/README.md) · [Kontrola liczników](check_s01b.py)
 
 [Uruchomienie generatora i wyniki S01](docs/S01/README.md) · [Kod](repaper.py) · [Testy](test_repaper.py)
 

@@ -1,9 +1,10 @@
-# Plan badań • v0.2.0
+# Plan badań • v0.2.1
 
 | Etap | Pytanie rozstrzygające | Oczekiwany rezultat |
 |---|---|---|
 | S00 · zamknięty | Co już opublikowano i jakie porównania są konieczne? | Przegląd, lista zastrzeżeń i wniosek o potrzebie próby fizycznej. |
 | S01 · część cyfrowa gotowa | Czy możemy zmierzyć efekt na prawdziwych ścinkach? | Generator ze znanym ułożeniem, protokół małej próby fizycznej i kontrola przecieków informacji. |
+| S01b · potrzebny skan | Czy zakodowany rewers pozwala odzyskać położenie po fizycznym cięciu? | [Próby cyfrowe](docs/S01b/README.md) wykonano. Do sprawdzenia pozostaje pierwszy skan i powtarzalność po obrocie. |
 | S02 | Jak skuteczna jest prosta metoda na paskach? | Pomiar prawidłowych sąsiedztw i czasu pracy. |
 | S03 | Jak zmieni się wynik po cięciu w dwóch kierunkach? | Porównanie regularnej siatki z przesuniętymi cięciami. |
 | S04 | Czy model uczony poprawia wybór sąsiadów? | Porównanie z najsilniejszą prostą metodą na tych samych skanach. |

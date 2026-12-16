@@ -1,0 +1,29 @@
+{
+  "4x40": {
+    "targets": 24,
+    "correct": 24,
+    "wrong": 0,
+    "refused": 0,
+    "controls": 8,
+    "controls_accepted": 0,
+    "max_error_correct_mm": 0.0768
+  },
+  "4x12": {
+    "targets": 24,
+    "correct": 24,
+    "wrong": 0,
+    "refused": 0,
+    "controls": 8,
+    "controls_accepted": 0,
+    "max_error_correct_mm": 0.0768
+  },
+  "2x10": {
+    "targets": 24,
+    "correct": 24,
+    "wrong": 0,
+    "refused": 0,
+    "controls": 8,
+    "controls_accepted": 0,
+    "max_error_correct_mm": 0.0765
+  }
+}

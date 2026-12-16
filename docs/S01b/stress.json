@@ -1,0 +1,62 @@
+{
+  "4x40": {
+    "uncorrected": {
+      "targets": 24,
+      "correct": 0,
+      "wrong": 0,
+      "refused": 24,
+      "controls": 8,
+      "controls_accepted": 0,
+      "max_error_correct_mm": null
+    },
+    "corrected": {
+      "targets": 24,
+      "correct": 24,
+      "wrong": 0,
+      "refused": 0,
+      "controls": 8,
+      "controls_accepted": 0,
+      "max_error_correct_mm": 0.0303
+    }
+  },
+  "4x12": {
+    "uncorrected": {
+      "targets": 24,
+      "correct": 24,
+      "wrong": 0,
+      "refused": 0,
+      "controls": 8,
+      "controls_accepted": 0,
+      "max_error_correct_mm": 0.0638
+    },
+    "corrected": {
+      "targets": 24,
+      "correct": 24,
+      "wrong": 0,
+      "refused": 0,
+      "controls": 8,
+      "controls_accepted": 0,
+      "max_error_correct_mm": 0.0422
+    }
+  },
+  "2x10": {
+    "uncorrected": {
+      "targets": 24,
+      "correct": 24,
+      "wrong": 0,
+      "refused": 0,
+      "controls": 8,
+      "controls_accepted": 0,
+      "max_error_correct_mm": 0.0847
+    },
+    "corrected": {
+      "targets": 24,
+      "correct": 24,
+      "wrong": 0,
+      "refused": 0,
+      "controls": 8,
+      "controls_accepted": 0,
+      "max_error_correct_mm": 0.0301
+    }
+  }
+}
