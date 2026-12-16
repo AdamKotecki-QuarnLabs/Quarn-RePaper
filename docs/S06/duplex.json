@@ -1,0 +1,17 @@
+{
+  "pairs": 209,
+  "entries": 418,
+  "blob_sizes": [
+    130
+  ],
+  "mirrored_pairs": 208,
+  "unresolved": [
+    {
+      "row": 5,
+      "col": 10,
+      "front": "la",
+      "reverse": "1b"
+    }
+  ],
+  "images_verified": 0
+}

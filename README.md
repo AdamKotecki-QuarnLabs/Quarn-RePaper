@@ -2,6 +2,10 @@
 
 Projekt badawczy QuarnLabs. Badamy, jak odtwarzać dokumenty z fragmentów papieru i jak wskazać, które części wyniku da się potwierdzić na skanach. Każde połączenie powinno dać się sprawdzić w materiale źródłowym. Brakująca treść pozostaje luką.
 
+**S06 · v0.7.0 · 16 grudnia 2026** — przy tej samej liczbie wybranych połączeń zmiana reguły geometrycznej zmniejszyła liczbę błędów z 250 do 174 na D3 i z 57 do 35 na D2. Dodatkowy odczyt znaków dał 182 i 35 błędów. Pozostawiamy ranking bez OCR jako punkt odniesienia dla pojedynczych połączeń.
+
+[Wyniki S06](docs/S06/README.md) · [Plan testu](docs/S06/protocol.md) · [Odczyt](ocr_s06.py) · [Ocena](run_s06.py)
+
 **S05 · v0.6.0 · 16 grudnia 2026** — wspólne dopasowanie podniosło odsetek poprawnych styków na D3 z 60,58% do 73,43%. Na D2 wynik wzrósł z 59,75% do 71,05%. W dodatkowej próbie ostrożny filtr zachował 3867 poprawnych i 12 błędnych połączeń w całym wycinku D3. Pokrył 25,20% prawdziwych styków. Żadna ze 120 stron nie była kompletna i bezbłędna. Cięcia poprzeczne są symulowane.
 
 [Wyniki S05](docs/S05/README.md) · [Plan testu](docs/S05/protocol.md) · [Dopasowanie](solve_s05.py) · [Kontrola grup](control_s05.py)

@@ -1,0 +1,270 @@
+{
+  "D3": {
+    "pages": 100,
+    "empty_quota": 0,
+    "totals": {
+      "valid": 15344,
+      "geo": 11939,
+      "geo_hits": 10530,
+      "n": 9028,
+      "n90": 8080,
+      "read": 5684,
+      "words": 10292,
+      "lex_read": 3297,
+      "lex_words": 4809,
+      "read_bad": 338,
+      "geo4": 8778,
+      "base": 8854,
+      "base_90": 7984,
+      "base_eq_errors": 152,
+      "ocr": 8846,
+      "ocr_90": 7989,
+      "ocr_eq_errors": 158,
+      "ocr_in": 108,
+      "ocr_gained": 95,
+      "ocr_lost": 103,
+      "lex": 8846,
+      "lex_90": 7988,
+      "lex_eq_errors": 159,
+      "lex_in": 145,
+      "lex_gained": 130,
+      "lex_lost": 138
+    },
+    "comparisons": {
+      "ocr_vs_base": {
+        "net": -8,
+        "gain_pp": -0.08861,
+        "ci95": [
+          -0.18702,
+          0.0
+        ],
+        "wins": 4,
+        "losses": 11
+      },
+      "ocr_vs_base_90": {
+        "net": 5,
+        "gain_pp": 0.06188,
+        "ci95": [
+          -0.01227,
+          0.1496
+        ],
+        "wins": 6,
+        "losses": 2
+      },
+      "lex_vs_ocr": {
+        "net": 0,
+        "gain_pp": 0.0,
+        "ci95": [
+          -0.0676,
+          0.06762
+        ],
+        "wins": 5,
+        "losses": 5
+      },
+      "lex_vs_ocr_90": {
+        "net": -1,
+        "gain_pp": -0.01238,
+        "ci95": [
+          -0.06448,
+          0.03788
+        ],
+        "wins": 2,
+        "losses": 3
+      },
+      "lex_vs_base": {
+        "net": -8,
+        "gain_pp": -0.08861,
+        "ci95": [
+          -0.19136,
+          0.01107
+        ],
+        "wins": 6,
+        "losses": 13
+      },
+      "lex_vs_base_90": {
+        "net": 4,
+        "gain_pp": 0.0495,
+        "ci95": [
+          -0.02528,
+          0.13802
+        ],
+        "wins": 6,
+        "losses": 3
+      },
+      "ocr_vs_geo4": {
+        "net": 68,
+        "gain_pp": 0.75321,
+        "ci95": [
+          0.39923,
+          1.14433
+        ],
+        "wins": 40,
+        "losses": 20
+      },
+      "base_vs_geo4": {
+        "net": 76,
+        "gain_pp": 0.84183,
+        "ci95": [
+          0.47734,
+          1.24869
+        ],
+        "wins": 40,
+        "losses": 18
+      },
+      "lex_vs_geo4": {
+        "net": 68,
+        "gain_pp": 0.75321,
+        "ci95": [
+          0.39995,
+          1.14163
+        ],
+        "wins": 40,
+        "losses": 19
+      }
+    },
+    "shuffled": {
+      "n": 1000,
+      "median_hits": 8846.0,
+      "interval": [
+        8838.0,
+        8856.0
+      ],
+      "at_least_observed": 585
+    }
+  },
+  "D2": {
+    "pages": 20,
+    "empty_quota": 0,
+    "totals": {
+      "valid": 3409,
+      "geo": 2733,
+      "geo_hits": 2334,
+      "n": 2097,
+      "n90": 1877,
+      "read": 1948,
+      "words": 3041,
+      "lex_read": 1168,
+      "lex_words": 1516,
+      "read_bad": 225,
+      "geo4": 2040,
+      "base": 2062,
+      "base_90": 1856,
+      "base_eq_errors": 17,
+      "ocr": 2062,
+      "ocr_90": 1855,
+      "ocr_eq_errors": 18,
+      "ocr_in": 26,
+      "ocr_gained": 20,
+      "ocr_lost": 20,
+      "lex": 2062,
+      "lex_90": 1858,
+      "lex_eq_errors": 18,
+      "lex_in": 32,
+      "lex_gained": 24,
+      "lex_lost": 24
+    },
+    "comparisons": {
+      "ocr_vs_base": {
+        "net": 0,
+        "gain_pp": 0.0,
+        "ci95": [
+          -0.18596,
+          0.19763
+        ],
+        "wins": 2,
+        "losses": 2
+      },
+      "ocr_vs_base_90": {
+        "net": -1,
+        "gain_pp": -0.05328,
+        "ci95": [
+          -0.24704,
+          0.12682
+        ],
+        "wins": 1,
+        "losses": 2
+      },
+      "lex_vs_ocr": {
+        "net": 0,
+        "gain_pp": 0.0,
+        "ci95": [
+          -0.15175,
+          0.1497
+        ],
+        "wins": 1,
+        "losses": 1
+      },
+      "lex_vs_ocr_90": {
+        "net": 3,
+        "gain_pp": 0.15983,
+        "ci95": [
+          0.0,
+          0.36923
+        ],
+        "wins": 3,
+        "losses": 0
+      },
+      "lex_vs_base": {
+        "net": 0,
+        "gain_pp": 0.0,
+        "ci95": [
+          -0.18545,
+          0.19792
+        ],
+        "wins": 2,
+        "losses": 2
+      },
+      "lex_vs_base_90": {
+        "net": 2,
+        "gain_pp": 0.10655,
+        "ci95": [
+          0.0,
+          0.29326
+        ],
+        "wins": 2,
+        "losses": 0
+      },
+      "ocr_vs_geo4": {
+        "net": 22,
+        "gain_pp": 1.04912,
+        "ci95": [
+          0.43211,
+          1.76313
+        ],
+        "wins": 12,
+        "losses": 3
+      },
+      "base_vs_geo4": {
+        "net": 22,
+        "gain_pp": 1.04912,
+        "ci95": [
+          0.4885,
+          1.7064
+        ],
+        "wins": 11,
+        "losses": 1
+      },
+      "lex_vs_geo4": {
+        "net": 22,
+        "gain_pp": 1.04912,
+        "ci95": [
+          0.41377,
+          1.80463
+        ],
+        "wins": 12,
+        "losses": 3
+      }
+    },
+    "shuffled": {
+      "n": 1000,
+      "median_hits": 2057.0,
+      "interval": [
+        2051.0,
+        2062.0
+      ],
+      "at_least_observed": 34
+    }
+  },
+  "ocr_pass": false,
+  "replace_geo4": false
+}

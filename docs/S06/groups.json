@@ -1,0 +1,124 @@
+{
+  "D3": {
+    "geo4": {
+      "pieces": 9168,
+      "groups_ge2": 322,
+      "corrupt_groups": 98,
+      "pieces_clean_ge2": 4453,
+      "pieces_clean_ge4": 4453,
+      "median_largest_clean": 30.5
+    },
+    "base": {
+      "pieces": 9168,
+      "groups_ge2": 439,
+      "corrupt_groups": 103,
+      "pieces_clean_ge2": 4702,
+      "pieces_clean_ge4": 4409,
+      "median_largest_clean": 31.0
+    },
+    "ocr": {
+      "pieces": 9168,
+      "groups_ge2": 448,
+      "corrupt_groups": 106,
+      "pieces_clean_ge2": 4760,
+      "pieces_clean_ge4": 4451,
+      "median_largest_clean": 31.5
+    },
+    "lex": {
+      "pieces": 9168,
+      "groups_ge2": 450,
+      "corrupt_groups": 106,
+      "pieces_clean_ge2": 4720,
+      "pieces_clean_ge4": 4402,
+      "median_largest_clean": 31.5
+    },
+    "base_vs_geo4": {
+      "net_clean_ge4": -44,
+      "wins": 57,
+      "losses": 30,
+      "ci95_mean_per_page": [
+        -4.1302,
+        2.9202
+      ]
+    },
+    "ocr_vs_base": {
+      "net_clean_ge4": 42,
+      "wins": 20,
+      "losses": 16,
+      "ci95_mean_per_page": [
+        -0.34,
+        1.2802
+      ]
+    },
+    "lex_vs_ocr": {
+      "net_clean_ge4": -49,
+      "wins": 6,
+      "losses": 10,
+      "ci95_mean_per_page": [
+        -1.97,
+        1.04
+      ]
+    }
+  },
+  "D2": {
+    "geo4": {
+      "pieces": 2028,
+      "groups_ge2": 44,
+      "corrupt_groups": 18,
+      "pieces_clean_ge2": 846,
+      "pieces_clean_ge4": 846,
+      "median_largest_clean": 37.5
+    },
+    "base": {
+      "pieces": 2028,
+      "groups_ge2": 68,
+      "corrupt_groups": 17,
+      "pieces_clean_ge2": 963,
+      "pieces_clean_ge4": 912,
+      "median_largest_clean": 43.5
+    },
+    "ocr": {
+      "pieces": 2028,
+      "groups_ge2": 72,
+      "corrupt_groups": 21,
+      "pieces_clean_ge2": 932,
+      "pieces_clean_ge4": 879,
+      "median_largest_clean": 43.5
+    },
+    "lex": {
+      "pieces": 2028,
+      "groups_ge2": 75,
+      "corrupt_groups": 22,
+      "pieces_clean_ge2": 1008,
+      "pieces_clean_ge4": 955,
+      "median_largest_clean": 50.0
+    },
+    "base_vs_geo4": {
+      "net_clean_ge4": 66,
+      "wins": 11,
+      "losses": 3,
+      "ci95_mean_per_page": [
+        -7.5512,
+        13.2
+      ]
+    },
+    "ocr_vs_base": {
+      "net_clean_ge4": -33,
+      "wins": 2,
+      "losses": 3,
+      "ci95_mean_per_page": [
+        -5.05,
+        0.15
+      ]
+    },
+    "lex_vs_ocr": {
+      "net_clean_ge4": 76,
+      "wins": 3,
+      "losses": 0,
+      "ci95_mean_per_page": [
+        0.0,
+        11.15
+      ]
+    }
+  }
+}
