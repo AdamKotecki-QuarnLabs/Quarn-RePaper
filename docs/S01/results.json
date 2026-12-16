@@ -1,0 +1,39 @@
+{
+  "grid": {
+    "contacts": {
+      "down": 1150,
+      "right": 1176
+    },
+    "distinct_png": 1,
+    "exact_rgb": true,
+    "k95_with_answers": {
+      "down": 1,
+      "right": 1
+    },
+    "pieces": 1200
+  },
+  "staggered": {
+    "contacts": {
+      "down": 1175,
+      "right": 2352
+    },
+    "distinct_png": 2,
+    "exact_rgb": true,
+    "k95_with_answers": {
+      "down": 1,
+      "right": 2
+    },
+    "pieces": 1225
+  },
+  "strips": {
+    "contacts": {
+      "right": 49
+    },
+    "distinct_png": 1,
+    "exact_rgb": true,
+    "k95_with_answers": {
+      "right": 1
+    },
+    "pieces": 50
+  }
+}
