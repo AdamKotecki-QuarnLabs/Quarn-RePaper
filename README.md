@@ -2,6 +2,10 @@
 
 Projekt badawczy QuarnLabs. Badamy, jak odtwarzać dokumenty z fragmentów papieru i jak wskazać, które części wyniku da się potwierdzić na skanach. Każde połączenie powinno dać się sprawdzić w materiale źródłowym. Brakująca treść pozostaje luką.
 
+**S07 · v0.8.0 · 16 grudnia 2026** — pierwszy kompletny układ kartki konkursowej CUMCM 2013 B, 209/209 pozycji po uwzględnieniu marginesów. Reguła powstała na tym samym materiale. Na 10 dodatkowych parach skanów D2 drugi obraz poprawił wybór sąsiadów na każdej parze. Pełne rekonstrukcje D2 wyniosły 0/10. Wciąż potrzebujemy próby na rzeczywistym cięciu poprzecznym.
+
+[Wyniki S07](docs/S07/README.md) · [Plan testu](docs/S07/protocol.md) · [Składanie](assemble_s07.py) · [Eksport z mapą źródeł](export_s07.py)
+
 **S06 · v0.7.0 · 16 grudnia 2026** — przy tej samej liczbie wybranych połączeń zmiana reguły geometrycznej zmniejszyła liczbę błędów z 250 do 174 na D3 i z 57 do 35 na D2. Dodatkowy odczyt znaków dał 182 i 35 błędów. Pozostawiamy ranking bez OCR jako punkt odniesienia dla pojedynczych połączeń.
 
 [Wyniki S06](docs/S06/README.md) · [Plan testu](docs/S06/protocol.md) · [Odczyt](ocr_s06.py) · [Ocena](run_s06.py)

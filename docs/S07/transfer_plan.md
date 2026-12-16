@@ -1,0 +1,5 @@
+# Dodatkowy test przeniesienia po CUMCM
+
+Przed uruchomieniem na skanach D2 przyjmujemy wszystkie 20 stron źródłowych w porządku numerów. Parujemy kolejne strony (1 z 2, 3 z 4 itd.) jako sztuczny awers i rewers. Przycięcie symetryczne do wspólnego wymiaru podzielnego przez 11 i 19, bez skalowania, ręcznego wyrównywania i selekcji. Bez obrotu. Kolumny rewersu lustrzane, obrazy tekstu nieodwrócone. Podział na 11 × 19. Zostają te same koszty, kierunki i zasady pomiaru lokalnego co w CUMCM. Mierzymy osobno wyniki przy znanej i ukrytej przynależności do awersu.
+
+To próba zewnętrzna względem CUMCM, na dokumentach wykorzystywanych wcześniej w projekcie. Nie uczymy żadnego modelu. Pełne składanie wymaga spójnych grup i dopuszcza do 12 grup, z ograniczeniem do 200 000 sprawdzonych rozmieszczeń częściowych na dokument. Jeśli nie zostanie przeszukany cały zbiór, nie uznajemy odpowiedzi. Wynik pełnej rekonstrukcji przedstawiamy na wszystkich 10 parach wraz z przyczynami odmowy. Wirtualne rewersy nie są materiałem po fizycznym cięciu.

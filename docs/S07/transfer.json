@@ -1,0 +1,230 @@
+{
+  "pages": [
+    {
+      "pair": [
+        1,
+        2
+      ],
+      "tile": [
+        300,
+        132
+      ],
+      "known": {
+        "front": 282,
+        "back": 268,
+        "both": 347
+      },
+      "blind": {
+        "front": 254,
+        "back": 263,
+        "both": 345
+      },
+      "stop": "Face or position conflict"
+    },
+    {
+      "pair": [
+        3,
+        4
+      ],
+      "tile": [
+        300,
+        132
+      ],
+      "known": {
+        "front": 202,
+        "back": 216,
+        "both": 298
+      },
+      "blind": {
+        "front": 200,
+        "back": 212,
+        "both": 295
+      },
+      "groups": 14,
+      "stop": "Too many components"
+    },
+    {
+      "pair": [
+        5,
+        6
+      ],
+      "tile": [
+        300,
+        132
+      ],
+      "known": {
+        "front": 274,
+        "back": 326,
+        "both": 374
+      },
+      "blind": {
+        "front": 248,
+        "back": 321,
+        "both": 370
+      },
+      "stop": "Face or position conflict"
+    },
+    {
+      "pair": [
+        7,
+        8
+      ],
+      "tile": [
+        300,
+        132
+      ],
+      "known": {
+        "front": 193,
+        "back": 268,
+        "both": 331
+      },
+      "blind": {
+        "front": 189,
+        "back": 257,
+        "both": 330
+      },
+      "stop": "Face or position conflict"
+    },
+    {
+      "pair": [
+        9,
+        10
+      ],
+      "tile": [
+        300,
+        132
+      ],
+      "known": {
+        "front": 299,
+        "back": 291,
+        "both": 336
+      },
+      "blind": {
+        "front": 290,
+        "back": 273,
+        "both": 324
+      },
+      "stop": "Inconsistent cycle"
+    },
+    {
+      "pair": [
+        11,
+        12
+      ],
+      "tile": [
+        300,
+        132
+      ],
+      "known": {
+        "front": 285,
+        "back": 317,
+        "both": 369
+      },
+      "blind": {
+        "front": 261,
+        "back": 309,
+        "both": 366
+      },
+      "stop": "Inconsistent cycle"
+    },
+    {
+      "pair": [
+        13,
+        14
+      ],
+      "tile": [
+        300,
+        132
+      ],
+      "known": {
+        "front": 173,
+        "back": 252,
+        "both": 324
+      },
+      "blind": {
+        "front": 168,
+        "back": 242,
+        "both": 308
+      },
+      "stop": "Inconsistent cycle"
+    },
+    {
+      "pair": [
+        15,
+        16
+      ],
+      "tile": [
+        300,
+        132
+      ],
+      "known": {
+        "front": 252,
+        "back": 142,
+        "both": 287
+      },
+      "blind": {
+        "front": 247,
+        "back": 141,
+        "both": 281
+      },
+      "stop": "Face or position conflict"
+    },
+    {
+      "pair": [
+        17,
+        18
+      ],
+      "tile": [
+        300,
+        132
+      ],
+      "known": {
+        "front": 144,
+        "back": 314,
+        "both": 339
+      },
+      "blind": {
+        "front": 143,
+        "back": 312,
+        "both": 337
+      },
+      "stop": "Face or position conflict"
+    },
+    {
+      "pair": [
+        19,
+        20
+      ],
+      "tile": [
+        300,
+        132
+      ],
+      "known": {
+        "front": 201,
+        "back": 277,
+        "both": 308
+      },
+      "blind": {
+        "front": 197,
+        "back": 241,
+        "both": 303
+      },
+      "stop": "Face or position conflict"
+    }
+  ],
+  "total": {
+    "known": {
+      "front": 2305,
+      "back": 2671,
+      "both": 3313,
+      "wins_vs_better": 10
+    },
+    "blind": {
+      "front": 2197,
+      "back": 2571,
+      "both": 3259,
+      "wins_vs_better": 10
+    }
+  },
+  "complete": 0
+}

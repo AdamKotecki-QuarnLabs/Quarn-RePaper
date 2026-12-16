@@ -1,0 +1,229 @@
+{
+  "shape": [
+    11,
+    19
+  ],
+  "pairs": 209,
+  "unique_images": 418,
+  "known": {
+    "right": {
+      "n": 198,
+      "front": {
+        "hits": 157,
+        "piece_hits": 157,
+        "top5": 175,
+        "ties": 11,
+        "unique_hits": 157,
+        "expected_random_ties": 157.26666666666665
+      },
+      "back": {
+        "hits": 155,
+        "piece_hits": 155,
+        "top5": 172,
+        "ties": 17,
+        "unique_hits": 154,
+        "expected_random_ties": 154.3529411764706
+      },
+      "both": {
+        "hits": 182,
+        "piece_hits": 182,
+        "top5": 187,
+        "ties": 7,
+        "unique_hits": 182,
+        "expected_random_ties": 182.0
+      }
+    },
+    "down": {
+      "n": 190,
+      "front": {
+        "hits": 89,
+        "piece_hits": 89,
+        "top5": 99,
+        "ties": 91,
+        "unique_hits": 88,
+        "expected_random_ties": 89.32840083073728
+      },
+      "back": {
+        "hits": 76,
+        "piece_hits": 76,
+        "top5": 88,
+        "ties": 93,
+        "unique_hits": 76,
+        "expected_random_ties": 76.74509803921572
+      },
+      "both": {
+        "hits": 114,
+        "piece_hits": 114,
+        "top5": 118,
+        "ties": 74,
+        "unique_hits": 114,
+        "expected_random_ties": 114.79753941710466
+      }
+    },
+    "total": {
+      "n": 388,
+      "best_single": "front",
+      "fixed": 57,
+      "lost": 7,
+      "front": {
+        "hits": 246,
+        "piece_hits": 246,
+        "top5": 274,
+        "ties": 102,
+        "unique_hits": 245,
+        "expected_random_ties": 246.595067
+      },
+      "back": {
+        "hits": 231,
+        "piece_hits": 231,
+        "top5": 260,
+        "ties": 110,
+        "unique_hits": 230,
+        "expected_random_ties": 231.098039
+      },
+      "both": {
+        "hits": 296,
+        "piece_hits": 296,
+        "top5": 305,
+        "ties": 81,
+        "unique_hits": 296,
+        "expected_random_ties": 296.797539
+      }
+    },
+    "blank": {
+      "0": {
+        "n": 275,
+        "front": 226,
+        "back": 215,
+        "both": 259
+      },
+      "1": {
+        "n": 40,
+        "front": 20,
+        "back": 16,
+        "both": 37
+      },
+      "2": {
+        "n": 73,
+        "front": 0,
+        "back": 0,
+        "both": 0
+      }
+    },
+    "passes": true
+  },
+  "blind": {
+    "right": {
+      "n": 198,
+      "front": {
+        "hits": 151,
+        "piece_hits": 151,
+        "top5": 170,
+        "ties": 8,
+        "unique_hits": 151,
+        "expected_random_ties": 151.1290322580645
+      },
+      "back": {
+        "hits": 145,
+        "piece_hits": 146,
+        "top5": 169,
+        "ties": 11,
+        "unique_hits": 144,
+        "expected_random_ties": 144.2
+      },
+      "both": {
+        "hits": 180,
+        "piece_hits": 180,
+        "top5": 187,
+        "ties": 6,
+        "unique_hits": 180,
+        "expected_random_ties": 180.0
+      }
+    },
+    "down": {
+      "n": 190,
+      "front": {
+        "hits": 85,
+        "piece_hits": 85,
+        "top5": 96,
+        "ties": 89,
+        "unique_hits": 85,
+        "expected_random_ties": 85.39219342360033
+      },
+      "back": {
+        "hits": 71,
+        "piece_hits": 71,
+        "top5": 87,
+        "ties": 90,
+        "unique_hits": 71,
+        "expected_random_ties": 71.38342098081742
+      },
+      "both": {
+        "hits": 111,
+        "piece_hits": 111,
+        "top5": 117,
+        "ties": 74,
+        "unique_hits": 111,
+        "expected_random_ties": 111.3987697085523
+      }
+    },
+    "total": {
+      "n": 388,
+      "best_single": "front",
+      "fixed": 63,
+      "lost": 8,
+      "front": {
+        "hits": 236,
+        "piece_hits": 236,
+        "top5": 266,
+        "ties": 97,
+        "unique_hits": 236,
+        "expected_random_ties": 236.521226
+      },
+      "back": {
+        "hits": 216,
+        "piece_hits": 217,
+        "top5": 256,
+        "ties": 101,
+        "unique_hits": 215,
+        "expected_random_ties": 215.583421
+      },
+      "both": {
+        "hits": 291,
+        "piece_hits": 291,
+        "top5": 304,
+        "ties": 80,
+        "unique_hits": 291,
+        "expected_random_ties": 291.39877
+      }
+    },
+    "blank": {
+      "0": {
+        "n": 275,
+        "front": 217,
+        "back": 201,
+        "both": 254
+      },
+      "1": {
+        "n": 40,
+        "front": 19,
+        "back": 15,
+        "both": 37
+      },
+      "2": {
+        "n": 73,
+        "front": 0,
+        "back": 0,
+        "both": 0
+      }
+    },
+    "passes": true
+  },
+  "shuffled": {
+    "n": 500,
+    "min": 87,
+    "max": 122,
+    "median": 102.0,
+    "at_least_observed": 0
+  }
+}
