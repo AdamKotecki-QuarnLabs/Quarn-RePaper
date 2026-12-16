@@ -1,0 +1,1070 @@
+{
+  "group": "D2",
+  "pages": 20,
+  "min_room": 490,
+  "stable": 0.7518932493686499,
+  "geometry": {
+    "4": {
+      "samples": 12,
+      "mm": 4.064
+    },
+    "6": {
+      "samples": 18,
+      "mm": 6.096
+    },
+    "8": {
+      "samples": 24,
+      "mm": 8.128
+    },
+    "12": {
+      "samples": 36,
+      "mm": 12.192
+    },
+    "16": {
+      "samples": 48,
+      "mm": 16.256
+    },
+    "20": {
+      "samples": 60,
+      "mm": 20.32
+    },
+    "24": {
+      "samples": 70,
+      "mm": 23.706666666666667
+    },
+    "28": {
+      "samples": 82,
+      "mm": 27.770666666666667
+    },
+    "32": {
+      "samples": 94,
+      "mm": 31.834666666666667
+    },
+    "40": {
+      "samples": 118,
+      "mm": 39.962666666666664
+    }
+  },
+  "results": {
+    "grid-4-full": {
+      "contacts": 487,
+      "pieces": 487,
+      "pool_min": 699,
+      "pool_max": 979,
+      "pool_median": 891.5,
+      "random_pct": 0.11280997967676967,
+      "hits": 4,
+      "top1_pct": 0.8213552361396304,
+      "ci95": [
+        0.2028,
+        1.6293
+      ],
+      "all_top1": 4,
+      "top5_pct": 3.9014373716632447,
+      "k95_pool": 766
+    },
+    "grid-4-fixed": {
+      "contacts": 487,
+      "pieces": 487,
+      "pool_min": 59,
+      "pool_max": 83,
+      "pool_median": 75.5,
+      "random_pct": 1.3322371561852329,
+      "hits": 35,
+      "top1_pct": 7.186858316221766,
+      "ci95": [
+        4.3388,
+        10.3522
+      ],
+      "all_top1": 35,
+      "top5_pct": 22.587268993839835,
+      "k95_pool": 66
+    },
+    "staggered-4-full": {
+      "contacts": 974,
+      "pieces": 487,
+      "pool_min": 699,
+      "pool_max": 979,
+      "pool_median": 891.5,
+      "random_pct": 0.11280997967676967,
+      "hits": 2,
+      "top1_pct": 0.2053388090349076,
+      "ci95": [
+        0.0,
+        0.5144
+      ],
+      "all_top1": 0,
+      "top5_pct": 1.1293634496919918,
+      "k95_pool": 822
+    },
+    "staggered-4-fixed": {
+      "contacts": 974,
+      "pieces": 487,
+      "pool_min": 59,
+      "pool_max": 83,
+      "pool_median": 75.5,
+      "random_pct": 1.3322371561852329,
+      "hits": 27,
+      "top1_pct": 2.7720739219712525,
+      "ci95": [
+        1.9628,
+        3.6291
+      ],
+      "all_top1": 1,
+      "top5_pct": 11.498973305954825,
+      "k95_pool": 70
+    },
+    "grid-6-full": {
+      "contacts": 487,
+      "pieces": 487,
+      "pool_min": 459,
+      "pool_max": 643,
+      "pool_median": 585.5,
+      "random_pct": 0.171769018374032,
+      "hits": 18,
+      "top1_pct": 3.696098562628337,
+      "ci95": [
+        1.646,
+        5.9917
+      ],
+      "all_top1": 18,
+      "top5_pct": 10.882956878850102,
+      "k95_pool": 512
+    },
+    "grid-6-fixed": {
+      "contacts": 487,
+      "pieces": 487,
+      "pool_min": 59,
+      "pool_max": 83,
+      "pool_median": 75.5,
+      "random_pct": 1.3322371561852329,
+      "hits": 64,
+      "top1_pct": 13.141683778234086,
+      "ci95": [
+        9.4758,
+        17.0789
+      ],
+      "all_top1": 64,
+      "top5_pct": 34.29158110882957,
+      "k95_pool": 66
+    },
+    "staggered-6-full": {
+      "contacts": 974,
+      "pieces": 487,
+      "pool_min": 459,
+      "pool_max": 643,
+      "pool_median": 585.5,
+      "random_pct": 0.171769018374032,
+      "hits": 9,
+      "top1_pct": 0.9240246406570842,
+      "ci95": [
+        0.4167,
+        1.4584
+      ],
+      "all_top1": 0,
+      "top5_pct": 4.209445585215605,
+      "k95_pool": 531
+    },
+    "staggered-6-fixed": {
+      "contacts": 974,
+      "pieces": 487,
+      "pool_min": 59,
+      "pool_max": 83,
+      "pool_median": 75.5,
+      "random_pct": 1.3322371561852329,
+      "hits": 55,
+      "top1_pct": 5.646817248459959,
+      "ci95": [
+        4.1492,
+        7.3321
+      ],
+      "all_top1": 0,
+      "top5_pct": 18.069815195071868,
+      "k95_pool": 68
+    },
+    "grid-8-full": {
+      "contacts": 487,
+      "pieces": 487,
+      "pool_min": 339,
+      "pool_max": 475,
+      "pool_median": 432.5,
+      "random_pct": 0.2325351316033724,
+      "hits": 53,
+      "top1_pct": 10.882956878850102,
+      "ci95": [
+        7.9496,
+        13.8437
+      ],
+      "all_top1": 53,
+      "top5_pct": 21.560574948665298,
+      "k95_pool": 365
+    },
+    "grid-8-fixed": {
+      "contacts": 487,
+      "pieces": 487,
+      "pool_min": 59,
+      "pool_max": 83,
+      "pool_median": 75.5,
+      "random_pct": 1.3322371561852329,
+      "hits": 99,
+      "top1_pct": 20.32854209445585,
+      "ci95": [
+        15.942,
+        24.5399
+      ],
+      "all_top1": 99,
+      "top5_pct": 41.889117043121146,
+      "k95_pool": 65
+    },
+    "staggered-8-full": {
+      "contacts": 974,
+      "pieces": 487,
+      "pool_min": 339,
+      "pool_max": 475,
+      "pool_median": 432.5,
+      "random_pct": 0.2325351316033724,
+      "hits": 20,
+      "top1_pct": 2.0533880903490758,
+      "ci95": [
+        0.8351,
+        3.4376
+      ],
+      "all_top1": 0,
+      "top5_pct": 6.262833675564681,
+      "k95_pool": 396
+    },
+    "staggered-8-fixed": {
+      "contacts": 974,
+      "pieces": 487,
+      "pool_min": 59,
+      "pool_max": 83,
+      "pool_median": 75.5,
+      "random_pct": 1.3322371561852329,
+      "hits": 63,
+      "top1_pct": 6.468172484599589,
+      "ci95": [
+        4.5825,
+        8.4404
+      ],
+      "all_top1": 1,
+      "top5_pct": 21.868583162217657,
+      "k95_pool": 69
+    },
+    "grid-12-full": {
+      "contacts": 487,
+      "pieces": 487,
+      "pool_min": 219,
+      "pool_max": 307,
+      "pool_median": 279.5,
+      "random_pct": 0.35983141010498865,
+      "hits": 118,
+      "top1_pct": 24.229979466119097,
+      "ci95": [
+        18.5185,
+        29.7745
+      ],
+      "all_top1": 118,
+      "top5_pct": 39.630390143737166,
+      "k95_pool": 213
+    },
+    "grid-12-fixed": {
+      "contacts": 487,
+      "pieces": 487,
+      "pool_min": 59,
+      "pool_max": 83,
+      "pool_median": 75.5,
+      "random_pct": 1.3322371561852329,
+      "hits": 157,
+      "top1_pct": 32.238193018480494,
+      "ci95": [
+        25.263,
+        38.6179
+      ],
+      "all_top1": 157,
+      "top5_pct": 51.129363449691986,
+      "k95_pool": 58
+    },
+    "staggered-12-full": {
+      "contacts": 974,
+      "pieces": 487,
+      "pool_min": 219,
+      "pool_max": 307,
+      "pool_median": 279.5,
+      "random_pct": 0.35983141010498865,
+      "hits": 60,
+      "top1_pct": 6.160164271047228,
+      "ci95": [
+        4.4024,
+        7.9381
+      ],
+      "all_top1": 6,
+      "top5_pct": 16.83778234086242,
+      "k95_pool": 252
+    },
+    "staggered-12-fixed": {
+      "contacts": 974,
+      "pieces": 487,
+      "pool_min": 59,
+      "pool_max": 83,
+      "pool_median": 75.5,
+      "random_pct": 1.3322371561852329,
+      "hits": 129,
+      "top1_pct": 13.24435318275154,
+      "ci95": [
+        10.0831,
+        16.2577
+      ],
+      "all_top1": 10,
+      "top5_pct": 30.69815195071869,
+      "k95_pool": 68
+    },
+    "grid-16-full": {
+      "contacts": 487,
+      "pieces": 487,
+      "pool_min": 159,
+      "pool_max": 223,
+      "pool_median": 203.0,
+      "random_pct": 0.495440442053806,
+      "hits": 164,
+      "top1_pct": 33.67556468172484,
+      "ci95": [
+        27.494,
+        39.2935
+      ],
+      "all_top1": 164,
+      "top5_pct": 51.54004106776181,
+      "k95_pool": 144
+    },
+    "grid-16-fixed": {
+      "contacts": 487,
+      "pieces": 487,
+      "pool_min": 59,
+      "pool_max": 83,
+      "pool_median": 75.5,
+      "random_pct": 1.3322371561852329,
+      "hits": 211,
+      "top1_pct": 43.3264887063655,
+      "ci95": [
+        35.2459,
+        50.4049
+      ],
+      "all_top1": 211,
+      "top5_pct": 60.57494866529775,
+      "k95_pool": 55
+    },
+    "staggered-16-full": {
+      "contacts": 974,
+      "pieces": 487,
+      "pool_min": 159,
+      "pool_max": 223,
+      "pool_median": 203.0,
+      "random_pct": 0.495440442053806,
+      "hits": 135,
+      "top1_pct": 13.860369609856264,
+      "ci95": [
+        11.2574,
+        16.3883
+      ],
+      "all_top1": 18,
+      "top5_pct": 30.390143737166326,
+      "k95_pool": 168
+    },
+    "staggered-16-fixed": {
+      "contacts": 974,
+      "pieces": 487,
+      "pool_min": 59,
+      "pool_max": 83,
+      "pool_median": 75.5,
+      "random_pct": 1.3322371561852329,
+      "hits": 202,
+      "top1_pct": 20.739219712525667,
+      "ci95": [
+        17.004,
+        24.2553
+      ],
+      "all_top1": 33,
+      "top5_pct": 39.630390143737166,
+      "k95_pool": 63
+    },
+    "grid-20-full": {
+      "contacts": 487,
+      "pieces": 487,
+      "pool_min": 119,
+      "pool_max": 167,
+      "pool_median": 152.0,
+      "random_pct": 0.6616861135918192,
+      "hits": 235,
+      "top1_pct": 48.25462012320329,
+      "ci95": [
+        38.8999,
+        56.341
+      ],
+      "all_top1": 235,
+      "top5_pct": 63.039014373716626,
+      "k95_pool": 108
+    },
+    "grid-20-fixed": {
+      "contacts": 487,
+      "pieces": 487,
+      "pool_min": 59,
+      "pool_max": 83,
+      "pool_median": 75.5,
+      "random_pct": 1.3322371561852329,
+      "hits": 256,
+      "top1_pct": 52.56673511293634,
+      "ci95": [
+        43.22,
+        60.6996
+      ],
+      "all_top1": 256,
+      "top5_pct": 67.5564681724846,
+      "k95_pool": 52
+    },
+    "staggered-20-full": {
+      "contacts": 974,
+      "pieces": 487,
+      "pool_min": 119,
+      "pool_max": 167,
+      "pool_median": 152.0,
+      "random_pct": 0.6616861135918192,
+      "hits": 222,
+      "top1_pct": 22.792607802874745,
+      "ci95": [
+        17.4844,
+        28.1252
+      ],
+      "all_top1": 47,
+      "top5_pct": 38.91170431211499,
+      "k95_pool": 128
+    },
+    "staggered-20-fixed": {
+      "contacts": 974,
+      "pieces": 487,
+      "pool_min": 59,
+      "pool_max": 83,
+      "pool_median": 75.5,
+      "random_pct": 1.3322371561852329,
+      "hits": 287,
+      "top1_pct": 29.46611909650924,
+      "ci95": [
+        23.5294,
+        35.1335
+      ],
+      "all_top1": 76,
+      "top5_pct": 47.74127310061601,
+      "k95_pool": 64
+    },
+    "grid-24-full": {
+      "contacts": 487,
+      "pieces": 487,
+      "pool_min": 99,
+      "pool_max": 139,
+      "pool_median": 126.5,
+      "random_pct": 0.7950814220226772,
+      "hits": 253,
+      "top1_pct": 51.950718685831625,
+      "ci95": [
+        42.1811,
+        60.7291
+      ],
+      "all_top1": 253,
+      "top5_pct": 65.29774127310061,
+      "k95_pool": 90
+    },
+    "grid-24-fixed": {
+      "contacts": 487,
+      "pieces": 487,
+      "pool_min": 59,
+      "pool_max": 83,
+      "pool_median": 75.5,
+      "random_pct": 1.3322371561852329,
+      "hits": 268,
+      "top1_pct": 55.030800821355236,
+      "ci95": [
+        45.5882,
+        63.5247
+      ],
+      "all_top1": 268,
+      "top5_pct": 69.40451745379876,
+      "k95_pool": 54
+    },
+    "staggered-24-full": {
+      "contacts": 974,
+      "pieces": 487,
+      "pool_min": 99,
+      "pool_max": 139,
+      "pool_median": 126.5,
+      "random_pct": 0.7950814220226772,
+      "hits": 274,
+      "top1_pct": 28.13141683778234,
+      "ci95": [
+        22.0164,
+        33.951
+      ],
+      "all_top1": 54,
+      "top5_pct": 45.27720739219713,
+      "k95_pool": 104
+    },
+    "staggered-24-fixed": {
+      "contacts": 974,
+      "pieces": 487,
+      "pool_min": 59,
+      "pool_max": 83,
+      "pool_median": 75.5,
+      "random_pct": 1.3322371561852329,
+      "hits": 305,
+      "top1_pct": 31.31416837782341,
+      "ci95": [
+        24.6786,
+        37.8
+      ],
+      "all_top1": 66,
+      "top5_pct": 50.92402464065708,
+      "k95_pool": 63
+    },
+    "grid-28-full": {
+      "contacts": 487,
+      "pieces": 487,
+      "pool_min": 79,
+      "pool_max": 111,
+      "pool_median": 101.0,
+      "random_pct": 0.9958423520698317,
+      "hits": 290,
+      "top1_pct": 59.5482546201232,
+      "ci95": [
+        50.2118,
+        67.7756
+      ],
+      "all_top1": 290,
+      "top5_pct": 72.27926078028747,
+      "k95_pool": 75
+    },
+    "grid-28-fixed": {
+      "contacts": 487,
+      "pieces": 487,
+      "pool_min": 59,
+      "pool_max": 83,
+      "pool_median": 75.5,
+      "random_pct": 1.3322371561852329,
+      "hits": 300,
+      "top1_pct": 61.60164271047228,
+      "ci95": [
+        52.0239,
+        69.8947
+      ],
+      "all_top1": 300,
+      "top5_pct": 73.71663244353182,
+      "k95_pool": 58
+    },
+    "staggered-28-full": {
+      "contacts": 974,
+      "pieces": 487,
+      "pool_min": 79,
+      "pool_max": 111,
+      "pool_median": 101.0,
+      "random_pct": 0.9958423520698317,
+      "hits": 355,
+      "top1_pct": 36.4476386036961,
+      "ci95": [
+        29.3207,
+        42.8874
+      ],
+      "all_top1": 91,
+      "top5_pct": 54.20944558521561,
+      "k95_pool": 79
+    },
+    "staggered-28-fixed": {
+      "contacts": 974,
+      "pieces": 487,
+      "pool_min": 59,
+      "pool_max": 83,
+      "pool_median": 75.5,
+      "random_pct": 1.3322371561852329,
+      "hits": 378,
+      "top1_pct": 38.809034907597535,
+      "ci95": [
+        31.535,
+        45.4737
+      ],
+      "all_top1": 105,
+      "top5_pct": 58.2135523613963,
+      "k95_pool": 60
+    },
+    "grid-32-full": {
+      "contacts": 487,
+      "pieces": 487,
+      "pool_min": 79,
+      "pool_max": 111,
+      "pool_median": 101.0,
+      "random_pct": 0.9958423520698317,
+      "hits": 314,
+      "top1_pct": 64.47638603696099,
+      "ci95": [
+        54.5069,
+        73.1557
+      ],
+      "all_top1": 314,
+      "top5_pct": 73.71663244353182,
+      "k95_pool": 75
+    },
+    "grid-32-fixed": {
+      "contacts": 487,
+      "pieces": 487,
+      "pool_min": 59,
+      "pool_max": 83,
+      "pool_median": 75.5,
+      "random_pct": 1.3322371561852329,
+      "hits": 319,
+      "top1_pct": 65.50308008213553,
+      "ci95": [
+        55.5556,
+        73.8496
+      ],
+      "all_top1": 319,
+      "top5_pct": 75.35934291581108,
+      "k95_pool": 58
+    },
+    "staggered-32-full": {
+      "contacts": 974,
+      "pieces": 487,
+      "pool_min": 79,
+      "pool_max": 111,
+      "pool_median": 101.0,
+      "random_pct": 0.9958423520698317,
+      "hits": 388,
+      "top1_pct": 39.83572895277207,
+      "ci95": [
+        32.1218,
+        46.8494
+      ],
+      "all_top1": 111,
+      "top5_pct": 57.70020533880903,
+      "k95_pool": 77
+    },
+    "staggered-32-fixed": {
+      "contacts": 974,
+      "pieces": 487,
+      "pool_min": 59,
+      "pool_max": 83,
+      "pool_median": 75.5,
+      "random_pct": 1.3322371561852329,
+      "hits": 413,
+      "top1_pct": 42.40246406570842,
+      "ci95": [
+        34.4259,
+        49.7917
+      ],
+      "all_top1": 120,
+      "top5_pct": 61.19096509240246,
+      "k95_pool": 57
+    },
+    "grid-40-full": {
+      "contacts": 487,
+      "pieces": 487,
+      "pool_min": 59,
+      "pool_max": 83,
+      "pool_median": 75.5,
+      "random_pct": 1.3322371561852329,
+      "hits": 331,
+      "top1_pct": 67.96714579055441,
+      "ci95": [
+        58.4546,
+        76.4957
+      ],
+      "all_top1": 331,
+      "top5_pct": 75.35934291581108,
+      "k95_pool": 53
+    },
+    "grid-40-fixed": {
+      "contacts": 487,
+      "pieces": 487,
+      "pool_min": 59,
+      "pool_max": 83,
+      "pool_median": 75.5,
+      "random_pct": 1.3322371561852329,
+      "hits": 331,
+      "top1_pct": 67.96714579055441,
+      "ci95": [
+        58.4546,
+        76.4957
+      ],
+      "all_top1": 331,
+      "top5_pct": 75.35934291581108,
+      "k95_pool": 53
+    },
+    "staggered-40-full": {
+      "contacts": 974,
+      "pieces": 487,
+      "pool_min": 59,
+      "pool_max": 83,
+      "pool_median": 75.5,
+      "random_pct": 1.3322371561852329,
+      "hits": 491,
+      "top1_pct": 50.41067761806981,
+      "ci95": [
+        41.7832,
+        58.179
+      ],
+      "all_top1": 165,
+      "top5_pct": 65.40041067761807,
+      "k95_pool": 56
+    },
+    "staggered-40-fixed": {
+      "contacts": 974,
+      "pieces": 487,
+      "pool_min": 59,
+      "pool_max": 83,
+      "pool_median": 75.5,
+      "random_pct": 1.3322371561852329,
+      "hits": 491,
+      "top1_pct": 50.41067761806981,
+      "ci95": [
+        41.7832,
+        58.179
+      ],
+      "all_top1": 165,
+      "top5_pct": 65.40041067761807,
+      "k95_pool": 56
+    },
+    "grid-4-unaligned": {
+      "contacts": 487,
+      "pieces": 487,
+      "pool_min": 699,
+      "pool_max": 979,
+      "pool_median": 891.5,
+      "random_pct": 0.11280997967676967,
+      "hits": 5,
+      "top1_pct": 1.0266940451745379,
+      "ci95": [
+        0.2096,
+        1.848
+      ],
+      "all_top1": 5,
+      "top5_pct": 2.6694045174537986,
+      "k95_pool": 802
+    },
+    "staggered-4-unaligned": {
+      "contacts": 974,
+      "pieces": 487,
+      "pool_min": 699,
+      "pool_max": 979,
+      "pool_median": 891.5,
+      "random_pct": 0.11280997967676967,
+      "hits": 1,
+      "top1_pct": 0.1026694045174538,
+      "ci95": [
+        0.0,
+        0.3132
+      ],
+      "all_top1": 0,
+      "top5_pct": 1.2320328542094456,
+      "k95_pool": 830
+    },
+    "grid-6-unaligned": {
+      "contacts": 487,
+      "pieces": 487,
+      "pool_min": 459,
+      "pool_max": 643,
+      "pool_median": 585.5,
+      "random_pct": 0.171769018374032,
+      "hits": 23,
+      "top1_pct": 4.722792607802875,
+      "ci95": [
+        2.6475,
+        7.0568
+      ],
+      "all_top1": 23,
+      "top5_pct": 12.73100616016427,
+      "k95_pool": 532
+    },
+    "staggered-6-unaligned": {
+      "contacts": 974,
+      "pieces": 487,
+      "pool_min": 459,
+      "pool_max": 643,
+      "pool_median": 585.5,
+      "random_pct": 0.171769018374032,
+      "hits": 10,
+      "top1_pct": 1.0266940451745379,
+      "ci95": [
+        0.5,
+        1.6807
+      ],
+      "all_top1": 0,
+      "top5_pct": 2.97741273100616,
+      "k95_pool": 516
+    },
+    "grid-8-unaligned": {
+      "contacts": 487,
+      "pieces": 487,
+      "pool_min": 339,
+      "pool_max": 475,
+      "pool_median": 432.5,
+      "random_pct": 0.2325351316033724,
+      "hits": 47,
+      "top1_pct": 9.650924024640657,
+      "ci95": [
+        6.5999,
+        12.8001
+      ],
+      "all_top1": 47,
+      "top5_pct": 21.35523613963039,
+      "k95_pool": 366
+    },
+    "staggered-8-unaligned": {
+      "contacts": 974,
+      "pieces": 487,
+      "pool_min": 339,
+      "pool_max": 475,
+      "pool_median": 432.5,
+      "random_pct": 0.2325351316033724,
+      "hits": 13,
+      "top1_pct": 1.3347022587268993,
+      "ci95": [
+        0.616,
+        2.1651
+      ],
+      "all_top1": 1,
+      "top5_pct": 5.544147843942506,
+      "k95_pool": 389
+    },
+    "grid-12-unaligned": {
+      "contacts": 487,
+      "pieces": 487,
+      "pool_min": 219,
+      "pool_max": 307,
+      "pool_median": 279.5,
+      "random_pct": 0.35983141010498865,
+      "hits": 108,
+      "top1_pct": 22.17659137577002,
+      "ci95": [
+        16.3516,
+        27.9602
+      ],
+      "all_top1": 108,
+      "top5_pct": 36.55030800821355,
+      "k95_pool": 221
+    },
+    "staggered-12-unaligned": {
+      "contacts": 974,
+      "pieces": 487,
+      "pool_min": 219,
+      "pool_max": 307,
+      "pool_median": 279.5,
+      "random_pct": 0.35983141010498865,
+      "hits": 58,
+      "top1_pct": 5.95482546201232,
+      "ci95": [
+        4.1035,
+        7.8893
+      ],
+      "all_top1": 3,
+      "top5_pct": 16.119096509240247,
+      "k95_pool": 239
+    },
+    "grid-16-unaligned": {
+      "contacts": 487,
+      "pieces": 487,
+      "pool_min": 159,
+      "pool_max": 223,
+      "pool_median": 203.0,
+      "random_pct": 0.495440442053806,
+      "hits": 172,
+      "top1_pct": 35.318275154004105,
+      "ci95": [
+        28.4513,
+        41.6838
+      ],
+      "all_top1": 172,
+      "top5_pct": 53.59342915811089,
+      "k95_pool": 146
+    },
+    "staggered-16-unaligned": {
+      "contacts": 974,
+      "pieces": 487,
+      "pool_min": 159,
+      "pool_max": 223,
+      "pool_median": 203.0,
+      "random_pct": 0.495440442053806,
+      "hits": 138,
+      "top1_pct": 14.168377823408624,
+      "ci95": [
+        10.9561,
+        17.2766
+      ],
+      "all_top1": 19,
+      "top5_pct": 29.97946611909651,
+      "k95_pool": 170
+    },
+    "grid-20-unaligned": {
+      "contacts": 487,
+      "pieces": 487,
+      "pool_min": 119,
+      "pool_max": 167,
+      "pool_median": 152.0,
+      "random_pct": 0.6616861135918192,
+      "hits": 228,
+      "top1_pct": 46.81724845995893,
+      "ci95": [
+        37.6543,
+        55.0113
+      ],
+      "all_top1": 228,
+      "top5_pct": 63.039014373716626,
+      "k95_pool": 101
+    },
+    "staggered-20-unaligned": {
+      "contacts": 974,
+      "pieces": 487,
+      "pool_min": 119,
+      "pool_max": 167,
+      "pool_median": 152.0,
+      "random_pct": 0.6616861135918192,
+      "hits": 207,
+      "top1_pct": 21.252566735112936,
+      "ci95": [
+        16.1086,
+        26.5266
+      ],
+      "all_top1": 40,
+      "top5_pct": 38.09034907597536,
+      "k95_pool": 124
+    },
+    "grid-24-unaligned": {
+      "contacts": 487,
+      "pieces": 487,
+      "pool_min": 99,
+      "pool_max": 139,
+      "pool_median": 126.5,
+      "random_pct": 0.7950814220226772,
+      "hits": 267,
+      "top1_pct": 54.82546201232033,
+      "ci95": [
+        46.4209,
+        62.8868
+      ],
+      "all_top1": 267,
+      "top5_pct": 69.19917864476386,
+      "k95_pool": 83
+    },
+    "staggered-24-unaligned": {
+      "contacts": 974,
+      "pieces": 487,
+      "pool_min": 99,
+      "pool_max": 139,
+      "pool_median": 126.5,
+      "random_pct": 0.7950814220226772,
+      "hits": 253,
+      "top1_pct": 25.975359342915812,
+      "ci95": [
+        20.2927,
+        31.4402
+      ],
+      "all_top1": 53,
+      "top5_pct": 45.58521560574948,
+      "k95_pool": 102
+    },
+    "grid-28-unaligned": {
+      "contacts": 487,
+      "pieces": 487,
+      "pool_min": 79,
+      "pool_max": 111,
+      "pool_median": 101.0,
+      "random_pct": 0.9958423520698317,
+      "hits": 303,
+      "top1_pct": 62.217659137577,
+      "ci95": [
+        53.0262,
+        70.1684
+      ],
+      "all_top1": 303,
+      "top5_pct": 75.15400410677618,
+      "k95_pool": 57
+    },
+    "staggered-28-unaligned": {
+      "contacts": 974,
+      "pieces": 487,
+      "pool_min": 79,
+      "pool_max": 111,
+      "pool_median": 101.0,
+      "random_pct": 0.9958423520698317,
+      "hits": 342,
+      "top1_pct": 35.1129363449692,
+      "ci95": [
+        28.1762,
+        41.6159
+      ],
+      "all_top1": 81,
+      "top5_pct": 55.23613963039015,
+      "k95_pool": 72
+    },
+    "grid-32-unaligned": {
+      "contacts": 487,
+      "pieces": 487,
+      "pool_min": 79,
+      "pool_max": 111,
+      "pool_median": 101.0,
+      "random_pct": 0.9958423520698317,
+      "hits": 315,
+      "top1_pct": 64.68172484599589,
+      "ci95": [
+        55.1226,
+        72.9172
+      ],
+      "all_top1": 315,
+      "top5_pct": 75.97535934291582,
+      "k95_pool": 54
+    },
+    "staggered-32-unaligned": {
+      "contacts": 974,
+      "pieces": 487,
+      "pool_min": 79,
+      "pool_max": 111,
+      "pool_median": 101.0,
+      "random_pct": 0.9958423520698317,
+      "hits": 393,
+      "top1_pct": 40.34907597535934,
+      "ci95": [
+        33.2994,
+        46.7573
+      ],
+      "all_top1": 108,
+      "top5_pct": 60.47227926078029,
+      "k95_pool": 70
+    },
+    "grid-40-unaligned": {
+      "contacts": 487,
+      "pieces": 487,
+      "pool_min": 59,
+      "pool_max": 83,
+      "pool_median": 75.5,
+      "random_pct": 1.3322371561852329,
+      "hits": 345,
+      "top1_pct": 70.84188911704312,
+      "ci95": [
+        61.1333,
+        79.4119
+      ],
+      "all_top1": 345,
+      "top5_pct": 79.87679671457906,
+      "k95_pool": 41
+    },
+    "staggered-40-unaligned": {
+      "contacts": 974,
+      "pieces": 487,
+      "pool_min": 59,
+      "pool_max": 83,
+      "pool_median": 75.5,
+      "random_pct": 1.3322371561852329,
+      "hits": 517,
+      "top1_pct": 53.08008213552361,
+      "ci95": [
+        45.1803,
+        60.3624
+      ],
+      "all_top1": 175,
+      "top5_pct": 68.78850102669405,
+      "k95_pool": 52
+    }
+  }
+}

@@ -2,7 +2,9 @@
 
 Projekt badawczy QuarnLabs. Badamy, jak odtwarzać dokumenty z fragmentów papieru i jak wskazać, które części wyniku da się potwierdzić na skanach. Każde połączenie powinno dać się sprawdzić w materiale źródłowym. Brakująca treść pozostaje luką.
 
-**S02b · v0.3.1 · 16 grudnia 2026** — w głównej próbie nie potwierdziliśmy przewagi odpowiadających sobie pozycji na dwóch kartkach. W osobnej próbie sam obrys wskazał właściwego sąsiada na pierwszym miejscu w 1997 z 2192 zapytań w puli 2292 pasków D3. Ocenialiśmy pojedyncze połączenia przy znanej orientacji.
+**S03 · v0.4.0 · 16 grudnia 2026** — w symulacji na rzeczywistych obrysach D3 dla ścinków 28 mm sam obrys dał 62,5% trafień przy równych cięciach i 38,3% przy przesunięciu o pół długości. Z nadrukiem w drugim wariancie oba prawe kontakty były poprawne dla 23,2% ścinków. Wyniki dotyczą wyboru sąsiada na jednej stronie przy znanej orientacji.
+
+[Wyniki S03 i ograniczenia symulacji](docs/S03/README.md) · [Kod](run_s03.py)
 
 [Wyniki S02b](docs/S02b/README.md) · [Plan testu](docs/S02b/protocol.md) · [Kod](run_s02b.py)
 
