@@ -1,0 +1,3 @@
+# Kontrola po porównaniu odłożonych mieszanek
+
+Po uzyskaniu 505 dodatkowych prawidłowych styków w 15 mieszankach i braku dodatkowych błędów sprawdzamy powtarzalność w1. Powtórzymy wszystkie 25 mieszanek D3 i 5 D2 z trzema innymi losowaniami 21 braków na kartkę oraz z jedną prostokątną wyrwą 3 × 7. Zachowujemy pary stron. Każde powtórzenie używa nowego tasowania i zamian stron w parach zdjęć. W danej próbie oba algorytmy mają te same wejścia. Liczymy wszystkie dodatkowe pomyłki i zachowujemy pełne wyniki. Próby powtarzają te same dokumenty, nie zwiększają liczby niezależnych źródeł. Nie dostrajamy metody.
