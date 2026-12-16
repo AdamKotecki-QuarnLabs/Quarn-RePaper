@@ -2,7 +2,9 @@
 
 Projekt badawczy QuarnLabs. Badamy, jak odtwarzać dokumenty z fragmentów papieru i jak wskazać, które części wyniku da się potwierdzić na skanach. Każde połączenie powinno dać się sprawdzić w materiale źródłowym. Brakująca treść pozostaje luką.
 
-**S03 · v0.4.0 · 16 grudnia 2026** — w symulacji na rzeczywistych obrysach D3 dla ścinków 28 mm sam obrys dał 62,5% trafień przy równych cięciach i 38,3% przy przesunięciu o pół długości. Z nadrukiem w drugim wariancie oba prawe kontakty były poprawne dla 23,2% ścinków. Wyniki dotyczą wyboru sąsiada na jednej stronie przy znanej orientacji.
+**S04 · v0.5.0 · 16 grudnia 2026** — w symulacji przesuniętych cięć 28 mm na D3 model wskazał właściwego sąsiada na pierwszym miejscu w 60,58% prób. Najlepsza prosta reguła dała 42,95%. Obydwa styki były poprawne dla 43,61% ścinków. Każda strona była oceniana poza treningiem swojego modelu. Pełne składanie pozostaje do sprawdzenia.
+
+[Wyniki S04 i kontrole](docs/S04/README.md) · [Podział stron](docs/S04/split.json) · [Trening](model_s04.py) · [Ocena](run_s04.py)
 
 [Wyniki S03 i ograniczenia symulacji](docs/S03/README.md) · [Kod](run_s03.py)
 

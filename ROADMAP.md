@@ -1,4 +1,4 @@
-# Plan badań • v0.4.0
+# Plan badań • v0.5.0
 
 | Etap | Pytanie rozstrzygające | Oczekiwany rezultat |
 |---|---|---|
@@ -9,14 +9,14 @@
 | S02 · zamknięty | Jak skuteczna jest prosta metoda na paskach? | [Wyniki i kontrole](docs/S02/README.md). Pełna kolejność na 69/100 stron D3 z samych obrysów. |
 | S02b · zamknięty | Czy zgodność obrysów powtarza się na różnych kartkach? | [Wyniki](docs/S02b/README.md). Główna próba nie potwierdziła przewagi. Nie znamy numerów noży. |
 | S03 · zamknięty | Jak zmieni się wynik po cięciu w dwóch kierunkach? | [Symulacja i kontrola DARPA](docs/S03/README.md). Oceniono styki boczne dla 10 długości ścinków. |
-| S04 · następny test | Czy model uczony poprawia wybór sąsiadów? | Porównanie z obrysem oraz obrysem z nadrukiem. Podział według stron przed tworzeniem próbek. Główna próba przy przesunięciu i długości 28 mm. |
-| S05 | Czy dopasowanie całej strony usuwa lokalne błędy? | Odsetek właściwych oraz błędnie zaakceptowanych połączeń. |
+| S04 · zamknięty | Czy model uczony poprawia wybór sąsiadów? | [Wyniki](docs/S04/README.md). Na D3 model poprawił wynik z 42,95% do 60,58% dla przesuniętych cięć 28 mm. |
+| S05 · następny test | Czy dopasowanie całej strony usuwa lokalne błędy? | Porównać lokalne wybory S04 i wspólne dopasowanie na tych samych stronach wyłączonych z treningu. Zmierzyć poprawne i błędnie zaakceptowane połączenia dla list długości 5 i 30. |
 | S06 | Ile daje odczyt znaków i kontekst językowy? | Oddzielna ocena odczytu i propozycji modelu. |
 | S07 | Kiedy pomaga druga strona kartki? | Porównanie na tych samych ścinkach z rewersem i bez. |
 | S08 | Co dzieje się po wymieszaniu stron i usunięciu części ścinków? | Błędy między stronami, poprawne odmowy i pokrycie. |
 | S09 | Czy wyniki utrzymują się w niezależnej próbie fizycznej? | Wynik końcowy, czas od przygotowania do weryfikacji, decyzja produktowa. |
 
-W S01 przygotowano generator oraz sprawdzono etykiety i pomiar. Próba kalibracyjna S01b może poczekać. W S02 wykorzystano publiczne paski z ukrytą kolejnością. W S02b dodatkowo zmierzono ranking pojedynczych sąsiadów z puli wielu stron. Pełne składanie pomieszanych stron z brakami i odmową połączenia pozostaje w S08. W S03 dane DARPA posłużyły do kontroli segmentacji. Przed S09 potrzebne są fizyczne cięcia krzyżowe z potwierdzonymi pozycjami. Sam generator pozwala sprawdzić poprawność oceny, lecz nie potwierdzi istnienia sygnału fizycznego. S09 pozostaje niezależną walidacją. Etapy S04–S09 nie zostały uruchomione.
+W S01 przygotowano generator oraz sprawdzono etykiety i pomiar. Próba kalibracyjna S01b może poczekać. W S02 wykorzystano publiczne paski z ukrytą kolejnością. W S02b dodatkowo zmierzono ranking pojedynczych sąsiadów z puli wielu stron. Pełne składanie pomieszanych stron z brakami i odmową połączenia pozostaje w S08. W S03 dane DARPA posłużyły do kontroli segmentacji. Przed S09 potrzebne są fizyczne cięcia krzyżowe z potwierdzonymi pozycjami. Sam generator pozwala sprawdzić poprawność oceny, lecz nie potwierdzi istnienia sygnału fizycznego. S09 pozostaje niezależną walidacją. Etapy S05–S09 nie zostały uruchomione.
 
 ## Kontrola zakresu S00
 
