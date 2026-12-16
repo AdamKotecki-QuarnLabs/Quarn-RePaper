@@ -2,7 +2,9 @@
 
 Projekt badawczy QuarnLabs. Badamy, jak odtwarzać dokumenty z fragmentów papieru i jak wskazać, które części wyniku da się potwierdzić na skanach. Każde połączenie powinno dać się sprawdzić w materiale źródłowym. Brakująca treść pozostaje luką.
 
-**S01c · v0.2.2 · 16 grudnia 2026** — sprawdzono 4274 prawdziwe paski ze 180 dokumentów oraz wydzielono 219 obszarów z jednego skanu po cięciu krzyżowym. Można rozpocząć S02. Hipoteza o śladzie mechanicznym pozostaje otwarta.
+**S02 · v0.3.0 · 16 grudnia 2026** — przy znanej stronie i orientacji pasków sam obrys dał 2143 poprawne sąsiedztwa na 2192 i pełną kolejność na 69 ze 100 stron D3. Po dodaniu nadruku uzyskano 85 kompletnych kolejności. Rozpoznawanie egzemplarza niszczarki pozostaje otwarte.
+
+[Wyniki S02 i kontrole na skanach](docs/S02/README.md) · [Kod próby](run_s02.py)
 
 [Źródła, ograniczenia i instrukcja S01c](docs/S01c/README.md) · [Kontrola danych](check_s01c.py)
 

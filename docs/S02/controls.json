@@ -1,0 +1,20 @@
+{
+  "D2": {
+    "pages": 20,
+    "links": 487,
+    "correct": {
+      "reshuffled": 463,
+      "disrupted": 43,
+      "same_side": 45
+    }
+  },
+  "D3": {
+    "pages": 100,
+    "links": 2192,
+    "correct": {
+      "reshuffled": 2143,
+      "disrupted": 241,
+      "same_side": 202
+    }
+  }
+}
