@@ -2,7 +2,9 @@
 
 Projekt badawczy QuarnLabs. Badamy, jak odtwarzać dokumenty z fragmentów papieru i jak wskazać, które części wyniku da się potwierdzić na skanach. Każde połączenie powinno dać się sprawdzić w materiale źródłowym. Brakująca treść pozostaje luką.
 
-**S01b · v0.2.1 · 16 grudnia 2026** — gotowe arkusze kalibracyjne i cyfrowa kontrola odczytu położenia z rewersu. Trwa oczekiwanie na pierwszy skan fizyczny. Hipoteza o śladzie mechanicznym pozostaje otwarta.
+**S01c · v0.2.2 · 16 grudnia 2026** — sprawdzono 4274 prawdziwe paski ze 180 dokumentów oraz wydzielono 219 obszarów z jednego skanu po cięciu krzyżowym. Można rozpocząć S02. Hipoteza o śladzie mechanicznym pozostaje otwarta.
+
+[Źródła, ograniczenia i instrukcja S01c](docs/S01c/README.md) · [Kontrola danych](check_s01c.py)
 
 [Wyniki S01b i wpływ skali wydruku](docs/S01b/README.md) · [Kontrola liczników](check_s01b.py)
 

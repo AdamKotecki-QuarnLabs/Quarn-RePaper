@@ -1,0 +1,34 @@
+{
+  "sha256": "2f7c6d77ae32a86efcb86ea8d7a3d8c3c764bdeeca364888c32e4c017c4fe2fd",
+  "groups": {
+    "D1": {
+      "pages": 60,
+      "strips": 1475,
+      "masks": 0,
+      "unusual": [
+        "D00709].jpg"
+      ],
+      "internal_index_gaps": 0
+    },
+    "D2": {
+      "pages": 20,
+      "strips": 507,
+      "masks": 507,
+      "unusual": [],
+      "internal_index_gaps": 0
+    },
+    "D3": {
+      "pages": 100,
+      "strips": 2292,
+      "masks": 2292,
+      "unusual": [],
+      "internal_index_gaps": 0
+    }
+  },
+  "darpa": {
+    "sha256": "7213e5901b021ce2d065a0603c55664c9d10647e8057b4f3c645cd41dc63b33c",
+    "regions": 219,
+    "review": 6,
+    "title": 1
+  }
+}
