@@ -2,6 +2,10 @@
 
 Projekt badawczy QuarnLabs. Badamy, jak odtwarzać dokumenty z fragmentów papieru i jak wskazać, które części wyniku da się potwierdzić na skanach. Każde połączenie powinno dać się sprawdzić w materiale źródłowym. Brakująca treść pozostaje luką.
 
+**S05 · v0.6.0 · 16 grudnia 2026** — wspólne dopasowanie podniosło odsetek poprawnych styków na D3 z 60,58% do 73,43%. Na D2 wynik wzrósł z 59,75% do 71,05%. W dodatkowej próbie ostrożny filtr zachował 3867 poprawnych i 12 błędnych połączeń w całym wycinku D3. Pokrył 25,20% prawdziwych styków. Żadna ze 120 stron nie była kompletna i bezbłędna. Cięcia poprzeczne są symulowane.
+
+[Wyniki S05](docs/S05/README.md) · [Plan testu](docs/S05/protocol.md) · [Dopasowanie](solve_s05.py) · [Kontrola grup](control_s05.py)
+
 **S04 · v0.5.0 · 16 grudnia 2026** — w symulacji przesuniętych cięć 28 mm na D3 model wskazał właściwego sąsiada na pierwszym miejscu w 60,58% prób. Najlepsza prosta reguła dała 42,95%. Obydwa styki były poprawne dla 43,61% ścinków. Każda strona była oceniana poza treningiem swojego modelu. Pełne składanie pozostaje do sprawdzenia.
 
 [Wyniki S04 i kontrole](docs/S04/README.md) · [Podział stron](docs/S04/split.json) · [Trening](model_s04.py) · [Ocena](run_s04.py)
