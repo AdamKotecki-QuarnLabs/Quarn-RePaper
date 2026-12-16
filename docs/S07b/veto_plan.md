@@ -1,0 +1,5 @@
+# Kontrola wiarygodności całej strony
+
+Po obejrzeniu wyników dla par nieparzysta–parzysta widać, że lokalnie prawidłowe grupy mogą złożyć się w błędną całość. Zanim policzymy pozostałe pary, ustalamy dodatkowy test odrzucenia. Na każdym jednoznacznym układzie z wariantu głównego i z wariantu kwadratów sprawdzimy wszystkie pojedyncze odwrócenia oraz wszystkie zamiany dwóch ścinków z czterema możliwościami wyboru ich stron. Kryterium to suma bezwzględnych różnic intensywności na wszystkich szwach obu stron oraz różnice względem bieli poza obrysem kartki. Oceniamy wyłącznie lokalną stabilność. Każdy ruch o koszcie mniejszym lub równym obecnemu powoduje odmowę. Nie wykonujemy samej zamiany. Brak takiego ruchu nie dowodzi poprawności.
+
+Wyniki pokazujemy dla dziesiątki głównej, 90 sprawdzonych wcześniej zestawień oraz oddzielnie dla 90 dotąd nieocenionych par dwóch skanów nieparzystych lub dwóch parzystych. Używamy mniejszego numeru jako awersu. Wszystkie 190 kombinacji dotyczą tych samych dwudziestu skanów. Oceniamy zmniejszenie liczby błędnych układów i liczbę utraconych poprawnych. Dodatkowy test nie zmienia decyzji głównego eksperymentu.
