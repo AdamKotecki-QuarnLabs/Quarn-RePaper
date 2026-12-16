@@ -1,4 +1,4 @@
-# Plan badań • v0.8.1
+# Plan badań • v0.9.0
 
 | Etap | Pytanie rozstrzygające | Oczekiwany rezultat |
 |---|---|---|
@@ -14,10 +14,11 @@
 | S06 · zamknięty | Ile daje odczyt znaków i kontekst językowy? | [Wyniki](docs/S06/README.md). Lokalny OCR i reguła słownikowa nie poprawiły selekcji względem rankingu bez odczytu. Nie badano całych zdań. |
 | S07 · zamknięty | Kiedy pomaga druga strona kartki? | [Wyniki](docs/S07/README.md). Pełny układ 209/209 na kartce konkursowej. Lepsze dopasowanie na 10 dodatkowych parach D2, lecz bez pełnej rekonstrukcji. |
 | S07b · zamknięty | Czy można cofać sprzeczne połączenia? | [Wyniki](docs/S07b/README.md). Pełne układy D2 wzrosły z 0 do 6/10. Po kontrolach pozostało 5/10. CUMCM 209/209. |
-| S08 · następny test | Co dzieje się po wymieszaniu stron i usunięciu części ścinków? | Błędy między stronami, poprawne odmowy i pokrycie. |
+| S08 · zamknięty | Co dzieje się po wymieszaniu stron i usunięciu części ścinków? | [Wyniki](docs/S08/README.md). Fizyczne paski D3 przy ubytkach, 75,1% odzyskanych styków. Cyfrowe ścinki D3, 19,1%. |
+| S08b · następny test | Czy szersze otoczenie krawędzi poprawia składanie czarno-białych skanów? | Porównać pokrycie na tych samych mieszaninach D3 przy kontroli błędów wewnątrz kartek i między nimi. Utrzymać kontrolę na D2. |
 | S09 | Czy wyniki utrzymują się w niezależnej próbie fizycznej? | Wynik końcowy, czas od przygotowania do weryfikacji, decyzja produktowa. |
 
-W S01 przygotowano generator oraz sprawdzono etykiety i pomiar. Próba kalibracyjna S01b może poczekać. W S02 wykorzystano publiczne paski z ukrytą kolejnością. W S02b dodatkowo zmierzono ranking pojedynczych sąsiadów z puli wielu stron. Pełne składanie pomieszanych stron z brakami i odmową połączenia pozostaje w S08. W S03 dane DARPA posłużyły do kontroli segmentacji. Przed S09 potrzebne są fizyczne cięcia krzyżowe z potwierdzonymi pozycjami. Sam generator pozwala sprawdzić poprawność oceny, lecz nie potwierdzi istnienia sygnału fizycznego. S09 pozostaje niezależną walidacją. Etapy S08–S09 nie zostały uruchomione.
+W S01 przygotowano generator oraz sprawdzono etykiety i pomiar. Próba kalibracyjna S01b może poczekać. W S02 wykorzystano publiczne paski z ukrytą kolejnością. W S02b dodatkowo zmierzono ranking pojedynczych sąsiadów z puli wielu stron. W S08 połączyliśmy fragmenty w częściowe grupy, bez przymusowego wypełnienia luk. Pełne przypisanie grup do stron pozostaje otwarte. W S03 dane DARPA posłużyły do kontroli segmentacji. Przed S09 potrzebne są fizyczne cięcia krzyżowe z potwierdzonymi pozycjami. Sam generator pozwala sprawdzić poprawność oceny, lecz nie potwierdzi istnienia sygnału fizycznego. S09 pozostaje niezależną walidacją. S08b dodano po zaobserwowaniu spadku pokrycia na binarnych obrazach D3. S09 jeszcze nie rozpoczęto.
 
 ## Kontrola zakresu S00
 

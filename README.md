@@ -2,6 +2,10 @@
 
 Projekt badawczy QuarnLabs. Badamy, jak odtwarzać dokumenty z fragmentów papieru i jak wskazać, które części wyniku da się potwierdzić na skanach. Każde połączenie powinno dać się sprawdzić w materiale źródłowym. Brakująca treść pozostaje luką.
 
+**S08 · v0.9.0 · 16 grudnia 2026** — po wymieszaniu po 10 kartek i usunięciu 208 fizycznych pasków D3 zachowaliśmy 1357 / 1808 poprawnych styków, bez połączeń między kartkami. Jeden styk jest sprzeczny z numeracją, choć nadruk wskazuje na możliwą zamianę dwóch numerów. Przy cyfrowym cięciu w dwóch kierunkach ostrożna metoda odzyskała 62,6% styków D2 i 19,1% D3. Eksport częściowy pozostawia puste pola przezroczyste.
+
+[Wyniki S08](docs/S08/README.md) · [Plan testu](docs/S08/protocol.md) · [Fizyczne paski](link_s08.py) · [Grupy dwustronne](duplex_s08.py)
+
 **S07b · v0.8.1 · 16 grudnia 2026** — cofanie sprzecznych połączeń dało 6/10 pełnych rekonstrukcji D2 wobec 0/10 w S07. Po dodatkowych kontrolach pozostało 5/10. Na wszystkich 190 zestawieniach tych samych 20 skanów uzyskaliśmy 97 poprawnych układów i 93 odmowy. Ostatnią kontrolę opracowaliśmy po obejrzeniu błędów. Wynik wymaga niezależnego sprawdzenia.
 
 [Wyniki S07b](docs/S07b/README.md) · [Plan testu](docs/S07b/protocol.md) · [Cofanie połączeń](rollback_s07b.py) · [Eksport bez klucza](reconstruct_s07b.py)
