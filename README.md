@@ -2,7 +2,9 @@
 
 Projekt badawczy QuarnLabs. Badamy, jak odtwarzać dokumenty z fragmentów papieru i jak wskazać, które części wyniku da się potwierdzić na skanach. Każde połączenie powinno dać się sprawdzić w materiale źródłowym. Brakująca treść pozostaje luką.
 
-**S02 · v0.3.0 · 16 grudnia 2026** — przy znanej stronie i orientacji pasków sam obrys dał 2143 poprawne sąsiedztwa na 2192 i pełną kolejność na 69 ze 100 stron D3. Po dodaniu nadruku uzyskano 85 kompletnych kolejności. Rozpoznawanie egzemplarza niszczarki pozostaje otwarte.
+**S02b · v0.3.1 · 16 grudnia 2026** — w głównej próbie nie potwierdziliśmy przewagi odpowiadających sobie pozycji na dwóch kartkach. W osobnej próbie sam obrys wskazał właściwego sąsiada na pierwszym miejscu w 1997 z 2192 zapytań w puli 2292 pasków D3. Ocenialiśmy pojedyncze połączenia przy znanej orientacji.
+
+[Wyniki S02b](docs/S02b/README.md) · [Plan testu](docs/S02b/protocol.md) · [Kod](run_s02b.py)
 
 [Wyniki S02 i kontrole na skanach](docs/S02/README.md) · [Kod próby](run_s02.py)
 
