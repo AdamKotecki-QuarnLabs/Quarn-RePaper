@@ -1,0 +1,57 @@
+{
+  "rep": 219,
+  "tiles": [
+    {
+      "y": 0,
+      "x": 0,
+      "sheet": 17,
+      "row": 6,
+      "col": 9,
+      "present": true,
+      "source": 6934,
+      "expected": 6934
+    },
+    {
+      "y": 0,
+      "x": 1,
+      "sheet": 17,
+      "row": 6,
+      "col": 10,
+      "present": true,
+      "source": 6936,
+      "expected": 6936
+    },
+    {
+      "y": 1,
+      "x": 0,
+      "sheet": 18,
+      "row": 7,
+      "col": 9,
+      "present": false,
+      "source": 7390,
+      "expected": 6972
+    },
+    {
+      "y": 1,
+      "x": 1,
+      "sheet": 17,
+      "row": 7,
+      "col": 10,
+      "present": true,
+      "source": 6974,
+      "expected": 6974
+    }
+  ],
+  "costs": [
+    {
+      "axis": 0,
+      "actual": 644,
+      "expected": 252
+    },
+    {
+      "axis": 1,
+      "actual": 884,
+      "expected": 1015
+    }
+  ]
+}

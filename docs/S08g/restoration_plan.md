@@ -1,0 +1,3 @@
+# Kontrola po wykryciu podmiany w nowych formularzach
+
+Losowanie 219 dało jedną grupę zawierającą ścinek innego formularza w tym samym położeniu, w którym usunięto właściwy. Dla tej jednej puli porównamy cztery układy dostępności obu ścinków. Zachowujemy piksele, kolejność i strony pozostałych elementów. Jeśli dodajemy właściwy ścinek, dopisujemy go na końcu. Kontrolujemy liczbę błędów między kartkami, połączenia z dwoma sąsiadami w rozpatrywanej grupie oraz liczbę poprawnych połączeń w całej puli. Nie wstawiamy właściwego ścinka do układu ręcznie. Sprawdzamy, czy algorytm skorzysta z niego samodzielnie. Próba dotyczy jednego wybranego przykładu i nie zmienia głównego wyniku.

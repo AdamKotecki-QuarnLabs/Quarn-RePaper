@@ -2,6 +2,10 @@
 
 Projekt badawczy QuarnLabs. Badamy, jak odtwarzać dokumenty z fragmentów papieru i jak wskazać, które części wyniku da się potwierdzić na skanach. Każde połączenie powinno dać się sprawdzić w materiale źródłowym. Brakująca treść pozostaje luką.
 
+**S08g · v0.9.6 · 17 grudnia 2026** — w 214 mieszankach kontrola brzegu i linii tabeli usunęła 18 z 20 obcych styków i 158 poprawnych. Po uwzględnieniu powtórzeń usunęła 4 z 6 różnych obcych styków. Na nowym formularzu obcy ścinek zmienił 6905 na 6907. Zachowujemy ręczną kontrolę.
+
+[Wyniki i porównanie obrazów](docs/S08g/README.md) · [Plan](docs/S08g/protocol.md) · [Kontrola](guard_s08g.py) · [Wariant lokalny](relative_s08g.py)
+
 **S08f · v0.9.5 · 17 grudnia 2026** — w 280 pulach cyfrowo ciętych skanów DeepRec nie powstały połączenia między kartkami. Na sztucznych formularzach wspólny wzór obniżył odsetek odzyskanych styków z 4,36% do 1,45%. W osobnej próbie znany błąd dolnej krawędzi D2 wrócił w 56 z 56 składów puli. Kolejka wskazała go 34 razy.
 
 [Wyniki S08f i obrazy błędów](docs/S08f/README.md) · [Plan](docs/S08f/protocol.md) · [Porównanie](run_s08f.py) · [Odtworzenie błędu](replay_s08f.py)

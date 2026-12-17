@@ -1,0 +1,5 @@
+# Dodatkowa próba D2 po odczytaniu wyników 200–231
+
+Pierwszy filtr błędnie rozpoznał 39 wewnętrznych boków jako brzeg, z czego 35 na jednej kartce. Obserwacja median jasności ujawniła ciemniejsze, praktycznie jednolite tło. Sprawdzamy usunięcie tej zależności. Zamiast progu jasności 239 wymagamy, aby przynajmniej 70% skrajnej linii było o ponad 16 poziomów ciemniejsze niż mediana jasności pasa użytego do badania pustego marginesu po tej samej stronie. Pozostałe warunki bez zmian. Porównujemy sam brzeg z regułą bezwzględną i S08c.
+
+Użyjemy osobno kontroli D2 (1, 11, 21), próby rozwojowej 200–231 i 32 nowych losowań 232–263 dla dwóch stałych pul. Warunkiem dalszego badania jest zmniejszenie straty poprawnych styków co najmniej o połowę bez pozostawienia dodatkowych obcych styków w nowej próbie względem pierwszej reguły. Jeśli w nowych pulach nie będzie żadnych obcych styków, ocenimy wyłącznie koszt. Liczymy także rozpoznane brzegi na tych samych obrazach. Tego ostatniego pomiaru nie traktujemy jako niezależnego. Nie dobieramy kolejnego progu.

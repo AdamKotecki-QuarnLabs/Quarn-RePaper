@@ -1,0 +1,10 @@
+phase,method,pools,available,correct,cross,within,mixed,clean4,sites,pairs
+control,base,6,9421,6852,7,4,3,3976,5,2
+control,border,6,9421,6837,3,4,1,4103,3,1
+control,relative,6,9421,6852,3,4,1,4117,3,1
+dev,base,64,100426,72146,2,86,1,43593,2,1
+dev,border,64,100426,71998,0,86,0,43488,0,0
+dev,relative,64,100426,72146,0,86,0,43608,0,0
+fresh,base,64,100451,72426,4,68,2,43961,2,1
+fresh,border,64,100451,72268,0,68,0,43945,0,0
+fresh,relative,64,100451,72426,0,68,0,44074,0,0
