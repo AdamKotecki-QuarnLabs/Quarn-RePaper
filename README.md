@@ -2,6 +2,10 @@
 
 Projekt badawczy QuarnLabs. Badamy, jak odtwarzać dokumenty z fragmentów papieru i jak wskazać, które części wyniku da się potwierdzić na skanach. Każde połączenie powinno dać się sprawdzić w materiale źródłowym. Brakująca treść pozostaje luką.
 
+**S08h · v0.9.7 · 17 grudnia 2026** — samo wyjęcie oryginału nie dało podmian w 3260 miejscach. W dodatkowej próbie po wyjęciu dwóch sąsiadów obcego ścinka wystąpiło 13 podmian w 8 parach. Wyjęcie dwóch odległych ścinków dało 0. Po dołożeniu trzech kartek w próbie głównej zniknęło też 89 z 224 prawidłowych dopasowań. Utrzymujemy ręczną kontrolę.
+
+[Wyniki i porównanie obrazów](docs/S08h/README.md) · [Plan](docs/S08h/protocol.md) · [Próba główna](run_s08h.py) · [Sąsiedzi](neighbours_s08h.py) · [Kontrola odległości](distance_s08h.py)
+
 **S08g · v0.9.6 · 17 grudnia 2026** — w 214 mieszankach kontrola brzegu i linii tabeli usunęła 18 z 20 obcych styków i 158 poprawnych. Po uwzględnieniu powtórzeń usunęła 4 z 6 różnych obcych styków. Na nowym formularzu obcy ścinek zmienił 6905 na 6907. Zachowujemy ręczną kontrolę.
 
 [Wyniki i porównanie obrazów](docs/S08g/README.md) · [Plan](docs/S08g/protocol.md) · [Kontrola](guard_s08g.py) · [Wariant lokalny](relative_s08g.py)

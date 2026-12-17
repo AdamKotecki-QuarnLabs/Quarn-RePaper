@@ -1,0 +1,9 @@
+size,arm,positions,state_own,state_foreign,state_other,state_conflict,state_partial,state_open,links_own,links_foreign,links_other,links_open,links_lost,links_gain,identical,same_own
+2,both,3260,224,0,0,0,3,3033,480,0,0,12560,0,0,730,0
+2,own,3260,235,0,0,0,4,3021,508,0,0,12532,463,130,730,0
+2,foreign,3260,0,0,0,0,4,3256,0,2,2,13036,551,127,730,0
+2,neither,3260,0,0,0,0,2,3258,0,0,2,13038,994,179,730,0
+5,both,3260,135,0,0,0,2,3123,288,0,0,12752,0,0,730,0
+5,own,3260,140,0,0,0,2,3118,300,0,0,12740,300,74,730,0
+5,foreign,3260,0,0,0,0,1,3259,0,0,1,13039,325,70,730,0
+5,neither,3260,0,0,0,0,1,3259,0,0,1,13039,617,86,730,0

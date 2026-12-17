@@ -1,0 +1,5 @@
+# Kontrola liczby usuwanych ścinków i przeniesienie do pięciu kartek
+
+Po stwierdzeniu 13 podmian w wariancie bez obu sąsiadów dodatkowo kontrolujemy liczbę usuwanych ścinków. Dla każdego z wcześniej wybranych narożników porównujemy wyjęcie oryginału i dwóch wskazanych sąsiadów konkurenta z wyjęciem oryginału oraz dwóch innych ścinków z tej samej kartki co konkurent. Ścinki kontrolne losujemy spośród dostępnych co najmniej trzy kroki od konkurenta (suma odległości po wierszach i kolumnach). Losowanie zależy od pary oraz miejsca i jest wspólne dla jego narożników.
+
+Dodatkowo powtarzamy oba warianty na tych samych narożnikach po dołożeniu trzech kolejnych formularzy z tego samego wzoru, kopie 40–51, po 21 braków na kartkę. Kolejność względna i wybór stron pierwotnej pary są zachowane. Sprawdzamy obecność dwóch prostopadłych połączeń z konkretnym konkurentem. Weryfikujemy pełnym S08c pierwsze miejsce w każdym wariancie każdej pary i każdą podmianę. Jest to rozszerzenie diagnostyczne wybrane po wyniku badania par.
