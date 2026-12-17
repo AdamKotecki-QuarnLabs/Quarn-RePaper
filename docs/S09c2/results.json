@@ -1,0 +1,219 @@
+{
+  "a": {
+    "X": {
+      "target": 39,
+      "proposed": 13,
+      "valid": 13,
+      "same_group": 13,
+      "in_key": 4,
+      "pair": 1,
+      "oriented": 1,
+      "far": 2
+    },
+    "Y": {
+      "target": 27,
+      "proposed": 8,
+      "valid": 8,
+      "same_group": 8,
+      "in_key": 0,
+      "pair": 0,
+      "oriented": 0,
+      "far": 0
+    },
+    "XY": {
+      "target": 66,
+      "proposed": 21,
+      "valid": 21,
+      "same_group": 21,
+      "in_key": 4,
+      "pair": 1,
+      "oriented": 1,
+      "far": 2
+    },
+    "used": 19,
+    "with_orientation_key": 7,
+    "right_turn": 7,
+    "turn_conflict": 0
+  },
+  "b": {
+    "X": {
+      "target": 699,
+      "proposed": 31,
+      "valid": 31,
+      "same_group": 31,
+      "in_key": 31,
+      "pair": 29,
+      "oriented": 29,
+      "far": 0
+    },
+    "Y": {
+      "target": 329,
+      "proposed": 4,
+      "valid": 4,
+      "same_group": 4,
+      "in_key": 4,
+      "pair": 3,
+      "oriented": 3,
+      "far": 0
+    },
+    "XY": {
+      "target": 1028,
+      "proposed": 35,
+      "valid": 35,
+      "same_group": 35,
+      "in_key": 35,
+      "pair": 32,
+      "oriented": 32,
+      "far": 0
+    },
+    "used": 33,
+    "with_orientation_key": 33,
+    "right_turn": 33,
+    "turn_conflict": 0
+  },
+  "sorting": {
+    "groups": [
+      "A",
+      "B",
+      "C"
+    ],
+    "mapping": {
+      "A": "D001",
+      "C": "D002",
+      "B": "D003"
+    },
+    "bad_rows": [],
+    "docs": [
+      "D001",
+      "D002",
+      "D003"
+    ],
+    "table": [
+      [
+        268,
+        0,
+        1,
+        144
+      ],
+      [
+        0,
+        2,
+        306,
+        97
+      ],
+      [
+        0,
+        213,
+        11,
+        189
+      ]
+    ],
+    "all": {
+      "total": 1231,
+      "assigned": 801,
+      "correct": 787,
+      "wrong": 14,
+      "refused": 430,
+      "accuracy": 0.98252,
+      "coverage": 0.65069,
+      "yield_correct": 0.63932
+    },
+    "printed": {
+      "total": 893,
+      "assigned": 801,
+      "correct": 787,
+      "wrong": 14,
+      "refused": 92,
+      "accuracy": 0.98252,
+      "coverage": 0.89698,
+      "yield_correct": 0.8813
+    },
+    "faint": {
+      "total": 338,
+      "assigned": 0,
+      "correct": 0,
+      "wrong": 0,
+      "refused": 338,
+      "accuracy": null,
+      "coverage": 0.0,
+      "yield_correct": 0.0
+    },
+    "by_doc": {
+      "D001": {
+        "total": 413,
+        "assigned": 269,
+        "correct": 268,
+        "wrong": 1,
+        "refused": 144,
+        "accuracy": 0.99628,
+        "coverage": 0.65133,
+        "yield_correct": 0.64891
+      },
+      "D002": {
+        "total": 405,
+        "assigned": 308,
+        "correct": 306,
+        "wrong": 2,
+        "refused": 97,
+        "accuracy": 0.99351,
+        "coverage": 0.76049,
+        "yield_correct": 0.75556
+      },
+      "D003": {
+        "total": 413,
+        "assigned": 224,
+        "correct": 213,
+        "wrong": 11,
+        "refused": 189,
+        "accuracy": 0.95089,
+        "coverage": 0.54237,
+        "yield_correct": 0.51574
+      }
+    },
+    "ari_assigned": 0.948967,
+    "chance_hits": [
+      273.0,
+      285.0,
+      303.0
+    ],
+    "majority_hits": 308,
+    "random_trials": 5000
+  },
+  "c": {
+    "X": {
+      "target": 2154,
+      "proposed": 45,
+      "valid": 45,
+      "same_group": 45,
+      "in_key": 45,
+      "pair": 44,
+      "oriented": 44,
+      "far": 0
+    },
+    "Y": {
+      "target": 1021,
+      "proposed": 2,
+      "valid": 2,
+      "same_group": 2,
+      "in_key": 2,
+      "pair": 2,
+      "oriented": 2,
+      "far": 0
+    },
+    "XY": {
+      "target": 3175,
+      "proposed": 47,
+      "valid": 47,
+      "same_group": 47,
+      "in_key": 47,
+      "pair": 46,
+      "oriented": 46,
+      "far": 0
+    },
+    "used": 56,
+    "with_orientation_key": 56,
+    "right_turn": 56,
+    "turn_conflict": 0,
+    "same_group_target": 1961
+  }
+}

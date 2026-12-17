@@ -1,4 +1,4 @@
-# Plan badań • v0.10.4
+# Plan badań • v0.10.5
 
 **Korekta po S08h · 17 grudnia 2026.** Wyniki główne wymagają skanów fizycznie zniszczonych dokumentów i odpowiadających im oryginałów. Wycofujemy plan dodawania sztucznych formularzy. [Rozliczenie materiału i protokół](docs/S08i/protocol.md).
 
@@ -38,6 +38,7 @@
 | S09c · paski sprawdzone | Kiedy odrzucić połączenie? | [Dłuższa krawędź](docs/S09c/README.md) poprawiła wybór. Wśród 370 przyjętych par wystąpił błąd D077. Kontrola z ukrytym sąsiadem wymaga dalszej pracy. |
 | S09c · próba fizyczna otwarta | Czy te same ścinki pozostają na miejscu podczas fotografowania? | [Formularz i procedura](docs/S09c/START.md) do porównania serii A–B–A bez poruszania płyt i po obrocie. Wymaga zdjęć z kluczem. |
 | S09c.1 · pojedyncza próba | Czy sam prompt wystarcza do ustalenia kolejności na D002? | [GPT-6.3 Astra i S08i](docs/S09c1/README.md) uzyskały po 27/27. Uwzględnić gotowy model jako punkt odniesienia przed decyzją o dalszym treningu. |
+| S09c.2 · pilotaż zakończony | Czy model rozdzieli kosz na strony i połączy ścinki? | [Trzy próby](docs/S09c2/README.md). Sortowanie działa częściowo przy odmiennych krojach pisma. Zachować pulę nierozpoznanych ścinków i sprawdzić osobno podobne strony. Kontrola DARPA ma niepełny klucz. |
 | S09d · następny test | Ile zależy od wyrównania pasków w S08i? | Porównać wybór przy ustalaniu pionu osobno dla kandydatów, bez znajomości kolejności i przy tym samym zbiorze pytań. |
 | S10 · walidacja fizyczna, wcześniej S09 | Czy wyniki utrzymują się na prawdziwych ścinkach krzyżowych z oryginałami i zweryfikowanym kluczem? | Wynik końcowy, czas od przygotowania do weryfikacji, decyzja produktowa. |
 

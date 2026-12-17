@@ -2,6 +2,10 @@
 
 Projekt badawczy QuarnLabs. Badamy, jak odtwarzać dokumenty z fragmentów papieru i jak wskazać, które części wyniku da się potwierdzić na skanach. Każde połączenie powinno dać się sprawdzić w materiale źródłowym. Brakująca treść pozostaje luką.
 
+**S09c.2 · v0.10.5 · 17 grudnia 2026.** Próby ze ścinkami krzyżowymi. W symulacji na trzech różnych skanach agent sam wskazał trzy strony. Z 1231 ścinków 787 przydzielił poprawnie, 14 błędnie, 430 pozostawił bez decyzji. Po sortowaniu trafił 46 z 47 zaproponowanych połączeń (1,45% z 3175 styków). Nie złożył całej strony. W osobnej próbie D002 agent wskazał 32 poprawne styki z 1028 dostępnych. Dla fizycznych ścinków DARPA dysponujemy tylko częściowym odniesieniem.
+
+[Próby i ograniczenia](docs/S09c2/README.md) · [Plan](docs/S09c2/protocol.md) · [Powtórzenie pomiarów](docs/S09c2/replay.md)
+
 **S09c.1 · v0.10.4 · 17 grudnia 2026.** W jednej ślepej próbie na fizycznych paskach D2/D002 świeży GPT-6.3 Astra poprawnie podał wszystkie 27 sąsiedztw i 28 pozycji. RePaper S08i uzyskał taki sam wynik. Odczytane trzy zdania zgadzają się z oryginałem. Próba dotyczy jednej wybranej, kompletnej strony o znanej orientacji.
 
 [Przebieg i ograniczenia](docs/S09c1/README.md) · [Prompt](docs/S09c1/prompt.txt) · [Odpowiedź](docs/S09c1/response.txt) · [Porównanie](docs/S09c1/positions.csv)

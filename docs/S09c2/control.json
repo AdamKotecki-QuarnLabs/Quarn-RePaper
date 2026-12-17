@@ -1,0 +1,113 @@
+{
+  "common": 796,
+  "agent": 783,
+  "style": 458,
+  "style_total": {
+    "groups": [
+      "A",
+      "B",
+      "C"
+    ],
+    "mapping": {
+      "A": "D001",
+      "C": "D002",
+      "B": "D003"
+    },
+    "bad_rows": [],
+    "docs": [
+      "D001",
+      "D002",
+      "D003"
+    ],
+    "table": [
+      [
+        16,
+        0,
+        263,
+        134
+      ],
+      [
+        18,
+        17,
+        294,
+        76
+      ],
+      [
+        43,
+        170,
+        51,
+        149
+      ]
+    ],
+    "all": {
+      "total": 1231,
+      "assigned": 872,
+      "correct": 480,
+      "wrong": 392,
+      "refused": 359,
+      "accuracy": 0.55046,
+      "coverage": 0.70837,
+      "yield_correct": 0.38993
+    },
+    "printed": {
+      "total": 893,
+      "assigned": 872,
+      "correct": 480,
+      "wrong": 392,
+      "refused": 21,
+      "accuracy": 0.55046,
+      "coverage": 0.97648,
+      "yield_correct": 0.53751
+    },
+    "faint": {
+      "total": 338,
+      "assigned": 0,
+      "correct": 0,
+      "wrong": 0,
+      "refused": 338,
+      "accuracy": null,
+      "coverage": 0.0,
+      "yield_correct": 0.0
+    },
+    "by_doc": {
+      "D001": {
+        "total": 413,
+        "assigned": 279,
+        "correct": 16,
+        "wrong": 263,
+        "refused": 134,
+        "accuracy": 0.05735,
+        "coverage": 0.67554,
+        "yield_correct": 0.03874
+      },
+      "D002": {
+        "total": 405,
+        "assigned": 329,
+        "correct": 294,
+        "wrong": 35,
+        "refused": 76,
+        "accuracy": 0.89362,
+        "coverage": 0.81235,
+        "yield_correct": 0.72593
+      },
+      "D003": {
+        "total": 413,
+        "assigned": 264,
+        "correct": 170,
+        "wrong": 94,
+        "refused": 149,
+        "accuracy": 0.64394,
+        "coverage": 0.63923,
+        "yield_correct": 0.41162
+      }
+    },
+    "ari_assigned": 0.264132,
+    "chance_hits": [
+      301.0,
+      317.0,
+      338.0
+    ],
+    "majority_hits": 329,
+    "random_trials": 5000
+  }
+}

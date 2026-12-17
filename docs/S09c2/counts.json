@@ -1,0 +1,20 @@
+[
+  {
+    "doc": "D001",
+    "total": 432,
+    "tiny": 0,
+    "missing": 19
+  },
+  {
+    "doc": "D002",
+    "total": 432,
+    "tiny": 0,
+    "missing": 27
+  },
+  {
+    "doc": "D003",
+    "total": 432,
+    "tiny": 0,
+    "missing": 19
+  }
+]

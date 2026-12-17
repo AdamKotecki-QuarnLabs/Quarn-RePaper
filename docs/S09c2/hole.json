@@ -1,0 +1,13 @@
+{
+  "label": 43,
+  "actual_piece": 106,
+  "compatible_with_all_three": [
+    58
+  ],
+  "compatible_present": false,
+  "other_labels": [
+    213,
+    353,
+    358
+  ]
+}

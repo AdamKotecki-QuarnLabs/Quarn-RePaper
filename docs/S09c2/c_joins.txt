@@ -1,0 +1,32 @@
+### Grupa A
+
+```text
+X 42:-942 -942:862 862:-650 -650:811 86:-1077 -1077:957 -823:1178 52:-1138 -554:-944 -944:-1176 -1176:519 519:1160 -554:197 197:-1176 -1176:280 280:1160 237:971
+Y -944:197 519:280
+```
+
+**Odczyt:** „CONDOMINIUM”, „FORMS”, „BYLAWS”, „OWNER…”, „ASSOC…”, „Assessme…”, „Enforce…”, wyliczenia literowe.
+
+**Hipoteza:** anglojęzyczny regulamin wspólnoty mieszkaniowej, z częściami dotyczącymi opłat i egzekwowania obowiązków.
+
+### Grupa B
+
+```text
+X -627:523 523:-366 -366:546 546:1047 1047:-790 -790:14 14:362 362:-398 -398:642 642:977 977:-458 -458:-388 -388:210 210:-886 -886:-1100 -1100:1184 1184:-340 1206:-9 -9:681 -587:534 -290:-98
+Y
+```
+
+**Odczyt:** złożony nagłówek „WEST OAKEY BAPTIST CHURCH”. W adresie „WEST”, „LAS VE…”, „NEVAD…”, „89102”. W treści m.in. „you”, „chil…”, „help”.
+
+**Hipoteza:** pismo kościoła baptystycznego w Las Vegas, prawdopodobnie apel o pomoc. Nie rozpoznałem pewnych pionowych styków.
+
+### Grupa C
+
+```text
+X 343:919 -518:742 742:1111 -316:859 859:486 486:1230 1230:1102
+Y
+```
+
+**Odczyt:** fragmenty „Dea…”, „…ar”, „Eli…”, „za…”, „…eth”, „MA…”, „…AIL”, „LB”, „BA”, „G”. Widoczne są też kwoty w dolarach, odręczne cyfry i grafika rastrowa.
+
+**Hipoteza:** spersonalizowany list do osoby o imieniu Elizabeth, z podpisem ilustracji „MAILBAG”. Przypisania tej grupy są mniej pewne. Nie ustaliłem pionowych styków.

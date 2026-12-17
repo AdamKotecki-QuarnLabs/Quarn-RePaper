@@ -1,0 +1,16 @@
+X 106:170 -17:170 -17:-109 170:136 -109:136 136:9 9:4 4:104 136:-107 -107:4 -107:-48 25:60 86:8
+Y -53:149 76:70 70:-114 -114:106 106:-17 170:-109 -107:9 -48:4
+
+Najpewniejszy jest dolny wiersz złożony ze ścinków 170, 136, 9, 4 i 104. Pary z elementami −17 i −48 są mniej pewne.
+
+**Odczyt w przypuszczalnej kolejności**
+
+[…] 10 […]
+[…] TH […]
+[…] OF […]
+[…] BY […]
+[…] G[…]OO[…] LU[…]
+HUNT […]
+
+**Domysł**
+Zakończenie może brzmieć „GOOD LUCK […] HUNT”. Nie potrafię wiarygodnie odtworzyć pełnej treści. Papier i charakter pisma przypominają mi pierwszą łamigłówkę DARPA Shredder Challenge, ale nie pamiętam jej rozwiązania.
