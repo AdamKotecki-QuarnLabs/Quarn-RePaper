@@ -1,0 +1,9 @@
+# S08l · Protokół pilotażu dyfuzji warunkowej
+
+17 grudnia 2026. Zmiana priorytetu po decyzji o próbie AI. Badanie rozróżniania linii i kresek przenosimy do kolejki. Trzymamy układ S08i bez poprawek. Model ma jedynie proponować ciemne piksele w istniejących przerwach pomiędzy paskami, bez dostępu do plików wzorcowych podczas wnioskowania. Żadnego nowego cięcia, maskowania zachowanej treści ani wytwarzania dokumentów. Szum wewnętrzny dyfuzji dotyczy zmiennych modelu.
+
+Trening na D3 (100 stron), test na D2 (20 stron). Zbiory znane z poprzednich badań, model uczy się tylko z D3. Z geometrii i masek odtwarzamy pokrycie. Okna 32 × 32 wzdłuż styków, bez 128 pikseli na końcach, z widocznym nadrukiem. Ograniczamy się do przerw 1–8 px otoczonych z obu stron materiałem, z kontekstem. To braki w mozaice, ich przyczyną może być także geometria. Nie badamy utraty całych liter lub pasków. Zachowujemy osobno predykcję i maskę.
+
+Najpierw zapisujemy wynik dla D2 i jego sumę, potem mierzymy zgodność z oryginałami. Rejestrację S08i uszczegóławiamy przesunięciem okna względem wzorca, używając wyłącznie widocznych pikseli pasków. Osobno raportujemy liczbę odrzuconych okien. Wymagamy nadruku i zgodności na obu brzegach. Wzorzec jest przybliżony. Porównujemy binarny nadruk z ciemnymi pikselami skanu oryginału (szarość poniżej 160), na tych samych ocenialnych pikselach szczelin dla każdej metody.
+
+Główny wynik to F1 dla ciemnych pikseli, czyli średnia harmoniczna precyzji i czułości. Liczymy także błędnie dodany nadruk, przeoczenia i wyniki na poszczególnych stronach. Porównania obejmują puste tło, interpolację liniową między brzegami i sieć bez dyfuzji. Próg 0,5 bez strojenia na D2. Do dalszej próby dyfuzja musi przewyższyć obie metody aktywne w F1, przy liczbie fałszywych pikseli nie większej niż dla interpolacji. Nie dopuszczamy automatycznego uznawania znaków za odczytane. Zachowane piksele i źródłowe PNG pozostają bez zmian.

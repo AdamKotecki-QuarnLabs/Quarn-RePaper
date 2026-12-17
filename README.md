@@ -2,6 +2,10 @@
 
 Projekt badawczy QuarnLabs. Badamy, jak odtwarzać dokumenty z fragmentów papieru i jak wskazać, które części wyniku da się potwierdzić na skanach. Każde połączenie powinno dać się sprawdzić w materiale źródłowym. Brakująca treść pozostaje luką.
 
+**S08l · v0.9.11 · 17 grudnia 2026** — pierwszy pilotaż AI do uzupełniania szczelin w rekonstrukcjach S08i. Uczymy na D3 i sprawdzamy na D2. F1 dla ciemnych pikseli wynosi 68,36% dla sieci bez dyfuzji, 60,79% dla dyfuzji i 37,72% dla interpolacji. Hipotezy AI pozostają na osobnych warstwach. Bez zmian w zachowanym materiale.
+
+[Wyniki i ograniczenia](docs/S08l/README.md) · [Model](diffusion_s08l.py) · [Ocena](docs/S08l/summary.csv) · [Plan badań](ROADMAP.md)
+
 **S08k · v0.9.10 · 17 grudnia 2026** — sprawdziliśmy ciągłość nadruku na 2799 fizycznych paskach. Przywróciliśmy kolejność D028. Wynik według numeracji wzrósł ze 104 do 105 stron na 120, ale na D074 zgodność obrazu spadła. Nadruk potwierdza wszystkie styki na 25 stronach. Zachowujemy S08i jako punkt odniesienia.
 
 [Wyniki S08k](docs/S08k/README.md) · [Porównanie z oryginałami](docs/S08k/whole.csv) · [Zmiany](docs/S08k/changes.csv) · [Plan badań](ROADMAP.md)

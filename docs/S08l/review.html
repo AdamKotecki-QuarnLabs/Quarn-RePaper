@@ -1,0 +1,53 @@
+<!doctype html><html lang="pl"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RePaper · Weryfikacja uzupełnień</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#142f42;background:#f3f6f7;font:17px/1.48 system-ui,sans-serif}
+main,header div{max-width:1260px;padding:26px 4vw;margin:auto}header{background:#102d43;color:white}header b{font-size:14px;color:#99ebd2;letter-spacing:1.6px}
+h1{font-size:clamp(25px,3vw,40px);margin:10px 0}p{margin:10px 0}button,select{font:inherit;background:white;border:1px solid #aac2cb;border-radius:8px;color:#143449;padding:9px 14px;cursor:pointer}
+button:hover,select:hover{border-color:#00766e}.bar{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:16px}
+#tiles{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin:12px 0}
+article{background:white;border:1px solid #cfdee3;border-radius:10px;padding:10px}h3{font-size:16px;margin:3px 0 10px}
+canvas{width:100%;image-rendering:pixelated;display:block;border:1px solid #dfe6e9}
+small{font-size:14px;color:#3e5b6d}input[type=range]{width:100%;accent-color:#00766e}
+input{accent-color:#00766e}#count{margin-left:auto;font-weight:650}#next{background:#006c65;color:white}
+.note{background:#e2f1ed;border-left:4px solid #00766e;padding:10px 16px;margin:18px 0}label{cursor:pointer}#details{color:#37596b}
+@media(max-width:850px){#tiles{grid-template-columns:repeat(2,minmax(0,1fr))}main,header div{padding:18px}body,select,button{font-size:15px}#count{margin:0}article{padding:6px}h3{font-size:14px}}
+</style>
+<header><div><b>QUARNLABS    /    REPAPER     •     S08l</b><h1>Czy AI odtworzyła brakującą kreskę?</h1>
+<p>5 755 porównań z 20 stron D2. Każdy fragment ma 32 × 32 piksele. Wzorzec dopasowano po zapisaniu propozycji AI.</p></div></header>
+<main><div class="bar"><select id="doc" aria-label="Dokument"><option value="">Wszystkie strony</option></select>
+<select id="order" aria-label="Kolejność"><option value="0">Kolejność na stronach</option><option value="1">Gdzie dyfuzja pomaga</option><option value="-1">Gdzie dyfuzja szkodzi</option><option value="2">Przewaga sieci bez dyfuzji</option></select>
+<button id="prev">← Wstecz</button><button id="next">Dalej →</button><span id="count"></span></div>
+<input type="range" min="0" value="0" id="seek" aria-label="Wybór fragmentu">
+<div class="bar"><label><input id="mark" type="checkbox" checked> Wyróżnij propozycje kolorem</label><label><input type="checkbox" id="mask" checked> Pokaż zakres oceny na wejściu</label></div>
+<div id="details"></div><div id="tiles"></div>
+<div class="note"><strong style="color:#ac3227">Czerwony</strong> oznacza proponowany nadruk. <strong style="color:#17659a">Niebieski</strong> wskazuje obszar oceny. Liczymy błędnie dodane i pominięte ciemne piksele. Mniej błędów oznacza większą zgodność z dopasowanym skanem.</div>
+<p>W każdym oknie oceniamy tylko zaznaczoną część szczeliny. Szara lub biała przestrzeń obok może nadal być pusta. Oryginał pochodzi z osobnego skanu, więc przesunięcia skanów także mogą powodować różnice.</p>
+<small>Opcje „pomaga” i „szkodzi” porządkują fragmenty według różnicy liczby błędów względem interpolacji. Ostatnia opcja porównuje sieć bez dyfuzji z dyfuzją. Wnioski o znakach wymagają sprawdzenia przez człowieka.</small></main>
+<script>
+const data=DATA_ROWS, el=id=>document.getElementById(id), image=new Image(), sheet=document.createElement('canvas'), ctx=sheet.getContext('2d',{willReadFrequently:true});
+for(const d of new Set(data.map(r=>r[0])))el('doc').add(new Option(d,d))
+const views=['Skan pasków','Interpolacja','Sieć bez dyfuzji','Dyfuzja','Oryginał'].map(name=>{
+let a=document.createElement('article');a.innerHTML='<h3>'+name+'</h3><canvas width="32" height="32"></canvas><small></small>';el('tiles').append(a);return a})
+let rows=[],idx=0;
+function reset(){
+const order=+el('order').value,doc=el('doc').value;rows=data.map((r,j)=>j).filter(j=>!doc||data[j][0]==doc)
+function gain(j){let r=data[j];return order==2?r[8]-r[7]:order*(r[6]-r[8])}
+rows.sort((j,k)=>gain(k)-gain(j));el('seek').max=rows.length-1;draw(0)}
+function draw(v){
+if(!rows.length)return;idx=(v+rows.length)%rows.length;let j=rows[idx],r=data[j],a=ctx.getImageData(j%80*32,Math.floor(j/80)*32,32,32).data
+el('count').textContent=(idx+1)+' / '+rows.length;el('seek').value=idx
+el('details').textContent='D2 / '+r[0]+'   ·   fragment '+r[1]+'   ·   styk '+r[2]+'   ·   x = '+r[3]+', y = '+r[4]+'   ·   oceniane piksele  '+r[5]
+views.forEach((card,m)=>{
+let c=card.querySelector('canvas').getContext('2d'),im=c.createImageData(32,32)
+for(let i=0;i<a.length;i+=4){let f=a[i+2],x=m==4?a[i+1]:a[i],rgb=[x,x,x]
+if(m==0&&(f&1)&&el('mask').checked)rgb=[126,199,244]
+if(m>0&&m<4&&(f&1))rgb=(f&(1<<m))?(el('mark').checked?[199,45,31]:[0,0,0]):[255,255,255]
+im.data.set([...rgb,255],i)}
+c.putImageData(im,0,0);card.querySelector('small').textContent=m==0?'Rekonstrukcja S08i':m==4?'Wzorzec po dopasowaniu':'Błędy  '+r[5+m]+' / '+r[5]})}
+for(const k of ['order','doc'])el(k).onchange=reset
+for(const k of ['mask','mark'])el(k).onchange=()=>draw(idx)
+el('prev').onclick=()=>draw(idx-1);el('next').onclick=()=>draw(idx+1);el('seek').oninput=e=>draw(+e.target.value)
+image.onload=()=>{sheet.width=image.width;sheet.height=image.height;ctx.drawImage(image,0,0);reset();draw(data.findIndex(r=>r[0]=='D003'&&r[1]==429))}
+image.src='data:image/png;base64,DATA_IMG'
+</script></html>
