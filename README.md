@@ -2,9 +2,9 @@
 
 Projekt badawczy QuarnLabs. Badamy, jak odtwarzać dokumenty z fragmentów papieru i jak wskazać, które części wyniku da się potwierdzić na skanach. Każde połączenie powinno dać się sprawdzić w materiale źródłowym. Brakująca treść pozostaje luką.
 
-**S08l · v0.9.11 · 17 grudnia 2026** — pierwszy pilotaż AI do uzupełniania szczelin w rekonstrukcjach S08i. Uczymy na D3 i sprawdzamy na D2. F1 dla ciemnych pikseli wynosi 68,36% dla sieci bez dyfuzji, 60,79% dla dyfuzji i 37,72% dla interpolacji. Hipotezy AI pozostają na osobnych warstwach. Bez zmian w zachowanym materiale.
+**S08l.1 · v0.9.12 · 17 grudnia 2026. Wycofujemy wyniki porównania AI z S08l.** W D002/736 algorytm zestawił „s” z „this” z literą „h” w słowie „each” z wiersza wyżej. Problem dotyczy też etykiet treningowych. Wstrzymujemy wybór modelu do czasu kontroli geometrii i wzorców. Rekonstrukcje S08i pozostają niezmienione.
 
-[Wyniki i ograniczenia](docs/S08l/README.md) · [Model](diffusion_s08l.py) · [Ocena](docs/S08l/summary.csv) · [Plan badań](ROADMAP.md)
+[Przejście na rzeczywiste ścinki 2D](docs/S08l1/crosscut.md) · [Audyt](docs/S08l1/README.md) · [Kontrola adresów](context_s08l1.py) · [Wyniki stron](docs/S08l1/summary.csv) · [Historyczny pilotaż AI](docs/S08l/README.md)
 
 **S08k · v0.9.10 · 17 grudnia 2026** — sprawdziliśmy ciągłość nadruku na 2799 fizycznych paskach. Przywróciliśmy kolejność D028. Wynik według numeracji wzrósł ze 104 do 105 stron na 120, ale na D074 zgodność obrazu spadła. Nadruk potwierdza wszystkie styki na 25 stronach. Zachowujemy S08i jako punkt odniesienia.
 

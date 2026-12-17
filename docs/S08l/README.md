@@ -1,5 +1,7 @@
 # S08l · Propozycje uzupełniania szczelin przez AI
 
+> **Wynik wycofany.** Stwierdzono wybór błędnych fragmentów oryginału. Poniższe wyniki i procedura pozostają wyłącznie do odtworzenia historycznego eksperymentu. [Audyt S08l.1](../S08l1/README.md).
+
 **17 grudnia 2026 · v0.9.11.** Na 20 stronach D2 zwykła sieć uzyskała F1 68,36%, dyfuzja 60,79%, a interpolacja 37,72%. Kolejność metod była taka sama na każdej stronie. Dyfuzja nie spełniła warunku dalszej próby z [protokołu](protocol.md). Dodała 28 499 ciemnych pikseli bez potwierdzenia wobec 3652 przy interpolacji. Zachowujemy S08i i oddzielne warstwy hipotez. Wynik nie świadczy o poprawności odczytu słów.
 
 [Wyniki zbiorcze](summary.csv) · [Strony](pages.csv) · [Pokrycie](coverage.csv) · [Test masek](masks.csv) · [Porównania](bootstrap.csv) · [Dodatkowe progi](selective.csv) · [Wagi](weights.npz) · [Trening](training.json) · [Sumy predykcji](lock.json)

@@ -1,0 +1,51 @@
+<!doctype html><html lang="pl"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RePaper · Kontrola D002</title><style>
+*{box-sizing:border-box}body{margin:0;color:#142f42;background:#f3f6f7;font:17px/1.48 system-ui,sans-serif}
+main,header div{max-width:1260px;padding:24px 4vw;margin:auto}header{background:#102d43;color:white}header b{font-size:14px;color:#99ebd2;letter-spacing:1.6px}
+h1{font-size:clamp(24px,3vw,38px);margin:8px 0}p{margin:8px 0}button,select{font:inherit;background:white;border:1px solid #aac2cb;border-radius:8px;color:#143449;padding:8px 10px;cursor:pointer}
+button:hover,select:hover{border-color:#00766e}.bar{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:16px}
+#tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:12px 0}
+article{background:white;border:1px solid #cfdee3;border-radius:10px;padding:12px}h3{font-size:17px;margin:3px 0 10px}
+canvas{width:100%;display:block;border:1px solid #dfe6e9}
+small{font-size:14px;color:#3e5b6d}input[type=range]{width:100%;accent-color:#00766e}
+#count{margin-left:auto;font-weight:650}#next{background:#006c65;color:white}
+.note{background:#e2f1ed;border-left:4px solid #00766e;padding:10px 16px;margin:18px 0}
+.zoom{width:46%;margin:12px auto;image-rendering:pixelated}.bar b{font-size:15px}
+@media(max-width:820px){#tiles{grid-template-columns:1fr}main,header div{padding:14px}body,select,button{font-size:15px}#count{margin:0}article{padding:10px}.zoom{width:28%}}
+</style>
+<header><div><b>QUARNLABS    /    REPAPER     •     S08l.1</b><h1>Czy porównujemy tę samą literę?</h1>
+<p>D2 / D002   ·   442 fragmenty ze starej oceny. Ramka wskazuje pozycję wycinka. Brak uzupełnień AI.</p></div></header>
+<main><div class="bar"><button id="case">Przypadek 736</button><select id="filter" aria-label="Filtr"><option value="">Wszystkie</option><option value="displaced">Duże przesunięcie</option><option value="near">Bliskie położenie</option><option value="uncertain">Niepewne</option><option value="split">Rozbieżne paski</option><option value="unresolved">Brak dwóch wskazań</option><option value="usable">Do kontroli pikseli</option></select>
+<select id="pick" aria-label="Wybór fragmentu"></select><button id="prev">← Wstecz</button><button id="next">Dalej →</button><span id="count"></span></div>
+<input type="range" min="0" value="0" id="seek" aria-label="Numer fragmentu">
+<div class="note" id="note"></div><div id="tiles"></div>
+<p id="info"></p><small>„Duże przesunięcie” oznacza, że oba paski zgodnie wskazują miejsce oddalone o ponad 8 pikseli od starego. To ostrzeżenie. Pozostałe klasy również nie gwarantują poprawnej litery. Nowa lokalizacja korzysta z sąsiednich wierszy. Numeracja fragmentów pozostała taka jak w S08l.</small></main>
+<script>
+const boards=DATA_BOARDS.map(s=>{let im=new Image();im.src="data:image/png;base64,"+s;return im}),data=DATA_ROWS,el=id=>document.getElementById(id)
+let rows=[],idx=0
+function reset(n){
+let f=el('filter').value;rows=data.filter(r=>!f||r[2]===f||(f==='usable'&&r[3]))
+el('pick').replaceChildren(...rows.map((r,j)=>new Option('Fragment '+r[0],j)))
+el('seek').max=rows.length-1;draw(Math.max(0,rows.findIndex(r=>r[0]===n)))}
+function draw(i){
+idx=(i+rows.length)%rows.length;let [n,seam,state,ok,views,sides]=rows[idx]
+el('count').textContent=(idx+1)+' / '+rows.length;el('seek').value=idx;el('pick').value=idx
+let tag={displaced:'duże przesunięcie',split:'paski wskazują różne miejsca',uncertain:'położenie niepewne',near:'bliskie położenie',unresolved:'brak dwóch zgodnych wskazań'}[state]
+el('note').textContent=n===736?'Paski pokazują „s” w słowie „this”. S08l wskazał „h” w „each” o wiersz wyżej. Właściwy wiersz rozpoznano, ale dokładne położenie pikseli pozostaje niepewne.':'Styk '+seam+' / '+(seam+1)+'   ·   '+tag+'   ·   '+(ok?'przyjęto do kontroli pikseli':'wyłączono z oceny pikseli')
+el('info').textContent=n===736?'Lewy pasek wskazuje 53 px w dół, prawy 49 px w dół. Dawny wzorzec leżał 9 px w górę. Poniżej progu zgodności obu stron nie przypisujemy AI punktów za ten fragment.':(sides===1?'Tylko jeden pasek dostarczył wskazania. Można je obejrzeć, ale nie wystarcza do pomiaru.':'Ocenę pikseli ograniczono do miejsc, gdzie wskazania obu pasków zgadzają się do 2 px i przechodzą kontrolę sąsiedztwa oraz nadruku.')
+el('tiles').replaceChildren()
+for(let m=0;m<3;m++){
+ let a=document.createElement('article');el('tiles').append(a)
+ let col=['#12334a','#a13527','#00675f'][m]
+ a.innerHTML='<h3 style="color:'+col+'">'+['Paski S08i','Dawny wzorzec S08l',n===736?'Właściwy wiersz':(ok?'Nowy wzorzec do kontroli':'Wskazanie do sprawdzenia')][m]+'</h3>'
+ if(!views[m]){a.innerHTML+='<p>Brak wspólnej lokalizacji. Nie wybrano wzorca.</p>';continue}
+ let [u,x,y,l,t]=views[m],src=boards[m?1:0]
+ a.innerHTML+='<canvas width="372" height="160"></canvas><canvas class="zoom" width="32" height="32"></canvas><small>'+(m?'Przesunięcie x = '+x+' px, y = '+y+' px':'Fragment '+n+' · styk '+seam+' i '+(seam+1))+'</small>'
+ let [c,z]=a.querySelectorAll('canvas')
+ src.decode().then(()=>{let ctx=c.getContext('2d');ctx.drawImage(src,l,t,372,160,0,0,372,160);ctx.lineWidth=2;ctx.strokeStyle=col;ctx.strokeRect(u-2,62,36,36);z.getContext('2d').drawImage(src,l+u,t+64,32,32,0,0,32,32)})
+
+}}
+el('pick').onchange=e=>draw(+e.target.value);el('filter').onchange=()=>reset()
+el('prev').onclick=()=>draw(idx-1);el('next').onclick=()=>draw(idx+1);el('seek').oninput=e=>draw(+e.target.value)
+el('case').onclick=()=>{el('filter').value='';reset(736)};reset(736)
+</script></html>
