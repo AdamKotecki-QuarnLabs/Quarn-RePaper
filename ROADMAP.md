@@ -1,4 +1,4 @@
-# Plan badań • v0.10.8
+# Plan badań • v0.10.9
 
 **Korekta po S08h · 17 grudnia 2026.** Wyniki główne wymagają skanów fizycznie zniszczonych dokumentów i odpowiadających im oryginałów. Wycofujemy plan dodawania sztucznych formularzy. [Rozliczenie materiału i protokół](docs/S08i/protocol.md).
 
@@ -42,7 +42,8 @@
 | S09c.3 · pilotaż zakończony | Czy Astra i Terra potrafią ocenić dopasowanie na podobnych stronach? | [Próby całego kosza i lokalnych połączeń](docs/S09c3/README.md). Przy pięciu wyrównanych opcjach Astra podjęła 40/40 poprawnych decyzji, Terra 39/40. Sprawdzić wyszukiwanie i wyrównanie bez klucza przed walidacją na realnym koszu. |
 | S09c.4 · pilotaż zakończony | Czy znajdziemy sąsiada wśród pięciu bez pozycji i zwrotu? | [Wyniki i ograniczenia](docs/S09c4/README.md). Na planszach E wariant wzajemny odzyskuje 57,9% skierowanych styków. Na skanie DARPA progi zgodności kształtu odrzucają wszystko. Sprawdzić tolerancję na zmiany obrysu i błąd wyrównania. |
 | S09d · pomiar zakończony | Ile zależy od wyrównania pasków w S08i? | [Wyniki](docs/S09d/README.md). Wyrównanie każdej pary niezależnie daje 953/1045 pierwszych trafień, o 24 więcej po ujednoliceniu pikseli. Na ścinkach DARPA 18/132 znanych kierunków w piątce. |
-| S09e · następny test | Czy ustalenie długich styków pomaga znaleźć sąsiada przy krótkim boku? | Sprawdzić na DARPA bez klucza przy wyszukiwaniu. Porównać z 1/54 przy pięciu propozycjach na ścinek i 8/54 przy pięciu na bok. Sprawdzić też straty na długich bokach. |
+| S09e · pomiar zakończony | Czy długie styki pomagają w wyborze krótkich? | [Pomiary](docs/S09e/README.md). Główny wariant stracił dwa trafienia długie. W próbie dodatkowej przy ochronie ich miejsc i pomiarze papieru wynik krótki wzrósł z 1/54 do 11/54, długi pozostał 17/78. |
+| S09f · następny test | Jak zmniejszyć zależność od odstępu linii? | Porównać uśrednianie wyników dla kilku okresów z automatycznym pojedynczym pomiarem. Sprawdzić wariant bez sygnału linii i dostępność niezależnego materiału bez liniatury. |
 | S10 · walidacja fizyczna, wcześniej S09 | Czy wyniki utrzymują się na prawdziwych ścinkach krzyżowych z oryginałami i zweryfikowanym kluczem? | Wynik końcowy, czas od przygotowania do weryfikacji, decyzja produktowa. |
 
 W S01 przygotowano generator oraz sprawdzono etykiety i pomiar. Próba kalibracyjna S01b może poczekać. W S02 wykorzystano publiczne paski z ukrytą kolejnością. W S02b dodatkowo zmierzono ranking pojedynczych sąsiadów z puli wielu stron. W S08 połączyliśmy fragmenty w częściowe grupy, bez przymusowego wypełnienia luk. Pełne przypisanie grup do stron pozostaje otwarte. W S03 dane DARPA posłużyły do kontroli segmentacji. Przed S10 potrzebne są fizyczne cięcia krzyżowe z potwierdzonymi pozycjami. Sam generator pozwala sprawdzić poprawność oceny, lecz nie potwierdzi istnienia sygnału fizycznego. 17 grudnia S09 przeznaczono na symulator. Niezależną walidację przeniesiono bez zmiany wymagań do S10. S08b dodano po zaobserwowaniu spadku pokrycia na binarnych obrazach D3.

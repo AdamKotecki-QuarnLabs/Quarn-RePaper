@@ -2,6 +2,8 @@
 
 Projekt badawczy QuarnLabs. Badamy, jak odtwarzać dokumenty z fragmentów papieru i jak wskazać, które części wyniku da się potwierdzić na skanach. Każde połączenie powinno dać się sprawdzić w materiale źródłowym. Brakująca treść pozostaje luką.
 
+**S09e · v0.10.9 · 17 grudnia 2026.** [Krótkie boki DARPA](docs/S09e/README.md). W głównej próbie dodatkowe trafienia wyparły dotychczasowe. Po ochronie miejsc dla długich boków i zmianie pomiaru papieru znaleźliśmy w piątce sąsiada dla 25 z 61 ścinków z przynajmniej jednym znanym stykiem. Wynik zależy od odstępu linii na kartce.
+
 **S09d · v0.10.8 · 17 grudnia 2026.** [Wyrównanie na fizycznych ścinkach](docs/S09d/README.md). Na jednej kartce DARPA pięć propozycji na ścinek odzyskuje 10 z 66 znanych styków, w tym tylko jeden na krótkim boku. Osobno na paskach D3 niezależne wyrównanie par daje 953/1045 pierwszych trafień. Kontrola braku sąsiada przekracza próg błędu.
 
 **S09c.4 · v0.10.7 · 17 grudnia 2026.** [Wyszukiwanie pięciu sąsiadów](docs/S09c4/README.md) z samych ścinków. Dodatkowy wariant na planszach E daje przynajmniej jedno trafienie dla 3600 z 4309 ścinków z obecnym sąsiadem. Po wykluczeniu remisów przecinających piąte miejsce zostaje 3177. Wynik dotyczy symulacji ze wspólnym kształtem cięcia. Ta sama metoda na fizycznych ścinkach DARPA nie proponuje żadnej pary.
