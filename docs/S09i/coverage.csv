@@ -1,0 +1,10 @@
+mode,any_number,any_match,hits,short,first,distinct
+base,31,25,28,11,8,16
+joint,33,27,34,11,9,20
+direction,31,26,29,11,9,16
+contour,33,27,34,11,9,20
+mirrored,32,27,30,11,10,18
+wrong_shape,21,16,16,11,5,10
+base_no_line,20,12,12,11,4,8
+joint_no_line,27,20,21,11,8,12
+joint_no_ink,26,22,25,11,10,16
