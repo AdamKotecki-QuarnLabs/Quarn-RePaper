@@ -2,6 +2,10 @@
 
 Projekt badawczy QuarnLabs. Badamy, jak odtwarzać dokumenty z fragmentów papieru i jak wskazać, które części wyniku da się potwierdzić na skanach. Każde połączenie powinno dać się sprawdzić w materiale źródłowym. Brakująca treść pozostaje luką.
 
+**S09c · v0.10.3 · 17 grudnia 2026.** Dłuższy odcinek fizycznego paska poprawił lokalny wybór z 592 do 928 trafień na 1045 stykach D3. Po odrzuceniu niepewnych propozycji zostało 369 poprawnych i jedna błędna. Gdy ukryto właściwego sąsiada, model zaproponował 9 błędnych połączeń. Nie zatwierdzamy ich automatycznie. Osobny formularz do zdjęć A–B–A czeka na próbę fizyczną.
+
+[Wyniki i przypadek D077](docs/S09c/README.md) · [Jak opisać zdjęcia obu stron](docs/S09c/START.md) · [Plan badań](ROADMAP.md)
+
 **S09b · v0.10.2 · 17 grudnia 2026.** Połączenie nadruku z obrysem zwiększyło trafność pierwszego wyboru z 28,64% do 55,92% na 1045 wcześniej wyrównanych stykach rzeczywistych pasków D3. Przy niezależnym odkształceniu krawędzi wynik spada do 27,97%. Osobny prototyp do zdjęć z dwóch stron wymaga ręcznego sprawdzania par i próby fizycznej.
 
 [Wyniki i odtworzenie](docs/S09b/README.md) · [Stanowisko z dwiema szybami](docs/S09b/Stanowisko.md) · [Program do zdjęć](tray_s09b.py) · [Plan badań](ROADMAP.md)

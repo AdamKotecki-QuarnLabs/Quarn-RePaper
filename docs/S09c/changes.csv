@@ -1,0 +1,7 @@
+mode,versus,shift,diff_pp,low,high,better,worse
+five,one,0,32.1531,28.5444,35.4903,77,4
+five,one,-3,36.6507,33.1826,40.0369,82,0
+five,one,3,38.8517,35.3572,42.2563,79,1
+five_search,five,0,-0.8612,-2.113,0.367,11,16
+five_search,five,-3,7.0813,5.1655,9.0543,45,6
+five_search,five,3,3.1579,1.5354,4.8392,28,8

@@ -1,0 +1,57 @@
+<!doctype html><html lang="pl"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:">
+<title>RePaper · Kontrola ścinków</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;max-width:780px;padding:20px;color:#142e44;background:#f6fafb;font:17px/1.5 system-ui}header,section{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}header{font-weight:bold;font-size:15px;color:#00695d}article{display:grid;place-items:center;height:36vh;background:#203e58;border-radius:10px;margin-bottom:12px}img{max-width:90%;max-height:30vh;object-fit:contain}button,input,.load{font:inherit;color:inherit;padding:9px 13px;border:1px solid #aebfc6;border-radius:7px;background:white;max-width:100%}button,.load{cursor:pointer}button:disabled{opacity:.5;cursor:default}#go,#save{background:#00695d;color:white}progress{width:100%;accent-color:#00695d}small{color:#4d6574}h1{font-size:24px;margin:12px 0}footer{margin-top:20px}input{width:100%}#msg{color:#9e3b18;min-height:1.55em}
+@media(max-width:540px){section:has(#go){display:grid;grid-template-columns:1fr 1fr}footer button,.load{font-size:15px}}
+</style>
+<header><span>REPAPER　 /　 S09c</span><span id="state"></span></header>
+<progress id="bar"></progress><section><h1 id="title"></h1><button id="rotate">Obróć o 90°</button></section>
+<article><img id="photo" alt="Wycinek do rozpoznania"></article>
+<label for="code">Wpisz numer z własnego klucza. Ten sam kawałek ma jeden numer po obu stronach.</label>
+<input id="code" maxlength="24" autocomplete="off" placeholder="np. P017"><div id="msg" role="status"></div>
+<section><button id="prev">Wstecz</button><button id="unknown">Nie wiem</button><button id="split">Błąd wycięcia</button><button id="go">Dalej</button></section>
+<footer><section><label class="load">Wczytaj zapis<input type="file" id="load" accept=".json" hidden></label><button id="save">Pobierz zapis</button></section>
+<p><small>Porównuj z własną dokumentacją sporządzoną przed rozsypaniem ścinków. Nie zgaduj. Pozycje są przemieszane. Widok nie pokazuje propozycji modelu. Pobierz zapis przed zamknięciem okna. Wszystkie dane pozostają na urządzeniu.</small></p></footer>
+<script>
+const images=/*IMAGES*/[], batch='BATCHID', $=id=>document.getElementById(id), n=images.length
+let labels=Array(n).fill(''), i=0, rotation=0
+function count(){
+  const done=labels.filter(Boolean).length
+  $('bar').max=n; $('bar').value=done
+  $('state').textContent=done+' z '+n+' opisanych'
+  $('save').textContent=done===n?'Pobierz klucz':'Pobierz zapis'
+}
+function draw(){
+  rotation=0; $('photo').style.transform='none'; $('photo').src='data:image/png;base64,'+images[i]
+  $('title').textContent='Wycinek '+(i+1)+' z '+n; $('code').value=labels[i]
+  $('prev').disabled=i===0; $('msg').textContent=''; count()
+}
+function valid(s){return typeof s==='string' && (!s||/^(?:[A-Z0-9_-]{1,24}|[?*])$/.test(s))}
+function record(){
+ const s=$('code').value.trim().toUpperCase()
+ if(!valid(s)){$('msg').textContent='Użyj liter A–Z, cyfr, łącznika lub podkreślenia.';return false}
+ labels[i]=s;count();return true
+}
+function go(){
+ if(!record())return
+ if(!labels[i]){$('msg').textContent='Wpisz numer lub wybierz „Nie wiem”.';return}
+ if(i<n-1)i++;else if(labels.includes(''))i=labels.indexOf('');else{$('msg').textContent='Gotowe. Pobierz klucz.';return}
+ draw()
+}
+$('rotate').onclick=()=>{rotation=(rotation+90)%360;const p=$('photo'),b=p.parentElement,s=rotation%180?Math.min(1,.92*b.clientHeight/p.clientWidth,.92*b.clientWidth/p.clientHeight):1;p.style.transform='rotate('+rotation+'deg) scale('+s+')'}
+$('go').onclick=go;$('prev').onclick=()=>{if(i&&record()){i--;draw()}}
+$('code').onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();go()}}
+$('unknown').onclick=()=>{$('code').value='?';go()};$('split').onclick=()=>{$('code').value='*';go()}
+$('save').onclick=()=>{if(!record())return
+ const link=document.createElement('a');link.href=URL.createObjectURL(new Blob([JSON.stringify({batch,labels})],{type:'application/json'}))
+ link.download=labels.includes('')?'zapis.json':'klucz.json';link.click();setTimeout(()=>URL.revokeObjectURL(link.href),3000)}
+$('load').onchange=async e=>{try{
+ const obj=JSON.parse(await e.target.files[0].text())
+ if(obj.batch!==batch||!Array.isArray(obj.labels)||obj.labels.length!==n||!obj.labels.every(valid))throw Error()
+ if((labels.some(Boolean)||$('code').value)&&!confirm('Zastąpić bieżące wpisy zapisem z pliku?'))return
+ labels=obj.labels;i=Math.max(0,labels.indexOf(''));draw()
+ }catch{$('msg').textContent='Nieprawidłowy plik albo inna partia.'}finally{e.target.value=''}}
+if(n)draw()
+</script></html>
