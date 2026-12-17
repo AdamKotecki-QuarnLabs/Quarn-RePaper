@@ -1,0 +1,7 @@
+mode,axis,n,first,five,side_first,side_five,distinct,side_distinct,five_aligned,side_five_aligned
+soft,X,78,4,17,13,21,9,11,17,21
+soft,Y,54,0,1,0,8,1,5,,
+soft,XY,132,4,18,13,29,10,16,,
+outline,X,78,4,6,6,11,3,6,6,11
+outline,Y,54,0,2,0,8,1,5,,
+outline,XY,132,4,8,6,19,4,11,,

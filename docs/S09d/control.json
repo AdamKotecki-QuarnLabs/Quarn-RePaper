@@ -1,0 +1,24 @@
+{
+  "left_changed": 29,
+  "left_half_changed": 29,
+  "right_changed": 686,
+  "first": 929,
+  "top5": 1028,
+  "accepted": 367,
+  "wrong": 1,
+  "hidden": 9,
+  "pair_vs_control": {
+    "diff_pp": 2.2967,
+    "low": 0.4812,
+    "high": 4.0685,
+    "better": 27,
+    "worse": 15
+  },
+  "control_vs_previous": {
+    "diff_pp": 0.0957,
+    "low": 0.0,
+    "high": 0.2997,
+    "better": 1,
+    "worse": 0
+  }
+}
