@@ -1,0 +1,7 @@
+# Jedna próba wizualna • plan przed odpowiedzią
+
+Z góry wybrano DeepRec D2/D002, bo dotyczy go wcześniejszy spór o literę z okna 736. To przykład z pełnym potwierdzeniem pozycji wszystkich pasków względem oryginału, znany autorowi testu. S08i już go rozwiązało. Nie losujemy kolejnych stron po obejrzeniu odpowiedzi. GPT-6.3 Astra, oddzielny kontekst bez historii, jeden prompt, dostęp wyłącznie do sześciu plansz z obrazu i maski każdego paska. Zakaz obliczeń i przeszukiwania zasobów jest instrukcją, bez izolacji systemu plików.
+
+Główna miara to liczba poprawnych skierowanych połączeń spośród 27 w odpowiedzi. Dodatkowo kompletność permutacji, dokładne pozycje, najdłuższy poprawny ciąg, oznaczone pewne pary oraz zgodność fragmentów tekstu z oryginałem. Brakującej lub powtórzonej etykiety nie naprawiamy. Oddzielnie odczyt i kolejność. Porównujemy z numeracją korpusu zweryfikowaną na nadruku i z wynikiem S08i. Po odpowiedzi sprawdzamy także S08i na tej samej permutacji surowych pasków, bez wprowadzania ustawienia do agenta. Do prezentacji układamy obrazy pasków z zachowaniem kolejności obu odpowiedzi. Układ graficzny służy wyłącznie wizualizacji.
+
+Test dotyczy porządkowania znanych pionowych pasków z jednej strony po wycięciu i ustaleniu orientacji. Nie mierzy pracy z chaotyczną fotografią, rozpoznawania rewersów, braków ani cięcia krzyżowego. Nie porównujemy lokalnej trafności S09c z wynikiem całej strony.

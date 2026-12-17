@@ -1,0 +1,9 @@
+{
+  "source": "datasets/D2/integral/D002.TIF",
+  "method": "Odczyt wzrokowy po odpowiedzi agenta, porównanie słów i osobna kontrola interpunkcji. Przeniesienia wierszy oraz wielokrotne spacje pominięto.",
+  "title": "YFU PRESENTER MAILBAG",
+  "date": "1993-09-23",
+  "opening": "I know you are all waiting to get started, and I’m doing my best to get you out there as soon as possible. I’ve started scheduling and everyone has schools in the works.",
+  "lower": "Several South American countries also have semester programs.",
+  "selection": "Początek wskazany w poleceniu, zdanie z dolnej połowy wybrał agent. Kontrola jakościowa, bez oceny reszty treści."
+}

@@ -2,6 +2,10 @@
 
 Projekt badawczy QuarnLabs. Badamy, jak odtwarzać dokumenty z fragmentów papieru i jak wskazać, które części wyniku da się potwierdzić na skanach. Każde połączenie powinno dać się sprawdzić w materiale źródłowym. Brakująca treść pozostaje luką.
 
+**S09c.1 · v0.10.4 · 17 grudnia 2026.** W jednej ślepej próbie na fizycznych paskach D2/D002 świeży GPT-6.3 Astra poprawnie podał wszystkie 27 sąsiedztw i 28 pozycji. RePaper S08i uzyskał taki sam wynik. Odczytane trzy zdania zgadzają się z oryginałem. Próba dotyczy jednej wybranej, kompletnej strony o znanej orientacji.
+
+[Przebieg i ograniczenia](docs/S09c1/README.md) · [Prompt](docs/S09c1/prompt.txt) · [Odpowiedź](docs/S09c1/response.txt) · [Porównanie](docs/S09c1/positions.csv)
+
 **S09c · v0.10.3 · 17 grudnia 2026.** Dłuższy odcinek fizycznego paska poprawił lokalny wybór z 592 do 928 trafień na 1045 stykach D3. Po odrzuceniu niepewnych propozycji zostało 369 poprawnych i jedna błędna. Gdy ukryto właściwego sąsiada, model zaproponował 9 błędnych połączeń. Nie zatwierdzamy ich automatycznie. Osobny formularz do zdjęć A–B–A czeka na próbę fizyczną.
 
 [Wyniki i przypadek D077](docs/S09c/README.md) · [Jak opisać zdjęcia obu stron](docs/S09c/START.md) · [Plan badań](ROADMAP.md)
