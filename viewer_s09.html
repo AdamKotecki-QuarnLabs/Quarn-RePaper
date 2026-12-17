@@ -1,0 +1,93 @@
+<!doctype html><html lang="pl"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RePaper · laboratorium cięcia</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;padding:24px;max-width:1180px;background:#eff3f5;color:#142d43;font:16px/1.48 system-ui,sans-serif}
+header,section,.row,.key{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header{justify-content:space-between;margin-bottom:20px}h1{font-size:clamp(24px,4vw,36px);letter-spacing:-.04em;margin:4px 0}
+small,b{font-size:13px;font-weight:720;letter-spacing:.07em;color:#016c62}
+p{margin:0 0 14px}button,.pick,select{cursor:pointer;background:white;font:inherit;padding:9px 13px;border:1px solid #b1c6cb;border-radius:8px;color:#142d43}
+button:hover,.pick:hover{background:#e2f6ef}button[aria-pressed=true],.pick{background:#006c60;color:white}.pick:hover{background:#005248}
+section{align-items:flex-start;display:grid;grid-template-columns: minmax(0,1fr) 248px;gap:16px;margin-top:16px}
+article,aside{background:white;border-radius:14px;padding:16px}
+canvas{display:block;width:100%;height:auto;border-radius:5px;background:#182e42;touch-action:none;cursor:grab}
+#mini{width:100%;cursor:crosshair;margin:10px 0}label{display:flex;align-items:center;gap:8px;margin:9px 0}
+input{accent-color:#006c60}input[type=range]{width:100%;margin:12px 0}input[type=checkbox]{width:18px;height:18px}
+.key{font-size:14px;margin-top:12px}.tag:before{content:'';display:inline-block;background:var(--c);width:12px;height:12px;border-radius:3px;margin-right:6px}
+#counts{font-size:15px;margin-top:12px;font-variant-numeric:tabular-nums}#note,footer{font-size:14px;color:#456076}
+footer{padding:18px 0}#note{margin-top:16px}output{margin-left:auto;font-weight:700}
+@media(max-width:770px){body{padding:12px}section{display:flex;flex-direction:column}aside,article{width:100%}#mini{max-width:160px;float:right;margin:0 0 12px 14px}#note{clear:both}button,.pick{padding:7px;font-size:14px}article{padding:10px}}
+</style>
+<header><div><small>REPAPER　 /　 S09　 •　 SYMULACJA</small><h1>Co zostaje po cięciu?</h1></div>
+<div class="row"><input type="file" id="file" hidden accept="image/png,image/jpeg,image/webp"><button class="pick" id="pick">Wczytaj swój obraz</button><button id="sample">Pokaż D001</button></div></header>
+<p>Wybierz profil i dosuń ścinki suwakiem do zera. Włącz ubytki, żeby zobaczyć, których miejsc nie da się odzyskać samym przesunięciem.</p>
+<div class="row" id="profiles"><button data-p="darpa">DARPA · profil ze skanu</button><button data-p="cross38">4 × 38 mm</button><button data-p="micro12">2 × 12 mm</button><button data-p="d2">Paski · D2</button></div>
+<section><article>
+<canvas id="view" width="1160" height="814" aria-label="Powiększenie ścinków"></canvas>
+<div class="key"><span class="tag" style="--c:#182e42">Odstęp w podglądzie</span><span class="tag" style="--c:#ef9c40">Ubytek brzegu</span><span class="tag" style="--c:#c04765">Brak ścinka</span></div>
+<div id="counts" aria-live="polite"></div></article>
+<aside>
+<small>OBSZAR STRONY</small>
+<canvas id="mini" width="252" height="330" aria-label="Wybór obszaru strony"></canvas>
+<label for="gap">Rozsunięcie <output id="g">12%</output></label><input id="gap" type="range" min="0" max="32" value="12">
+<label><input id="chips" type="checkbox">Ubytki brzegów</label>
+<label><input id="lost" type="checkbox">Zgubione ścinki</label>
+<button id="reset">Złóż bez strat</button>
+<div id="note">Kliknij na miniaturze lub przeciągnij powiększenie.</div></aside></section>
+<footer id="info"></footer>
+<footer>Podgląd korzysta z klucza położeń i czterech gotowych map S09. Kolory oznaczają symulowane braki. Rozsunięcie służy wyłącznie do oglądania. Dla małych fragmentów może powodować lokalne nakładanie się obrazu. Profile 4 × 38 i 2 × 12 mm mają wymiary katalogowe. Nie odwzorowują pomiarów konkretnego urządzenia. Obrazy użytkownika są dopasowywane do pola 2520 × 3300 px w pamięci przeglądarki. Plik działa lokalnie i nie wysyła danych.</footer>
+<script>
+const files=/*DATA*/null, $=id=>document.getElementById(id), W=2520,H=3300,V=$('view'),M=$('mini'),C=V.getContext('2d'),A=M.getContext('2d');
+const buffer=document.createElement('canvas');buffer.width=W;buffer.height=H;
+const B=buffer.getContext('2d',{willReadFrequently:true}),ww=850,hh=580;
+let paper,mask,profile='darpa',cx=1250,cy=1430,boxes,count,drag,frame;
+function load(src){return new Promise((ok,no)=>{const a=new Image();a.onload=()=>ok(a);a.onerror=no;a.src=src})}
+async function source(src,desc){
+ const im=await load(src),s=Math.min(W/im.width,H/im.height),w=Math.round(im.width*s),h=Math.round(im.height*s);
+ B.fillStyle='#fff';B.fillRect(0,0,W,H);B.drawImage(im,Math.round((W-w)/2),Math.round((H-h)/2),w,h);
+ paper=B.getImageData(0,0,W,H);$('info').textContent=desc;draw()
+}
+async function choose(k){
+ profile=k;
+ for(let b of document.querySelectorAll('[data-p]'))b.setAttribute('aria-pressed',String(b.dataset.p===k));
+ const im=await load(files[k]);if(profile!==k)return;
+ B.drawImage(im,0,0);mask=B.getImageData(0,0,W,H).data;
+ let l=new Int32Array(65536).fill(W),t=new Int32Array(65536).fill(H),r=new Int32Array(65536),b=new Int32Array(65536);count=0;
+ for(let i=0,y=0;y<H;y++)for(let x=0;x<W;x++,i+=4){
+ let k=mask[i]+256*mask[i+1];l[k]=Math.min(l[k],x);r[k]=Math.max(r[k],x);t[k]=Math.min(t[k],y);b[k]=Math.max(b[k],y);count=Math.max(count,k)}
+ boxes=[l,t,r,b];draw()
+}
+function draw(){
+ if(!paper||!mask)return;
+ cx=Math.round(Math.max(ww/2,Math.min(W-ww/2,cx)));cy=Math.round(Math.max(hh/2,Math.min(H-hh/2,cy)));
+ const x0=cx-ww/2,y0=cy-hh/2,gap=+$('gap').value/100,show1=$('chips').checked,show2=$('lost').checked;
+ $('g').textContent=$('gap').value+'%';
+ B.putImageData(paper,0,0);A.drawImage(buffer,0,0,252,330);A.strokeStyle='#008878';A.lineWidth=3;A.strokeRect(x0/10,y0/10,ww/10,hh/10);
+ const out=C.createImageData(V.width,V.height),a=out.data,p=paper.data;
+ const [l,t,r,b]=boxes,sx=new Int32Array(count+1),sy=new Int32Array(count+1);
+ for(let k=1;k<=count;k++){
+ sx[k]=Math.round(gap*((Math.max(l[k],x0)+Math.min(r[k],x0+ww-1))/2-cx))+155;
+ sy[k]=Math.round(gap*((Math.max(t[k],y0)+Math.min(b[k],y0+hh-1))/2-cy))+117;
+ }
+ let loss=0,n=0;let items=new Set();
+ for(let y=0;y<hh;y++)for(let x=0;x<ww;x++){
+ const i=4*((y+y0)*W+x+x0),k=mask[i]+256*mask[i+1],j=4*((y+sy[k])*V.width+x+sx[k]);items.add(k);
+ if(mask[i+2]===200&&show2){a[j]=192;a[j+1]=71;a[j+2]=101;loss++}
+ else if(mask[i+2]===100&&show1){a[j]=239;a[j+1]=156;a[j+2]=64;n++}
+ else{a[j]=p[i];a[j+1]=p[i+1];a[j+2]=p[i+2]}a[j+3]=255;
+ }
+ C.putImageData(out,0,0);
+ $('counts').textContent='Cała strona · '+count+' fragmentów  /  W kadrze · '+items.size+'  /  Ubytki · '+(n+loss).toLocaleString('pl')+' z 493 000 px';
+}
+function schedule(){cancelAnimationFrame(frame);frame=requestAnimationFrame(draw)}
+for(let b of document.querySelectorAll('[data-p]'))b.onclick=()=>choose(b.dataset.p);
+for(let id of ['gap','chips','lost'])$(id).oninput=schedule;
+$('reset').onclick=()=>{$('gap').value=0;$('chips').checked=$('lost').checked=false;draw()};
+M.onpointerdown=e=>{let b=M.getBoundingClientRect();cx=(e.clientX-b.left)*W/b.width;cy=(e.clientY-b.top)*H/b.height;draw()};
+V.onpointerdown=e=>{drag=[cx,cy,e.clientX,e.clientY];V.setPointerCapture(e.pointerId)};
+V.onpointermove=e=>{if(!drag)return;let s=V.width/V.clientWidth;cx=drag[0]-(e.clientX-drag[2])*s;cy=drag[1]-(e.clientY-drag[3])*s;schedule()};
+V.onpointerup=V.onpointercancel=()=>drag=null;
+$('pick').onclick=()=>$('file').click();
+$('file').onchange=async e=>{let f=e.target.files[0];if(!f)return;let url=URL.createObjectURL(f);try{await source(url,'Twój obraz · '+f.name)}catch{$('info').textContent='Wybierz poprawny obraz PNG, JPEG lub WebP.'}finally{URL.revokeObjectURL(url);e.target.value=''}};
+$('sample').onclick=()=>source(files.sample,'Oryginał D001 · DeepRec D2, 300 dpi. Symulowane cięcie, bez szumu skanera.');
+$('sample').click();choose(profile);
+</script></html>

@@ -1,0 +1,9 @@
+group,metric,control_n,sim_n,excluded,control_median,sim_median,distance_mm
+rectangles,width,43,762,0,4.572,4.6355,0.12552
+rectangles,length,43,762,0,27.813,26.6065,1.55353
+rectangles,side_rms,43,762,0,0.16275,0.0,0.18419
+rectangles,tip_span,43,762,0,1.04775,0.0,1.11716
+profile,width,43,727,33,4.572,4.572,0.04862
+profile,length,43,727,33,27.813,28.1305,0.46218
+profile,side_rms,43,727,33,0.16275,0.13661,0.0441
+profile,tip_span,43,727,33,1.04775,1.14618,0.11859

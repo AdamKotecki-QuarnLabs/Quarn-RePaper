@@ -2,6 +2,10 @@
 
 Projekt badawczy QuarnLabs. Badamy, jak odtwarzać dokumenty z fragmentów papieru i jak wskazać, które części wyniku da się potwierdzić na skanach. Każde połączenie powinno dać się sprawdzić w materiale źródłowym. Brakująca treść pozostaje luką.
 
+**S09 · v0.10.0 · 17 grudnia 2026.** Działa wirtualna niszczarka z czterema profilami, oddzielnym kluczem i kontrolą każdego piksela. Profil DARPA zmniejszył rozbieżności czterech cech względem prostokątów na jednym skanie. Test według klucza nie mierzy skuteczności automatycznego składania. Walidacja na rzeczywistych ścinkach pozostaje otwarta.
+
+[Uruchomienie i wyniki](docs/S09/README.md) · [Generator](shred_s09.py) · [Pomiary](docs/S09/metrics.csv) · [Plan badań](ROADMAP.md)
+
 **S08l.2 · v0.9.13 · 17 grudnia 2026.** Na 19 stronach DeepRec D2 dosunięcie fizycznych pasków zmniejszyło średni lokalny błąd poziomy z 2,60 do 2,18 px. Na ścinkach krzyżowych DARPA jeden układ czterech fragmentów zgadza się z wtórną rekonstrukcją. To przykład wybrany po analizie danych. Brak oryginału ogranicza ocenę. S08i pozostaje punktem odniesienia, wyniki AI z S08l pozostają wycofane.
 
 [Wyniki i źródła](docs/S08l2/README.md) · [Pomiary D2](docs/S08l2/seat.csv) · [Układy 2D](docs/S08l2/cycles.csv) · [Plan badań](ROADMAP.md)
