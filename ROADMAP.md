@@ -1,5 +1,7 @@
 # Plan badań • v0.9.7
 
+**Korekta po S08h · 17 grudnia 2026.** Wyniki główne wymagają skanów fizycznie zniszczonych dokumentów i odpowiadających im oryginałów. Wycofujemy plan dodawania sztucznych formularzy. [Rozliczenie materiału i protokół](docs/S08i/protocol.md).
+
 | Etap | Pytanie rozstrzygające | Oczekiwany rezultat |
 |---|---|---|
 | S00 · zamknięty | Co już opublikowano i jakie porównania są konieczne? | Przegląd, lista zastrzeżeń i wniosek o potrzebie próby fizycznej. |
@@ -22,8 +24,8 @@
 | S08f · zamknięty | Czy podobieństwo zwiększa ryzyko pomieszania? | [Wyniki](docs/S08f/README.md). Brak obcych styków w 280 pulach DeepRec. Cztery na sztucznych formularzach tego samego wzoru. Znany błąd D2 powrócił 56/56 razy. |
 | S08g · zamknięty | Kiedy zostawić brzeg bez sąsiada? | [Wyniki](docs/S08g/README.md). Usunięto 4 z 6 różnych obcych styków. Lokalna ocena jasności ograniczyła straty na D2. Niewykryta podmiana w tabeli zmieniła liczbę. |
 | S08h · zamknięty | Kiedy obcy ścinek zastępuje brakujący fragment tego samego wzoru? | [Wyniki](docs/S08h/README.md). W próbie głównej 0 podmian. W próbie dodatkowej 13 po usunięciu obu sąsiadów odpowiednika i 0 po usunięciu dwóch odległych ścinków. |
-| S08i · następny test | Czy zanik połączeń po dołożeniu formularzy pomaga wybrać podmiany do kontroli? | Zmierzyć wykryte podmiany i koszt kontroli poprawnych połączeń na tych samych próbach przy stałym budżecie, potem sprawdzić wynik na nowych parach. |
-| S09 | Czy wyniki utrzymują się w niezależnej próbie fizycznej? | Wynik końcowy, czas od przygotowania do weryfikacji, decyzja produktowa. |
+| S08i · następny test | Czy kolejność fizycznych pasków jest zgodna z obrazem oryginału tej samej strony? | [Plan](docs/S08i/protocol.md). DeepRec D2 i D3. Zamrozić rekonstrukcje przed porównaniem z oryginałami. Wykazać błędy i pozycje nierozstrzygnięte. |
+| S09 | Czy wyniki utrzymują się na prawdziwych ścinkach krzyżowych z oryginałami i zweryfikowanym kluczem? | Wynik końcowy, czas od przygotowania do weryfikacji, decyzja produktowa. |
 
 W S01 przygotowano generator oraz sprawdzono etykiety i pomiar. Próba kalibracyjna S01b może poczekać. W S02 wykorzystano publiczne paski z ukrytą kolejnością. W S02b dodatkowo zmierzono ranking pojedynczych sąsiadów z puli wielu stron. W S08 połączyliśmy fragmenty w częściowe grupy, bez przymusowego wypełnienia luk. Pełne przypisanie grup do stron pozostaje otwarte. W S03 dane DARPA posłużyły do kontroli segmentacji. Przed S09 potrzebne są fizyczne cięcia krzyżowe z potwierdzonymi pozycjami. Sam generator pozwala sprawdzić poprawność oceny, lecz nie potwierdzi istnienia sygnału fizycznego. S09 pozostaje niezależną walidacją. S08b dodano po zaobserwowaniu spadku pokrycia na binarnych obrazach D3. S09 jeszcze nie rozpoczęto.
 

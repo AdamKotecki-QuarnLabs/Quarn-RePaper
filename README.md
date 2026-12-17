@@ -2,6 +2,10 @@
 
 Projekt badawczy QuarnLabs. Badamy, jak odtwarzać dokumenty z fragmentów papieru i jak wskazać, które części wyniku da się potwierdzić na skanach. Każde połączenie powinno dać się sprawdzić w materiale źródłowym. Brakująca treść pozostaje luką.
 
+**Korekta po S08h · 17 grudnia 2026** — [S08i wraca do fizycznie zniszczonych dokumentów i ich oryginałów](docs/S08i/protocol.md). DeepRec D2 i D3 obejmują 120 stron i 2799 pasków. W S02 na osobnych stronach poprawnie ustalono kolejność pasków dla 19/20 i 85/100 dokumentów według numeracji. Sprawdzenie obrazu rekonstrukcji względem całego oryginału to kolejny pomiar. Wyniki cyfrowych cięć i sztucznych formularzy pozostają w historii badań.
+
+## Historia eksperymentów
+
 **S08h · v0.9.7 · 17 grudnia 2026** — samo wyjęcie oryginału nie dało podmian w 3260 miejscach. W dodatkowej próbie po wyjęciu dwóch sąsiadów obcego ścinka wystąpiło 13 podmian w 8 parach. Wyjęcie dwóch odległych ścinków dało 0. Po dołożeniu trzech kartek w próbie głównej zniknęło też 89 z 224 prawidłowych dopasowań. Utrzymujemy ręczną kontrolę.
 
 [Wyniki i porównanie obrazów](docs/S08h/README.md) · [Plan](docs/S08h/protocol.md) · [Próba główna](run_s08h.py) · [Sąsiedzi](neighbours_s08h.py) · [Kontrola odległości](distance_s08h.py)
