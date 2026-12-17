@@ -1,0 +1,3 @@
+reference,gain_pp,lo,hi
+real_only,-5.423,-7.188,-3.666
+real_then_real,-5.455,-7.213,-3.689

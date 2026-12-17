@@ -1,0 +1,13 @@
+seed,regime,sim_pool,queries,first,top5
+1712,real_then_real,3519,1045,303,668
+1712,virtual_only,3519,1045,214,506
+1712,virtual_then_real,3519,1045,248,585
+1712,real_only,3519,1045,308,653
+1713,real_then_real,3519,1045,310,684
+1713,virtual_only,3519,1045,209,507
+1713,virtual_then_real,3519,1045,247,593
+1713,real_only,3519,1045,316,658
+1714,real_then_real,3519,1045,304,665
+1714,virtual_only,3519,1045,213,510
+1714,virtual_then_real,3519,1045,251,562
+1714,real_only,3519,1045,292,647

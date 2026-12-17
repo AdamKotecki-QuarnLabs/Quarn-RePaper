@@ -2,6 +2,10 @@
 
 Projekt badawczy QuarnLabs. Badamy, jak odtwarzać dokumenty z fragmentów papieru i jak wskazać, które części wyniku da się potwierdzić na skanach. Każde połączenie powinno dać się sprawdzić w materiale źródłowym. Brakująca treść pozostaje luką.
 
+**S09a · v0.10.1 · 17 grudnia 2026.** Wstępny trening na obecnym symulatorze obniżył wynik lokalnego wyboru sąsiada na D3 o 5,42 p.p. względem treningu tylko na fizycznych paskach D2. Sprawdzono 1045 styków z 86 stron po wstępnym wyrównaniu. Osobna próba na krótkich bokach wykazała duży rozdźwięk między symulacją i skanem DARPA. Nie wdrażamy wag. S08i pozostaje punktem odniesienia.
+
+[Wyniki i ograniczenia](docs/S09a/README.md) · [Porównanie treningu](docs/S09a/warmup.csv) · [Krótkie krawędzie](docs/S09a/transfer.csv) · [Plan badań](ROADMAP.md)
+
 **S09 · v0.10.0 · 17 grudnia 2026.** Działa wirtualna niszczarka z czterema profilami, oddzielnym kluczem i kontrolą każdego piksela. Profil DARPA zmniejszył rozbieżności czterech cech względem prostokątów na jednym skanie. Test według klucza nie mierzy skuteczności automatycznego składania. Walidacja na rzeczywistych ścinkach pozostaje otwarta.
 
 [Uruchomienie i wyniki](docs/S09/README.md) · [Generator](shred_s09.py) · [Pomiary](docs/S09/metrics.csv) · [Plan badań](ROADMAP.md)
