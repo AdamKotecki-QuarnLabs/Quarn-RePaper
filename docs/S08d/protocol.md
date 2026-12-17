@@ -1,0 +1,9 @@
+# S08d • Plan przed uruchomieniem
+
+17 grudnia 2026. Znane próby 1–3 z pool_s08c, w tym jedna grupa z dwoma stykami między kartkami w D2. Sprawdzenie na kolejnych losowaniach 4–8 z tego samego generatora. Zmieniamy ubytki i kolejność, nie dokumenty. Dwa i pięć arkuszy porównujemy na identycznych brakach, oddzielnie dla D2 i D3. S08 oraz S08c bez zmian.
+
+Na każdej stronie z osobna porównujemy skrajne linie nadruku miarą Dice z w1. Potwierdzenie wymaga wzajemnego jednoznacznego pierwszego miejsca w obu kierunkach wśród wszystkich dostępnych obrazów oprócz tego samego ścinka. Brak nadruku na obu przylegających liniach (same 255) to brak głosu, a nadruk tylko po jednej stronie szczeliny to niezgodność. Liczymy puste linie, nie klasyfikujemy całej strony.
+
+W obrębie grupy zaakceptowanej przez S08c kurczymy każdą pierwotną część S08 do jednego węzła. Wariant główny „both” zachowuje spójne części połączone przez styki potwierdzone z obu stron. Wariant „paths” wymaga spójności na każdej stronie z osobna. Dzielimy grupę aż do spełnienia warunku wewnątrz każdej części. Kontrola „blank” dopuszcza zastąpienie brakującego głosu, gdy druga strona jednoznacznie potwierdza styk. Każde rozszerzenie wymaga części bazowej ≥4. Liczymy także styki wynikające z geometrii. Klucz służy wyłącznie do pomiaru.
+
+Próg decyzji dla wariantu głównego ustalony na potrzeby tej próby: usunięcie obu znanych obcych styków i zachowanie ponad połowy dodatkowych trafień S08c ponad S08 w każdym zbiorze i obu rozmiarach puli, osobno dla obu serii. W nowych losowaniach wymagamy zera obcych styków dodanych ponad S08. Brak zdarzeń w punkcie odniesienia nie potwierdza redukcji ryzyka. Porównujemy utracone poprawne styki, pomyłki na kartce, grupy mieszane i koszty pustych brzegów. Wynik nie zwalnia z kontroli ręcznej.

@@ -1,0 +1,321 @@
+{
+  "added": 14,
+  "old": 20,
+  "variants": {
+    "both": {
+      "sizes": [
+        22,
+        1,
+        1,
+        1
+      ],
+      "correct": 9,
+      "errors": 0
+    },
+    "paths": {
+      "sizes": [
+        23,
+        1,
+        1
+      ],
+      "correct": 11,
+      "errors": 0
+    },
+    "blank": {
+      "sizes": [
+        22,
+        1,
+        1,
+        1
+      ],
+      "correct": 9,
+      "errors": 0
+    }
+  },
+  "edges": [
+    {
+      "edge": [
+        0,
+        11,
+        958
+      ],
+      "votes": [
+        [
+          1,
+          0.90064058
+        ],
+        [
+          1,
+          0.85318067
+        ]
+      ],
+      "correct": true,
+      "kept": true
+    },
+    {
+      "edge": [
+        0,
+        61,
+        1115
+      ],
+      "votes": [
+        [
+          -1,
+          0.0
+        ],
+        [
+          1,
+          0.95815166
+        ]
+      ],
+      "correct": true,
+      "kept": false
+    },
+    {
+      "edge": [
+        0,
+        173,
+        554
+      ],
+      "votes": [
+        [
+          -1,
+          0.61038847
+        ],
+        [
+          1,
+          0.79349984
+        ]
+      ],
+      "correct": true,
+      "kept": true
+    },
+    {
+      "edge": [
+        0,
+        186,
+        235
+      ],
+      "votes": [
+        [
+          1,
+          0.86042931
+        ],
+        [
+          1,
+          0.97372379
+        ]
+      ],
+      "correct": true,
+      "kept": true
+    },
+    {
+      "edge": [
+        0,
+        443,
+        959
+      ],
+      "votes": [
+        [
+          1,
+          0.6198164
+        ],
+        [
+          1,
+          0.65814696
+        ]
+      ],
+      "correct": true,
+      "kept": true
+    },
+    {
+      "edge": [
+        0,
+        638,
+        882
+      ],
+      "votes": [
+        [
+          -1,
+          0.71715736
+        ],
+        [
+          1,
+          0.99273956
+        ]
+      ],
+      "correct": true,
+      "kept": false
+    },
+    {
+      "edge": [
+        0,
+        1017,
+        1384
+      ],
+      "votes": [
+        [
+          1,
+          0.98399941
+        ],
+        [
+          1,
+          0.80023724
+        ]
+      ],
+      "correct": true,
+      "kept": true
+    },
+    {
+      "edge": [
+        0,
+        1398,
+        1773
+      ],
+      "votes": [
+        [
+          1,
+          0.49157303
+        ],
+        [
+          1,
+          0.59423753
+        ]
+      ],
+      "correct": true,
+      "kept": true
+    },
+    {
+      "edge": [
+        0,
+        1399,
+        1470
+      ],
+      "votes": [
+        [
+          1,
+          0.93404782
+        ],
+        [
+          1,
+          0.83522452
+        ]
+      ],
+      "correct": true,
+      "kept": true
+    },
+    {
+      "edge": [
+        1,
+        384,
+        1115
+      ],
+      "votes": [
+        [
+          -1,
+          0.0
+        ],
+        [
+          -1,
+          0.96836008
+        ]
+      ],
+      "correct": false,
+      "kept": false
+    },
+    {
+      "edge": [
+        1,
+        554,
+        61
+      ],
+      "votes": [
+        [
+          -1,
+          0.0
+        ],
+        [
+          -1,
+          0.96080891
+        ]
+      ],
+      "correct": false,
+      "kept": false
+    },
+    {
+      "edge": [
+        1,
+        882,
+        1384
+      ],
+      "votes": [
+        [
+          1,
+          0.9654144
+        ],
+        [
+          -1,
+          0.74356594
+        ]
+      ],
+      "correct": true,
+      "kept": false
+    },
+    {
+      "edge": [
+        1,
+        1398,
+        958
+      ],
+      "votes": [
+        [
+          -1,
+          0.78360157
+        ],
+        [
+          -1,
+          0.53579677
+        ]
+      ],
+      "correct": true,
+      "kept": true
+    },
+    {
+      "edge": [
+        1,
+        1772,
+        443
+      ],
+      "votes": [
+        [
+          1,
+          0.95993919
+        ],
+        [
+          -1,
+          0.50504125
+        ]
+      ],
+      "correct": true,
+      "kept": true
+    }
+  ],
+  "export": {
+    "files": 24,
+    "faces": 1396,
+    "transparent": 532,
+    "pages": 5,
+    "pieces": 940,
+    "available": 1574,
+    "correct": 1110,
+    "cross": 0,
+    "within": 0,
+    "gaps": 348,
+    "refused": 348,
+    "groups": 254,
+    "mixed": 0,
+    "mixed_tiles": 0,
+    "clean4": 698,
+    "complete": 0
+  }
+}

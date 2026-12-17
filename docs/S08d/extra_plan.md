@@ -1,0 +1,3 @@
+# Kontrola dodatkowa po próbach 1–8
+
+Odrzucamy wariant główny z powodu niskiej liczby zachowanych trafień. Na D3 brak sygnału często oznacza pusty brzeg. W D2 w losowaniach 4–8 dwa z ośmiu dodatkowych błędów w każdej wielkości puli otrzymały jeden głos. Sprawdzamy, czy połączenia poparte przynajmniej jednym głosem wystarczą do zachowania ponad połowy dodatkowych trafień S08c i zatrzymania wszystkich jego dodatkowych błędów. Reguła „either” wymaga spójnej części i kotwicy ≥4 tak jak „both”. Badamy znany przykład D2 oraz nowe losowania 9–13 dla D2 i 9–10 dla D3 w obu pulach. Zmiany położenia braków nie zastępują nowych dokumentów. W razie porażki pozostawiamy dodatkową ocenę jako wskazówkę do weryfikacji.
