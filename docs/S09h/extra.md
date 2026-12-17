@@ -1,0 +1,3 @@
+# Kontrola po analizie wyników głównych
+
+Po obejrzeniu podziału 78 kierunków, przed policzeniem poniższych wariantów. Bez wyboru nowego modelu. Pozostawiamy przesunięcia każdej hipotezy S09e, ich dostępność i miejsca krótkich boków. Osobno oceniamy część wyniku za pismo, liniaturę i kontur oraz warianty po usunięciu jednego z tych składników. Porównujemy też wybór jednostronny bez normalizacji względem drugiego ścinka. Liczymy trafienia na boku i w pięciu na cały obiekt oraz zyski i straty wobec S09e. To kontrola kolejności przy zastanym wyrównaniu. Każdy sygnał mógł już pomóc w wyborze pionu. Kontrola nie mierzy zdolności samodzielnego odnajdywania pionu.
