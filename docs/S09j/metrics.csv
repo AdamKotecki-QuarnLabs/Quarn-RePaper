@@ -1,0 +1,7 @@
+mode,aligned,aligned_pairs,ids,id_pairs,hits,pairs,mutual,tight,loose,gain,loss
+S09e,66,33,23,12,17,9,8,13,17,1,7
+S09i,66,33,29,17,23,13,10,19,23,0,0
+fixed_no_line,66,33,16,9,10,5,5,8,10,0,13
+joint_no_line,60,30,17,10,11,6,5,9,11,0,12
+contour_only,44,22,10,6,7,4,3,5,7,2,18
+joint_with_line,70,35,29,17,23,13,10,17,23,0,0

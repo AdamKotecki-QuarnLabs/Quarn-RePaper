@@ -2,6 +2,8 @@
 
 Projekt badawczy QuarnLabs. Badamy, jak odtwarzać dokumenty z fragmentów papieru i jak wskazać, które części wyniku da się potwierdzić na skanach. Każde połączenie powinno dać się sprawdzić w materiale źródłowym. Brakująca treść pozostaje luką.
 
+**S09j · v0.10.14 · 17 grudnia 2026.** [Wybór pionu bez jawnej liniatury](docs/S09j/README.md). Główny wariant 6/39 par, pełna ocena z ponownym pionem pozostaje na 13/39, choć pion poprawia się do 35/39. Zachowujemy S09i.
+
 **S09i · v0.10.13 · 17 grudnia 2026.** [Obrys i kierunek kresek na DARPA](docs/S09i/README.md). Zwiększenie wpływu obrysu pozwoliło odnaleźć 13 z 39 par zamiast 9. Oba dodatki dały 23/78 kierunków. Dodatkowy pomiar kierunku kresek nie zwiększył liczby trafień względem wariantu z dodanym obrysem.
 
 **S09h · v0.10.12 · 17 grudnia 2026.** [Analiza 39 długich styków DARPA](docs/S09h/README.md). Dla 33 par dało się trafnie ustalić pion przy właściwym obrocie. W 12 parach właściwy numer wszedł do piątki, w 9 także z poprawnym ustawieniem. Największe straty powoduje kolejność kandydatów. Pozostaje S09e.
