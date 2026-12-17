@@ -1,0 +1,3 @@
+Obejrzałem wszystkie 13 plansz, ale nie udało mi się wiarygodnie ustalić liczby stron ani przygotować wymaganych 62 wierszy przypisań.
+
+Wyraźną grupę podobnych ścinków tworzą **83, 401, 651, 859, 915, 1019 i 1230**: każdy zawiera fragment czarno-białej szachownicy. Nie mogę jednak potwierdzić, że wszystkie pochodzą z jednej strony, ponieważ grafika mogła się powtarzać.

@@ -1,0 +1,25 @@
+Obejrzałem wszystkie 31 plansz. Szacuję **około 11 stron A4** na podstawie proporcji ścinków i liczby krótkich końcówek. Dokładnej liczby nie udało się potwierdzić.
+
+**Częściowy podział według stron**
+
+A 8 78 79 239 293 412 897 990 1325 1387 1605 1617 1663 2316 2614 2898 3218 3303 3365 3490 3583 3737 3985 4182 4301
+B 33 80 163 255 294 525 911 1341 1360 1737 1956 2353 2544 3395 3438 3442 3518 3729
+C 1230 1646 1850 1851 1922 2000 2068 2104 2319 2587 2816 2845 2864 2943 3108 3790 3815 3828
+D 171 1133 4043
+
+Grupy A–D są hipotezami opartymi na położeniu nagłówków, podkreśleń i tekstu pod nimi. Nie potrafię wykluczyć, że część grup należy do jednej strony.
+
+**Pary przylegające o największym prawdopodobieństwie**
+
+Y 37:146 2914:3151 3515:-3352 3673:1743
+
+**Pary mniej pewne**
+
+X -3438:1360
+Y -1212:37 289:710 2730:1134 1134:-2172 2543:3723
+
+**Odczyt i rekonstrukcja**
+
+Widoczne są fragmenty „SW”, „Z”, „Um”, „RO”, „DO”, „art.”, „ust.”, „§ 3”, liczne wyliczenia oraz kropkowane pola do uzupełnienia. Są też fragmenty tytułów i słów z pogrubionym drukiem.
+
+Prawdopodobnie jest to projekt umowy stanowiący załącznik do SWZ, czyli specyfikacji warunków zamówienia. Możliwe, że obejmuje klauzulę informacyjną dotyczącą przetwarzania danych osobowych. Nie odtworzyłem wiarygodnie pełnego tytułu, numeru załącznika ani ciągłego tekstu paragrafów.
