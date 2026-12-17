@@ -1,4 +1,4 @@
-# Plan badań • v0.10.1
+# Plan badań • v0.10.2
 
 **Korekta po S08h · 17 grudnia 2026.** Wyniki główne wymagają skanów fizycznie zniszczonych dokumentów i odpowiadających im oryginałów. Wycofujemy plan dodawania sztucznych formularzy. [Rozliczenie materiału i protokół](docs/S08i/protocol.md).
 
@@ -34,7 +34,8 @@
 | S08m · w kolejce | Kiedy AI poprawia całą kreskę bez zmiany znaku? | Dopiero po weryfikacji etykiet i powtórzeniu treningu. Ocenić błędne połączenia i rezygnację z uzupełnienia. |
 | S09 · pierwszy generator | Czy da się rozdzielić cięcie, ubytki i obrazowanie? | [Wirtualna niszczarka](docs/S09/README.md). Cztery profile, kontrola zapisu pikseli i próba na obrysach DARPA. |
 | S09a · pilotaż zakończony | Czy wstępne uczenie na symulacji pomaga w wyborze sąsiada? | [Porównanie](docs/S09a/README.md). Obecna symulacja pogorszyła wynik lokalny na fizycznych paskach. Nie promujemy wag. |
-| S09b · następny test | Co wnosi nadruk przy brzegu oraz niezależna obserwacja obu stron cięcia? | Porównać obrys, nadruk i połączenie obu na rzeczywistych stykach. Utrzymać kontrolę treningu wyłącznie fizycznego. Oddzielić uszkodzenia od efektów skanera i segmentacji. |
+| S09b · zakończony pilotaż | Ile wnosi nadruk przy brzegu rzeczywistych pasków? | [Połączenie cech](docs/S09b/README.md) poprawia wybór po wyrównaniu. Niezależne zakłócenia obniżają wynik. Sprawdzono cyfrowo [ramkę A4](docs/S09b/Stanowisko.md) do zdjęć z dwóch stron. |
+| S09c · następny test | Kiedy odrzucić połączenie? Czy ścinki pozostają na miejscu? | Porównać błędy z pokryciem na paskach przy zmianie wyrównania. Osobno wykonać próbę fizyczną A–B–A z kluczem, przy nieruchomych płytach i przy obrocie. |
 | S10 · walidacja fizyczna, wcześniej S09 | Czy wyniki utrzymują się na prawdziwych ścinkach krzyżowych z oryginałami i zweryfikowanym kluczem? | Wynik końcowy, czas od przygotowania do weryfikacji, decyzja produktowa. |
 
 W S01 przygotowano generator oraz sprawdzono etykiety i pomiar. Próba kalibracyjna S01b może poczekać. W S02 wykorzystano publiczne paski z ukrytą kolejnością. W S02b dodatkowo zmierzono ranking pojedynczych sąsiadów z puli wielu stron. W S08 połączyliśmy fragmenty w częściowe grupy, bez przymusowego wypełnienia luk. Pełne przypisanie grup do stron pozostaje otwarte. W S03 dane DARPA posłużyły do kontroli segmentacji. Przed S10 potrzebne są fizyczne cięcia krzyżowe z potwierdzonymi pozycjami. Sam generator pozwala sprawdzić poprawność oceny, lecz nie potwierdzi istnienia sygnału fizycznego. 17 grudnia S09 przeznaczono na symulator. Niezależną walidację przeniesiono bez zmiany wymagań do S10. S08b dodano po zaobserwowaniu spadku pokrycia na binarnych obrazach D3.

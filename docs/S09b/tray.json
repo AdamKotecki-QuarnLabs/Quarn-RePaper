@@ -1,0 +1,72 @@
+[
+  {
+    "case": "fixed",
+    "A": 48,
+    "B": 48,
+    "proposals": 48,
+    "right": 48,
+    "wrong": 0,
+    "unresolved_A": 0,
+    "max_marker_error_mm": 0.0418
+  },
+  {
+    "case": "slip",
+    "A": 48,
+    "B": 48,
+    "proposals": 42,
+    "right": 42,
+    "wrong": 0,
+    "unresolved_A": 6,
+    "max_marker_error_mm": 0.0418
+  },
+  {
+    "case": "lost",
+    "A": 48,
+    "B": 42,
+    "proposals": 42,
+    "right": 42,
+    "wrong": 0,
+    "unresolved_A": 6,
+    "max_marker_error_mm": 0.0418
+  },
+  {
+    "case": "swap",
+    "A": 48,
+    "B": 48,
+    "proposals": 46,
+    "right": 46,
+    "wrong": 0,
+    "unresolved_A": 2,
+    "max_marker_error_mm": 0.0418
+  },
+  {
+    "case": "parallel",
+    "A": 48,
+    "B": 48,
+    "proposals": 46,
+    "right": 46,
+    "wrong": 0,
+    "unresolved_A": 2,
+    "max_marker_error_mm": 0.0418
+  },
+  {
+    "case": "repeat",
+    "A": 48,
+    "B": 48,
+    "proposals": 42,
+    "right": 42,
+    "wrong": 0,
+    "unresolved_A": 6,
+    "max_marker_error_mm": 0.0418
+  },
+  {
+    "case": "cycle",
+    "A": 48,
+    "B": 48,
+    "proposals": 3,
+    "right": 2,
+    "wrong": 1,
+    "unresolved_A": 45,
+    "max_marker_error_mm": 0.0418
+  }
+]

@@ -1,0 +1,12 @@
+condition,mode,versus,gain_pp,low,high,pages_better,pages_worse
+clean,both,shape,27.2727,23.5764,30.8779,75,4
+clean,both,ink,18.7241,15.6974,21.9371,72,7
+shared,shape,shape,-3.8278,-5.8943,-1.9342,19,47
+shared,ink,ink,-0.3509,-1.0887,0.4266,17,28
+shared,both,both,-6.0606,-8.3189,-3.8393,22,54
+independent,shape,shape,-13.9394,-17.2173,-10.8944,11,66
+independent,ink,ink,-6.1563,-8.5208,-3.8313,17,52
+independent,both,both,-27.9426,-31.1465,-24.9677,0,83
+shuffle,shape,shape,0.0,0.0,0.0,0,0
+shuffle,ink,ink,-34.3541,-38.1614,-30.5891,1,84
+shuffle,both,both,-39.0431,-43.1313,-35.0724,0,84

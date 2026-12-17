@@ -1,0 +1,5 @@
+# Pozycja a tożsamość ścinka
+
+Wstępna kontrola cyfrowa na 48 stałych obrysach i sztucznych rewersach używała progu 70% ilorazu pola przecięcia i pola sumy masek oraz odległości środków do 0,50 mm. Zamiana ścinków 0 i 7 leżących równolegle ujawniła dwie błędne pary przy zgodności około 87–89%. Zachowujemy wynik w tray_initial.json. Po tej obserwacji oznaczamy do sprawdzenia również pary poniżej 90% albo powyżej 0,25 mm. To próg roboczy po analizie błędu. Wszystkie pozostałe pary też są propozycjami.
+
+Test dodatkowy, przed uruchomieniem nowego progu. Utrzymujemy 0 i 7 na miejscu. W każdej grupie jednakowego kąta przesuwamy pozostałe ścinki cyklicznie o jedno miejsce. Pytanie dotyczy liczby błędnych propozycji z 46 podmian. Nie optymalizujemy progu ponownie na tym teście. Ten sam zestaw obrysów, inne układy, brak fotografii fizycznej. Zbieżność geometrii nie gwarantuje identyczności obiektów. W praktyce ścinki muszą pozostać unieruchomione. Używamy wspólnego układu współrzędnych tylko do porównania. Zachowujemy obraz rewersu bez odbicia lustrzanego do odczytu.

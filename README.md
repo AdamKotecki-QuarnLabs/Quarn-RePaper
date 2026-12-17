@@ -2,6 +2,10 @@
 
 Projekt badawczy QuarnLabs. Badamy, jak odtwarzać dokumenty z fragmentów papieru i jak wskazać, które części wyniku da się potwierdzić na skanach. Każde połączenie powinno dać się sprawdzić w materiale źródłowym. Brakująca treść pozostaje luką.
 
+**S09b · v0.10.2 · 17 grudnia 2026.** Połączenie nadruku z obrysem zwiększyło trafność pierwszego wyboru z 28,64% do 55,92% na 1045 wcześniej wyrównanych stykach rzeczywistych pasków D3. Przy niezależnym odkształceniu krawędzi wynik spada do 27,97%. Osobny prototyp do zdjęć z dwóch stron wymaga ręcznego sprawdzania par i próby fizycznej.
+
+[Wyniki i odtworzenie](docs/S09b/README.md) · [Stanowisko z dwiema szybami](docs/S09b/Stanowisko.md) · [Program do zdjęć](tray_s09b.py) · [Plan badań](ROADMAP.md)
+
 **S09a · v0.10.1 · 17 grudnia 2026.** Wstępny trening na obecnym symulatorze obniżył wynik lokalnego wyboru sąsiada na D3 o 5,42 p.p. względem treningu tylko na fizycznych paskach D2. Sprawdzono 1045 styków z 86 stron po wstępnym wyrównaniu. Osobna próba na krótkich bokach wykazała duży rozdźwięk między symulacją i skanem DARPA. Nie wdrażamy wag. S08i pozostaje punktem odniesienia.
 
 [Wyniki i ograniczenia](docs/S09a/README.md) · [Porównanie treningu](docs/S09a/warmup.csv) · [Krótkie krawędzie](docs/S09a/transfer.csv) · [Plan badań](ROADMAP.md)
