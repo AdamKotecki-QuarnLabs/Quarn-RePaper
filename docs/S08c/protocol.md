@@ -1,0 +1,9 @@
+# S08c • Plan przed oceną grup
+
+17 grudnia 2026. Cel z PlannerQuarn to ograniczenie błędów w1 bez utraty większości dodatkowych trafień. S08 pozostaje punktem odniesienia. Znamy już wyniki S08b, w tym 10 dodatkowych błędów w1 na D3 w 8 losowaniach. Nie usuwamy błędów z grup bazowych.
+
+**Jednostka decyzji.** Dla każdej powiększonej grupy w1 oceniamy razem wszystkie nowe fizyczne sąsiedztwa na siatce, włącznie z narzuconymi przez geometrię. Zatwierdzamy całą zmianę lub wracamy do jej części z S08. Żadna propozycja spoza w1 nie jest wprowadzana. Porównujemy liczbę niezależnych potwierdzeń, przewagę nad konkurentami, zgodność z sąsiednimi liniami nadruku oraz wielkość podgrup. Dobór reguły na znanych losowaniach 1–3 i 5–9 S08b (21 ubytków na wirtualną kartkę, 2 kartki w każdej mieszance). Raportujemy osobno guard, stały próg S08b.
+
+**Sprawdzenie po zamrożeniu.** Główna próba obejmuje D3, 25 mieszanek, po pięć nowych losowań 10–14 zgodnych z procedurą S08b. Sprawdzamy też 5 mieszanek D2. Dodatkowo zmieniamy pary stron wewnątrz każdej czwórki z (A,B),(C,D) na (A,C),(B,D), losowania 15–19. Nie łączymy prób w jeden mianownik. Dokumenty są znane, zmieniamy ich układ i braki. Próby powtarzają te same skany, więc nie dowodzą skuteczności populacyjnej.
+
+**Kryterium główne.** Na losowaniach 10–14 D3 wymagamy zachowania ponad połowy dodatkowych trafień w1 względem S08, wyeliminowania co najmniej połowy dodatkowych błędów w1 oraz braku wzrostu liczby błędów między dokumentami względem S08. Brak błędów w1 w próbie uniemożliwia ocenę redukcji. Raportujemy też łączne błędy z odziedziczonymi, liczby mieszane między kartkami, utracone prawidłowe styki, pomyłki przy lukach i czyste grupy ≥4. Porównujemy te same usunięcia i obrazy dla każdej metody. Kandydatów nie poprawiamy z użyciem klucza. Zachowujemy wersję i parametry przed oceną.

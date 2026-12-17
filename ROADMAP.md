@@ -1,4 +1,4 @@
-# Plan badań • v0.9.1
+# Plan badań • v0.9.2
 
 | Etap | Pytanie rozstrzygające | Oczekiwany rezultat |
 |---|---|---|
@@ -16,7 +16,8 @@
 | S07b · zamknięty | Czy można cofać sprzeczne połączenia? | [Wyniki](docs/S07b/README.md). Pełne układy D2 wzrosły z 0 do 6/10. Po kontrolach pozostało 5/10. CUMCM 209/209. |
 | S08 · zamknięty | Co dzieje się po wymieszaniu stron i usunięciu części ścinków? | [Wyniki](docs/S08/README.md). Fizyczne paski D3 przy ubytkach, 75,1% odzyskanych styków. Cyfrowe ścinki D3, 19,1%. |
 | S08b · zamknięty | Czy szersze otoczenie krawędzi poprawia składanie czarno-białych skanów? | [Wyniki](docs/S08b/README.md). Na odłożonych mieszankach D3 19,64% → 25,00% po normalizacji jednej linii. Dodatkowe błędy przy zmianie ubytków. |
-| S08c · następny test | Czy sprawdzenie całej dołączanej grupy pozwala wychwycić pomyłki bez utraty większości trafień? | Porównać błędy i dodatkowe trafienia z S08, w1 oraz guard na D3 i kontrolnie D2. |
+| S08c · zamknięty | Czy sprawdzenie całej dołączanej grupy pozwala wychwycić pomyłki bez utraty większości trafień? | [Wyniki](docs/S08c/README.md). Na D3 zachowano 66,4% dodatkowych trafień bez nowych błędów. Na D2 kontrola przepuściła obce ścinki. |
+| S08d · następny test | Czy każda strona ścinka osobno potwierdza proponowany styk? | Zmierzyć błędy między kartkami i utratę poprawnych styków względem S08c w mieszankach dwóch i pięciu kartek. Oddzielić przypadki z pustą stroną. |
 | S09 | Czy wyniki utrzymują się w niezależnej próbie fizycznej? | Wynik końcowy, czas od przygotowania do weryfikacji, decyzja produktowa. |
 
 W S01 przygotowano generator oraz sprawdzono etykiety i pomiar. Próba kalibracyjna S01b może poczekać. W S02 wykorzystano publiczne paski z ukrytą kolejnością. W S02b dodatkowo zmierzono ranking pojedynczych sąsiadów z puli wielu stron. W S08 połączyliśmy fragmenty w częściowe grupy, bez przymusowego wypełnienia luk. Pełne przypisanie grup do stron pozostaje otwarte. W S03 dane DARPA posłużyły do kontroli segmentacji. Przed S09 potrzebne są fizyczne cięcia krzyżowe z potwierdzonymi pozycjami. Sam generator pozwala sprawdzić poprawność oceny, lecz nie potwierdzi istnienia sygnału fizycznego. S09 pozostaje niezależną walidacją. S08b dodano po zaobserwowaniu spadku pokrycia na binarnych obrazach D3. S09 jeszcze nie rozpoczęto.
