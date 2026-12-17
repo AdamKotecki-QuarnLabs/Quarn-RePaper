@@ -2,6 +2,10 @@
 
 Projekt badawczy QuarnLabs. Badamy, jak odtwarzać dokumenty z fragmentów papieru i jak wskazać, które części wyniku da się potwierdzić na skanach. Każde połączenie powinno dać się sprawdzić w materiale źródłowym. Brakująca treść pozostaje luką.
 
+**S08j · v0.9.9 · 17 grudnia 2026** — sprawdziliśmy rozpoznawanie początku strony z szerokości fizycznych pasków zapisanych w S08i. Główna reguła nie naprawiła żadnego z 8 przesunięć i pogorszyłaby 9 z 104 poprawnych stron. Zostawiamy kolejność S08i. Położenie nadruku z oryginałów służyło do oceny.
+
+[Wyniki S08j](docs/S08j/README.md) · [Osiem przesunięć](docs/S08j/rank.csv) · [Kod i testy](run_s08j.mjs)
+
 **S08i · v0.9.8 · 17 grudnia 2026** — porównaliśmy z oryginałami 120 rekonstrukcji z 2799 fizycznych pasków DeepRec. Kolejność 104 stron zgadza się z numeracją. Nadruk potwierdza wszystkie styki na 25 stronach, wskazuje rozbieżności na 7 i nie rozstrzyga pełnej kolejności na 88. W 8 z 16 rozbieżności względem numeracji problemem jest początek strony. Bez automatycznej akceptacji.
 
 [Porównanie z oryginałami](docs/S08i/README.md) · [Każda strona](docs/S08i/pages.csv) · [Każdy pasek](docs/S08i/strips.csv) · [Geometria obrazów](docs/S08i/whole.csv) · [Plan badań](ROADMAP.md)

@@ -1,0 +1,9 @@
+# S08j · Czy szerokość pasków pozwala ustalić początek strony?
+
+17 grudnia 2026. Badamy istniejące rekonstrukcje S08i (20 D2 i 100 D3). Z danych doświadczalnych znamy już strukturę błędów i rozkład szerokości. To próba rozwojowa. Nie wytwarzamy nowych próbek ani nie zmieniamy skanów. Źródłem wejścia jest pole geometry.width z archiwum frozen.json.gz. Są to mediany szerokości fizycznych pasków na podstawie masek, w pikselach. Nie wczytujemy numeracji pasków, rozpoznanego nadruku ani ocen do funkcji wyboru początku.
+
+Sprawdzamy każde możliwe rozpoczęcie od innego paska z zachowaniem kolejności cyklicznej. Każda strona porównywana jest z pozostałymi stronami tego samego korpusu w ich wyjściowym ułożeniu S08i. Nie używamy strony do jej własnej oceny ani poprawek z innych stron. Użycie początkowych ułożeń jako przybliżonych przykładów brzegu zakłada, że zwykle są poprawne.
+
+Główna metoda mierzy typowość czterech pierwszych i czterech ostatnich szerokości. Dla każdej strony odniesienia liczymy średnią z modułów różnic ograniczonych do 8 px. Wynikiem jest średnia z trzech najmniejszych odległości od innych stron. Zmieniamy początek tylko gdy koszt spadnie o co najmniej 1 px na pozycję i zwycięzca wyprzedzi kolejną propozycję o co najmniej 0,25 px. Z góry ustalamy także porównanie bez progów, z samym początkiem i z samym końcem przy tych samych progach. Remisy pozostawiają układ bazowy.
+
+Decyzje zapisujemy przed dołączeniem kolumny order. Liczymy naprawione przesunięcia z ośmiu znanych, utracone z 104 zgodnych stron, inne zmiany, zgodne styki oraz pełne strony. Warunek przyjęcia do dalszej kontroli to co najmniej jedna naprawiona strona, brak utraconych poprawnych stron i brak spadku sumy trafnych sąsiedztw. Osobno sprawdzimy nowe połączenia i kolejność na podstawie zamrożonych lokalizacji nadruku z S08i. Brak danych nie jest potwierdzeniem. Nie podmieniamy wyjściowych rekonstrukcji ani klucza. Ostateczne wdrożenie wymaga nowych dokumentów.
