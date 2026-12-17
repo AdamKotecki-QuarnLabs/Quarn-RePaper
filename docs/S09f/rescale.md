@@ -1,0 +1,3 @@
+# Kontrola skali obrazu źródłowego
+
+Próba 1:1 dała tylko dwa rozpoznane paski i żadnego styku. Obrazy mają inną rozdzielczość. Z autokorelacji pionowego profilu druku mierzymy odstęp między wierszami w granicach 22–35 px. Rozciągamy wzorzec w obu osiach w tym samym stosunku. Bez zmian zamrożonych list i progów lokalizacji. Dodatkowo oceniamy surowszą grupę z co najmniej czterema głosami o korelacji minimum 0,60 i obecnością zarówno w górnej, jak i w dolnej połowie paska. Styk musi występować również w podstawowej grupie po skalowaniu. Skróty list ustalono przed pierwszym otwarciem wzorca przez procedurę oceny.

@@ -1,0 +1,5 @@
+mode,retention_pct,correct_retention_pct,short_min,short_mean,short_max,side_mean
+single,87.946,79.727,5,9.53,13,20.91
+average,89.762,80.545,4,9.46,13,21.91
+local,89.866,97.286,4,7.21,8,15.61
+local_average,91.889,93.0,5,7.56,9,15.7
