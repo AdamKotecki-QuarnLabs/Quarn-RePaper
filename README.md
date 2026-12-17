@@ -2,6 +2,10 @@
 
 Projekt badawczy QuarnLabs. Badamy, jak odtwarzać dokumenty z fragmentów papieru i jak wskazać, które części wyniku da się potwierdzić na skanach. Każde połączenie powinno dać się sprawdzić w materiale źródłowym. Brakująca treść pozostaje luką.
 
+**S08f · v0.9.5 · 17 grudnia 2026** — w 280 pulach cyfrowo ciętych skanów DeepRec nie powstały połączenia między kartkami. Na sztucznych formularzach wspólny wzór obniżył odsetek odzyskanych styków z 4,36% do 1,45%. W osobnej próbie znany błąd dolnej krawędzi D2 wrócił w 56 z 56 składów puli. Kolejka wskazała go 34 razy.
+
+[Wyniki S08f i obrazy błędów](docs/S08f/README.md) · [Plan](docs/S08f/protocol.md) · [Porównanie](run_s08f.py) · [Odtworzenie błędu](replay_s08f.py)
+
 **S08e · v0.9.4 · 17 grudnia 2026** — w 588 mieszankach główna metoda ustalania kolejności kontroli pominęła wszystkie sześć grup mieszanych. Podobieństwo z głosami obu stron bez ważenia ilością nadruku wskazało cztery. Wszystkie sześć powtarzało te same dwa błędne styki. Nie wprowadzamy automatycznej selekcji.
 
 [Wyniki S08e](docs/S08e/README.md) · [Plan](docs/S08e/protocol.md) · [Kolejność kontroli](review_s08e.py) · [Podgląd HTML](export_s08e.py)

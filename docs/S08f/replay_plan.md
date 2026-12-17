@@ -1,0 +1,3 @@
+# Kontrola składu puli po wyniku głównym
+
+W D2 kartki 1 i 4 z błędu S08e znalazły się razem tylko czterokrotnie w wariancie losowym i ani razu w wariancie podobnym. Wracamy do pierwszego nowego błędu S08e w losowaniu 21. Zachowujemy dokładnie te same ubytki, obrazy, wybór stron i kolejność względną. Do pary 1 i 4 dołączamy wszystkie 56 trójek spośród ośmiu pozostałych kartek. Przed podsumowaniem wymagamy odtworzenia rekordu S08e dla puli 1–5. Mierzymy częstość powrotu tych samych styków i pozycję grupy w kolejce vote przy limicie 10%. To badanie warunkowe znanego błędu. Nie dodajemy go do próby głównej.

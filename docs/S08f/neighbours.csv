@@ -1,0 +1,9 @@
+group,edge,endpoint,source,correct,status,false_cost,true_cost
+form_same_100_1_5,"[1, 644, 883]",from,1144,1182,present,608,19588
+form_same_100_1_5,"[1, 644, 883]",to,1486,1448,present,608,1403
+form_same_100_1_5,"[1, 1272, 975]",from,1147,1185,present,2465,22412
+form_same_100_1_5,"[1, 1272, 975]",to,1489,1451,present,2465,2659
+form_same_100_5_5,"[0, 53, 302]",from,9026,9028,present,4362,4730
+form_same_100_5_5,"[0, 53, 302]",to,9446,9444,present,4362,5512
+form_same_100_5_5,"[0, 560, 1275]",from,9064,9066,present,4234,8492
+form_same_100_5_5,"[0, 560, 1275]",to,9484,9482,missing,4234,4628

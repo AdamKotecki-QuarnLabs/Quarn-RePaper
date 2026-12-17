@@ -1,0 +1,152 @@
+[
+  {
+    "tag": "form_same_100_1_5",
+    "tiles": [
+      [
+        0,
+        0,
+        644,
+        3,
+        8,
+        2
+      ],
+      [
+        0,
+        1,
+        1273,
+        3,
+        8,
+        3
+      ],
+      [
+        1,
+        0,
+        883,
+        4,
+        6,
+        2
+      ],
+      [
+        1,
+        1,
+        974,
+        4,
+        6,
+        3
+      ]
+    ],
+    "edges": [
+      {
+        "edge": [
+          0,
+          644,
+          1273
+        ],
+        "kind": "neither",
+        "correct": true
+      },
+      {
+        "edge": [
+          0,
+          883,
+          974
+        ],
+        "kind": "neither",
+        "correct": true
+      },
+      {
+        "edge": [
+          1,
+          644,
+          883
+        ],
+        "kind": "neither",
+        "correct": false
+      },
+      {
+        "edge": [
+          1,
+          1272,
+          975
+        ],
+        "kind": "neither",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "tag": "form_same_100_5_5",
+    "tiles": [
+      [
+        0,
+        0,
+        303,
+        23,
+        6,
+        11
+      ],
+      [
+        0,
+        1,
+        52,
+        22,
+        6,
+        10
+      ],
+      [
+        1,
+        0,
+        1274,
+        23,
+        7,
+        11
+      ],
+      [
+        1,
+        1,
+        561,
+        22,
+        7,
+        10
+      ]
+    ],
+    "edges": [
+      {
+        "edge": [
+          0,
+          53,
+          302
+        ],
+        "kind": "neither",
+        "correct": false
+      },
+      {
+        "edge": [
+          0,
+          560,
+          1275
+        ],
+        "kind": "neither",
+        "correct": false
+      },
+      {
+        "edge": [
+          1,
+          52,
+          561
+        ],
+        "kind": "neither",
+        "correct": true
+      },
+      {
+        "edge": [
+          1,
+          302,
+          1275
+        ],
+        "kind": "neither",
+        "correct": true
+      }
+    ]
+  }
+]
