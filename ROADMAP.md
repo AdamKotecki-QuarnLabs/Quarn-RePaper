@@ -1,4 +1,4 @@
-# Plan badań • v0.9.3
+# Plan badań • v0.9.4
 
 | Etap | Pytanie rozstrzygające | Oczekiwany rezultat |
 |---|---|---|
@@ -18,7 +18,8 @@
 | S08b · zamknięty | Czy szersze otoczenie krawędzi poprawia składanie czarno-białych skanów? | [Wyniki](docs/S08b/README.md). Na odłożonych mieszankach D3 19,64% → 25,00% po normalizacji jednej linii. Dodatkowe błędy przy zmianie ubytków. |
 | S08c · zamknięty | Czy sprawdzenie całej dołączanej grupy pozwala wychwycić pomyłki bez utraty większości trafień? | [Wyniki](docs/S08c/README.md). Na D3 zachowano 66,4% dodatkowych trafień bez nowych błędów. Na D2 kontrola przepuściła obce ścinki. |
 | S08d · zamknięty | Czy obie strony potwierdzają styk? | [Wyniki](docs/S08d/README.md). Ścisła reguła traci większość dodatkowych trafień. Trzy obce styki D2 powstały już w S08. |
-| S08e · następny test | Które grupy wymagają sprawdzenia w pierwszej kolejności? | Ocenić wszystkie grupy, w tym S08, na podstawie ilości nadruku i głosów obu stron. Zmierzyć wykrywanie mieszanych grup przy stałym limicie ręcznej kontroli. |
+| S08e · zamknięty | Które grupy sprawdzać najpierw? | [Wyniki](docs/S08e/README.md). Główna metoda wybrała 0/6 mieszanych grup, wariant bez ważenia nadrukiem 4/6. Wszystkie powtarzały te same dwa obce styki. |
+| S08f · następny test | Czy podobieństwo dokumentów zwiększa ryzyko pomieszania? | Zestawić podobne wizualnie i losowe kartki przy tych samych brakach. Policzyć różne miejsca błędów i sprawdzić kolejność kontroli na odłożonych grupach dokumentów. |
 | S09 | Czy wyniki utrzymują się w niezależnej próbie fizycznej? | Wynik końcowy, czas od przygotowania do weryfikacji, decyzja produktowa. |
 
 W S01 przygotowano generator oraz sprawdzono etykiety i pomiar. Próba kalibracyjna S01b może poczekać. W S02 wykorzystano publiczne paski z ukrytą kolejnością. W S02b dodatkowo zmierzono ranking pojedynczych sąsiadów z puli wielu stron. W S08 połączyliśmy fragmenty w częściowe grupy, bez przymusowego wypełnienia luk. Pełne przypisanie grup do stron pozostaje otwarte. W S03 dane DARPA posłużyły do kontroli segmentacji. Przed S09 potrzebne są fizyczne cięcia krzyżowe z potwierdzonymi pozycjami. Sam generator pozwala sprawdzić poprawność oceny, lecz nie potwierdzi istnienia sygnału fizycznego. S09 pozostaje niezależną walidacją. S08b dodano po zaobserwowaniu spadku pokrycia na binarnych obrazach D3. S09 jeszcze nie rozpoczęto.

@@ -1,0 +1,11 @@
+{
+  "groups": 10,
+  "images": 20,
+  "pixels": 87674400,
+  "first_index": 5,
+  "edge": [
+    1,
+    384,
+    1115
+  ]
+}

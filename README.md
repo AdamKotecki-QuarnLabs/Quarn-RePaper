@@ -2,6 +2,10 @@
 
 Projekt badawczy QuarnLabs. Badamy, jak odtwarzać dokumenty z fragmentów papieru i jak wskazać, które części wyniku da się potwierdzić na skanach. Każde połączenie powinno dać się sprawdzić w materiale źródłowym. Brakująca treść pozostaje luką.
 
+**S08e · v0.9.4 · 17 grudnia 2026** — w 588 mieszankach główna metoda ustalania kolejności kontroli pominęła wszystkie sześć grup mieszanych. Podobieństwo z głosami obu stron bez ważenia ilością nadruku wskazało cztery. Wszystkie sześć powtarzało te same dwa błędne styki. Nie wprowadzamy automatycznej selekcji.
+
+[Wyniki S08e](docs/S08e/README.md) · [Plan](docs/S08e/protocol.md) · [Kolejność kontroli](review_s08e.py) · [Podgląd HTML](export_s08e.py)
+
 **S08d · v0.9.3 · 17 grudnia 2026** — osobna kontrola stron usunęła dwa znane obce styki, ale na nowych ubytkach zachowała tylko 16,8–32,9% dodatkowych trafień S08c. Pojedynczy głos zachował więcej trafień, lecz na D3 wystarczył jeden czarny piksel do połączenia dwóch kartek. Na D2 znaleźliśmy także mieszany układ już w S08. Pozostawiamy ręczną kontrolę.
 
 [Wyniki S08d](docs/S08d/README.md) · [Plan](docs/S08d/protocol.md) · [Ocena stron](faces_s08d.py) · [Eksport eksperymentalny](export_s08d.py)

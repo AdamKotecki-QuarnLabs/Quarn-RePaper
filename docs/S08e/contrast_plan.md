@@ -1,0 +1,3 @@
+# Dodatkowa kontrola na szarych obrazach D2
+
+W trakcie głównego przebiegu zaobserwowaliśmy dużą liczbę zer dla sygnału mierzonego progiem 128 w D2. Nie zmieniamy wariantu głównego ani jego kryteriów. Na osobnych losowaniach D2 44–63 sprawdzimy, czy uwzględnienie szarości zmniejsza udział grup z zerem oraz czy pomaga trafiać w grupy mieszane i grupy z dowolnym błędem w pierwszych 10% kolejki. Na każdej linii odejmujemy od ilości nadruku jej medianę, obcinamy ujemne wartości i dzielimy przez 255. Zamiast liczby zgodnych ciemnych pikseli używamy iloczynu skalarnego dwóch takich profili. Pozostałe składowe i kolejność rozstrzygania remisów bez zmian. Losowania 1 i 11 jako kontrola, poza oceną. To hipoteza pomocnicza na tych samych dokumentach.
