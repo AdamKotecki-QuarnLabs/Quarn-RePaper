@@ -2,6 +2,10 @@
 
 Projekt badawczy QuarnLabs. Badamy, jak odtwarzać dokumenty z fragmentów papieru i jak wskazać, które części wyniku da się potwierdzić na skanach. Każde połączenie powinno dać się sprawdzić w materiale źródłowym. Brakująca treść pozostaje luką.
 
+**S08l.2 · v0.9.13 · 17 grudnia 2026.** Na 19 stronach DeepRec D2 dosunięcie fizycznych pasków zmniejszyło średni lokalny błąd poziomy z 2,60 do 2,18 px. Na ścinkach krzyżowych DARPA jeden układ czterech fragmentów zgadza się z wtórną rekonstrukcją. To przykład wybrany po analizie danych. Brak oryginału ogranicza ocenę. S08i pozostaje punktem odniesienia, wyniki AI z S08l pozostają wycofane.
+
+[Wyniki i źródła](docs/S08l2/README.md) · [Pomiary D2](docs/S08l2/seat.csv) · [Układy 2D](docs/S08l2/cycles.csv) · [Plan badań](ROADMAP.md)
+
 **S08l.1 · v0.9.12 · 17 grudnia 2026. Wycofujemy wyniki porównania AI z S08l.** W D002/736 algorytm zestawił „s” z „this” z literą „h” w słowie „each” z wiersza wyżej. Problem dotyczy też etykiet treningowych. Wstrzymujemy wybór modelu do czasu kontroli geometrii i wzorców. Rekonstrukcje S08i pozostają niezmienione.
 
 [Przejście na rzeczywiste ścinki 2D](docs/S08l1/crosscut.md) · [Audyt](docs/S08l1/README.md) · [Kontrola adresów](context_s08l1.py) · [Wyniki stron](docs/S08l1/summary.csv) · [Historyczny pilotaż AI](docs/S08l/README.md)

@@ -1,4 +1,4 @@
-# Plan badań • v0.9.12
+# Plan badań • v0.9.13
 
 **Korekta po S08h · 17 grudnia 2026.** Wyniki główne wymagają skanów fizycznie zniszczonych dokumentów i odpowiadających im oryginałów. Wycofujemy plan dodawania sztucznych formularzy. [Rozliczenie materiału i protokół](docs/S08i/protocol.md).
 
@@ -29,7 +29,8 @@
 | S08k · zamknięty | Czy ciągłość wierszy odróżnia brzeg strony od wewnętrznego połączenia? | [Wyniki](docs/S08k/README.md). Naprawa 1/8 bez strat w 104 poprawnych stronach. Na D074 obraz się pogorszył. |
 | S08l · wynik wycofany | Czy dyfuzja uzupełnia szczeliny? | [Historyczny pilotaż](docs/S08l/README.md). Niewiarygodne adresy wzorców uniemożliwiają rozstrzygnięcie. |
 | S08l.1 · audyt | Czy porównujemy tę samą literę? | [Zgłoszenie D002/736](docs/S08l1/README.md). Wykryto pomyłkę wiersza. W obu korpusach występują duże przesunięcia. |
-| S08l.2 · następny test | Czy potrafimy dosunąć rzeczywiste ścinki w 2D bez dorysowywania treści? | [Priorytet cięcia krzyżowego](docs/S08l1/crosscut.md). Zweryfikować dane przed i po cięciu oraz pozycje ścinków. D2 i D3 do kontroli geometrii i etykiet. |
+| S08l.2 · pilotaż zakończony | Jak daleko dojdziemy samą geometrią? | [Kontrola](docs/S08l2/README.md). Spadek błędu na D2, jeden układ 2D zgodny z ilustracją DARPA. Brak walidacji na oryginałach po cięciu krzyżowym. |
+| S08l.3 · następny test | Czy zgodność czterech krawędzi powtarza się na niezależnych układach? | Pozyskać fizyczne ścinki z oryginałami, oddzielić kontrolę pomocniczą. Zamrozić kryteria, zbadać błędne połączenia, kolizje i odmowę. Sprawdzić adresy znaków i deformacje na D3. |
 | S08m · w kolejce | Kiedy AI poprawia całą kreskę bez zmiany znaku? | Dopiero po weryfikacji etykiet i powtórzeniu treningu. Ocenić błędne połączenia i rezygnację z uzupełnienia. |
 | S09 | Czy wyniki utrzymują się na prawdziwych ścinkach krzyżowych z oryginałami i zweryfikowanym kluczem? | Wynik końcowy, czas od przygotowania do weryfikacji, decyzja produktowa. |
 

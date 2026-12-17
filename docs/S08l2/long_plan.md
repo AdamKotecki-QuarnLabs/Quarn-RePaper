@@ -1,0 +1,5 @@
+# Kontrola dodatkowa • długie boki DARPA
+
+Po próbie krótkich boków sprawdzamy dodatkowo, czy przy długich krawędziach da się rozpoznać położenie w pionie. To próba rozwojowa po obejrzeniu ilustracji. Każdy z 189 obiektów występuje w dwóch orientacjach. Szukamy dopasowania prawej krawędzi do lewej wśród pozostałych 376 opcji, przy wspólnym odcinku min. 160 px. Maksymalizujemy sumę korelacji profilu czarnego pisma przy krawędzi oraz 0,35 korelacji odchyleń obrysu i 0,15 korelacji linii papieru. Jedno przesunięcie dla trzech sygnałów. Bez dostępu do rekonstrukcji podczas wyboru.
+
+Po zapisaniu przewidywań sprawdzamy pary tych samych jednoznacznych lokalizacji z rys. 2, gdzie prawy obiekt leży 11–18 px dalej na ilustracji, a wspólna wysokość to co najmniej 45 px. Wymagamy także zgodności przesunięcia pionowego do 6 px ilustracji, czyli ok. 29 px skanu. Na jednym boku może być kilku sąsiadów. Nie wiemy, czy niewidoczni w tym porównaniu kandydaci są poprawni. Miara mówi, jak często odnajdujemy wskazaną parę wśród pierwszych pozycji, a nie jaka część sugerowanych połączeń jest prawdziwa. Nie stosować do oceny znaków.
