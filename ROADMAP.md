@@ -1,4 +1,4 @@
-# Plan badań • v0.9.9
+# Plan badań • v0.9.10
 
 **Korekta po S08h · 17 grudnia 2026.** Wyniki główne wymagają skanów fizycznie zniszczonych dokumentów i odpowiadających im oryginałów. Wycofujemy plan dodawania sztucznych formularzy. [Rozliczenie materiału i protokół](docs/S08i/protocol.md).
 
@@ -26,7 +26,8 @@
 | S08h · zamknięty | Kiedy obcy ścinek zastępuje brakujący fragment tego samego wzoru? | [Wyniki](docs/S08h/README.md). W próbie głównej 0 podmian. W próbie dodatkowej 13 po usunięciu obu sąsiadów odpowiednika i 0 po usunięciu dwóch odległych ścinków. |
 | S08i · zamknięty | Czy ustawienie fizycznych pasków zgadza się z oryginałem? | [Wyniki](docs/S08i/README.md). 120 porównań z wzorcami, 25 stron ze zgodnością wszystkich styków, 7 z rozbieżnością, 88 bez pełnego rozstrzygnięcia. |
 | S08j · zamknięty | Czy szerokości fizycznych pasków wskazują początek strony? | [Wyniki](docs/S08j/README.md). Odrzucono regułę. 0/8 napraw i 9 regresji. Zachowujemy S08i. |
-| S08k · następny test | Czy ciągłość wierszy tekstu odróżnia brzeg strony od wewnętrznego połączenia? | Na surowych fizycznych paskach D2 i D3 sprawdzić początek bez klucza, policzyć regresje i porównać zmienione obrazy z oryginałami. |
+| S08k · zamknięty | Czy ciągłość wierszy odróżnia brzeg strony od wewnętrznego połączenia? | [Wyniki](docs/S08k/README.md). Naprawa 1/8 bez strat w 104 poprawnych stronach. Na D074 obraz się pogorszył. |
+| S08l · następny test | Czy kreski liter przecinające brzeg odróżniają prawdziwe sąsiedztwo od powtarzalnych linii? | Sprawdzić na fizycznych paskach D2 i D3 bez wzorca, ocenić kolejność i regresje obrazu względem oryginałów również na błędnych stronach. |
 | S09 | Czy wyniki utrzymują się na prawdziwych ścinkach krzyżowych z oryginałami i zweryfikowanym kluczem? | Wynik końcowy, czas od przygotowania do weryfikacji, decyzja produktowa. |
 
 W S01 przygotowano generator oraz sprawdzono etykiety i pomiar. Próba kalibracyjna S01b może poczekać. W S02 wykorzystano publiczne paski z ukrytą kolejnością. W S02b dodatkowo zmierzono ranking pojedynczych sąsiadów z puli wielu stron. W S08 połączyliśmy fragmenty w częściowe grupy, bez przymusowego wypełnienia luk. Pełne przypisanie grup do stron pozostaje otwarte. W S03 dane DARPA posłużyły do kontroli segmentacji. Przed S09 potrzebne są fizyczne cięcia krzyżowe z potwierdzonymi pozycjami. Sam generator pozwala sprawdzić poprawność oceny, lecz nie potwierdzi istnienia sygnału fizycznego. S09 pozostaje niezależną walidacją. S08b dodano po zaobserwowaniu spadku pokrycia na binarnych obrazach D3. S09 jeszcze nie rozpoczęto.

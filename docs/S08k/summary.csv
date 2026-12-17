@@ -1,0 +1,7 @@
+method,changed,fixed,lost,other_changed,index_ok,index_good,consistent,conflict,unknown,pages_consistent,pages_conflict,pages_partial,registered
+base,0,0,0,0,104,2644,1910,14,755,25,7,88,120
+main,3,1,0,0,105,2645,1911,14,754,25,7,88,120
+free,18,2,9,3,97,2636,1908,16,755,25,12,83,119
+line,5,1,1,0,104,2644,1910,14,755,25,9,86,120
+narrow,2,1,1,0,104,2644,1910,14,755,25,7,88,120
+consensus,1,1,0,0,105,2645,1910,14,755,25,7,88,120

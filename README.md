@@ -2,6 +2,10 @@
 
 Projekt badawczy QuarnLabs. Badamy, jak odtwarzać dokumenty z fragmentów papieru i jak wskazać, które części wyniku da się potwierdzić na skanach. Każde połączenie powinno dać się sprawdzić w materiale źródłowym. Brakująca treść pozostaje luką.
 
+**S08k · v0.9.10 · 17 grudnia 2026** — sprawdziliśmy ciągłość nadruku na 2799 fizycznych paskach. Przywróciliśmy kolejność D028. Wynik według numeracji wzrósł ze 104 do 105 stron na 120, ale na D074 zgodność obrazu spadła. Nadruk potwierdza wszystkie styki na 25 stronach. Zachowujemy S08i jako punkt odniesienia.
+
+[Wyniki S08k](docs/S08k/README.md) · [Porównanie z oryginałami](docs/S08k/whole.csv) · [Zmiany](docs/S08k/changes.csv) · [Plan badań](ROADMAP.md)
+
 **S08j · v0.9.9 · 17 grudnia 2026** — sprawdziliśmy rozpoznawanie początku strony z szerokości fizycznych pasków zapisanych w S08i. Główna reguła nie naprawiła żadnego z 8 przesunięć i pogorszyłaby 9 z 104 poprawnych stron. Zostawiamy kolejność S08i. Położenie nadruku z oryginałów służyło do oceny.
 
 [Wyniki S08j](docs/S08j/README.md) · [Osiem przesunięć](docs/S08j/rank.csv) · [Kod i testy](run_s08j.mjs)
