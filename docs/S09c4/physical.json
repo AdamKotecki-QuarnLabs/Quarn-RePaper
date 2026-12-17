@@ -1,0 +1,40 @@
+{
+  "base": {
+    "sha256": "1fc17d71dd589cbdfd814e23d842e4e6a0b57832ab8584cc0a584679b6909673",
+    "tiles_with_candidates": 0,
+    "XY": {
+      "directed": 132,
+      "rank": 0,
+      "side_rank": 0
+    },
+    "X": {
+      "directed": 78,
+      "rank": 0,
+      "side_rank": 0
+    },
+    "Y": {
+      "directed": 54,
+      "rank": 0,
+      "side_rank": 0
+    }
+  },
+  "mutual": {
+    "sha256": "1fc17d71dd589cbdfd814e23d842e4e6a0b57832ab8584cc0a584679b6909673",
+    "tiles_with_candidates": 0,
+    "XY": {
+      "directed": 132,
+      "rank": 0,
+      "side_rank": 0
+    },
+    "X": {
+      "directed": 78,
+      "rank": 0,
+      "side_rank": 0
+    },
+    "Y": {
+      "directed": 54,
+      "rank": 0,
+      "side_rank": 0
+    }
+  }
+}

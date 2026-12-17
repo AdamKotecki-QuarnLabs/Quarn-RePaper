@@ -1,4 +1,4 @@
-# Plan badań • v0.10.6
+# Plan badań • v0.10.7
 
 **Korekta po S08h · 17 grudnia 2026.** Wyniki główne wymagają skanów fizycznie zniszczonych dokumentów i odpowiadających im oryginałów. Wycofujemy plan dodawania sztucznych formularzy. [Rozliczenie materiału i protokół](docs/S08i/protocol.md).
 
@@ -40,6 +40,7 @@
 | S09c.1 · pojedyncza próba | Czy sam prompt wystarcza do ustalenia kolejności na D002? | [GPT-6.3 Astra i S08i](docs/S09c1/README.md) uzyskały po 27/27. Uwzględnić gotowy model jako punkt odniesienia przed decyzją o dalszym treningu. |
 | S09c.2 · pilotaż zakończony | Czy model rozdzieli kosz na strony i połączy ścinki? | [Trzy próby](docs/S09c2/README.md). Sortowanie działa częściowo przy odmiennych krojach pisma. Zachować pulę nierozpoznanych ścinków i sprawdzić osobno podobne strony. Kontrola DARPA ma niepełny klucz. |
 | S09c.3 · pilotaż zakończony | Czy Astra i Terra potrafią ocenić dopasowanie na podobnych stronach? | [Próby całego kosza i lokalnych połączeń](docs/S09c3/README.md). Przy pięciu wyrównanych opcjach Astra podjęła 40/40 poprawnych decyzji, Terra 39/40. Sprawdzić wyszukiwanie i wyrównanie bez klucza przed walidacją na realnym koszu. |
+| S09c.4 · pilotaż zakończony | Czy znajdziemy sąsiada wśród pięciu bez pozycji i zwrotu? | [Wyniki i ograniczenia](docs/S09c4/README.md). Na planszach E wariant wzajemny odzyskuje 57,9% skierowanych styków. Na skanie DARPA progi zgodności kształtu odrzucają wszystko. Sprawdzić tolerancję na zmiany obrysu i błąd wyrównania. |
 | S09d · następny test | Ile zależy od wyrównania pasków w S08i? | Porównać wybór przy ustalaniu pionu osobno dla kandydatów, bez znajomości kolejności i przy tym samym zbiorze pytań. |
 | S10 · walidacja fizyczna, wcześniej S09 | Czy wyniki utrzymują się na prawdziwych ścinkach krzyżowych z oryginałami i zweryfikowanym kluczem? | Wynik końcowy, czas od przygotowania do weryfikacji, decyzja produktowa. |
 

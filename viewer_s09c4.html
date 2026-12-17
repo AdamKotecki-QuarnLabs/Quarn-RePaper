@@ -1,0 +1,59 @@
+<!doctype html><html lang="pl"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>RePaper · Kontrola par</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f6f7;color:#152f43;font:16px/1.5 system-ui,sans-serif}
+main,header>div{max-width:1120px;padding:20px;margin:auto}header{background:#112e44;color:white}
+h1{font-size:clamp(23px,4vw,36px);line-height:1.15;letter-spacing:-.03em;margin:9px 0}
+h2{font-size:21px;margin:6px 0} p{margin:6px 0 15px}.tag{color:#8eebcd;font-size:13px;font-weight:700;letter-spacing:.13em}
+.row,form{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+button,input,select{font:inherit;border:1px solid #bdcdd3;color:inherit;background:white;padding:8px;border-radius:6px}button{cursor:pointer}button:hover{background:#ddf6f0}
+input{width:93px} .primary{background:#006b5d;color:white;border:1px solid #006b5d}.primary:hover{background:#005146}
+.grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin:18px 0}
+article,section{background:white;border:1px solid #d6e0e5;border-radius:8px;overflow:hidden;padding:12px}
+article{padding:9px}article canvas{background:#21384d;width:100%;border-radius:4px}small,.hint{color:#496477;font-size:14px}.yes{color:#006751}.no{color:#b33416}
+section canvas{width:100%;display:block;border:1px solid #bdcdd3}section{display:grid;grid-template-columns:1fr 1fr;gap:20px;padding:20px;margin:16px 0}
+#other button{margin:3px} #info{font-size:17px;font-weight:600;margin-top:18px}form{margin-bottom:10px}
+@media(max-width:720px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}section{display:block}main{padding:12px}article{font-size:14px}section canvas{margin-bottom:12px}}
+</style>
+<header><div><div class="tag">REPAPER　 /　 S09c.4　 ·　 17.12.2026</div><h1>Pięciu kandydatów na sąsiada</h1>10 stron umowy · 4312 ścinków · wirtualne cięcie 4 × 38 mm</div></header>
+<main><form id="form"><label for="num">Ścinek</label><input id="num" min="1" max="4312" type="number" value="3097" required><button class="primary">Pokaż</button>
+<button type="button" id="prev" aria-label="Poprzedni">←</button><button type="button" id="next" aria-label="Następny">→</button>
+<select aria-label="Bok" id="side"><option value="">Cały ścinek</option><option value="R">Prawy bok</option><option value="L">Lewy bok</option><option value="T">Górny bok</option><option value="B">Dolny bok</option></select></form>
+<div class="row"><small>Przykłady</small><button onclick="go(3097,true)">Pięć trafień</button><button onclick="go(1183,true)">Błędna pierwsza para</button><button onclick="go(475,true)">Pusty papier</button></div>
+<div id="info"></div><div class="hint">Turkus wskazuje wybrany ścinek. Biały fragment to propozycja algorytmu w obliczonym położeniu. Boki odnoszą się do obrazu wejściowego.</div>
+<div id="grid" class="grid"></div>
+<section><div><h2>Oryginał po ocenie</h2><canvas width="590" height="660" id="ref"></canvas></div>
+<div><h2 id="page"></h2><p id="orientation"></p><p>Turkusowa ramka pokazuje granice prostokąta wokół wybranego ścinka. Sąsiedzi poniżej pochodzą z klucza. Kliknij numer, by zobaczyć jego listę.</p><div id="other"></div>
+<p class="hint">W każdej próbie algorytm widział same ścinki. Oryginał służy wyłącznie do sprawdzenia wyniku. Kolor i podpis pod propozycją oznaczają zgodność numeru, boku i względnego obrotu z kluczem. Gwiazdka oznacza remis wykraczający poza piąte miejsce.</p><p class="hint">To dodatkowy wariant z oceną wzajemną. Wariant podstawowy i surowe propozycje są w pakiecie pomiarowym.</p></div></section>
+<p class="hint">Plansze E w skali 57%. Ten sam wzór cięcia dziesięciu kartek. Trzy fragmenty nie mają żadnego obecnego sąsiada według kryterium co najmniej ośmiu pikseli styku.</p></main>
+<script>
+const data=/*PIECES*/,src=/*SOURCE*/;
+const el=id=>document.getElementById(id),names={R:"prawy",L:"lewy",B:"dolny",T:"górny"};
+let n=3097,run=0;
+function load(s){let img=new Image();img.src=s;return img.decode().then(()=>img)}
+async function go(k,reset=false){
+ if(!Number.isInteger(k)||k<1||k>=data.length)return;
+ let task=++run;n=k;el('num').value=k;if(reset)el('side').value='';
+ let [url,pg,rot,x,y,w,h,near,all]=data[k],side=el('side').value;
+ let choices=all.filter(v=>side?(v[1]==side&&v[7]<=5):(v[5]>0&&v[5]<=5)).sort((a,b)=>a[side?7:5]-b[side?7:5]);
+ let [base,ref,...cand]=await Promise.all([load(url),load(src[pg-1]),...choices.map(v=>load(data[v[0]][0]))]);
+ if(task!=run)return;
+ let grid=el('grid');grid.replaceChildren();let hits=0;
+ for(let [q,[id,s,f,dx,dy,r,z,sr,sz]] of choices.entries()){
+ let ok=near.some(v=>v[0]==id&&v[1]==s&&v[2]==f);hits+=ok;
+ let frame=document.createElement('article'),other=cand[q];
+ frame.innerHTML='<b>'+(q+1)+'.　#'+id+'</b><br><small>'+names[s]+' · '+(f?'180°':'0°')+'</small><canvas width="232" height="428"></canvas><b class="'+(ok?'yes':'no')+'">'+(ok?'Trafienie':'Błąd')+((side?sz:z)>5?' *':'')+'</b><br><small>Strona '+data[id][1]+'</small>';
+ let ctx=frame.querySelector('canvas').getContext('2d'),lo=Math.min(0,dx),hi=Math.max(base.width,dx+other.width),top=Math.min(0,dy),bot=Math.max(base.height,dy+other.height);
+ let scale=Math.min(206/(hi-lo),404/(bot-top));ctx.translate(116,214);ctx.scale(scale,scale);ctx.translate(-(lo+hi)/2,-(top+bot)/2);ctx.drawImage(base,0,0);
+ ctx.globalCompositeOperation="source-atop";ctx.fillStyle="rgba(44,207,170,0.36)";ctx.fillRect(0,0,base.width,base.height);ctx.globalCompositeOperation="source-over";
+ ctx.translate(dx,dy);if(f){ctx.translate(other.width,other.height);ctx.rotate(Math.PI)}ctx.drawImage(other,0,0);grid.appendChild(frame)
+ }
+ el('info').textContent='Ścinek #'+k+'　·　trafienia wśród propozycji　'+hits+' / '+choices.length;
+ if(!choices.length)grid.textContent="Brak propozycji.";
+ let ctx=el('ref').getContext('2d'),u=Math.max(0,Math.min(ref.width-590,Math.round(x+w/2-295))),v=Math.max(0,Math.min(ref.height-660,Math.round(y+h/2-330)));
+ ctx.drawImage(ref,u,v,590,660,0,0,590,660);ctx.lineWidth=4;ctx.strokeStyle='#008774';ctx.strokeRect(x-u,y-v,w,h);
+ el('page').textContent='Strona '+pg+' z 10　·　#'+k;
+ el('orientation').textContent='Obrót na planszy względem oryginału wynosi '+(rot?'180°':'0°')+'. Liczba obecnych sąsiadów wynosi '+near.length+'.';
+ el('other').replaceChildren();for(let [id,s] of near){let b=document.createElement('button');b.textContent=names[s]+' · '+id;b.onclick=()=>go(id,true);el('other').appendChild(b)}
+}
+el('form').onsubmit=e=>{e.preventDefault();go(+el('num').value)};el('next').onclick=()=>go(n%4312+1);el('prev').onclick=()=>go(n===1?4312:n-1);el('side').onchange=()=>go(n);go(n);
+</script></html>

@@ -1,0 +1,33 @@
+{
+  "sha256": "50be8a9742c0ce4bc7b0607a21ab6a1c3973038a24a18d58b3957fd029820320",
+  "XY": {
+    "directed": 132,
+    "rank1": 0,
+    "rank5": 3,
+    "pieces_with_ref": 61,
+    "pieces_with_hit": 3,
+    "once": 3,
+    "side_rank1": 3,
+    "side_rank5": 21
+  },
+  "X": {
+    "directed": 78,
+    "rank1": 0,
+    "rank5": 3,
+    "pieces_with_ref": 52,
+    "pieces_with_hit": 3,
+    "once": 3,
+    "side_rank1": 3,
+    "side_rank5": 10
+  },
+  "Y": {
+    "directed": 54,
+    "rank1": 0,
+    "rank5": 0,
+    "pieces_with_ref": 44,
+    "pieces_with_hit": 0,
+    "once": 0,
+    "side_rank1": 0,
+    "side_rank5": 11
+  }
+}

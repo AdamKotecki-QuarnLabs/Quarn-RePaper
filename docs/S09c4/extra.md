@@ -1,0 +1,3 @@
+# Dodatkowe porównanie po obejrzeniu wyników pierwszego pomiaru
+
+Bez zmiany listy geometrycznych połączeń zastępujemy surową ocenę druku wzajemną zgodnością. Dla każdej pary kształtów normalizujemy oceny raz w wierszach i raz w kolumnach (softmax, temperatura 0,38). Bierzemy średnią geometryczną. Dodajemy dowód przez najlepiej wspierającego wspólnego sąsiada z wagą 0,66. Uwzględniamy koszt dopasowania kształtu. Parametry są przyjęte roboczo. Oceny są wagami do sortowania, nie skalibrowanymi prawdopodobieństwami. Po jednym uruchomieniu na każdym wejściu. Publikujemy obie wersje bez wyboru wyniku dla poszczególnych ścinków. Dodatkowa wersja powstała po ocenie pierwszej, na tym samym materiale. Nie ma niezależnego pomiaru poprawy.

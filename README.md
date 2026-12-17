@@ -2,6 +2,8 @@
 
 Projekt badawczy QuarnLabs. Badamy, jak odtwarzać dokumenty z fragmentów papieru i jak wskazać, które części wyniku da się potwierdzić na skanach. Każde połączenie powinno dać się sprawdzić w materiale źródłowym. Brakująca treść pozostaje luką.
 
+**S09c.4 · v0.10.7 · 17 grudnia 2026.** [Wyszukiwanie pięciu sąsiadów](docs/S09c4/README.md) z samych ścinków. Dodatkowy wariant na planszach E daje przynajmniej jedno trafienie dla 3600 z 4309 ścinków z obecnym sąsiadem. Po wykluczeniu remisów przecinających piąte miejsce zostaje 3177. Wynik dotyczy symulacji ze wspólnym kształtem cięcia. Ta sama metoda na fizycznych ścinkach DARPA nie proponuje żadnej pary.
+
 **S09c.3 · v0.10.6 · 17 grudnia 2026.** [Astra i Terra](docs/S09c3/README.md) na 4312 ścinkach z 10 stron rzeczywistej umowy po wirtualnym cięciu. Astra wyodrębniła cztery grupy z dwóch stron i trafiła 7 z 10 zaproponowanych styków. Terra wstrzymała się. W osobnej próbie na pięciu wyrównanych kandydatach Astra podjęła 40/40 poprawnych decyzji, Terra 39/40. Model jako weryfikator pozostaje hipotezą do sprawdzenia przy wyrównaniu bez klucza.
 
 **S09c.2 · v0.10.5 · 17 grudnia 2026.** Próby ze ścinkami krzyżowymi. W symulacji na trzech różnych skanach agent sam wskazał trzy strony. Z 1231 ścinków 787 przydzielił poprawnie, 14 błędnie, 430 pozostawił bez decyzji. Po sortowaniu trafił 46 z 47 zaproponowanych połączeń (1,45% z 3175 styków). Nie złożył całej strony. W osobnej próbie D002 agent wskazał 32 poprawne styki z 1028 dostępnych. Dla fizycznych ścinków DARPA dysponujemy tylko częściowym odniesieniem.
