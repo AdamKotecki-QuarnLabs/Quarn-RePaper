@@ -1,0 +1,5 @@
+# Dodatkowe porównanie całego obrazu po próbie głównej
+
+Po stwierdzeniu 14 stron D3 bez rozstrzygniętego sąsiedztwa dodajemy osobny opis wizualny dla wszystkich 120 stron. Nie zmieniamy oceny styków. Sprawdzamy, czy po jednym globalnym obrocie, przesunięciu i przeskalowaniu położenie ciemnych pikseli z całej złożonej strony pokrywa się z oryginałem. Brak korekt pojedynczych pasków. To diagnostyka geometrii po złożeniu, nie ocena tekstu ani detektor zamiany cyfr.
+
+Oba obrazy sprowadzamy do wysokości 1400 px. Wyznaczamy podobieństwo geometryczne na wzajemnych dopasowaniach punktów SIFT z ilorazem odległości poniżej 0,78. RANSAC toleruje 8 px. Wymagamy minimum 12 zgodnych par, rozpiętości co najmniej 20% szerokości i 5% wysokości wzorca, skali 0,7–1,45 i obrotu do 10 stopni. Bez takiego dopasowania wynik pozostaje nieznany. Dla pikseli o jasności poniżej 160 liczymy odsetki mające ciemny piksel w promieniu 4 px po drugiej stronie, w obu kierunkach. Punkty poza obrazem są chybieniami. Raportujemy mediany stron oraz oba odsetki dla każdego dokumentu. Niedokładne wyrównanie skanów obniża wynik, gęsty tekst i powtarzalne linie mogą go zawyżyć.

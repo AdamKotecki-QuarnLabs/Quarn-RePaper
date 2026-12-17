@@ -1,0 +1,71 @@
+{
+  "D2": {
+    "strips": 507,
+    "index_ok": 19,
+    "index_good": 478,
+    "located": 478,
+    "consistent": 438,
+    "conflict": 9,
+    "unknown": 40,
+    "pages": 20,
+    "by_page": {
+      "0_conflict": 1,
+      "1_consistent": 7,
+      "1_partial": 12
+    },
+    "by_link": {
+      "0_conflict": 9,
+      "1_consistent": 438,
+      "1_unknown": 40
+    },
+    "overlap_mean_pct": 2.049
+  },
+  "D3": {
+    "strips": 2292,
+    "index_ok": 85,
+    "index_good": 2166,
+    "located": 1643,
+    "consistent": 1472,
+    "conflict": 5,
+    "unknown": 715,
+    "pages": 100,
+    "by_page": {
+      "0_conflict": 6,
+      "0_partial": 9,
+      "1_consistent": 18,
+      "1_partial": 67
+    },
+    "by_link": {
+      "0_conflict": 5,
+      "0_consistent": 3,
+      "0_unknown": 18,
+      "1_consistent": 1469,
+      "1_unknown": 697
+    },
+    "overlap_mean_pct": 1.605
+  },
+  "all": {
+    "strips": 2799,
+    "index_ok": 104,
+    "index_good": 2644,
+    "located": 2121,
+    "consistent": 1910,
+    "conflict": 14,
+    "unknown": 755,
+    "pages": 120,
+    "by_page": {
+      "0_conflict": 7,
+      "0_partial": 9,
+      "1_consistent": 25,
+      "1_partial": 79
+    },
+    "by_link": {
+      "0_conflict": 14,
+      "0_consistent": 3,
+      "0_unknown": 18,
+      "1_consistent": 1907,
+      "1_unknown": 737
+    },
+    "overlap_mean_pct": 1.679
+  }
+}
