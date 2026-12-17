@@ -1,0 +1,3 @@
+# Kontrola długości po wyniku DARPA
+
+Nie tniemy dokumentu cyfrowo. Na tych samych fizycznych paskach zachowujemy pełne wyrównanie z wierszy i te same wyjścia sieci S09b. Zmieniamy wyłącznie liczbę sąsiednich okien przy uśrednianiu wyniku. 1, 3, 7, 15, 41 okien. W każdej próbie używamy takiego samego położenia dla wszystkich kandydatów w danym zwrocie źródła. Uwzględniamy wszystkie możliwe początki bloku wewnątrz 41 okien, bez wyboru najkorzystniejszego. Okna są zależne, a przy obrocie przedział jest liczony od drugiego końca obrazu. Kontrola nie symuluje poszarpania papieru i nie odtwarza zmniejszenia informacji potrzebnej do wyrównania pasków. Badamy liczbę kierunków w piątce, których przesunięcie jest poprawne z tolerancją 3 px.

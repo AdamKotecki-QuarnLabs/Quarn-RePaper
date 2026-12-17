@@ -2,6 +2,8 @@
 
 Projekt badawczy QuarnLabs. Badamy, jak odtwarzać dokumenty z fragmentów papieru i jak wskazać, które części wyniku da się potwierdzić na skanach. Każde połączenie powinno dać się sprawdzić w materiale źródłowym. Brakująca treść pozostaje luką.
 
+**S09g · v0.10.11 · 17 grudnia 2026.** [Wyrównanie druku i sieć S09b](docs/S09g/README.md). Na paskach UnShredder 18/36 kierunków w piątce z prawidłowym pionem. Wszystkie trzy dawne trafienia S09f miały błąd o jeden lub dwa wiersze. Na fizycznych ścinkach krzyżowych DARPA sieć pogorszyła wybór. Zostaje S09e.
+
 **S09f · v0.10.10 · 17 grudnia 2026.** [Odległość między liniami i kontrola druku](docs/S09f/README.md). Uśrednianie stabilizuje listy, lecz nie poprawia średniej liczby trafień. Zostaje S09e. Na osobnej stronie UnShredder udało się oszacować 18 styków pasków, prosta miara pisma odzyskała dwa z nich.
 
 **S09e · v0.10.9 · 17 grudnia 2026.** [Krótkie boki DARPA](docs/S09e/README.md). W głównej próbie dodatkowe trafienia wyparły dotychczasowe. Po ochronie miejsc dla długich boków i zmianie pomiaru papieru znaleźliśmy w piątce sąsiada dla 25 z 61 ścinków z przynajmniej jednym znanym stykiem. Wynik zależy od odstępu linii na kartce.

@@ -1,0 +1,10 @@
+mode,axis,n,first,five,side_five,pairs,aligned
+replay,X,78,4,17,21,9,17
+replay,Y,54,4,11,22,7,
+replay,XY,132,8,28,43,16,
+net,X,78,0,2,8,2,2
+net,Y,54,4,11,22,7,
+net,XY,132,4,13,30,9,
+mixed,X,78,3,7,17,5,7
+mixed,Y,54,4,11,22,7,
+mixed,XY,132,7,18,39,12,

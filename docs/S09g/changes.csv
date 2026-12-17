@@ -1,0 +1,7 @@
+scope,before,after,won,lost,kept,neither
+blind30,baseline,lines,0,3,0,33
+blind30,lines,cnn,18,0,0,18
+blind30,baseline,cnn,17,2,1,16
+known23,baseline,ref_edge,0,4,0,32
+known23,lines,ref_edge,0,0,0,36
+known23,ref_edge,ref_cnn,18,0,0,18

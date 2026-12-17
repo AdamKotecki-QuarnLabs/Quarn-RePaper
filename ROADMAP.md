@@ -1,4 +1,4 @@
-# Plan badań • v0.10.10
+# Plan badań • v0.10.11
 
 **Korekta po S08h · 17 grudnia 2026.** Wyniki główne wymagają skanów fizycznie zniszczonych dokumentów i odpowiadających im oryginałów. Wycofujemy plan dodawania sztucznych formularzy. [Rozliczenie materiału i protokół](docs/S08i/protocol.md).
 
@@ -44,7 +44,8 @@
 | S09d · pomiar zakończony | Ile zależy od wyrównania pasków w S08i? | [Wyniki](docs/S09d/README.md). Wyrównanie każdej pary niezależnie daje 953/1045 pierwszych trafień, o 24 więcej po ujednoliceniu pikseli. Na ścinkach DARPA 18/132 znanych kierunków w piątce. |
 | S09e · pomiar zakończony | Czy długie styki pomagają w wyborze krótkich? | [Pomiary](docs/S09e/README.md). Główny wariant stracił dwa trafienia długie. W próbie dodatkowej przy ochronie ich miejsc i pomiarze papieru wynik krótki wzrósł z 1/54 do 11/54, długi pozostał 17/78. |
 | S09f · pomiar zakończony | Czy uśrednianie odstępów stabilizuje piątkę? | [Raport](docs/S09f/README.md). Zgodność list wzrosła o 1,82 p.p., średnia liczba trafień spadła o 0,07. Bez zmiany wariantu. Osobno 3/36 kierunków na rzeczywistych paskach UnShredder. |
-| S09g · następny test | Co gubi sąsiadów na druku bez linii? | Utrzymać listę 18 par UnShredder. Oddzielić błąd wyrównania od oceny ciągłości liter przy nieznanym zwrocie. Porównać z prostą miarą S09f. Nie zmieniać wymagań dla cięcia krzyżowego. |
+| S09g · pomiar zakończony | Gdzie gubimy sąsiadów na paskach z drukiem? | [Raport](docs/S09g/README.md). Wiersze poprawiły pion dla 18/18 par. Sieć S09b znalazła 12/18 par w piątce. Na długich bokach DARPA spadek z 17 do 2 trafień na 78. Pozostaje S09e. |
+| S09h · następny test | Co ogranicza trafność na fizycznych ścinkach krzyżowych? | Na 39 znanych długich stykach DARPA rozdzielić brak kandydata, błąd przesunięcia i błędną ocenę po wyrównaniu. Osobno sprawdzić użycie odcinków z pismem i bez pisma. |
 | S10 · walidacja fizyczna, wcześniej S09 | Czy wyniki utrzymują się na prawdziwych ścinkach krzyżowych z oryginałami i zweryfikowanym kluczem? | Wynik końcowy, czas od przygotowania do weryfikacji, decyzja produktowa. |
 
 W S01 przygotowano generator oraz sprawdzono etykiety i pomiar. Próba kalibracyjna S01b może poczekać. W S02 wykorzystano publiczne paski z ukrytą kolejnością. W S02b dodatkowo zmierzono ranking pojedynczych sąsiadów z puli wielu stron. W S08 połączyliśmy fragmenty w częściowe grupy, bez przymusowego wypełnienia luk. Pełne przypisanie grup do stron pozostaje otwarte. W S03 dane DARPA posłużyły do kontroli segmentacji. Przed S10 potrzebne są fizyczne cięcia krzyżowe z potwierdzonymi pozycjami. Sam generator pozwala sprawdzić poprawność oceny, lecz nie potwierdzi istnienia sygnału fizycznego. 17 grudnia S09 przeznaczono na symulator. Niezależną walidację przeniesiono bez zmiany wymagań do S10. S08b dodano po zaobserwowaniu spadku pokrycia na binarnych obrazach D3.

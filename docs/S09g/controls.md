@@ -1,0 +1,3 @@
+# Kontrole po pierwszej ocenie
+
+Wartość 18/36 dotyczy pierwszego przebiegu z siecią S09b. Sprawdzamy cztery dodatkowe warianty na zamrożonej puli trzydziestu pasków. Najpierw uruchamiamy sieć przy starym wyznaczaniu wysokości. Potem przy pionie z wierszy przesuwamy profil każdej prawej krawędzi o jeden wiersz druku (±32 px) wyłącznie na wejściu sieci, bez zmiany raportowanego położenia. To zakłóca dopasowanie szczegółów przy podobnym rytmie druku. Ostatnia kontrola podmienia profile kandydatów według stałej permutacji całych pasków, zachowując obroty i przesunięcia z obrazów właściwych pasków. Nie zastępuje to kontroli na innej stronie.
