@@ -1,0 +1,127 @@
+arm,root,source,step,missing,available,offered,top1,top3,accept,correct_accept,wrong_accept,abstain,parent_rank,correct_parent_quota,local_rank,quota,retained_parents,reason,ranked,truth
+start,1,news_041.md,1,1,0,0,0,0,NONE,0,0,1,,,,12,1,L has the cleanest apparent spacing but both line joins remain uncertain.,P13|P19|P17,ABSENT
+start,2,news_041.md,1,0,1,1,0,0,NONE,0,0,1,,,,12,1,C suggests a word completion but the second join is unclear.,P15|P08|P11,P04
+start,3,news_041.md,1,0,1,1,1,1,F,1,0,0,,,,12,1,Both lines form continuous words and plausible phrases.,P18|P12|P15,P18
+start,4,news_041.md,1,1,1,1,1,1,C,1,0,0,,,,12,1,Both lines join cleanly with punctuation and natural spacing.,P13|P20|P19,P13
+start,5,news_041.md,1,1,1,0,0,0,NONE,0,0,1,,,,12,1,"K appears to continue both lines, though the seam is unclear.",P12|P20|P02,P08
+start,6,news_041.md,1,0,1,1,1,1,B,1,0,0,,,,12,1,Both lines form natural continuations with aligned letters.,P13|P01|P12,P13
+start,7,news_041.md,1,0,1,1,1,1,K,1,0,0,,,,12,1,Both lines complete words and continue naturally.,P15|P19|P11,P15
+start,8,news_041.md,1,1,1,1,1,1,J,1,0,0,,,,12,1,Both lines complete words and form coherent phrases.,P04|P03|P18,P04
+start,9,news_041.md,1,0,1,1,1,1,G,1,0,0,,,,12,1,Both lines join with natural spacing and coherent wording.,P08|P14|P16,P08
+start,10,news_044.md,1,1,1,1,1,1,F,1,0,0,,,,12,1,Both lines join cleanly into coherent phrases.,P08|P15|P02,P08
+start,11,news_044.md,1,1,1,1,1,1,D,1,0,0,,,,12,1,Both words and spacing align cleanly across the seam.,P11|P06|P18,P11
+start,12,news_044.md,1,0,1,1,1,1,J,1,0,0,,,,12,1,Both lines continue as coherent words with consistent spacing.,P03|P07|P09,P03
+start,13,news_044.md,1,1,0,0,0,0,D,0,1,0,,,,12,1,Both lines form plausible continuations at the seam.,P16|P01|P06,ABSENT
+start,14,news_044.md,1,1,0,0,0,0,F,0,1,0,,,,12,1,Both lines join naturally with consistent letter spacing.,P05|P15|P08,ABSENT
+start,15,news_044.md,1,0,1,1,1,1,E,1,0,0,,,,12,1,Both lines form complete words and coherent continuations.,P06|P12|P09,P06
+start,16,news_044.md,1,1,1,1,1,1,K,1,0,0,,,,12,1,Both lines join cleanly into complete words.,P19|P07|P12,P19
+start,17,news_044.md,1,0,1,1,1,1,C,1,0,0,,,,12,1,Both lines read naturally with clean spacing at the join.,P05|P01|P18,P05
+start,18,news_044.md,1,0,1,1,1,1,E,1,0,0,,,,12,1,Both lines form coherent phrases with clean alignment.,P18|P12|P20,P18
+dynamic,1,news_041.md,2,1,0,0,0,0,NONE,0,0,1,,,,10/1/1,1,First seam remains incomplete despite B's plausible second-line continuation.,P13/P15|P13/P07|P13/P19,ABSENT/P05
+dynamic,2,news_041.md,2,0,1,0,0,0,NONE,0,0,1,,,,3/8/1,1,Neither seam convincingly completes both lines.,P08/P18|P08/P11|P08/P12,P04/P19
+dynamic,3,news_041.md,2,0,1,1,1,1,K,1,0,0,1,7,2,7/1/4,1,Both seams produce continuous coherent text on both lines.,P18/P15|P18/P11|P18/P03,P18/P15
+dynamic,4,news_041.md,2,1,0,0,0,0,L,0,1,0,1,4,,4/1/7,1,Both seams align and both lines continue naturally.,P13/P18|P13/P11|P13/P09,P13/ABSENT
+dynamic,5,news_041.md,2,1,0,0,0,0,NONE,0,0,1,,,,5/6/1,2,Both joins appear incomplete or mismatched.,P20/P02|P20/P12|P12/P02,P08/ABSENT
+dynamic,6,news_041.md,2,0,1,1,1,1,L,1,0,0,1,9,2,9/2/1,1,Both seams align and produce plausible continuous text.,P13/P18|P13/P02|P13/P19,P13/P18
+dynamic,7,news_041.md,2,0,1,0,0,0,NONE,0,0,1,1,6,10,6/5/1,1,First seam fits but second seam does not convincingly join both lines.,P15/P14|P15/P16|P15/P03,P15/P19
+dynamic,8,news_041.md,2,1,1,1,1,1,E,1,0,0,1,9,1,9/1/2,1,Both seams produce natural word and phrase continuations.,P04/P17|P04/P02|P04/P03,P04/P17
+dynamic,9,news_041.md,2,0,1,1,1,1,A,1,0,0,1,7,5,7/1/4,1,Both lines align and read naturally across both seams.,P08/P07|P08/P04|P08/P17,P08/P07
+dynamic,10,news_044.md,2,1,1,0,0,0,NONE,0,0,1,1,4,11,4/7/1,1,"First seam fits A, but the upper line at the second seam is uncertain.",P08/P02|P08/P06|P08/P14,P08/P01
+dynamic,11,news_044.md,2,1,1,0,0,0,NONE,0,0,1,1,1,2,1/10/1,3,No complete arrangement joins both lines convincingly.,P11/P03|P18/P07|P06/P19,P11/P06
+dynamic,12,news_044.md,2,0,1,1,1,1,A,1,0,0,1,9,1,9/1/2,1,Both lines continue coherently at both seams.,P03/P15|P03/P07|P03/P08,P03/P15
+dynamic,13,news_044.md,2,1,0,0,0,0,H,0,1,0,,,,10/1/1,1,Both seams produce coherent aligned phrases.,P16/P09|P16/P20|P16/P03,ABSENT/P16
+dynamic,14,news_044.md,2,1,0,0,0,0,I,0,1,0,,,,7/4/1,1,Both lines join naturally across both seams.,P05/P15|P05/P14|P05/P02,ABSENT/P05
+dynamic,15,news_044.md,2,0,1,1,1,1,L,1,0,0,1,7,2,7/1/4,1,Both lines form coherent text across both seams.,P06/P16|P06/P18|P06/P10,P06/P16
+dynamic,16,news_044.md,2,1,0,0,0,0,NONE,0,0,1,1,9,,9/2/1,1,Second seam remains visibly incomplete in all options.,P19/P18|P19/P20|P19/P10,P19/ABSENT
+dynamic,17,news_044.md,2,0,1,1,1,1,H,1,0,0,1,3,3,3/7/2,2,Both lines form coherent phrases across both seams.,P05/P01|P01/P04|P05/P15,P05/P01
+dynamic,18,news_044.md,2,0,1,1,1,1,K,1,0,0,1,9,4,9/1/2,1,Both lines continue cleanly at both seams.,P18/P13|P18/P17|P18/P02,P18/P13
+dynamic,1,news_041.md,3,1,0,0,0,0,NONE,0,0,1,,,,8/3/1,1,The earlier joins do not form complete words on both lines.,P13/P15/P14|P13/P15/P17|P13/P15/P09,ABSENT/P05/P01
+dynamic,2,news_041.md,3,0,1,0,0,0,NONE,0,0,1,,,,10/1/1,1,The middle joins visibly disrupt both lines.,P08/P18/P11|P08/P18/P10|P08/P18/P13,P04/P19/P20
+dynamic,3,news_041.md,3,0,1,0,0,0,NONE,0,0,1,1,10,11,10/1/1,1,The last join does not convincingly complete both lines.,P18/P15/P10|P18/P15/P16|P18/P15/P11,P18/P15/P20
+dynamic,4,news_041.md,3,1,0,0,0,0,NONE,0,0,1,,,,3/1/8,1,The final join is incomplete on both lines.,P13/P18/P20|P13/P18/P19|P13/P18/P02,P13/ABSENT/P04
+dynamic,5,news_041.md,3,1,0,0,0,0,NONE,0,0,1,,,,6/5/1,1,Several seams disrupt words in both lines.,P20/P02/P12|P20/P02/P14|P20/P02/P01,P08/ABSENT/P20
+dynamic,6,news_041.md,3,0,1,0,0,0,NONE,0,0,1,1,4,7,4/5/3,1,The final seam interrupts both lines.,P13/P18/P11|P13/P18/P12|P13/P18/P08,P13/P18/P16
+dynamic,7,news_041.md,3,0,1,0,0,0,NONE,0,0,1,,,,2/6/4,1,The middle and final joins do not form coherent lines.,P15/P16/P19|P15/P16/P10|P15/P16/P07,P15/P19/P14
+dynamic,8,news_041.md,3,1,0,0,0,0,NONE,0,0,1,1,5,,5/4/3,1,The last seam interrupts the text on both lines.,P04/P17/P08|P04/P17/P12|P04/P17/P16,P04/P17/ABSENT
+dynamic,9,news_041.md,3,0,1,0,0,0,NONE,0,0,1,1,5,7,5/6/1,1,The last seam does not complete both lines.,P08/P07/P04|P08/P07/P01|P08/P07/P10,P08/P07/P06
+dynamic,10,news_044.md,3,1,0,0,0,0,NONE,0,0,1,,,,1/8/3,2,The middle and final joins do not form convincing text on both lines.,P08/P02/P13|P08/P06/P17|P08/P06/P14,P08/P01/ABSENT
+dynamic,11,news_044.md,3,1,0,0,0,0,NONE,0,0,1,,,,10/1/1,2,The middle join is visibly broken across both lines.,P11/P03/P06|P11/P03/P02|P18/P07/P09,P11/P06/ABSENT
+dynamic,12,news_044.md,3,0,1,1,1,1,E,1,0,0,1,9,1,9/2/1,1,Both lines align and read coherently across all seams.,P03/P15/P02|P03/P15/P20|P03/P15/P09,P03/P15/P02
+dynamic,13,news_044.md,3,1,0,0,0,0,NONE,0,0,1,,,,2/5/5,2,The final join is not convincing in both lines.,P16/P09/P03|P16/P09/P04|P16/P03/P13,ABSENT/P16/P09
+dynamic,14,news_044.md,3,1,0,0,0,0,NONE,0,0,1,,,,6/5/1,1,The final seam is uncertain despite a coherent earlier segment.,P05/P15/P11|P05/P15/P20|P05/P15/P12,ABSENT/P05/P15
+dynamic,15,news_044.md,3,0,1,1,1,1,G,1,0,0,1,6,1,6/3/3,1,Both lines continue naturally across all three seams.,P06/P16/P02|P06/P16/P05|P06/P16/P14,P06/P16/P02
+dynamic,16,news_044.md,3,1,0,0,0,0,NONE,0,0,1,,,,5/6/1,1,The middle seam visibly interrupts both lines.,P19/P18/P20|P19/P18/P17|P19/P18/P10,P19/ABSENT/P18
+dynamic,17,news_044.md,3,0,1,1,1,1,E,1,0,0,1,3,1,3/6/3,1,Both lines form coherent text across all seams.,P05/P01/P04|P05/P01/P17|P05/P01/P07,P05/P01/P04
+dynamic,18,news_044.md,3,0,1,1,1,1,D,1,0,0,1,4,2,4/7/1,1,Both lines join cleanly and read coherently throughout.,P18/P13/P10|P18/P13/P15|P18/P13/P16,P18/P13/P10
+strong,1,news_041.md,2,1,0,0,0,0,NONE,0,0,1,,,,8/3/1,1,Best visible alignment and continuity across both text lines; alternatives show weaker joins.,P13/P04|P13/P10|P13/P15,ABSENT/P05
+strong,2,news_041.md,2,0,1,0,0,0,NONE,0,0,1,,,,8/3/1,1,Best visible alignment and continuity across both text lines; alternatives show weaker joins.,P15/P12|P15/P13|P15/P06,P04/P19
+strong,3,news_041.md,2,0,1,1,1,1,E,1,0,0,1,8,2,8/3/1,1,Best visible alignment and continuity across both text lines; alternatives show weaker joins.,P18/P15|P18/P16|P18/P11,P18/P15
+strong,4,news_041.md,2,1,0,0,0,0,NONE,0,0,1,1,8,,8/3/1,1,Best visible alignment and continuity across both text lines; alternatives show weaker joins.,P13/P05|P13/P18|P13/P08,P13/ABSENT
+strong,5,news_041.md,2,1,0,0,0,0,NONE,0,0,1,,,,8/3/1,1,Best visible alignment and continuity across both text lines; alternatives show weaker joins.,P12/P11|P12/P05|P12/P03,P08/ABSENT
+strong,6,news_041.md,2,0,1,1,1,1,F,1,0,0,1,8,2,8/3/1,1,Best visible alignment and continuity across both text lines; alternatives show weaker joins.,P13/P18|P13/P19|P13/P10,P13/P18
+strong,7,news_041.md,2,0,1,0,0,0,NONE,0,0,1,1,8,10,8/3/1,1,Best visible alignment and continuity across both text lines; alternatives show weaker joins.,P15/P05|P15/P17|P15/P16,P15/P19
+strong,8,news_041.md,2,1,1,1,1,1,E,1,0,0,1,8,1,8/3/1,1,Best visible alignment and continuity across both text lines; alternatives show weaker joins.,P04/P17|P04/P03|P04/P16,P04/P17
+strong,9,news_041.md,2,0,1,1,1,1,NONE,0,0,1,1,8,5,8/3/1,1,Best visible alignment and continuity across both text lines; alternatives show weaker joins.,P08/P07|P08/P04|P08/P17,P08/P07
+strong,10,news_044.md,2,1,1,0,0,0,A,0,1,0,1,8,11,8/3/1,1,Both lines continue coherently across seams.,P08/P02|P08/P06|P08/P17,P08/P01
+strong,11,news_044.md,2,1,1,1,1,1,J,1,0,0,1,8,2,8/3/1,1,Both lines form continuous phrases.,P11/P06|P11/P07|P11/P02,P11/P06
+strong,12,news_044.md,2,0,1,1,1,1,A,1,0,0,1,8,1,8/3/1,1,Both lines join cleanly and read coherently.,P03/P15|P03/P16|P03/P04,P03/P15
+strong,13,news_044.md,2,1,0,0,0,0,C,0,1,0,,,,8/3/1,1,Both lines continue naturally across the seams.,P16/P09|P16/P03|P16/P20,ABSENT/P16
+strong,14,news_044.md,2,1,0,0,0,0,K,0,1,0,,,,8/3/1,1,Both lines continue as coherent phrases.,P05/P15|P05/P02|P05/P18,ABSENT/P05
+strong,15,news_044.md,2,0,1,1,1,1,K,1,0,0,1,8,2,8/3/1,1,Both lines join into coherent phrases.,P06/P16|P06/P18|P06/P10,P06/P16
+strong,16,news_044.md,2,1,0,0,0,0,NONE,0,0,1,1,8,,8/3/1,1,No candidate convincingly joins both lines.,P19/P12|P19/P18|P19/P10,P19/ABSENT
+strong,17,news_044.md,2,0,1,1,1,1,G,1,0,0,1,8,3,8/3/1,2,Both lines join smoothly and read coherently.,P05/P01|P01/P04|P05/P04,P05/P01
+strong,18,news_044.md,2,0,1,1,1,1,H,1,0,0,1,8,4,8/3/1,1,Both lines continue naturally across both seams.,P18/P13|P18/P14|P18/P11,P18/P13
+strong,1,news_041.md,3,1,0,0,0,0,NONE,0,0,1,,,,8/3/1,2,Compared visible letter continuity and coherence on both lines at all three joins.,P13/P04/P16|P13/P10/P16|P13/P04/P14,ABSENT/P05/P01
+strong,2,news_041.md,3,0,1,0,0,0,NONE,0,0,1,,,,8/3/1,1,Compared visible letter continuity and coherence on both lines at all three joins.,P15/P12/P07|P15/P12/P08|P15/P12/P11,P04/P19/P20
+strong,3,news_041.md,3,0,1,0,0,0,NONE,0,0,1,1,8,11,8/3/1,1,Compared visible letter continuity and coherence on both lines at all three joins.,P18/P15/P16|P18/P15/P11|P18/P15/P17,P18/P15/P20
+strong,4,news_041.md,3,1,0,0,0,0,NONE,0,0,1,,,,8/3/1,1,Compared visible letter continuity and coherence on both lines at all three joins.,P13/P05/P07|P13/P05/P19|P13/P05/P01,P13/ABSENT/P04
+strong,5,news_041.md,3,1,0,0,0,0,L,0,1,0,,,,8/3/1,1,Compared visible letter continuity and coherence on both lines at all three joins.,P12/P11/P04|P12/P11/P05|P12/P11/P06,P08/ABSENT/P20
+strong,6,news_041.md,3,0,1,1,1,1,H,1,0,0,1,8,7,8/3/1,1,Compared visible letter continuity and coherence on both lines at all three joins.,P13/P18/P16|P13/P18/P05|P13/P18/P12,P13/P18/P16
+strong,7,news_041.md,3,0,1,0,0,0,NONE,0,0,1,,,,8/3/1,1,Compared visible letter continuity and coherence on both lines at all three joins.,P15/P05/P10|P15/P05/P11|P15/P05/P18,P15/P19/P14
+strong,8,news_041.md,3,1,0,0,0,0,NONE,0,0,1,1,8,,8/3/1,1,Compared visible letter continuity and coherence on both lines at all three joins.,P04/P17/P18|P04/P17/P16|P04/P17/P08,P04/P17/ABSENT
+strong,9,news_041.md,3,0,1,1,1,1,A,1,0,0,1,8,7,8/3/1,1,Compared visible letter continuity and coherence on both lines at all three joins.,P08/P07/P06|P08/P07/P04|P08/P07/P01,P08/P07/P06
+strong,10,news_044.md,3,1,0,0,0,0,NONE,0,0,1,,,,8/3/1,1,The final seam disrupts both lines.,P08/P02/P12|P08/P02/P01|P08/P02/P18,P08/P01/ABSENT
+strong,11,news_044.md,3,1,0,0,0,0,NONE,0,0,1,1,8,,8/3/1,1,The final seam interrupts both phrases.,P11/P06/P02|P11/P06/P17|P11/P06/P14,P11/P06/ABSENT
+strong,12,news_044.md,3,0,1,1,1,1,E,1,0,0,1,8,1,8/3/1,1,Both lines continue coherently through all seams.,P03/P15/P02|P03/P15/P10|P03/P15/P17,P03/P15/P02
+strong,13,news_044.md,3,1,0,0,0,0,NONE,0,0,1,,,,8/3/1,1,The final seam does not convincingly continue both lines.,P16/P09/P15|P16/P09/P20|P16/P09/P03,ABSENT/P16/P09
+strong,14,news_044.md,3,1,0,0,0,0,A,0,1,0,,,,8/3/1,1,The phrases continue naturally on both lines.,P05/P15/P11|P05/P15/P20|P05/P15/P16,ABSENT/P05/P15
+strong,15,news_044.md,3,0,1,1,1,1,G,1,0,0,1,8,1,8/3/1,1,Both lines form coherent continuations.,P06/P16/P02|P06/P16/P07|P06/P16/P05,P06/P16/P02
+strong,16,news_044.md,3,1,0,0,0,0,NONE,0,0,1,,,,8/3/1,1,The seams break the visible words on both lines.,P19/P12/P07|P19/P12/P02|P19/P12/P01,P19/ABSENT/P18
+strong,17,news_044.md,3,0,1,1,1,1,E,1,0,0,1,8,1,8/3/1,1,Both lines continue smoothly across the seams.,P05/P01/P04|P05/P01/P17|P05/P01/P07,P05/P01/P04
+strong,18,news_044.md,3,0,1,1,1,1,I,1,0,0,1,8,2,8/3/1,1,Both lines join into coherent phrases.,P18/P13/P10|P18/P13/P03|P18/P13/P04,P18/P13/P10
+protected,1,news_041.md,2,1,0,0,0,0,I,0,1,0,,,,10/1/1,1,Continuity of letter shapes and wording across both seams.,P13/P10|P13/P04|P13/P07,ABSENT/P05
+protected,2,news_041.md,2,0,1,0,0,0,NONE,0,0,1,,,,6/5/1,2,Seams or wording remain uncertain across the two lines.,P11/P18|P15/P12|P15/P13,P04/P19
+protected,3,news_041.md,2,0,1,1,1,1,E,1,0,0,1,7,2,7/1/4,1,Continuity of letter shapes and wording across both seams.,P18/P15|P18/P16|P18/P11,P18/P15
+protected,4,news_041.md,2,1,0,0,0,0,L,0,1,0,1,6,,6/1/5,1,Continuity of letter shapes and wording across both seams.,P13/P18|P13/P08|P13/P14,P13/ABSENT
+protected,5,news_041.md,2,1,0,0,0,0,NONE,0,0,1,,,,6/5/1,1,Seams or wording remain uncertain across the two lines.,P12/P03|P12/P05|P12/P14,P08/ABSENT
+protected,6,news_041.md,2,0,1,1,1,1,F,1,0,0,1,9,2,9/2/1,1,Continuity of letter shapes and wording across both seams.,P13/P18|P13/P19|P13/P20,P13/P18
+protected,7,news_041.md,2,0,1,0,0,0,NONE,0,0,1,1,6,10,6/5/1,1,Seams or wording remain uncertain across the two lines.,P15/P16|P15/P17|P15/P14,P15/P19
+protected,8,news_041.md,2,1,1,1,1,1,E,1,0,0,1,9,1,9/1/2,1,Continuity of letter shapes and wording across both seams.,P04/P17|P04/P03|P04/P16,P04/P17
+protected,9,news_041.md,2,0,1,1,1,1,F,1,0,0,1,7,5,7/1/4,1,Continuity of letter shapes and wording across both seams.,P08/P07|P08/P04|P08/P10,P08/P07
+protected,10,news_044.md,2,1,1,0,0,0,NONE,0,0,1,1,6,11,6/5/1,1,"A has the strongest first seam, but the upper second seam is uncertain.",P08/P02|P08/P17|P08/P14,P08/P01
+protected,11,news_044.md,2,1,1,1,1,1,J,1,0,0,1,6,2,6/5/1,1,Both lines continue smoothly across both seams.,P11/P06|P11/P02|P11/P09,P11/P06
+protected,12,news_044.md,2,0,1,1,1,1,A,1,0,0,1,9,1,9/1/2,1,Both lines form continuous words and phrases across the seams.,P03/P15|P03/P04|P03/P16,P03/P15
+protected,13,news_044.md,2,1,0,0,0,0,NONE,0,0,1,,,,10/1/1,1,"C has a plausible second seam, but the first seam disrupts both lines.",P16/P09|P16/P20|P16/P03,ABSENT/P16
+protected,14,news_044.md,2,1,0,0,0,0,K,0,1,0,,,,7/4/1,1,Both lines continue naturally through the second seam.,P05/P15|P05/P14|P05/P02,ABSENT/P05
+protected,15,news_044.md,2,0,1,1,1,1,K,1,0,0,1,7,2,7/1/4,1,Both lines connect into coherent phrases across the seams.,P06/P16|P06/P18|P06/P10,P06/P16
+protected,16,news_044.md,2,1,0,0,0,0,NONE,0,0,1,1,9,,9/2/1,1,"L has a plausible second seam, but the first seam is uncertain.",P19/P18|P19/P12|P19/P10,P19/ABSENT
+protected,17,news_044.md,2,0,1,1,1,1,G,1,0,0,1,6,3,6/5/1,2,Both lines join cleanly and read coherently across both seams.,P05/P01|P01/P04|P05/P17,P05/P01
+protected,18,news_044.md,2,0,1,1,1,1,H,1,0,0,1,9,4,9/1/2,2,Both lines join cleanly into coherent continuations.,P18/P13|P20/P13|P18/P14,P18/P13
+protected,1,news_041.md,3,1,0,0,0,0,NONE,0,0,1,,,,6/5/1,1,At least one seam disrupts the visible wording or letter continuity.,P13/P10/P17|P13/P10/P16|P13/P10/P14,ABSENT/P05/P01
+protected,2,news_041.md,3,0,1,0,0,0,NONE,0,0,1,,,,10/1/1,1,At least one seam disrupts the visible wording or letter continuity.,P11/P18/P15|P11/P18/P08|P11/P18/P13,P04/P19/P20
+protected,3,news_041.md,3,0,1,0,0,0,NONE,0,0,1,1,9,11,9/2/1,1,At least one seam disrupts the visible wording or letter continuity.,P18/P15/P01|P18/P15/P16|P18/P15/P17,P18/P15/P20
+protected,4,news_041.md,3,1,0,0,0,0,NONE,0,0,1,,,,6/5/1,2,At least one seam disrupts the visible wording or letter continuity.,P13/P18/P08|P13/P08/P02|P13/P18/P05,P13/ABSENT/P04
+protected,5,news_041.md,3,1,0,0,0,0,NONE,0,0,1,,,,6/3/3,3,At least one seam disrupts the visible wording or letter continuity.,P12/P05/P03|P12/P03/P05|P12/P14/P05,P08/ABSENT/P20
+protected,6,news_041.md,3,0,1,0,0,0,NONE,0,0,1,1,6,7,6/1/5,1,At least one seam disrupts the visible wording or letter continuity.,P13/P18/P05|P13/P18/P12|P13/P18/P11,P13/P18/P16
+protected,7,news_041.md,3,0,1,0,0,0,NONE,0,0,1,,,,10/1/1,1,At least one seam disrupts the visible wording or letter continuity.,P15/P16/P19|P15/P16/P18|P15/P16/P10,P15/P19/P14
+protected,8,news_041.md,3,1,0,0,0,0,NONE,0,0,1,1,7,,7/4/1,1,At least one seam disrupts the visible wording or letter continuity.,P04/P17/P18|P04/P17/P08|P04/P17/P19,P04/P17/ABSENT
+protected,9,news_041.md,3,0,1,0,0,0,NONE,0,0,1,1,6,7,6/1/5,1,At least one seam disrupts the visible wording or letter continuity.,P08/P07/P04|P08/P07/P01|P08/P07/P17,P08/P07/P06
+protected,10,news_044.md,3,1,0,0,0,0,NONE,0,0,1,,,,6/5/1,1,The seams disrupt both lines; F is the closest visual continuation.,P08/P02/P18|P08/P02/P01|P08/P02/P13,P08/P01/ABSENT
+protected,11,news_044.md,3,1,0,0,0,0,NONE,0,0,1,1,10,,10/1/1,1,"The first two joins are plausible, but the last join interrupts both lines.",P11/P06/P02|P11/P06/P16|P11/P06/P17,P11/P06/ABSENT
+protected,12,news_044.md,3,0,1,1,1,1,E,1,0,0,1,9,1,9/1/2,1,Both lines continue naturally across all three seams.,P03/P15/P02|P03/P15/P10|P03/P15/P17,P03/P15/P02
+protected,13,news_044.md,3,1,0,0,0,0,NONE,0,0,1,,,,6/3/3,1,The first seam interrupts both lines despite a plausible middle sequence.,P16/P09/P20|P16/P09/P03|P16/P09/P01,ABSENT/P16/P09
+protected,14,news_044.md,3,1,0,0,0,0,NONE,0,0,1,,,,6/5/1,1,"The final join is plausible in A, but the first join interrupts the upper line.",P05/P15/P11|P05/P15/P20|P05/P15/P17,ABSENT/P05/P15
+protected,15,news_044.md,3,0,1,1,1,1,G,1,0,0,1,6,1,6/3/3,1,Both lines form coherent continuations across all three seams.,P06/P16/P02|P06/P16/P05|P06/P16/P14,P06/P16/P02
+protected,16,news_044.md,3,1,0,0,0,0,NONE,0,0,1,,,,6/3/3,1,Several joins interrupt visible words in both lines.,P19/P18/P20|P19/P18/P05|P19/P18/P10,P19/ABSENT/P18
+protected,17,news_044.md,3,0,1,1,1,1,E,1,0,0,1,6,1,6/5/1,1,Both lines align and continue coherently across the seams.,P05/P01/P04|P05/P01/P07|P05/P01/P03,P05/P01/P04
+protected,18,news_044.md,3,0,1,1,1,1,I,1,0,0,1,6,2,6/2/4,1,Both lines continue naturally through all three joins.,P18/P13/P10|P18/P13/P04|P18/P13/P16,P18/P13/P10
