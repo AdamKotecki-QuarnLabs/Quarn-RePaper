@@ -1,0 +1,86 @@
+[
+  {
+    "plansza": "01",
+    "wybor": "A",
+    "tekst": "Widoczne czarne fragmenty przypominają „4”, „1”, lecz brak pewnego odczytu całości.",
+    "powod": "Na dolnym prawym styku czarne ślady przy dolnej zielonej linii mają podobny kierunek i szerokość; linie poziome niemal się przedłużają. B nie zawiera porównywalnego śladu pisma.",
+    "pewnosc": "średnia"
+  },
+  {
+    "plansza": "02",
+    "wybor": "C",
+    "tekst": "Widoczne „1”, „2”, „5” w dolnej partii; pozostałe fragmenty nieczytelne.",
+    "powod": "Dolna linia i czarny łuk na styku przechodzą pomiędzy paskami, następnie widać oddzielny znak podobny do 5. A i B oferują głównie zgodność liniatury.",
+    "pewnosc": "wysoka"
+  },
+  {
+    "plansza": "03",
+    "wybor": "nierozstrzygalne",
+    "tekst": "Brak czytelnego napisu; pojedyncze czarne plamki.",
+    "powod": "A, B i C zachowują przybliżony poziom zielonych linii. Nie widać charakterystycznego znaku na docelowych stykach; kształty krawędzi nie rozstrzygają jednoznacznie.",
+    "pewnosc": "niska"
+  },
+  {
+    "plansza": "04",
+    "wybor": "B",
+    "tekst": "Widoczne znaki podobne do „1” i „7”, podkreślająca czarna kreska; pełny zapis nieczytelny.",
+    "powod": "Dolny prawy styk pokazuje przedłużenie czarnego śladu tuż pod znakiem i zgodność zielonej liniatury. W pozostałych wariantach brak porównywalnego przejścia czarnego śladu.",
+    "pewnosc": "średnia"
+  },
+  {
+    "plansza": "05",
+    "wybor": "A",
+    "tekst": "Widoczne ukośne czarne kreski i poziome poprzeczki, bez pewnego odczytu liter.",
+    "powod": "Na górnym prawym styku przedłużają się czarne poziome kreski przy pierwszym znaku i ukośna kreska niżej. B ma zgodność mniej wyraźną i tylko w jednej partii pisma.",
+    "pewnosc": "wysoka"
+  },
+  {
+    "plansza": "06",
+    "wybor": "A",
+    "tekst": "W dolnym wierszu widać „F”, znaki podobne do „I”, „L”; niżej „K”.",
+    "powod": "W dolnym prawym styku pozioma czarna kreska bezpośrednio przechodzi na nowy pasek, a zielone linie są zbieżne. Pozostałe wskazane styki są bez pisma.",
+    "pewnosc": "wysoka"
+  },
+  {
+    "plansza": "07",
+    "wybor": "nierozstrzygalne",
+    "tekst": "Brak pewnego odczytu; w C widoczne ucięte czarne łuki.",
+    "powod": "Wszystkie propozycje wykazują przybliżoną ciągłość zielonej liniatury; czarne ślady C nie mają widocznego przedłużenia na sąsiednim pasku. A i B pozostają wiarygodne.",
+    "pewnosc": "niska"
+  },
+  {
+    "plansza": "08",
+    "wybor": "B",
+    "tekst": "Widać znaki podobne do „7” i „I”; pełny wyraz nieczytelny.",
+    "powod": "Na dolnym prawym styku czarna ukośna kreska wychodzi dokładnie z czarnej kreski przy prawej krawędzi środkowego fragmentu. Liniatura także zgodna.",
+    "pewnosc": "wysoka"
+  },
+  {
+    "plansza": "09",
+    "wybor": "A",
+    "tekst": "Widoczne pojedyncze znaki podobne do „1”, „7”; pełny zapis nieczytelny.",
+    "powod": "W górnym prawym styku czarna pozioma kreska oraz zielona linia przy niej pasują; wyżej zielona linia i ciemna plamka przy krawędzi również mają wspólny poziom. C ma mniej wyraźną zgodność liniatury.",
+    "pewnosc": "średnia"
+  },
+  {
+    "plansza": "10",
+    "wybor": "A",
+    "tekst": "Widoczne czarne kształty podobne do „9” i „7”; brak pewnego odczytu całej sekwencji.",
+    "powod": "Na dolnym prawym styku dwie oddzielne czarne kreski w jednym wierszu mają naturalne przedłużenia w nowym fragmencie. C też łączy jeden czarny ślad, stąd niepełna pewność.",
+    "pewnosc": "średnia"
+  },
+  {
+    "plansza": "11",
+    "wybor": "nierozstrzygalne",
+    "tekst": "Widoczny znak podobny do „5”, poziome i ukośne kreski; nieczytelna całość.",
+    "powod": "W A i B zgadzają się poziomy linii, podobnie pojedyncza linia w C. Brak jednoznacznej kontynuacji czarnego pisma przez wskazany styk.",
+    "pewnosc": "niska"
+  },
+  {
+    "plansza": "12",
+    "wybor": "B",
+    "tekst": "Na górze znak przypominający „7” i zamknięty kształt podobny do „D”; reszta nieczytelna.",
+    "powod": "Górny prawy styk daje bardzo czytelną ciągłość czarnej kreski na dwóch wysokościach oraz zgodność zielonych linii. Pozostałe propozycje łączą pismo mniej przekonująco.",
+    "pewnosc": "wysoka"
+  }
+]

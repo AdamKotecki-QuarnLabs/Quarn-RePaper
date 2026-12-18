@@ -1,0 +1,24 @@
+{
+  "n": 12,
+  "available": 2,
+  "baseline": 2,
+  "arms": {
+    "pair": {
+      "chosen": 9,
+      "confirmed": 2,
+      "directions": 2,
+      "physical_pairs": 2,
+      "available_chosen": 2
+    },
+    "context": {
+      "chosen": 9,
+      "confirmed": 2,
+      "directions": 2,
+      "physical_pairs": 2,
+      "available_chosen": 2
+    }
+  },
+  "agreement": 7,
+  "gain": 0,
+  "loss": 0
+}

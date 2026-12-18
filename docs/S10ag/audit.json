@@ -1,0 +1,344 @@
+[
+  {
+    "case": "01",
+    "root": 276,
+    "known": [
+      false,
+      false,
+      false
+    ],
+    "baseline": false,
+    "choices": {
+      "pair": {
+        "label": "B",
+        "index": 0,
+        "hit": false,
+        "direction": [
+          218,
+          177
+        ]
+      },
+      "context": {
+        "label": "A",
+        "index": 0,
+        "hit": false,
+        "direction": [
+          218,
+          177
+        ]
+      }
+    }
+  },
+  {
+    "case": "02",
+    "root": 287,
+    "known": [
+      false,
+      false,
+      false
+    ],
+    "baseline": false,
+    "choices": {
+      "pair": {
+        "label": "C",
+        "index": 1,
+        "hit": false,
+        "direction": [
+          31,
+          66
+        ]
+      },
+      "context": {
+        "label": "C",
+        "index": 1,
+        "hit": false,
+        "direction": [
+          31,
+          66
+        ]
+      }
+    }
+  },
+  {
+    "case": "03",
+    "root": 322,
+    "known": [
+      false,
+      false,
+      false
+    ],
+    "baseline": false,
+    "choices": {
+      "pair": {
+        "label": "nierozstrzygalne",
+        "index": null,
+        "hit": null,
+        "direction": null
+      },
+      "context": {
+        "label": "nierozstrzygalne",
+        "index": null,
+        "hit": null,
+        "direction": null
+      }
+    }
+  },
+  {
+    "case": "04",
+    "root": 158,
+    "known": [
+      false,
+      false,
+      false
+    ],
+    "baseline": false,
+    "choices": {
+      "pair": {
+        "label": "C",
+        "index": 2,
+        "hit": false,
+        "direction": [
+          102,
+          218
+        ]
+      },
+      "context": {
+        "label": "B",
+        "index": 2,
+        "hit": false,
+        "direction": [
+          102,
+          218
+        ]
+      }
+    }
+  },
+  {
+    "case": "05",
+    "root": 142,
+    "known": [
+      true,
+      false,
+      false
+    ],
+    "baseline": true,
+    "choices": {
+      "pair": {
+        "label": "C",
+        "index": 0,
+        "hit": true,
+        "direction": [
+          341,
+          3
+        ]
+      },
+      "context": {
+        "label": "A",
+        "index": 0,
+        "hit": true,
+        "direction": [
+          341,
+          3
+        ]
+      }
+    }
+  },
+  {
+    "case": "06",
+    "root": 181,
+    "known": [
+      true,
+      false,
+      false
+    ],
+    "baseline": true,
+    "choices": {
+      "pair": {
+        "label": "A",
+        "index": 0,
+        "hit": true,
+        "direction": [
+          288,
+          252
+        ]
+      },
+      "context": {
+        "label": "A",
+        "index": 0,
+        "hit": true,
+        "direction": [
+          288,
+          252
+        ]
+      }
+    }
+  },
+  {
+    "case": "07",
+    "root": 297,
+    "known": [
+      false,
+      false,
+      false
+    ],
+    "baseline": false,
+    "choices": {
+      "pair": {
+        "label": "nierozstrzygalne",
+        "index": null,
+        "hit": null,
+        "direction": null
+      },
+      "context": {
+        "label": "nierozstrzygalne",
+        "index": null,
+        "hit": null,
+        "direction": null
+      }
+    }
+  },
+  {
+    "case": "08",
+    "root": 114,
+    "known": [
+      false,
+      false,
+      false
+    ],
+    "baseline": false,
+    "choices": {
+      "pair": {
+        "label": "B",
+        "index": 2,
+        "hit": false,
+        "direction": [
+          260,
+          367
+        ]
+      },
+      "context": {
+        "label": "B",
+        "index": 2,
+        "hit": false,
+        "direction": [
+          260,
+          367
+        ]
+      }
+    }
+  },
+  {
+    "case": "09",
+    "root": 218,
+    "known": [
+      false,
+      false,
+      false
+    ],
+    "baseline": false,
+    "choices": {
+      "pair": {
+        "label": "A",
+        "index": 0,
+        "hit": false,
+        "direction": [
+          180,
+          49
+        ]
+      },
+      "context": {
+        "label": "A",
+        "index": 0,
+        "hit": false,
+        "direction": [
+          180,
+          49
+        ]
+      }
+    }
+  },
+  {
+    "case": "10",
+    "root": 334,
+    "known": [
+      false,
+      false,
+      false
+    ],
+    "baseline": false,
+    "choices": {
+      "pair": {
+        "label": "C",
+        "index": 1,
+        "hit": false,
+        "direction": [
+          373,
+          162
+        ]
+      },
+      "context": {
+        "label": "A",
+        "index": 0,
+        "hit": false,
+        "direction": [
+          263,
+          58
+        ]
+      }
+    }
+  },
+  {
+    "case": "11",
+    "root": 267,
+    "known": [
+      false,
+      false,
+      false
+    ],
+    "baseline": false,
+    "choices": {
+      "pair": {
+        "label": "nierozstrzygalne",
+        "index": null,
+        "hit": null,
+        "direction": null
+      },
+      "context": {
+        "label": "nierozstrzygalne",
+        "index": null,
+        "hit": null,
+        "direction": null
+      }
+    }
+  },
+  {
+    "case": "12",
+    "root": 356,
+    "known": [
+      false,
+      false,
+      false
+    ],
+    "baseline": false,
+    "choices": {
+      "pair": {
+        "label": "B",
+        "index": 2,
+        "hit": false,
+        "direction": [
+          270,
+          66
+        ]
+      },
+      "context": {
+        "label": "B",
+        "index": 0,
+        "hit": false,
+        "direction": [
+          197,
+          63
+        ]
+      }
+    }
+  }
+]
