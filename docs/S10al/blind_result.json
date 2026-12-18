@@ -1,0 +1,122 @@
+{
+  "stats": {
+    "base": {
+      "confirmed": 1,
+      "gained": 0,
+      "lost": 0,
+      "changed": 0
+    },
+    "agent": {
+      "confirmed": 4,
+      "gained": 3,
+      "lost": 0,
+      "changed": 5
+    },
+    "contour": {
+      "confirmed": 4,
+      "gained": 3,
+      "lost": 0,
+      "changed": 4
+    }
+  },
+  "details": [
+    {
+      "id": "01",
+      "kind": "recover",
+      "known": {
+        "A": false,
+        "B": false,
+        "C": true
+      },
+      "choices": {
+        "base": "A",
+        "agent": "C",
+        "contour": "C"
+      }
+    },
+    {
+      "id": "02",
+      "kind": "unknown",
+      "known": {
+        "A": false,
+        "B": false,
+        "C": false
+      },
+      "choices": {
+        "base": "C",
+        "agent": "B",
+        "contour": "C"
+      }
+    },
+    {
+      "id": "03",
+      "kind": "unknown",
+      "known": {
+        "A": false,
+        "B": false,
+        "C": false
+      },
+      "choices": {
+        "base": "B",
+        "agent": "B",
+        "contour": "B"
+      }
+    },
+    {
+      "id": "04",
+      "kind": "preserve",
+      "known": {
+        "A": false,
+        "B": false,
+        "C": true
+      },
+      "choices": {
+        "base": "C",
+        "agent": "C",
+        "contour": "C"
+      }
+    },
+    {
+      "id": "05",
+      "kind": "unknown",
+      "known": {
+        "A": false,
+        "B": false,
+        "C": false
+      },
+      "choices": {
+        "base": "C",
+        "agent": "B",
+        "contour": "B"
+      }
+    },
+    {
+      "id": "06",
+      "kind": "recover",
+      "known": {
+        "A": true,
+        "B": false,
+        "C": false
+      },
+      "choices": {
+        "base": "C",
+        "agent": "A",
+        "contour": "A"
+      }
+    },
+    {
+      "id": "07",
+      "kind": "recover",
+      "known": {
+        "A": true,
+        "B": false,
+        "C": false
+      },
+      "choices": {
+        "base": "B",
+        "agent": "A",
+        "contour": "A"
+      }
+    }
+  ]
+}

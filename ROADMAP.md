@@ -99,7 +99,8 @@
 | S10ai · pilot fizyczny | Weryfikacja podmiany | [Raport](docs/S10ai/README.md): 7/7 zaakceptowanych, 6 potwierdzeń, utrata lidera pozostaje. Bez promocji. |
 | S10aj · pilot fizyczny | Fizyczna kontrola perturbacji | [Raport](docs/S10aj/README.md): 34/36 kontroli położenia dla atramentu; AH retrospektywnie 7/9. Bez promocji. |
 | S10ak · zakończony pilot | Replikacja i nowe fizyczne dane | [Raport](docs/S10ak/README.md): 3→7 z obrysem, bez utraty; DARPA 2–5 (33 skany, 10 013 wstępnych regionów). Bez promocji. |
-| S10al · następny | Transfer na DARPA 2 | Zweryfikować segmentację, zbudować niezależny częściowy klucz P2, porównać zamrożone ramiona. P3–5 pozostają do transferu. |
+| S10al · zakończony pilot | Transfer na DARPA 2 | [Raport](docs/S10al/README.md): 370 regionów, 21 par /42 kierunki, top12 8 zgodnych, obrys top3 4→7, agent 1→4 z/bez bramki. Bez promocji. |
+| S10am · następny | Poszerzenie wyszukiwania | P2 rozwojowo: top30/50, alternatywne maksima lagów, okres linii, indeksowanie cech; P3 niezależny test zamrożonych wariantów. |
 | S10d · następna bramka, oczekuje na skany | Fizyczna próba S10a | [Kryteria i procedura](docs/S10v/GATE.md); niezależny klucz, zamrożone predykcje przed oceną. |
 | S10 · walidacja fizyczna, wcześniej S09 | Czy wyniki utrzymują się na prawdziwych ścinkach krzyżowych z oryginałami i zweryfikowanym kluczem? | Wynik końcowy, czas od przygotowania do weryfikacji, decyzja produktowa. |
 

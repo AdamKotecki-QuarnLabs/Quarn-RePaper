@@ -1,0 +1,33 @@
+{
+  "pairs": 21,
+  "directions": 42,
+  "roots": 41,
+  "baseline": {
+    "1": {
+      "identity": 3,
+      "aligned": 2
+    },
+    "3": {
+      "identity": 6,
+      "aligned": 4
+    },
+    "12": {
+      "identity": 11,
+      "aligned": 8
+    }
+  },
+  "contour_only_diagnostic": {
+    "1": {
+      "identity": 4,
+      "aligned": 4
+    },
+    "3": {
+      "identity": 8,
+      "aligned": 7
+    },
+    "12": {
+      "identity": 11,
+      "aligned": 8
+    }
+  }
+}
