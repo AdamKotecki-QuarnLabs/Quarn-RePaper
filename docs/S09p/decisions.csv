@@ -1,0 +1,49 @@
+arm,panel,seed,kind,choice,decision,evidence,reason
+full,P01,28,same,T,T,none,No meaningful difference visible at the contacts.
+full,P02,126,main,B,top,stroke,The handwriting at the left contact aligns more closely.
+full,P03,136,main,B,alt,line,The ruled lines at the upper contact align more closely.
+full,P04,5,main,A,top,line,The horizontal rules continue across the upper contact.
+full,P05,162,main,B,top,stroke,The black strokes at the left contact align across the gap.
+full,P06,141,same,T,T,none,The visible contacts appear identical.
+full,P07,99,main,B,top,line,The rules align across the lower left contact.
+full,P08,141,main,B,alt,stroke,The horizontal black stroke continues across the lower contact.
+full,P09,100,same,T,T,none,No meaningful difference visible at the contacts.
+full,P10,28,main,A,top,stroke,The black handwriting at the left contact aligns across the seam.
+full,P11,103,swap,A,alt,stroke,The upper horizontal black stroke continues across the seam.
+full,P12,170,main,A,top,stroke,The curved black stroke continues across the contact.
+full,P13,184,main,B,top,stroke,The lower handwriting aligns across the contact.
+full,P14,100,swap,B,alt,stroke,The black curved strokes align at the right contact.
+full,P15,140,main,A,alt,stroke,The black horizontal stroke continues across the lower left contact.
+full,P16,146,main,B,top,stroke,The curved black stroke continues across the lower contact.
+full,P17,74,main,A,top,stroke,The black strokes align at the left contact.
+full,P18,100,main,A,alt,stroke,The black curved strokes align at the right contact.
+full,P19,31,main,B,alt,stroke,The horizontal writing stroke continues across the lower contact.
+full,P20,103,main,B,alt,stroke,The upper horizontal black stroke continues across the seam.
+full,P21,28,swap,B,top,stroke,The handwriting aligns across the left contact.
+full,P22,41,main,A,alt,stroke,The black strokes align across the central writing contact.
+full,P23,141,swap,A,alt,stroke,The black horizontal stroke continues across the lower contact.
+full,P24,103,same,T,T,none,The visible contacts appear identical.
+masked,P01,28,same,T,T,none,Contact details appear identical.
+masked,P02,126,main,A,alt,line,Changed lateral join: rules align more closely in A.
+masked,P03,136,main,T,T,none,Small differences in ruled joins are inconclusive.
+masked,P04,5,main,A,top,shape,Changed join in A has closer complementary edges.
+masked,P05,162,main,B,top,line,Changed lateral join has more continuous rules in B.
+masked,P06,141,same,T,T,none,Contact details appear identical.
+masked,P07,99,main,B,top,line,Rules at changed lower lateral join align in B.
+masked,P08,141,main,A,top,shape,Changed join has tighter complementary edges in A.
+masked,P09,100,same,T,T,none,Contact details appear identical.
+masked,P10,28,main,B,alt,line,Rules align across changed lateral join in B.
+masked,P11,103,swap,T,T,none,Both changed joins have comparable ruling alignment.
+masked,P12,170,main,B,alt,line,Changed join shows more continuous rules in B.
+masked,P13,184,main,B,top,line,Changed lateral join shows closer alignment in B.
+masked,P14,100,swap,T,T,none,Both altered joins have similar ruling alignment.
+masked,P15,140,main,A,alt,shape,A has closer fitting edge at changed join.
+masked,P16,146,main,A,alt,shape,A has narrower matching seam at altered join.
+masked,P17,74,main,T,T,none,Evidence at altered join is insufficient.
+masked,P18,100,main,T,T,none,Both joins appear comparably aligned.
+masked,P19,31,main,B,alt,shape,Changed join has tighter edge fit in B.
+masked,P20,103,main,T,T,none,Both joins have similar alignment.
+masked,P21,28,swap,A,alt,line,Changed join ruling aligns more closely in A.
+masked,P22,41,main,A,alt,shape,Changed join in A has tighter seam.
+masked,P23,141,swap,B,top,shape,Changed join in B has tighter seam.
+masked,P24,103,same,T,T,none,Contact details appear identical.

@@ -1,0 +1,6 @@
+arm,main,decisive,switch,baseline,picked,oracle,better,worse,different,informative_best,evidence_text,evidence_stroke,evidence_line,evidence_shape,evidence_none,identical,identical_correct,swaps,swap_consistent,baseline_distinct,picked_distinct,pool_distinct
+rank,16,16,0,11,11,12,0,0,2,1,0,0,0,0,0,0,0,0,0,7,7,9
+line,16,16,7,11,12,12,1,0,2,2,0,0,0,0,0,0,0,0,0,7,8,9
+random,16,16,9,11,12,12,1,0,2,2,0,0,0,0,0,0,0,0,0,7,8,9
+full,16,16,7,11,12,12,1,0,2,2,0,13,3,0,0,4,4,4,4,7,9,9
+masked,16,12,7,11,11,12,0,0,2,1,0,0,6,6,4,4,4,4,4,7,8,9
