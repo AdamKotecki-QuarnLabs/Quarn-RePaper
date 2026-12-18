@@ -2,6 +2,8 @@
 
 Projekt badawczy QuarnLabs. Badamy, jak odtwarzać dokumenty z fragmentów papieru i jak wskazać, które części wyniku da się potwierdzić na skanach. Każde połączenie powinno dać się sprawdzić w materiale źródłowym. Brakująca treść pozostaje luką.
 
+**S10w · v0.10.51 · 18 grudnia 2026.** [Fizyczne paski z brakami](docs/S10w/README.md). Obrys wzajemny 566/826 poprawnych, 41 błędów; próg umiarkowany 298/826 i 0 błędów na jednym arkuszu. Bez promocji; S10d nadal otwarty.
+
 **S10v · v0.10.50 · 18 grudnia 2026.** [Replikacja i bramka fizyczna](docs/S10v/README.md). A0→A2 145→157/388 styków, przewaga 2/4 przebiegów; agent 77 vs 76/194, brak spełnienia kryteriów. 475/475 testów. Wstrzymanie cyfrowego strojenia do S10d.
 
 **S10u · v0.10.49 · 18 grudnia 2026.** [Ślepa selekcja top3](docs/S10u/README.md). Wtórny T2: 44→45/93 styków (kontrola 41), bez zmian pozycji i stron; 474/474 testów, bez promocji.

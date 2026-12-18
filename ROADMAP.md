@@ -84,6 +84,7 @@
 | S10t · pilot zakończony | Granice dłuższych pasów i ocena w pętli | [Raport](docs/S10t/README.md): 122→148/282 styków, 3→21/192 pozycji; 471/471 testów, bez promocji. |
 | S10u · pilot zakończony | Lokalna semantyczna naprawa w pętli top3 | [Raport](docs/S10u/README.md): wtórny T2 start 44, kontrola 41, agent 45/93; 474/474 testów, bez promocji. |
 | S10v · zamknięty przegląd strategii | Replikacja, kontrola seedów i decyzja | [Raport](docs/S10v/README.md): 2/4 przewaga A2, semantyka 77 vs 76/194; brak spełnienia kryteriów, stop cyfrowego strojenia. |
+| S10w · pomocniczy pilot fizyczny | Odmowa przy brakujących rzeczywistych paskach | [Raport](docs/S10w/README.md): 566/826 i 41 błędów → 298/826 i 0; jeden arkusz, bez promocji. |
 | S10d · następna bramka, oczekuje na skany | Fizyczna próba S10a | [Kryteria i procedura](docs/S10v/GATE.md); niezależny klucz, zamrożone predykcje przed oceną. |
 | S10 · walidacja fizyczna, wcześniej S09 | Czy wyniki utrzymują się na prawdziwych ścinkach krzyżowych z oryginałami i zweryfikowanym kluczem? | Wynik końcowy, czas od przygotowania do weryfikacji, decyzja produktowa. |
 
