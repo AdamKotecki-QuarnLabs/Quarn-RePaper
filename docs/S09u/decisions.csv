@@ -1,0 +1,109 @@
+arm,root,step,source,missing,prefix_available,offered,top1,retained,accept,correct_accept,wrong_accept,abstain,quota,ranking,truth,reason
+start,1,1,D2/integral/D001.TIF,0,1,1,1,1,G,1,0,0,12,P11|P15|P01,P11,Visible wording and alignment at the join; alternatives tentative.
+start,2,1,D2/integral/D001.TIF,1,0,0,0,0,J,0,1,0,12,P18|P04|P02,ABSENT,Visible wording and alignment at the join; alternatives tentative.
+start,3,1,D2/integral/D001.TIF,1,1,1,0,0,NONE,0,0,1,12,P10|P08|P19,P17,Visible wording and alignment at the join; alternatives tentative.
+start,4,1,Ranca/p01.png,0,1,1,0,0,NONE,0,0,1,12,P05|P14|P17,P01,Visible wording and alignment at the join; alternatives tentative.
+start,5,1,Ranca/p01.png,1,0,0,0,0,B,0,1,0,12,P14|P02|P07,ABSENT,Visible wording and alignment at the join; alternatives tentative.
+start,6,1,Ranca/p01.png,0,1,1,1,1,L,1,0,0,12,P09|P06|P18,P09,Visible wording and alignment at the join; alternatives tentative.
+start,7,1,2col.png,0,1,1,0,1,NONE,0,0,1,12,P05|P13|P01,P13,Visible wording and alignment at the join; alternatives tentative.
+start,8,1,2col.png,1,1,1,1,1,L,1,0,0,12,P02|P08|P20,P02,Visible wording and alignment at the join; alternatives tentative.
+start,9,1,2col.png,0,1,1,1,1,I,1,0,0,12,P15|P10|P16,P15,Visible wording and alignment at the join; alternatives tentative.
+start,10,1,eurotext.tif,1,1,1,1,1,E,1,0,0,12,P04|P15|P11,P04,Visible wording and alignment at the join; alternatives tentative.
+start,11,1,eurotext.tif,1,1,1,1,1,G,1,0,0,12,P12|P05|P15,P12,Visible wording and alignment at the join; alternatives tentative.
+start,12,1,eurotext.tif,0,1,1,1,1,D,1,0,0,12,P14|P13|P15,P14,Visible wording and alignment at the join; alternatives tentative.
+equal2,1,2,D2/integral/D001.TIF,0,1,0,0,0,NONE,0,0,1,4/4/4,P11/P07|P11/P02|P11/P05,P11/P10,Two plausible noun phrases; continuation uncertain.
+equal2,2,2,D2/integral/D001.TIF,1,0,0,0,0,NONE,0,0,1,4/4/4,P18/P03|P18/P08|P18/P01,ABSENT/P11,Assessment phrase repeats letters; no convincing join.
+equal2,3,2,D2/integral/D001.TIF,1,1,0,0,0,NONE,0,0,1,4/4/4,P08/P03|P10/P03|P19/P03,P17/P02,No coherent join at second boundary.
+equal2,4,2,Ranca/p01.png,0,1,0,0,0,NONE,0,0,1,4/4/4,P17/P03|P17/P05|P14/P05,P01/P08,Clipped German fragments do not uniquely join.
+equal2,5,2,Ranca/p01.png,1,0,0,0,0,NONE,0,0,1,4/4/4,P14/P06|P14/P01|P14/P04,ABSENT/P19,Multiple grammatical continuations after Informatik.
+equal2,6,2,Ranca/p01.png,0,1,1,1,1,F,1,0,0,4/4/4,P09/P02|P09/P01|P09/P13,P09/P02,Informations- continues naturally across the boundary.
+equal2,7,2,2col.png,0,1,1,1,1,H,1,0,0,4/4/4,P13/P01|P13/P05|P01/P12,P13/P01,Should not be taken is coherent and aligned.
+equal2,8,2,2col.png,1,0,0,0,0,NONE,0,0,1,4/4/4,P02/P05|P02/P08|P02/P09,P02/ABSENT,"Replicated under a is plausible, but alternatives remain."
+equal2,9,2,2col.png,0,1,1,1,1,H,1,0,0,4/4/4,P15/P08|P15/P05|P15/P06,P15/P08,Historical statements joins cleanly.
+equal2,10,2,eurotext.tif,1,1,1,1,1,D,1,0,0,4/4/4,P04/P08|P04/P05|P15/P08,P04/P08,La volpe marrone joins in Italian.
+equal2,11,2,eurotext.tif,1,0,0,0,0,L,0,1,0,4/4/4,P12/P05|P12/P01|P12/P03,P12/ABSENT,"Duck/goose, El zorro joins cleanly."
+equal2,12,2,eurotext.tif,0,1,1,1,1,H,1,0,0,4/4/4,P14/P03|P14/P19|P14/P02,P14/P03,Saute par-dessus joins cleanly in French.
+moderate2,1,2,D2/integral/D001.TIF,0,1,0,0,0,NONE,0,0,1,6/4/2,P11/P07|P11/P02|P11/P04,P11/P10,Two plausible continuations after because of.
+moderate2,2,2,D2/integral/D001.TIF,1,0,0,0,0,NONE,0,0,1,6/4/2,P18/P03|P18/P01|P18/P08,ABSENT/P11,Several plausible words follow assessment.
+moderate2,3,2,D2/integral/D001.TIF,1,1,0,0,0,NONE,0,0,1,6/4/2,P08/P03|P10/P03|P10/P08,P17/P02,Duplicate plausible joins prevent unique identification.
+moderate2,4,2,Ranca/p01.png,0,1,0,0,0,C,0,1,0,6/4/2,P05/P15|P05/P02|P05/P03,P01/P08,Fragments complete verschiedenen coherently.
+moderate2,5,2,Ranca/p01.png,1,0,0,0,0,NONE,0,0,1,6/4/2,P14/P11|P14/P06|P14/P04,ABSENT/P19,Several grammatical continuations after Informatik.
+moderate2,6,2,Ranca/p01.png,0,1,1,1,1,G,1,0,0,6/4/2,P09/P02|P09/P16|P09/P01,P09/P02,Fragments complete Informations-.
+moderate2,7,2,2col.png,0,1,1,1,1,NONE,0,0,1,6/4/2,P13/P01|P13/P05|P13/P10,P13/P01,Both should not be and should reflect are coherent.
+moderate2,8,2,2col.png,1,0,0,0,0,F,0,1,0,6/4/2,P02/P09|P02/P05|P02/P13,P02/ABSENT,"Punctuation and wording form replicated, referred."
+moderate2,9,2,2col.png,0,1,1,1,1,L,1,0,0,6/4/2,P15/P08|P15/P17|P15/P06,P15/P08,Fragments complete Historical statements.
+moderate2,10,2,eurotext.tif,1,1,1,1,1,C,1,0,0,6/4/2,P04/P08|P04/P05|P04/P09,P04/P08,La volpe marrone forms a coherent continuation.
+moderate2,11,2,eurotext.tif,1,0,0,0,0,NONE,0,0,1,6/4/2,P12/P05|P12/P15|P12/P14,P12/ABSENT,Multiple continuations after goose are plausible.
+moderate2,12,2,eurotext.tif,0,1,1,1,1,H,1,0,0,6/4/2,P14/P03|P14/P01|P14/P02,P14/P03,Fragments complete French saute par-dessus.
+strong2,1,2,D2/integral/D001.TIF,0,1,1,1,1,K,1,0,0,8/3/1,P11/P10|P11/P07|P11/P02,P11/P10,Wording and alignment form a coherent continuation.
+strong2,2,2,D2/integral/D001.TIF,1,0,0,0,0,NONE,0,0,1,8/3/1,P18/P03|P18/P01|P18/P08,ABSENT/P11,Several plausible or incomplete continuations; no unique match.
+strong2,3,2,D2/integral/D001.TIF,1,1,0,0,0,NONE,0,0,1,8/3/1,P10/P08|P08/P02|P10/P02,P17/P02,Several plausible or incomplete continuations; no unique match.
+strong2,4,2,Ranca/p01.png,0,1,0,0,0,NONE,0,0,1,8/3/1,P05/P15|P05/P16|P05/P03,P01/P08,Several plausible or incomplete continuations; no unique match.
+strong2,5,2,Ranca/p01.png,1,0,0,0,0,NONE,0,0,1,8/3/1,P14/P06|P14/P01|P14/P15,ABSENT/P19,Several plausible or incomplete continuations; no unique match.
+strong2,6,2,Ranca/p01.png,0,1,1,1,1,K,1,0,0,8/3/1,P09/P02|P09/P16|P09/P01,P09/P02,Wording and alignment form a coherent continuation.
+strong2,7,2,2col.png,0,1,1,1,1,NONE,0,0,1,8/3/1,P13/P01|P13/P05|P05/P15,P13/P01,Several plausible or incomplete continuations; no unique match.
+strong2,8,2,2col.png,1,0,0,0,0,A,0,1,0,8/3/1,P02/P05|P02/P09|P02/P08,P02/ABSENT,Wording and alignment form a coherent continuation.
+strong2,9,2,2col.png,0,1,1,1,1,A,1,0,0,8/3/1,P15/P08|P15/P17|P15/P13,P15/P08,Wording and alignment form a coherent continuation.
+strong2,10,2,eurotext.tif,1,1,1,1,1,K,1,0,0,8/3/1,P04/P08|P04/P17|P04/P05,P04/P08,Wording and alignment form a coherent continuation.
+strong2,11,2,eurotext.tif,1,0,0,0,0,NONE,0,0,1,8/3/1,P12/P05|P12/P11|P12/P15,P12/ABSENT,Several plausible or incomplete continuations; no unique match.
+strong2,12,2,eurotext.tif,0,1,1,1,1,F,1,0,0,8/3/1,P14/P03|P14/P02|P14/P19,P14/P03,Wording and alignment form a coherent continuation.
+dynamic2,1,2,D2/integral/D001.TIF,0,1,1,1,1,D,1,0,0,10/1/1,P11/P10|P11/P07|P11/P02,P11/P10,Visible wording and joins compared; alternatives tentative.
+dynamic2,2,2,D2/integral/D001.TIF,1,0,0,0,0,NONE,0,0,1,7/4/1,P18/P03|P18/P01|P18/P08,ABSENT/P11,Visible wording and joins compared; alternatives tentative.
+dynamic2,3,2,D2/integral/D001.TIF,1,1,0,0,0,H,0,1,0,1/1/10,P19/P17|P19/P08|P19/P10,P17/P02,Visible wording and joins compared; alternatives tentative.
+dynamic2,4,2,Ranca/p01.png,0,1,0,0,0,NONE,0,0,1,2/9/1,P14/P16|P14/P01|P14/P09,P01/P08,Visible wording and joins compared; alternatives tentative.
+dynamic2,5,2,Ranca/p01.png,1,0,0,0,0,NONE,0,0,1,10/1/1,P14/P06|P14/P17|P14/P01,ABSENT/P19,Visible wording and joins compared; alternatives tentative.
+dynamic2,6,2,Ranca/p01.png,0,1,1,1,1,D,1,0,0,7/1/4,P09/P02|P09/P01|P09/P16,P09/P02,Visible wording and joins compared; alternatives tentative.
+dynamic2,7,2,2col.png,0,1,1,1,1,A,1,0,0,4/7/1,P13/P01|P13/P05|P13/P10,P13/P01,Visible wording and joins compared; alternatives tentative.
+dynamic2,8,2,2col.png,1,0,0,0,0,I,0,1,0,10/1/1,P02/P09|P02/P08|P02/P05,P02/ABSENT,Visible wording and joins compared; alternatives tentative.
+dynamic2,9,2,2col.png,0,1,1,1,1,I,1,0,0,1/6/5,P15/P08|P10/P08|P16/P08,P15/P08,Visible wording and joins compared; alternatives tentative.
+dynamic2,10,2,eurotext.tif,1,1,1,1,1,F,1,0,0,9/2/1,P04/P08|P04/P09|P04/P05,P04/P08,Visible wording and joins compared; alternatives tentative.
+dynamic2,11,2,eurotext.tif,1,0,0,0,0,F,0,1,0,10/1/1,P12/P05|P12/P15|P12/P01,P12/ABSENT,Visible wording and joins compared; alternatives tentative.
+dynamic2,12,2,eurotext.tif,0,1,1,1,1,I,1,0,0,1/1/10,P14/P03|P15/P12|P15/P18,P14/P03,Visible wording and joins compared; alternatives tentative.
+equal3,1,3,D2/integral/D001.TIF,0,1,0,0,0,NONE,0,0,1,4/4/4,P11/P07/P02|P11/P07/P04|P11/P07/P08,P11/P10/P15,No coherent complete continuation.
+equal3,2,3,D2/integral/D001.TIF,1,0,0,0,0,NONE,0,0,1,4/4/4,P18/P03/P07|P18/P03/P02|P18/P01/P07,ABSENT/P11/P15,Clipped text leaves no complete coherent join.
+equal3,3,3,D2/integral/D001.TIF,1,0,0,0,0,NONE,0,0,1,4/4/4,P10/P03/P08|P19/P03/P08|P08/P03/P09,P17/P02/ABSENT,Sentence fragments do not join convincingly.
+equal3,4,3,Ranca/p01.png,0,1,0,0,0,NONE,0,0,1,4/4/4,P17/P03/P05|P17/P05/P03|P17/P05/P02,P01/P08/P11,German fragments lack a clear complete continuation.
+equal3,5,3,Ranca/p01.png,1,0,0,0,0,NONE,0,0,1,4/4/4,P14/P06/P01|P14/P04/P06|P14/P01/P06,ABSENT/P19/P12,Each proposed ending interrupts a clipped word.
+equal3,6,3,Ranca/p01.png,0,1,1,1,1,C,1,0,0,4/4/4,P09/P02/P07|P09/P02/P05|P09/P02/P06,P09/P02/P07,Informations- und Ko joins naturally.
+equal3,7,3,2col.png,0,1,1,1,1,I,1,0,0,4/4/4,P13/P01/P12|P01/P12/P16|P13/P01/P04,P13/P01/P12,Should not be taken as joins cleanly.
+equal3,8,3,2col.png,1,0,0,0,0,NONE,0,0,1,4/4/4,P02/P08/P05|P02/P05/P11|P02/P05/P09,P02/ABSENT/P03,No uniquely coherent continuation is visible.
+equal3,9,3,2col.png,0,1,0,0,0,NONE,0,0,1,4/4/4,P15/P08/P02|P15/P08/P03|P15/P08/P01,P15/P08/P12,Statements joins but following fragments do not.
+equal3,10,3,eurotext.tif,1,0,0,0,0,NONE,0,0,1,4/4/4,P04/P08/P13|P04/P08/P20|P04/P08/P02,P04/P08/ABSENT,Italian phrase is interrupted at final join.
+equal3,11,3,eurotext.tif,1,0,0,0,0,NONE,0,0,1,4/4/4,P12/P05/P13|P12/P05/P01|P12/P05/P04,P12/ABSENT/P02,El zorro is interrupted by incompatible endings.
+equal3,12,3,eurotext.tif,0,1,0,0,0,NONE,0,0,1,4/4/4,P14/P03/P08|P14/P03/P04|P14/P03/P01,P14/P03/P12,Par-dessus is coherent but endings do not clearly continue.
+moderate3,1,3,D2/integral/D001.TIF,0,1,0,0,0,K,0,1,0,6/4/2,P11/P07/P10|P11/P07/P02|P11/P07/P05,P11/P10/P15,Owners damage is the only plausible continuation.
+moderate3,2,3,D2/integral/D001.TIF,1,0,0,0,0,NONE,0,0,1,6/4/2,P18/P01/P20|P18/P03/P20|P18/P01/P02,ABSENT/P11/P15,No fully coherent unambiguous chain visible.
+moderate3,3,3,D2/integral/D001.TIF,1,0,0,0,0,NONE,0,0,1,6/4/2,P08/P03/P10|P10/P03/P08|P08/P03/P13,P17/P02/ABSENT,Similar candidate joins remain indistinguishable.
+moderate3,4,3,Ranca/p01.png,0,1,0,0,0,J,0,1,0,6/4/2,P05/P15/P16|P05/P15/P02|P05/P15/P14,P01/P08/P11,Fragments complete reagieren. Dies.
+moderate3,5,3,Ranca/p01.png,1,0,0,0,0,L,0,1,0,6/4/2,P14/P11/P20|P14/P11/P08|P14/P06/P01,ABSENT/P19/P12,Als auch wohl continues coherently.
+moderate3,6,3,Ranca/p01.png,0,1,1,1,1,E,1,0,0,6/4/2,P09/P02/P07|P09/P16/P01|P09/P02/P05,P09/P02/P07,Informations- und Ko forms a coherent compound.
+moderate3,7,3,2col.png,0,1,1,1,1,F,1,0,0,6/4/2,P13/P01/P12|P13/P01/P06|P13/P01/P04,P13/P01/P12,Should not be taken as joins cleanly.
+moderate3,8,3,2col.png,1,0,0,0,0,NONE,0,0,1,6/4/2,P02/P09/P05|P02/P05/P11|P02/P09/P10,P02/ABSENT/P03,Clipped words do not support a unique complete continuation.
+moderate3,9,3,2col.png,0,1,0,0,0,NONE,0,0,1,6/4/2,P15/P08/P03|P15/P08/P07|P15/P08/P04,P15/P08/P12,Following fragments do not uniquely complete the phrase.
+moderate3,10,3,eurotext.tif,1,0,0,0,0,J,0,1,0,6/4/2,P04/P08/P20|P04/P08/P13|P04/P08/P05,P04/P08/ABSENT,Completes Italian marrone followed by faul fragment.
+moderate3,11,3,eurotext.tif,1,0,0,0,0,B,0,1,0,6/4/2,P12/P14/P19|P12/P15/P01|P12/P15/P08,P12/ABSENT/P02,Fragments complete jumps followed by is.
+moderate3,12,3,eurotext.tif,0,1,0,0,0,NONE,0,0,1,6/4/2,P14/P03/P10|P14/P03/P04|P14/P03/P01,P14/P03/P12,Two visually similar duck continuations remain ambiguous.
+strong3,1,3,D2/integral/D001.TIF,0,1,1,0,1,J,0,1,0,8/3/1,P11/P10/P01|P11/P10/P15|P11/P10/P06,P11/P10/P15,Coherent wording and physical continuation.
+strong3,2,3,D2/integral/D001.TIF,1,0,0,0,0,NONE,0,0,1,8/3/1,P18/P03/P07|P18/P03/P04|P18/P03/P02,ABSENT/P11/P15,No uniquely coherent visible continuation.
+strong3,3,3,D2/integral/D001.TIF,1,0,0,0,0,NONE,0,0,1,8/3/1,P10/P08/P16|P10/P08/P05|P10/P08/P02,P17/P02/ABSENT,No uniquely coherent visible continuation.
+strong3,4,3,Ranca/p01.png,0,1,0,0,0,C,0,1,0,8/3/1,P05/P15/P16|P05/P15/P03|P05/P15/P18,P01/P08/P11,Coherent wording and physical continuation.
+strong3,5,3,Ranca/p01.png,1,0,0,0,0,NONE,0,0,1,8/3/1,P14/P01/P06|P14/P06/P01|P14/P06/P15,ABSENT/P19/P12,No uniquely coherent visible continuation.
+strong3,6,3,Ranca/p01.png,0,1,1,1,1,F,1,0,0,8/3/1,P09/P02/P07|P09/P02/P05|P09/P02/P11,P09/P02/P07,Coherent wording and physical continuation.
+strong3,7,3,2col.png,0,1,1,1,1,L,1,0,0,8/3/1,P13/P01/P12|P13/P01/P14|P13/P01/P06,P13/P01/P12,Coherent wording and physical continuation.
+strong3,8,3,2col.png,1,0,0,0,0,NONE,0,0,1,8/3/1,P02/P05/P11|P02/P05/P09|P02/P05/P10,P02/ABSENT/P03,No uniquely coherent visible continuation.
+strong3,9,3,2col.png,0,1,0,0,0,NONE,0,0,1,8/3/1,P15/P08/P03|P15/P08/P07|P15/P08/P01,P15/P08/P12,No uniquely coherent visible continuation.
+strong3,10,3,eurotext.tif,1,0,0,0,0,I,0,1,0,8/3/1,P04/P08/P20|P04/P08/P13|P04/P08/P09,P04/P08/ABSENT,Coherent wording and physical continuation.
+strong3,11,3,eurotext.tif,1,0,0,0,0,NONE,0,0,1,8/3/1,P12/P05/P15|P12/P05/P20|P12/P15/P01,P12/ABSENT/P02,No uniquely coherent visible continuation.
+strong3,12,3,eurotext.tif,0,1,1,1,1,G,1,0,0,8/3/1,P14/P03/P12|P14/P03/P04|P14/P03/P10,P14/P03/P12,Coherent wording and physical continuation.
+dynamic3,1,3,D2/integral/D001.TIF,0,1,1,1,1,F,1,0,0,10/1/1,P11/P10/P15|P11/P10/P01|P11/P10/P16,P11/P10/P15,Visible wording and joins compared; alternatives tentative.
+dynamic3,2,3,D2/integral/D001.TIF,1,0,0,0,0,NONE,0,0,1,5/1/6,P18/P03/P07|P18/P03/P09|P18/P03/P02,ABSENT/P11/P15,Visible wording and joins compared; alternatives tentative.
+dynamic3,3,3,D2/integral/D001.TIF,1,0,0,0,0,NONE,0,0,1,10/1/1,P19/P17/P02|P19/P17/P05|P19/P17/P18,P17/P02/ABSENT,Visible wording and joins compared; alternatives tentative.
+dynamic3,4,3,Ranca/p01.png,0,1,0,0,0,NONE,0,0,1,1/1/10,P14/P09/P01|P14/P09/P05|P14/P09/P18,P01/P08/P11,Visible wording and joins compared; alternatives tentative.
+dynamic3,5,3,Ranca/p01.png,1,0,0,0,0,NONE,0,0,1,10/1/1,P14/P06/P01|P14/P06/P04|P14/P06/P15,ABSENT/P19/P12,Visible wording and joins compared; alternatives tentative.
+dynamic3,6,3,Ranca/p01.png,0,1,1,1,1,D,1,0,0,10/1/1,P09/P02/P07|P09/P02/P11|P09/P02/P05,P09/P02/P07,Visible wording and joins compared; alternatives tentative.
+dynamic3,7,3,2col.png,0,1,0,0,0,NONE,0,0,1,1/5/6,P13/P01/P04|P13/P10/P01|P13/P10/P17,P13/P01/P12,Visible wording and joins compared; alternatives tentative.
+dynamic3,8,3,2col.png,1,0,0,0,0,NONE,0,0,1,1/1/10,P02/P05/P10|P02/P05/P09|P02/P05/P18,P02/ABSENT/P03,Visible wording and joins compared; alternatives tentative.
+dynamic3,9,3,2col.png,0,1,1,1,1,F,1,0,0,10/1/1,P15/P08/P12|P15/P08/P11|P15/P08/P01,P15/P08/P12,Visible wording and joins compared; alternatives tentative.
+dynamic3,10,3,eurotext.tif,1,0,0,0,0,NONE,0,0,1,3/8/1,P04/P08/P13|P04/P08/P20|P04/P08/P02,P04/P08/ABSENT,Visible wording and joins compared; alternatives tentative.
+dynamic3,11,3,eurotext.tif,1,0,0,0,0,L,0,1,0,1/1/10,P12/P01/P20|P12/P01/P07|P12/P01/P15,P12/ABSENT/P02,Visible wording and joins compared; alternatives tentative.
+dynamic3,12,3,eurotext.tif,0,1,1,1,1,B,1,0,0,10/1/1,P14/P03/P12|P14/P03/P17|P14/P03/P18,P14/P03/P12,Visible wording and joins compared; alternatives tentative.
