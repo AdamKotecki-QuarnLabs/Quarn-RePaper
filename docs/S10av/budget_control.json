@@ -1,0 +1,53 @@
+{
+  "p2": {
+    "0.0_two_orient": {
+      "exact_baseline_count_pool": 33,
+      "wins": 4,
+      "losses": 1
+    },
+    "0.5_two_orient": {
+      "exact_baseline_count_pool": 25,
+      "wins": 2,
+      "losses": 2
+    },
+    "1.0_two_orient": {
+      "exact_baseline_count_pool": 14,
+      "wins": 1,
+      "losses": 2
+    }
+  },
+  "p3": {
+    "0.0_two_orient": {
+      "exact_baseline_count_pool": 26,
+      "wins": 3,
+      "losses": 1
+    },
+    "0.5_two_orient": {
+      "exact_baseline_count_pool": 22,
+      "wins": 4,
+      "losses": 1
+    },
+    "1.0_two_orient": {
+      "exact_baseline_count_pool": 8,
+      "wins": 4,
+      "losses": 4
+    }
+  },
+  "p4": {
+    "0.0_two_orient": {
+      "exact_baseline_count_pool": 5,
+      "wins": 2,
+      "losses": 2
+    },
+    "0.5_two_orient": {
+      "exact_baseline_count_pool": 7,
+      "wins": 3,
+      "losses": 1
+    },
+    "1.0_two_orient": {
+      "exact_baseline_count_pool": 12,
+      "wins": 6,
+      "losses": 0
+    }
+  }
+}
