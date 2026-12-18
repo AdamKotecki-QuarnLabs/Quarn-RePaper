@@ -2,6 +2,8 @@
 
 Projekt badawczy QuarnLabs. Badamy, jak odtwarzać dokumenty z fragmentów papieru i jak wskazać, które części wyniku da się potwierdzić na skanach. Każde połączenie powinno dać się sprawdzić w materiale źródłowym. Brakująca treść pozostaje luką.
 
+**S10ah · v0.10.62 · 18 grudnia 2026.** [Diagnostyka odzyskiwania](docs/S10ah/README.md). 9 znanych par w próbie wzbogaconej: geometria 3, sam styk 6, kontekst 4; obydwa utraciły 1 lidera. 534/534 testów. Bez promocji.
+
 **S10ag · v0.10.61 · 18 grudnia 2026.** [Sam styk vs kontekst](docs/S10ag/README.md). 2/12 dostępne potwierdzenia, oba liderem i oba wybrane w dwóch ramionach; 7/9 zgodności, 3 identyczne odmowy. 530/530 testów. Bez promocji.
 
 **S10af · v0.10.60 · 18 grudnia 2026.** [Retencja i ślepa ocena](docs/S10af/README.md). Top3 35→38 korzeni z nowym potwierdzonym stykiem, top12 45, pełna pula 51; agent 5→6 potwierdzonych wystąpień na 12 planszach. 526/526 testów. Bez promocji.

@@ -1,0 +1,14 @@
+{
+  "population": {
+    "recovery": 22,
+    "preserve": 10,
+    "unknown": 116
+  },
+  "counts": {
+    "recovery": 6,
+    "preserve": 3,
+    "unknown": 3
+  },
+  "seed": 2026121821,
+  "excluded": 24
+}

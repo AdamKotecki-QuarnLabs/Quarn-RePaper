@@ -95,7 +95,8 @@
 | S10ae · pilot fizyczny | Ślepa ocena i wzrost pojedynczy | [Raport](docs/S10ae/README.md): 173 korzeni, 38/72 pokrytych, 18 kierunków nowych w top3; audyt S10ad nierozstrzygnięty. Bez promocji. |
 | S10af · pilot fizyczny | Ocena semantyczna i różnorodność | [Raport](docs/S10af/README.md): 35→38 korzeni, top12 45; agent 5→6 potwierdzonych wystąpień. Bez promocji. |
 | S10ag · pilot fizyczny | Wartość kontekstu pięciu ścinków | [Raport](docs/S10ag/README.md): 2 vs 2 potwierdzone styki, oba już liderami. Bez promocji. |
-| S10ah · otwarty | Diagnostyka odzyskiwania alternatywy | Ślepa próba wzbogacona o potwierdzenia poza liderem oraz ukryte kontrole; bez strojenia. |
+| S10ah · pilot fizyczny | Diagnostyka odzyskiwania alternatywy | [Raport](docs/S10ah/README.md): 3→6 lokalnie, 3→4 kontekst; utrata 1 potwierdzonego lidera. Bez promocji. |
+| S10ai · otwarty | Weryfikacja podmiany | Ślepy weryfikator porównuje lidera i alternatywę lokalnego agenta, odmowa zachowuje lidera. |
 | S10d · następna bramka, oczekuje na skany | Fizyczna próba S10a | [Kryteria i procedura](docs/S10v/GATE.md); niezależny klucz, zamrożone predykcje przed oceną. |
 | S10 · walidacja fizyczna, wcześniej S09 | Czy wyniki utrzymują się na prawdziwych ścinkach krzyżowych z oryginałami i zweryfikowanym kluczem? | Wynik końcowy, czas od przygotowania do weryfikacji, decyzja produktowa. |
 

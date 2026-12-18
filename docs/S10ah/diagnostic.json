@@ -1,0 +1,77 @@
+{
+  "n": 12,
+  "available": 9,
+  "baseline": 3,
+  "arms": {
+    "pair": {
+      "chosen": 10,
+      "confirmed": 6,
+      "directions": 6,
+      "physical_pairs": 6,
+      "available_chosen": 9
+    },
+    "context": {
+      "chosen": 9,
+      "confirmed": 4,
+      "directions": 4,
+      "physical_pairs": 4,
+      "available_chosen": 8
+    }
+  },
+  "agreement": 7,
+  "gain": 0,
+  "loss": 2,
+  "strata": {
+    "recovery": {
+      "n": 6,
+      "baseline": 0,
+      "uniform_expected": 2.0,
+      "arms": {
+        "pair": {
+          "confirmed": 4,
+          "chosen": 6,
+          "leader": 1
+        },
+        "context": {
+          "confirmed": 2,
+          "chosen": 5,
+          "leader": 2
+        }
+      }
+    },
+    "preserve": {
+      "n": 3,
+      "baseline": 3,
+      "uniform_expected": 1.0,
+      "arms": {
+        "pair": {
+          "confirmed": 2,
+          "chosen": 3,
+          "leader": 2
+        },
+        "context": {
+          "confirmed": 2,
+          "chosen": 3,
+          "leader": 2
+        }
+      }
+    },
+    "unknown": {
+      "n": 3,
+      "baseline": 0,
+      "uniform_expected": 0.0,
+      "arms": {
+        "pair": {
+          "confirmed": 0,
+          "chosen": 1,
+          "leader": 0
+        },
+        "context": {
+          "confirmed": 0,
+          "chosen": 1,
+          "leader": 0
+        }
+      }
+    }
+  }
+}
