@@ -2,6 +2,8 @@
 
 Projekt badawczy QuarnLabs. Badamy, jak odtwarzać dokumenty z fragmentów papieru i jak wskazać, które części wyniku da się potwierdzić na skanach. Każde połączenie powinno dać się sprawdzić w materiale źródłowym. Brakująca treść pozostaje luką.
 
+**S10m · v0.10.41 · 18 grudnia 2026.** [Rekombinacja C](docs/S10m/README.md). 647 układów; agent 42→43/97 par, 32→36/64 przypisań, 1→0 pozycji. Strata oracle S10l 15→1 przy top3, rekombinacja max 3. Bez promocji.
+
 **S10l · v0.10.40 · 18 grudnia 2026.** [Ochrona alternatyw C](docs/S10l/README.md). Oracle top3 2→27/64 pozycji przy 54/94 par. Agent 54→45/94 par, 2→27 pozycji, 42→36 przypisań stron. Bez promocji.
 
 **S10k · v0.10.39 · 18 grudnia 2026.** [Wielokryterialna retencja](docs/S10k/README.md). 125→140/202 par, 25→57/132 pozycji; geometria + agent 138/202 i 22/132. Oracle top3 59 vs 26 pozycji. C nadal stanowi problem. Bez promocji.

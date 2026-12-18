@@ -74,7 +74,8 @@
 | S10j · pilot zakończony | Selektywne naprawy i dwa poziomy zaufania | [Wynik](docs/S10j/README.md): 113/204 lokalna semantyka (zero utrat prawdziwych par), 128/204 geometria chroniona kosztem pozycji. Bez promocji. |
 | S10k · pilot zakończony | Wielokryterialna retencja hipotez, granice strony i kolejność tekstu | [Raport](docs/S10k/README.md): 140/202 par i 57/132 pozycji vs 138 i 22 w geometrii + agent; C strata przed shortlistą. Bez promocji. |
 | S10l · pilot zakończony | Retencja odmiennych przesunięć i przypisań stron, kontekst wierszy | [Raport](docs/S10l/README.md): oracle top3 2→27 pozycji; agent 45 vs 54 par, przypisania stron 36 vs 42. Bez promocji. |
-| S10m · następny cyfrowy krok | Rekombinacja odmiennych hipotez | Chronić rodzica, układy o wysokich stykach i pozycjach; odwracalne komponenty, oddzielny pomiar par, pozycji i stron. |
+| S10m · pilot zakończony | Rekombinacja odmiennych hipotez | [Raport](docs/S10m/README.md): 647 układów, agent 43 vs 42 par, 36 vs 32 przypisań, 0 vs 1 pozycji; strata 15→1 przed rekombinacją. Bez promocji. |
+| S10n · następny cyfrowy krok | Chronić szerszy kosz przed redukcją | Źródła rekombinacji z listy 12, matched budget; ochrona hipotez przesunięć i przypisań stron, pomiar przed/po selekcji. |
 | S10d · oczekuje na skany | Fizyczna próba S10a | Niezależny klucz, zamrożone predykcje przed oceną. |
 | S10 · walidacja fizyczna, wcześniej S09 | Czy wyniki utrzymują się na prawdziwych ścinkach krzyżowych z oryginałami i zweryfikowanym kluczem? | Wynik końcowy, czas od przygotowania do weryfikacji, decyzja produktowa. |
 
