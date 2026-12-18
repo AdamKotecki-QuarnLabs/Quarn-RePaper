@@ -1,0 +1,210 @@
+[
+  {
+    "case": "01",
+    "stratum": "recovery",
+    "known": [
+      false,
+      true,
+      false
+    ],
+    "baseline": false,
+    "proposal": false,
+    "verified": false,
+    "proposal_index": 0,
+    "verified_index": 0,
+    "decision": null
+  },
+  {
+    "case": "02",
+    "stratum": "preserve",
+    "known": [
+      true,
+      false,
+      false
+    ],
+    "baseline": true,
+    "proposal": true,
+    "verified": true,
+    "proposal_index": 0,
+    "verified_index": 0,
+    "decision": null
+  },
+  {
+    "case": "03",
+    "stratum": "unknown",
+    "known": [
+      false,
+      false,
+      false
+    ],
+    "baseline": false,
+    "proposal": false,
+    "verified": false,
+    "proposal_index": 2,
+    "verified_index": 2,
+    "decision": {
+      "panel": "04",
+      "label": "B",
+      "index": 2
+    }
+  },
+  {
+    "case": "04",
+    "stratum": "preserve",
+    "known": [
+      true,
+      false,
+      false
+    ],
+    "baseline": true,
+    "proposal": false,
+    "verified": false,
+    "proposal_index": 1,
+    "verified_index": 1,
+    "decision": {
+      "panel": "07",
+      "label": "A",
+      "index": 1
+    }
+  },
+  {
+    "case": "05",
+    "stratum": "recovery",
+    "known": [
+      false,
+      true,
+      false
+    ],
+    "baseline": false,
+    "proposal": false,
+    "verified": false,
+    "proposal_index": 2,
+    "verified_index": 2,
+    "decision": {
+      "panel": "02",
+      "label": "A",
+      "index": 2
+    }
+  },
+  {
+    "case": "06",
+    "stratum": "unknown",
+    "known": [
+      false,
+      false,
+      false
+    ],
+    "baseline": false,
+    "proposal": false,
+    "verified": false,
+    "proposal_index": 0,
+    "verified_index": 0,
+    "decision": null
+  },
+  {
+    "case": "07",
+    "stratum": "recovery",
+    "known": [
+      false,
+      true,
+      false
+    ],
+    "baseline": false,
+    "proposal": true,
+    "verified": true,
+    "proposal_index": 1,
+    "verified_index": 1,
+    "decision": {
+      "panel": "06",
+      "label": "B",
+      "index": 1
+    }
+  },
+  {
+    "case": "08",
+    "stratum": "recovery",
+    "known": [
+      false,
+      true,
+      false
+    ],
+    "baseline": false,
+    "proposal": true,
+    "verified": true,
+    "proposal_index": 1,
+    "verified_index": 1,
+    "decision": {
+      "panel": "01",
+      "label": "A",
+      "index": 1
+    }
+  },
+  {
+    "case": "09",
+    "stratum": "recovery",
+    "known": [
+      false,
+      false,
+      true
+    ],
+    "baseline": false,
+    "proposal": true,
+    "verified": true,
+    "proposal_index": 2,
+    "verified_index": 2,
+    "decision": {
+      "panel": "03",
+      "label": "B",
+      "index": 2
+    }
+  },
+  {
+    "case": "10",
+    "stratum": "preserve",
+    "known": [
+      true,
+      false,
+      false
+    ],
+    "baseline": true,
+    "proposal": true,
+    "verified": true,
+    "proposal_index": 0,
+    "verified_index": 0,
+    "decision": null
+  },
+  {
+    "case": "11",
+    "stratum": "recovery",
+    "known": [
+      false,
+      false,
+      true
+    ],
+    "baseline": false,
+    "proposal": true,
+    "verified": true,
+    "proposal_index": 2,
+    "verified_index": 2,
+    "decision": {
+      "panel": "05",
+      "label": "B",
+      "index": 2
+    }
+  },
+  {
+    "case": "12",
+    "stratum": "unknown",
+    "known": [
+      false,
+      false,
+      false
+    ],
+    "baseline": false,
+    "proposal": false,
+    "verified": false,
+    "proposal_index": 0,
+    "verified_index": 0,
+    "decision": null
+  }
+]

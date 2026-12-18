@@ -1,0 +1,51 @@
+[
+  {
+    "plansza": "01",
+    "wybor": "A",
+    "tekst": "I T (kształty znaków w orientacji planszy).",
+    "powod": "W A górna czarna kreska pisma przechodzi przez styk na tej samej wysokości i linie zielone nad i pod nią niemal dokładnie się schodzą. W B zielona liniatura jest przesunięta o ok. 18–20 pikseli.",
+    "pewnosc": "wysoka"
+  },
+  {
+    "plansza": "02",
+    "wybor": "A",
+    "tekst": "S w górnym wierszu, przed nim niejednoznaczne znaki; dolne znaki niepewne.",
+    "powod": "W A na górnym wierszu łuk znaku przy szwie łączy się z fragmentami czarnego pisma po drugiej stronie na dwóch wysokościach; trzy zielone linie zgodne wysokościowo. B też ma zgodną liniaturę, ale przy górnym piśmie złącze nie daje równie wyraźnej ciągłości kresek.",
+    "pewnosc": "średnia"
+  },
+  {
+    "plansza": "03",
+    "wybor": "B",
+    "tekst": "Pozioma czarna kreska z krótkim czarnym zakończeniem przy styku; pozostałe znaki niepełne.",
+    "powod": "W B pozioma kreska tuszu urywa się na brzegu i ma krótkie zakończenie dokładnie na tej wysokości na sąsiednim fragmencie; jednocześnie trzy zielone linie są zgodne. A pokazuje zgodną liniaturę bez porównywalnego czytelnego śladu pisma przez styk. Zakończenie kreski w B może jednak być osobną kropką.",
+    "pewnosc": "średnia"
+  },
+  {
+    "plansza": "04",
+    "wybor": "B",
+    "tekst": "Długa prawie pozioma kreska i pod nią fragment kanciastego znaku. Brak pewnego odczytu słowa.",
+    "powod": "W B szeroka czarna kreska przechodzi przez szew z niewielką różnicą wysokości, a zielona linia poniżej dochodzi do tego samego poziomu po obu stronach. W A zgodna liniatura nie jest wsparta ciągłością pisma.",
+    "pewnosc": "wysoka"
+  },
+  {
+    "plansza": "05",
+    "wybor": "B",
+    "tekst": "F I (kształty w orientacji planszy); niżej K.",
+    "powod": "W B dwie niezależne czarne kreski na różnych wysokościach przechodzą przez styk, tworząc znak F; zielone linie także się schodzą. A ma dopasowaną liniaturę, lecz brak równie wyraźnej ciągłości pisma.",
+    "pewnosc": "wysoka"
+  },
+  {
+    "plansza": "06",
+    "wybor": "B",
+    "tekst": "F w dolnym wierszu; w górnym znak przypominający M, dalsze znaki niepełne.",
+    "powod": "W B górne ramię i środkowa kreska znaku F pasują oddzielnie przez szew. Zielona liniatura jest zgodna na kilku wysokościach; A nie oferuje porównywalnej ciągłości czarnych śladów.",
+    "pewnosc": "wysoka"
+  },
+  {
+    "plansza": "07",
+    "wybor": "A",
+    "tekst": "Znak o kształcie C w górnym wierszu; pozostałe znaki niepełne lub niejednoznaczne.",
+    "powod": "W A górna i dolna część łuku znaku przypominającego C przechodzą przez styk i obie zgodnie układają się w jeden znak. Liniatura jest zgodna. B ma zgodną liniaturę i poziomą kreskę na dole pisma, ale nie równie wyraźne połączenie dwóch elementów jednego zakrzywionego znaku.",
+    "pewnosc": "średnia"
+  }
+]
