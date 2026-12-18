@@ -67,7 +67,8 @@
 | S10b · cyfrowy pilot zakończony | Ślepy agent, kontrolowana siatka symulowana | [Wynik](docs/S10b/README.md): 396/404 top12, 38/38 zaakceptowanych par, odzysk 18,8%. Bez promocji. |
 | S10c · pilot zakończony | Nowy kosz cyfrowy, globalny top3 układów 2D z perturbacją | [Wynik](docs/S10c/README.md): A+B 76→92/107; C odmowa. Żadna pełna strona zaakceptowana. |
 | S10e · pilot zakończony | Wcześniejsza ocena semantyczna i perturbacje grupowe | [Wynik](docs/S10e/README.md): 54/68 pozycji kompozycja, 38/68 niezależny wybór; C split negatywny. |
-| S10f · następny cyfrowy krok | Lokalna kontrola napraw i dłuższe ciągi przed separacją C | Nowy kosz, zysk i błędy, równe budżety, niezależny klucz. |
+| S10f · pilot zakończony | Lokalna kontrola napraw, łańcuchy przed separacją C | [Wynik](docs/S10f/README.md): A 30/36 pozycji, B pogorszenie; 27/27 blokad; C brak przewagi nad globalnym. |
+| S10g · następny cyfrowy krok | Zamiany wewnątrz pasów, rozszerzanie komponentów, ocena przed/po z kontekstem pionowym | Nowy kosz, kontrola pogorszeń, rozwijanie łańcuchów bez twardej separacji. |
 | S10d · oczekuje na skany | Fizyczna próba S10a | Niezależny klucz, zamrożone predykcje przed oceną. |
 | S10 · walidacja fizyczna, wcześniej S09 | Czy wyniki utrzymują się na prawdziwych ścinkach krzyżowych z oryginałami i zweryfikowanym kluczem? | Wynik końcowy, czas od przygotowania do weryfikacji, decyzja produktowa. |
 

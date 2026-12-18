@@ -2,6 +2,8 @@
 
 Projekt badawczy QuarnLabs. Badamy, jak odtwarzać dokumenty z fragmentów papieru i jak wskazać, które części wyniku da się potwierdzić na skanach. Każde połączenie powinno dać się sprawdzić w materiale źródłowym. Brakująca treść pozostaje luką.
 
+**S10f · v0.10.34 · 18 grudnia 2026.** [Lokalna ocena pasów](docs/S10f/README.md). A: 0→30/36 pozycji, 43→51/60 par. A+B chroniona 79/108 par (rodzic 74), 27/27 blokad; B pogorszenie. C łańcuchowy split +3 pary vs split pojedynczy, bez promocji.
+
 **S10e · v0.10.33 · 18 grudnia 2026.** [Feedback semantyczny](docs/S10e/README.md). A+B kompozycja napraw 54/68 pozycji vs 11/68 rodzica; niezależny wybór 38/68. C podział grafowy pogorszył wynik. Bez promocji; S10f lokalna weryfikacja napraw.
 
 **S10c · v0.10.32 · 18 grudnia 2026.** [Globalne układy 2D](docs/S10c/README.md). Ślepa ocena: A+B 76→92/107 poprawnych par, pozycje 28→58/68; C odmowa. 12 wariantów/iterację, top3. Bez promocji; sprzężenie semantyczne w pętli.

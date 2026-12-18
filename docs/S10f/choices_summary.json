@@ -1,0 +1,42 @@
+{
+  "A": {
+    "1": {
+      "choice": "NONE"
+    },
+    "2": {
+      "choice": "V"
+    },
+    "3": {
+      "choice": "Y"
+    },
+    "4": {
+      "choice": "Y"
+    },
+    "5": {
+      "choice": "V"
+    },
+    "6": {
+      "choice": "Y"
+    }
+  },
+  "B": {
+    "1": {
+      "choice": "V"
+    },
+    "2": {
+      "choice": "Y"
+    },
+    "3": {
+      "choice": "NONE"
+    },
+    "4": {
+      "choice": "NONE"
+    },
+    "5": {
+      "choice": "NONE"
+    },
+    "6": {
+      "choice": "NONE"
+    }
+  }
+}
