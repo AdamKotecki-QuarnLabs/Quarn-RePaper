@@ -1,0 +1,81 @@
+arm,id,source,kind,expected,choice,ranked,evidence,reason
+geometry,1,D2/integral/D001.TIF,ink,E,E,EAC,stroke,binary seam mismatch
+geometry,2,2col.png,ink,C,A,ABC,stroke,binary seam mismatch
+geometry,3,eurotext.tif,gap,D,A,ABC,stroke,binary seam mismatch
+geometry,4,Ranca/p01.png,gap,E,A,ABC,stroke,binary seam mismatch
+geometry,5,eurotext.tif,ink,C,C,CAB,stroke,binary seam mismatch
+geometry,6,D2/integral/D001.TIF,gap,A,A,ABC,stroke,binary seam mismatch
+geometry,7,Ranca/p01.png,ink,B,C,CEB,stroke,binary seam mismatch
+geometry,8,eurotext.tif,gap,D,A,ABC,stroke,binary seam mismatch
+geometry,9,2col.png,ink,B,B,BEA,stroke,binary seam mismatch
+geometry,10,Ranca/p01.png,ink,N,A,ABD,stroke,binary seam mismatch
+geometry,11,2col.png,gap,E,A,ABC,stroke,binary seam mismatch
+geometry,12,D2/integral/D001.TIF,ink,C,C,CAD,stroke,binary seam mismatch
+geometry,13,D2/integral/D001.TIF,ink,N,D,DAB,stroke,binary seam mismatch
+geometry,14,2col.png,ink,N,A,AEB,stroke,binary seam mismatch
+geometry,15,2col.png,gap,A,A,ABC,stroke,binary seam mismatch
+geometry,16,Ranca/p01.png,ink,C,A,ABC,stroke,binary seam mismatch
+geometry,17,eurotext.tif,ink,B,B,BED,stroke,binary seam mismatch
+geometry,18,D2/integral/D001.TIF,gap,E,A,ABC,stroke,binary seam mismatch
+geometry,19,eurotext.tif,ink,N,E,EAC,stroke,binary seam mismatch
+geometry,20,Ranca/p01.png,gap,B,A,ABC,stroke,binary seam mismatch
+full,1,D2/integral/D001.TIF,ink,E,N,ADE,text,Several grammatical continuations.
+full,2,2col.png,ink,C,N,AC,text,Both continuations are grammatical.
+full,3,eurotext.tif,gap,D,D,D,text,Italian cane pigro is coherent.
+full,4,Ranca/p01.png,gap,E,N,ABC,text,Several grammatical continuations.
+full,5,eurotext.tif,ink,C,C,C,text,Spanish rápido salta sobre el perro.
+full,6,D2/integral/D001.TIF,gap,A,N,ABD,text,Several sentences can follow the heading.
+full,7,Ranca/p01.png,ink,B,B,B,stroke,Ampersand joins seamlessly and Statistics follows.
+full,8,eurotext.tif,gap,D,D,D,text,Italian La volpe marrone rapida.
+full,9,2col.png,ink,B,N,AB,text,Both construed and taken fit.
+full,10,Ranca/p01.png,ink,N,N,BDE,text,Several nouns can follow der.
+full,11,2col.png,gap,E,N,DAE,text,Multiple sentences fit after the period.
+full,12,D2/integral/D001.TIF,ink,C,N,CE,text,Multiple plausible continuations.
+full,13,D2/integral/D001.TIF,ink,N,C,C,text,The seam forms dept followed by expenditure.
+full,14,2col.png,ink,N,B,B,text,The seam forms provisions and project.
+full,15,2col.png,gap,A,A,A,text,Statements within the meaning is a coherent phrase.
+full,16,Ranca/p01.png,ink,C,N,CDB,text,Several nouns follow geführten.
+full,17,eurotext.tif,ink,B,B,B,text,Portuguese A raposa marrom follows.
+full,18,D2/integral/D001.TIF,gap,E,N,ECD,text,Several objects can follow include.
+full,19,eurotext.tif,ink,N,N,,none,No continuation reliably fits the amount.
+full,20,Ranca/p01.png,gap,B,N,ABD,text,Several fields fit after Bereich der.
+local,1,D2/integral/D001.TIF,ink,E,N,,none,Insufficient visible context to distinguish continuations reliably.
+local,2,2col.png,ink,C,N,,none,Insufficient visible context to distinguish continuations reliably.
+local,3,eurotext.tif,gap,D,N,,none,Insufficient visible context to distinguish continuations reliably.
+local,4,Ranca/p01.png,gap,E,N,,none,Insufficient visible context to distinguish continuations reliably.
+local,5,eurotext.tif,ink,C,N,,none,Insufficient visible context to distinguish continuations reliably.
+local,6,D2/integral/D001.TIF,gap,A,N,,none,Insufficient visible context to distinguish continuations reliably.
+local,7,Ranca/p01.png,ink,B,N,,none,Insufficient visible context to distinguish continuations reliably.
+local,8,eurotext.tif,gap,D,N,,none,Insufficient visible context to distinguish continuations reliably.
+local,9,2col.png,ink,B,N,,none,Insufficient visible context to distinguish continuations reliably.
+local,10,Ranca/p01.png,ink,N,N,,none,Insufficient visible context to distinguish continuations reliably.
+local,11,2col.png,gap,E,N,,none,Insufficient visible context to distinguish continuations reliably.
+local,12,D2/integral/D001.TIF,ink,C,N,,none,Insufficient visible context to distinguish continuations reliably.
+local,13,D2/integral/D001.TIF,ink,N,N,,none,Insufficient visible context to distinguish continuations reliably.
+local,14,2col.png,ink,N,N,,none,Insufficient visible context to distinguish continuations reliably.
+local,15,2col.png,gap,A,N,,none,Insufficient visible context to distinguish continuations reliably.
+local,16,Ranca/p01.png,ink,C,N,,none,Insufficient visible context to distinguish continuations reliably.
+local,17,eurotext.tif,ink,B,N,,none,Insufficient visible context to distinguish continuations reliably.
+local,18,D2/integral/D001.TIF,gap,E,N,,none,Insufficient visible context to distinguish continuations reliably.
+local,19,eurotext.tif,ink,N,N,,none,Insufficient visible context to distinguish continuations reliably.
+local,20,Ranca/p01.png,gap,B,N,,none,Insufficient visible context to distinguish continuations reliably.
+ocr,1,D2/integral/D001.TIF,ink,E,N,ADE,calendar year,Several grammatical continuations
+ocr,2,2col.png,ink,C,C,CA,opinions which are forward,Coherent continuation
+ocr,3,eurotext.tif,gap,D,E,E,cane marrone rapid,Coherent Italian wording
+ocr,4,Ranca/p01.png,gap,E,N,AC,Bedingungen einer,Multiple coherent continuations
+ocr,5,eurotext.tif,ink,C,C,C,salta sobre el per,Coherent Spanish wording
+ocr,6,D2/integral/D001.TIF,gap,A,N,ABD,assessments,Several plausible sentences
+ocr,7,Ranca/p01.png,ink,B,B,B,Engineering & Statistics,Coherent subject names
+ocr,8,eurotext.tif,gap,D,D,D,La volpe marrone,Coherent Italian wording
+ocr,9,2col.png,ink,B,N,ABE,should not be,Multiple plausible continuations
+ocr,10,Ranca/p01.png,ink,N,N,BDE,in welcher der,Multiple plausible continuations
+ocr,11,2col.png,gap,E,N,ADE,in the future,Multiple plausible continuations
+ocr,12,D2/integral/D001.TIF,ink,C,N,EC,Maintenance,Multiple plausible continuations
+ocr,13,D2/integral/D001.TIF,ink,N,N,,none,No reliable wording
+ocr,14,2col.png,ink,N,B,B,provisions and projections,Word continuation supports option
+ocr,15,2col.png,gap,A,A,A,statements within the meaning,Standard coherent phrase
+ocr,16,Ranca/p01.png,ink,C,N,BCD,geführten,Multiple plausible continuations
+ocr,17,eurotext.tif,ink,B,B,B,A raposa marrom,Coherent Portuguese wording
+ocr,18,D2/integral/D001.TIF,gap,E,N,CDE,include,Multiple plausible objects
+ocr,19,eurotext.tif,ink,N,N,E,12.5%,No reliable connection between numbers
+ocr,20,Ranca/p01.png,gap,B,N,ABD,im Bereich der,Multiple plausible fields
