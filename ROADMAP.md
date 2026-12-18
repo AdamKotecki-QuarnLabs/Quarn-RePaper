@@ -78,7 +78,8 @@
 | S10n · pilot zakończony | Chronić szerszy kosz przed redukcją | [Raport](docs/S10n/README.md): 426/457 układów, agent 36→31 par, 1→2 pozycji, 34→36 przypisań; osobna retencja ról gorsza. 447/447 testów. Bez promocji. |
 | S10o · pilot zakończony | Podział stron przed układaniem | [Raport](docs/S10o/README.md): 30→31 par, 1→0 pozycji i 34→34 przypisań; idealny podział diagnostycznie max 53 par i 21 pozycji. 451/451 testów. Bez promocji. |
 | S10p · pilot zakończony | Weryfikacja sygnału przynależności strony | [Raport](docs/S10p/README.md): 9/2/3 grupy train/val/test; rank 128/192 vs learned 130/192; trudne grupy blisko losowych, bez promocji. 456/456 testów. |
-| S10q · następny cyfrowy krok | Wyrównana typografia i repulsywne dowody duplikatu | Ablacja cech, dodatnie/ujemne relacje w grafie i nowe trudne strony; kontrola powtarzalnych fraz, brak twardych wykluczeń. |
+| S10q · pilot zakończony | Wyrównana typografia i repulsywne dowody duplikatu | [Raport](docs/S10q/README.md): 23/28 par homologicznych Q1, 0 błędnych wykluczeń; Q2/Q3 brak detekcji. Rank i repulsja 100/192, bez promocji. 459/459 testów. |
+| S10r · następny cyfrowy krok | Wspólne pozycje i przynależność | Duplikaty jako alternatywy tej samej pozycji, wspólny kontekst dwóch plansz, top3 wariantów; nowe naturalniejsze dokumenty. |
 | S10d · oczekuje na skany | Fizyczna próba S10a | Niezależny klucz, zamrożone predykcje przed oceną. |
 | S10 · walidacja fizyczna, wcześniej S09 | Czy wyniki utrzymują się na prawdziwych ścinkach krzyżowych z oryginałami i zweryfikowanym kluczem? | Wynik końcowy, czas od przygotowania do weryfikacji, decyzja produktowa. |
 

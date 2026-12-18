@@ -1,0 +1,70 @@
+{
+  "methods": {
+    "rank": {
+      "auc": 0.5212525398500505,
+      "assignment": 34,
+      "oracle_top3": 34,
+      "distinct_retained": 1
+    },
+    "lexical": {
+      "auc": 0.5654946604082661,
+      "assignment": 34,
+      "oracle_top3": 40,
+      "distinct_retained": 3
+    },
+    "learned": {
+      "auc": 0.4483701644405242,
+      "assignment": 34,
+      "oracle_top3": 34,
+      "distinct_retained": 2
+    },
+    "style_only": {
+      "auc": 0.5070106752457157,
+      "assignment": 34,
+      "oracle_top3": 34,
+      "distinct_retained": 3
+    },
+    "text_only": {
+      "auc": 0.4345048473727319,
+      "assignment": 34,
+      "oracle_top3": 34,
+      "distinct_retained": 3
+    },
+    "rank_only": {
+      "auc": 0.5013629544165827,
+      "assignment": 34,
+      "oracle_top3": 34,
+      "distinct_retained": 1
+    },
+    "repulsion_1": {
+      "auc": 0.5212525398500505,
+      "assignment": 34,
+      "oracle_top3": 34,
+      "distinct_retained": 1
+    },
+    "repulsion_2": {
+      "auc": 0.5212525398500505,
+      "assignment": 34,
+      "oracle_top3": 34,
+      "distinct_retained": 1
+    },
+    "learned_repulsion": {
+      "auc": 0.4483701644405242,
+      "assignment": 34,
+      "oracle_top3": 34,
+      "distinct_retained": 2
+    }
+  },
+  "duplicates": {
+    "pairs": 0,
+    "false_same_page": 0,
+    "different_page": 0,
+    "same_position_cross_page": 0,
+    "cross_page_same_position_total": 28,
+    "same_page_pairs": 992
+  },
+  "random": {
+    "mean": 35.042,
+    "p95": 40.0
+  }
+}
