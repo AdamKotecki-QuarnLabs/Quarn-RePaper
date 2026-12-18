@@ -1,0 +1,10 @@
+arm,step,roots,retained,top1,correct_positions,correct_edges,accepted_correct,accepted_wrong,candidates
+geometry,1,8,6,2,2,2,0,0,40
+geometry,2,8,3,1,4,4,0,0,120
+geometry,3,8,3,0,10,8,0,0,120
+full,1,8,8,6,6,6,5,0,40
+full,2,8,8,8,16,16,3,0,120
+full,3,8,8,8,24,24,6,0,120
+ocr,1,8,6,4,4,4,3,0,40
+ocr,2,8,4,4,9,9,3,0,120
+ocr,3,8,4,3,14,12,1,1,120

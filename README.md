@@ -2,6 +2,8 @@
 
 Projekt badawczy QuarnLabs. Badamy, jak odtwarzać dokumenty z fragmentów papieru i jak wskazać, które części wyniku da się potwierdzić na skanach. Każde połączenie powinno dać się sprawdzić w materiale źródłowym. Brakująca treść pozostaje luką.
 
+**S09s · v0.10.23 · 18 grudnia 2026.** [Wiązka top3 na trzech stykach](docs/S09s/README.md). Pełny obraz top1 8/8, OCR 3/8, prosta miara kresek 0/8. Dwa poprawne łańcuchy odzyskane dzięki zachowaniu konkurencyjnych hipotez. Bez promocji; S09t wspólny kosz i cofanie.
+
 **S09r · v0.10.22 · 18 grudnia 2026.** [Pięć możliwości i brak sąsiada](docs/S09r/README.md). Top3 pełne 15/16, OCR 14/16, prosta miara kresek 11/16; bez promocji. S09s: łańcuchy wielostykowe przy tym samym budżecie.
 
 **S09q · v0.10.21 · 18 grudnia 2026.** [Kontekst słów przy znanym kluczu](docs/S09q/README.md). Pełny obraz 16/16, wąski pas 16/16 odmów. Pozytywna kontrola mechanizmu, bez promocji S09i. S09r: kandydaci i przecięte litery.
