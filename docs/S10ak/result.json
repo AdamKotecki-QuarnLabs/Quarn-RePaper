@@ -1,0 +1,198 @@
+{
+  "stats": {
+    "base": {
+      "confirmed": 3,
+      "gained": 0,
+      "lost": 0,
+      "changed": 0
+    },
+    "agent": {
+      "confirmed": 6,
+      "gained": 4,
+      "lost": 1,
+      "changed": 5
+    },
+    "contour": {
+      "confirmed": 7,
+      "gained": 4,
+      "lost": 0,
+      "changed": 4
+    },
+    "equal": {
+      "confirmed": 5,
+      "gained": 3,
+      "lost": 1,
+      "changed": 4
+    }
+  },
+  "rows": {
+    "01": {
+      "stratum": "recover",
+      "confirmed": {
+        "A": true,
+        "B": false,
+        "C": false
+      },
+      "choices": {
+        "base": "B",
+        "agent": "B",
+        "contour": "B",
+        "equal": "B"
+      }
+    },
+    "02": {
+      "stratum": "unknown",
+      "confirmed": {
+        "A": false,
+        "B": false,
+        "C": false
+      },
+      "choices": {
+        "base": "A",
+        "agent": "A",
+        "contour": "A",
+        "equal": "A"
+      }
+    },
+    "03": {
+      "stratum": "recover",
+      "confirmed": {
+        "A": false,
+        "B": false,
+        "C": true
+      },
+      "choices": {
+        "base": "B",
+        "agent": "C",
+        "contour": "C",
+        "equal": "C"
+      }
+    },
+    "04": {
+      "stratum": "recover",
+      "confirmed": {
+        "A": false,
+        "B": false,
+        "C": true
+      },
+      "choices": {
+        "base": "A",
+        "agent": "C",
+        "contour": "C",
+        "equal": "A"
+      }
+    },
+    "05": {
+      "stratum": "recover",
+      "confirmed": {
+        "A": false,
+        "B": true,
+        "C": false
+      },
+      "choices": {
+        "base": "A",
+        "agent": "A",
+        "contour": "A",
+        "equal": "A"
+      }
+    },
+    "06": {
+      "stratum": "preserve",
+      "confirmed": {
+        "A": true,
+        "B": false,
+        "C": false
+      },
+      "choices": {
+        "base": "A",
+        "agent": "C",
+        "contour": "A",
+        "equal": "C"
+      }
+    },
+    "07": {
+      "stratum": "recover",
+      "confirmed": {
+        "A": true,
+        "B": false,
+        "C": false
+      },
+      "choices": {
+        "base": "C",
+        "agent": "A",
+        "contour": "A",
+        "equal": "A"
+      }
+    },
+    "08": {
+      "stratum": "preserve",
+      "confirmed": {
+        "A": false,
+        "B": true,
+        "C": false
+      },
+      "choices": {
+        "base": "B",
+        "agent": "B",
+        "contour": "B",
+        "equal": "B"
+      }
+    },
+    "09": {
+      "stratum": "unknown",
+      "confirmed": {
+        "A": false,
+        "B": false,
+        "C": false
+      },
+      "choices": {
+        "base": "A",
+        "agent": "A",
+        "contour": "A",
+        "equal": "A"
+      }
+    },
+    "10": {
+      "stratum": "unknown",
+      "confirmed": {
+        "A": false,
+        "B": false,
+        "C": false
+      },
+      "choices": {
+        "base": "A",
+        "agent": "A",
+        "contour": "A",
+        "equal": "A"
+      }
+    },
+    "11": {
+      "stratum": "preserve",
+      "confirmed": {
+        "A": true,
+        "B": false,
+        "C": false
+      },
+      "choices": {
+        "base": "A",
+        "agent": "A",
+        "contour": "A",
+        "equal": "A"
+      }
+    },
+    "12": {
+      "stratum": "recover",
+      "confirmed": {
+        "A": true,
+        "B": false,
+        "C": false
+      },
+      "choices": {
+        "base": "C",
+        "agent": "A",
+        "contour": "A",
+        "equal": "A"
+      }
+    }
+  }
+}

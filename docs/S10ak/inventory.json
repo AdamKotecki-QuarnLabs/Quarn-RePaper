@@ -1,0 +1,416 @@
+{
+  "puzzle2": {
+    "url": "http://www.johnculp.net/sc/dnloads/puzzle2.zip",
+    "bytes": 78275794,
+    "sha256": "c4e7ecf714f96819eb75ebb81e86155879ab677da82bae36d209b631bb12d983",
+    "scans": 3,
+    "regions": 368,
+    "review": 293,
+    "sheets": [
+      {
+        "name": "puzzle2_(1 of 3)_400dpi.tif",
+        "size": [
+          4676,
+          3609
+        ],
+        "sha256": "dfc4456252204b5cbec50494aa0d2b988415de261b9f859b4b42eb4af509e15f",
+        "regions": 124,
+        "review": 121,
+        "title": 1
+      },
+      {
+        "name": "puzzle2_(2 of 3)_400dpi.tif",
+        "size": [
+          4676,
+          3609
+        ],
+        "sha256": "838f7c452a31c308e26b0457512baf45925cf46482294921166b6c2cdc6b2ffb",
+        "regions": 163,
+        "review": 136,
+        "title": 1
+      },
+      {
+        "name": "puzzle2_(3 of 3)_400dpi.tif",
+        "size": [
+          4676,
+          3609
+        ],
+        "sha256": "8abd1dc08f2ad9f57dd8d3b909c046011c2de3fc6f20b46e2f3cc80a6bf0f566",
+        "regions": 81,
+        "review": 36,
+        "title": 1
+      }
+    ]
+  },
+  "puzzle3": {
+    "url": "http://www.johnculp.net/sc/dnloads/puzzle3.zip",
+    "bytes": 95510587,
+    "sha256": "b4d35c6283d6115eb4798dcf2c125aab5e8c2d21dc2ea5141a8986db93a9c06e",
+    "scans": 3,
+    "regions": 1105,
+    "review": 2,
+    "sheets": [
+      {
+        "name": "puzzle3_(1 of 3)_400dpi030.tif",
+        "size": [
+          4647,
+          3619
+        ],
+        "sha256": "fc12cee18b23dc892959ac766e84068dd9bea6042f757f77bbd38e6f2d9bfefa",
+        "regions": 444,
+        "review": 0,
+        "title": 1
+      },
+      {
+        "name": "puzzle3_(2 of 3)_400dpi031.tif",
+        "size": [
+          4647,
+          3590
+        ],
+        "sha256": "37ffcf5b7810e251e702c39b09b389e2ab47b88ffac2a4ed8ac37bd9e0228042",
+        "regions": 363,
+        "review": 2,
+        "title": 1
+      },
+      {
+        "name": "puzzle3_(3 of 3)_400dpi064.tif",
+        "size": [
+          4621,
+          3600
+        ],
+        "sha256": "846524ad43bab7093c438ea20a96cb3eec9206060964356ab5b4c98df3e370dc",
+        "regions": 298,
+        "review": 0,
+        "title": 1
+      }
+    ]
+  },
+  "puzzle4": {
+    "url": "http://www.johnculp.net/sc/dnloads/puzzle4.zip",
+    "bytes": 154020348,
+    "sha256": "e46a2e4d34a6cdfad82ea8f4a1787622c7e47f92647dcf53bb0e24c5209c3c8e",
+    "scans": 7,
+    "regions": 2308,
+    "review": 2,
+    "sheets": [
+      {
+        "name": "puzzle4_(1 of 7)_400dpi033.tif",
+        "size": [
+          4647,
+          3571
+        ],
+        "sha256": "8fa94d92c2dc368ca7769b1baedc8b565a38261d2f0b3a8c085a1b93960496f2",
+        "regions": 282,
+        "review": 0,
+        "title": 1
+      },
+      {
+        "name": "puzzle4_(2 of 7)_400dpi034.tif",
+        "size": [
+          4647,
+          3571
+        ],
+        "sha256": "e248f7d889df55e95d878ed502a90c8ceb74716fb42f3de9fb5e05622e3c6475",
+        "regions": 305,
+        "review": 1,
+        "title": 0
+      },
+      {
+        "name": "puzzle4_(3 of 7)_400dpi035.tif",
+        "size": [
+          4647,
+          3571
+        ],
+        "sha256": "5901295c81aa0b4661d2361ab858e3ff4ff7df7e6f1e6cb197924de5feb7cb7a",
+        "regions": 390,
+        "review": 0,
+        "title": 1
+      },
+      {
+        "name": "puzzle4_(4 of 7)_400dpi065.tif",
+        "size": [
+          4621,
+          3600
+        ],
+        "sha256": "f034ede2cb7bee8a3ae61121450b6718e7462440e4d5f87ba14679f9aa5feb34",
+        "regions": 417,
+        "review": 0,
+        "title": 1
+      },
+      {
+        "name": "puzzle4_(5 of 7)_400dpi037.tif",
+        "size": [
+          4647,
+          3609
+        ],
+        "sha256": "b42c87d7ff2453dc08941f70c7dd2f5ec5721f1743410877ea2b06511b118023",
+        "regions": 442,
+        "review": 0,
+        "title": 1
+      },
+      {
+        "name": "puzzle4_(6 of 7)_400dpi038.tif",
+        "size": [
+          4647,
+          3609
+        ],
+        "sha256": "aa71546c0d03469adbb684c759e02a8fb27edcf0f520423e1be51cc5a23a4197",
+        "regions": 367,
+        "review": 0,
+        "title": 1
+      },
+      {
+        "name": "puzzle4_(7 of 7)_400dpi039.tif",
+        "size": [
+          4647,
+          3609
+        ],
+        "sha256": "2dcf25013880b5e3a25b26f93ea07050e382453c52b10de053cdb857bd8f983c",
+        "regions": 105,
+        "review": 1,
+        "title": 0
+      }
+    ]
+  },
+  "puzzle5": {
+    "url": "http://www.johnculp.net/sc/dnloads/puzzle5.zip",
+    "bytes": 440017362,
+    "sha256": "a05620544267ec362cd746a8bfb585aac498d88d00928629ef871390620fcf3a",
+    "scans": 20,
+    "regions": 6232,
+    "review": 2,
+    "sheets": [
+      {
+        "name": "puzzle5_(1 of 20)_400dpi.tif",
+        "size": [
+          4647,
+          3609
+        ],
+        "sha256": "0319ba823e504903c12623e5b113f126211f890af6370e7ee14c990582830ca7",
+        "regions": 319,
+        "review": 0,
+        "title": 1
+      },
+      {
+        "name": "puzzle5_(10 of 20)_400dpi.tif",
+        "size": [
+          4647,
+          3609
+        ],
+        "sha256": "4ef90cbc2fd9bac771f4d8b2b2f8fe7535af3d95ab6e08854ec658e0b3719316",
+        "regions": 307,
+        "review": 0,
+        "title": 1
+      },
+      {
+        "name": "puzzle5_(11 of 20)_400dpi.tif",
+        "size": [
+          4647,
+          3609
+        ],
+        "sha256": "0d13c65f2ec0b9ae7579968bc714b006eb05cef44d6a70cb2e89f9cd8d9663cc",
+        "regions": 311,
+        "review": 0,
+        "title": 1
+      },
+      {
+        "name": "puzzle5_(12 of 20)_400dpi.tif",
+        "size": [
+          4647,
+          3609
+        ],
+        "sha256": "a99b8c209f308af6eb92803bb9d4001f5dfb4622adeb38c1dfd06e249033910e",
+        "regions": 319,
+        "review": 0,
+        "title": 1
+      },
+      {
+        "name": "puzzle5_(13 of 20)_400dpi.tif",
+        "size": [
+          4647,
+          3609
+        ],
+        "sha256": "eff8318df467aae612f49e8db936e20577a6ea6bb4f5546881f5be238207fd76",
+        "regions": 318,
+        "review": 0,
+        "title": 1
+      },
+      {
+        "name": "puzzle5_(14 of 20)_400dpi.tif",
+        "size": [
+          4647,
+          3609
+        ],
+        "sha256": "d8971921be0628bd633833af0410e3d045ef9bdbc192dced5efcdbb8bf797957",
+        "regions": 309,
+        "review": 0,
+        "title": 1
+      },
+      {
+        "name": "puzzle5_(15 of 20)_400dpi.tif",
+        "size": [
+          4647,
+          3609
+        ],
+        "sha256": "6844f2ff5098124abbc46f2d726b9ee145ca5f6426b32d2820a3185d9bfb8087",
+        "regions": 330,
+        "review": 0,
+        "title": 1
+      },
+      {
+        "name": "puzzle5_(16 of 20)_400dpi.tif",
+        "size": [
+          4647,
+          3609
+        ],
+        "sha256": "b1f6f39a8063373155629244a5a793b91f9b9b62c4b24913461c9ac4b4db0a1d",
+        "regions": 307,
+        "review": 0,
+        "title": 1
+      },
+      {
+        "name": "puzzle5_(17 of 20)_400dpi.tif",
+        "size": [
+          4647,
+          3609
+        ],
+        "sha256": "0518df88d6308999d6d1a065f06c776c412abf685867dac1db70ee1e700760ef",
+        "regions": 318,
+        "review": 0,
+        "title": 1
+      },
+      {
+        "name": "puzzle5_(18 of 20)_400dpi.tif",
+        "size": [
+          4647,
+          3609
+        ],
+        "sha256": "7c6a22d61dda0873e158d8d93bf67f72566dd5074bcaa37e43def7317b3064c4",
+        "regions": 309,
+        "review": 0,
+        "title": 1
+      },
+      {
+        "name": "puzzle5_(19 of 20)_400dpi.tif",
+        "size": [
+          4647,
+          3609
+        ],
+        "sha256": "2a06219480d9226726997d1eb7a9ed369c48d34f56e18f0e66a1c505ce34d503",
+        "regions": 309,
+        "review": 0,
+        "title": 1
+      },
+      {
+        "name": "puzzle5_(2 of 20)_400dpi.tif",
+        "size": [
+          4647,
+          3609
+        ],
+        "sha256": "fc05187bc116db74cf5bbb72650ef88b9aa34684d2f60a6ccab35813f79968ab",
+        "regions": 309,
+        "review": 0,
+        "title": 1
+      },
+      {
+        "name": "puzzle5_(20 of 20)_400dpi.tif",
+        "size": [
+          4647,
+          3609
+        ],
+        "sha256": "bd51c45df782d666e0f9de6ce1e10d7d61b60c21b8198c359f03140cb5892434",
+        "regions": 273,
+        "review": 0,
+        "title": 1
+      },
+      {
+        "name": "puzzle5_(3 of 20)_400dpi.tif",
+        "size": [
+          4647,
+          3609
+        ],
+        "sha256": "0d188d27ae3b1c3242c80a702d7711c14393d87b680c9418df6cc4e84b04be3b",
+        "regions": 308,
+        "review": 0,
+        "title": 1
+      },
+      {
+        "name": "puzzle5_(4 of 20)_400dpi.tif",
+        "size": [
+          4647,
+          3609
+        ],
+        "sha256": "deb17e5de5a032a79bde1ca46611fb07f5222a3cfc789b3fcfdb961504858fd3",
+        "regions": 322,
+        "review": 0,
+        "title": 1
+      },
+      {
+        "name": "puzzle5_(5 of 20)_400dpi.tif",
+        "size": [
+          4647,
+          3609
+        ],
+        "sha256": "fbeb346e5abd1fa9140826dab7d0eec42710519b6b84dceddf792820a76ec194",
+        "regions": 319,
+        "review": 1,
+        "title": 1
+      },
+      {
+        "name": "puzzle5_(6 of 20)_400dpi.tif",
+        "size": [
+          4647,
+          3609
+        ],
+        "sha256": "b716c2a96f9c28a6aa1d2d166e1610c844f03cfff50e9bee83fc306d65a553ad",
+        "regions": 314,
+        "review": 1,
+        "title": 1
+      },
+      {
+        "name": "puzzle5_(7 of 20)_400dpi.tif",
+        "size": [
+          4647,
+          3609
+        ],
+        "sha256": "47da1d7996374b1e4719c48f3db289a97f354f91c0925356794eac5dc7927bd8",
+        "regions": 316,
+        "review": 0,
+        "title": 1
+      },
+      {
+        "name": "puzzle5_(8 of 20)_400dpi.tif",
+        "size": [
+          4647,
+          3609
+        ],
+        "sha256": "4fa379cd18725a1b769708ff080dd3274c9de532ed73b8b628ef0429665b02ec",
+        "regions": 307,
+        "review": 0,
+        "title": 1
+      },
+      {
+        "name": "puzzle5_(9 of 20)_400dpi.tif",
+        "size": [
+          4647,
+          3609
+        ],
+        "sha256": "a65526641a06dbf30b4ee65a17c560d7061bcdea1bf43b06368a9c03b2ae0334",
+        "regions": 308,
+        "review": 0,
+        "title": 1
+      }
+    ]
+  },
+  "DocDataset": {
+    "url": "https://www.ece.lsu.edu/xinli/DocReassembly/data/DocDataset.zip",
+    "bytes": 59576097,
+    "sha256": "d00ca3aabff4d099f716cc5f98ac9bef9e841bd2a891f8303e44cd27271ee364",
+    "groups": {
+      "real1_27": 27,
+      "real2_56": 56,
+      "real3_39": 39
+    },
+    "physical_strips": 122
+  }
+}

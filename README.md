@@ -2,6 +2,8 @@
 
 Projekt badawczy QuarnLabs. Badamy, jak odtwarzać dokumenty z fragmentów papieru i jak wskazać, które części wyniku da się potwierdzić na skanach. Każde połączenie powinno dać się sprawdzić w materiale źródłowym. Brakująca treść pozostaje luką.
 
+**S10ak · v0.10.65 · 18 grudnia 2026.** [Replikacja i nowe dane](docs/S10ak/README.md). Ślepo 3→6, obrys 7 bez utraty, średnia 5. Pobrano DARPA 2–5: 33 skany, 10 013 obszarów wstępnie; DocDataset 122 paski. Bez promocji.
+
 **S10aj · v0.10.64 · 18 grudnia 2026.** [Perturbacje styków](docs/S10aj/README.md). 4248 hipotez; atrament 34/36 kontroli pozycji, top1 1/72. Retrospektywnie obrys 7/9 dla AH, bez utraty lidera. 544/544 testów. Bez promocji.
 
 **S10ai · v0.10.63 · 18 grudnia 2026.** [Weryfikator](docs/S10ai/README.md). Akceptacja 7/7 podmian, 6 potwierdzeń bez zmian, utrata 1 lidera pozostaje. 538/538 testów. Bez promocji.

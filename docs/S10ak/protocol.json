@@ -1,0 +1,20 @@
+{
+  "gates": [
+    "contour",
+    "equal"
+  ],
+  "comparison": "strictly greater; absent or abstain retains rank1",
+  "pool_counts": {
+    "recover": 10,
+    "preserve": 6,
+    "unknown": 296
+  },
+  "counts": {
+    "recover": 6,
+    "preserve": 3,
+    "unknown": 3
+  },
+  "excluded_prior_pairs": 36,
+  "selection": "key-enriched diagnostic; not population accuracy",
+  "source_hash": "a3bd93155de72e881097e831f110502e7c973c9c1de9a9fca43b75c3d46c113a"
+}
