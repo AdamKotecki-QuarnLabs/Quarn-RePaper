@@ -1,0 +1,11 @@
+0.0_two_orient 0 41 2.4
+0.0_two_orient 10 41 6.4
+0.0_two_orient 20 41 9.6
+0.0_two_orient 30 41 11.3
+0.0_two_orient 40 41 12.4
+1.0_two_orient 0 41 12.5
+1.0_two_orient 10 41 13.5
+1.0_two_orient 20 41 14.4
+1.0_two_orient 30 41 15.3
+1.0_two_orient 40 41 16.1
+{'0.0_two_orient': {'hypotheses': 1476, 'with_layout': 757}, '1.0_two_orient': {'hypotheses': 1474, 'with_layout': 826}} visits 47116 elapsed 16.1

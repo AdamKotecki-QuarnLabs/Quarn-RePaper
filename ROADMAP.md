@@ -110,7 +110,8 @@
 | S10at · zakończony pilot | Lokalne zdarzenia kreski | [Raport](docs/S10at/README.md): P4 top200 ID 9→17/44, aligned 7→13, regresja P2/P3. Bez promocji. |
 | S10au · zakończony pilot | Warunkowa alokacja kandydatów | [Raport](docs/S10au/README.md): 59→50/116 przy jednej wybranej orientacji i 3 lagach; brak promocji. |
 | S10av · zakończony pilot | Rozdział budżetu orientacji i przesunięć | [Raport](docs/S10av/README.md): P4 vote 6→12/44 w puli, color global top3 12→14, top1 8→6. Bez promocji. |
-| S10aw · następny | Konkurencyjne geometrie w kontekście wieloelementowym | Zachować warianty, domknięcie XY i kolizje; równy budżet, top3/top1. P5 po bramce. |
+| S10aw · zakończony pilot | Konkurencyjne geometrie w kontekście wieloelementowym | [Raport](docs/S10aw/README.md): 8109 hipotez, 5026 z kontekstem; color top3 14→10. Bez promocji. |
+| S10ax · następny | Walidacja pionowych styków | Odrębny częściowy klucz P2/P3/P4 z rejestracji i niezależnej kontroli; pomiar top4/12/50 i przesunięcia. P5 po bramce. |
 | S10d · następna bramka, oczekuje na skany | Fizyczna próba S10a | [Kryteria i procedura](docs/S10v/GATE.md); niezależny klucz, zamrożone predykcje przed oceną. |
 | S10 · walidacja fizyczna, wcześniej S09 | Czy wyniki utrzymują się na prawdziwych ścinkach krzyżowych z oryginałami i zweryfikowanym kluczem? | Wynik końcowy, czas od przygotowania do weryfikacji, decyzja produktowa. |
 
