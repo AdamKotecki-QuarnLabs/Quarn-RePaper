@@ -1,0 +1,14 @@
+{
+  "A": {
+    "choice": "W",
+    "accept_whole": false
+  },
+  "B": {
+    "choice": "U",
+    "accept_whole": false
+  },
+  "C": {
+    "choice": "NONE",
+    "accept_whole": false
+  }
+}

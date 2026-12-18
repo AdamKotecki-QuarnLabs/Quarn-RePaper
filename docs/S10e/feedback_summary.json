@@ -1,0 +1,56 @@
+{
+  "A": {
+    "choice": "X",
+    "operations": [
+      {
+        "kind": "row_block_shift",
+        "page": 1,
+        "index": 1,
+        "other": 2,
+        "shift": -1
+      },
+      {
+        "kind": "row_block_shift",
+        "page": 1,
+        "index": 3,
+        "other": 4,
+        "shift": -2
+      }
+    ]
+  },
+  "B": {
+    "choice": "Y",
+    "operations": [
+      {
+        "kind": "row_block_shift",
+        "page": 1,
+        "index": 1,
+        "other": 2,
+        "shift": 1
+      },
+      {
+        "kind": "row_shift",
+        "page": 1,
+        "index": 3,
+        "shift": 3
+      },
+      {
+        "kind": "row_shift",
+        "page": 1,
+        "index": 4,
+        "shift": 2
+      },
+      {
+        "kind": "row_block_shift",
+        "page": 1,
+        "index": 5,
+        "other": 6,
+        "shift": 2
+      }
+    ]
+  },
+  "C": {
+    "choice": "NONE",
+    "operations": []
+  }
+}
