@@ -1,0 +1,64 @@
+{
+  "all_positive_margin": {
+    "line": 2681,
+    "ink": 3414,
+    "contour": 1552,
+    "equal": 3505
+  },
+  "posthoc_ah_gate": {
+    "baseline": {
+      "accepted": 0,
+      "gain": 0,
+      "loss": 0,
+      "confirmed": 3
+    },
+    "line": {
+      "accepted": 5,
+      "gain": 3,
+      "loss": 1,
+      "confirmed": 5
+    },
+    "ink": {
+      "accepted": 4,
+      "gain": 3,
+      "loss": 0,
+      "confirmed": 6
+    },
+    "contour": {
+      "accepted": 6,
+      "gain": 4,
+      "loss": 0,
+      "confirmed": 7
+    },
+    "equal": {
+      "accepted": 5,
+      "gain": 4,
+      "loss": 0,
+      "confirmed": 7
+    },
+    "margin_line": {
+      "accepted": 4,
+      "gain": 1,
+      "loss": 1,
+      "confirmed": 3
+    },
+    "margin_ink": {
+      "accepted": 4,
+      "gain": 3,
+      "loss": 0,
+      "confirmed": 6
+    },
+    "margin_contour": {
+      "accepted": 4,
+      "gain": 2,
+      "loss": 0,
+      "confirmed": 5
+    },
+    "margin_equal": {
+      "accepted": 5,
+      "gain": 4,
+      "loss": 0,
+      "confirmed": 7
+    }
+  }
+}

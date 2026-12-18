@@ -1,0 +1,87 @@
+{
+  "rank": {
+    "baseline": {
+      "top1": 21,
+      "top3": 25,
+      "top12": 34,
+      "directions12": 36
+    },
+    "line": {
+      "top1": 7,
+      "top3": 19,
+      "top12": 34,
+      "directions12": 36
+    },
+    "ink": {
+      "top1": 1,
+      "top3": 7,
+      "top12": 34,
+      "directions12": 36
+    },
+    "contour": {
+      "top1": 18,
+      "top3": 26,
+      "top12": 34,
+      "directions12": 36
+    },
+    "equal": {
+      "top1": 12,
+      "top3": 25,
+      "top12": 34,
+      "directions12": 36
+    },
+    "margin_line": {
+      "top1": 1,
+      "top3": 5,
+      "top12": 34,
+      "directions12": 36
+    },
+    "margin_ink": {
+      "top1": 2,
+      "top3": 11,
+      "top12": 34,
+      "directions12": 36
+    },
+    "margin_contour": {
+      "top1": 15,
+      "top3": 25,
+      "top12": 34,
+      "directions12": 36
+    },
+    "margin_equal": {
+      "top1": 8,
+      "top3": 12,
+      "top12": 34,
+      "directions12": 36
+    }
+  },
+  "shift": {
+    "line": {
+      "n": 36,
+      "nominal_beats_all": 23,
+      "local_beats_all": 25,
+      "median_margin": 0.04378134825517288
+    },
+    "ink": {
+      "n": 36,
+      "nominal_beats_all": 34,
+      "local_beats_all": 34,
+      "median_margin": 0.5882549551777675
+    },
+    "contour": {
+      "n": 36,
+      "nominal_beats_all": 27,
+      "local_beats_all": 27,
+      "median_margin": 0.05163610632482868
+    },
+    "equal": {
+      "n": 36,
+      "nominal_beats_all": 34,
+      "local_beats_all": 34,
+      "median_margin": 0.23713888517130377
+    }
+  },
+  "known_candidates": 36,
+  "n": 4248,
+  "scored": 4248
+}

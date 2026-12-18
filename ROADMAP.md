@@ -97,7 +97,8 @@
 | S10ag · pilot fizyczny | Wartość kontekstu pięciu ścinków | [Raport](docs/S10ag/README.md): 2 vs 2 potwierdzone styki, oba już liderami. Bez promocji. |
 | S10ah · pilot fizyczny | Diagnostyka odzyskiwania alternatywy | [Raport](docs/S10ah/README.md): 3→6 lokalnie, 3→4 kontekst; utrata 1 potwierdzonego lidera. Bez promocji. |
 | S10ai · pilot fizyczny | Weryfikacja podmiany | [Raport](docs/S10ai/README.md): 7/7 zaakceptowanych, 6 potwierdzeń, utrata lidera pozostaje. Bez promocji. |
-| S10aj · otwarty | Fizyczna kontrola perturbacji | Lokalne dowody z pikseli i stabilność przesunięć, bez strojenia na AH04. |
+| S10aj · pilot fizyczny | Fizyczna kontrola perturbacji | [Raport](docs/S10aj/README.md): 34/36 kontroli położenia dla atramentu; AH retrospektywnie 7/9. Bez promocji. |
+| S10ak · otwarty | Replikacja dowodu fizycznego | Zamrożone reguły obrys/średnia, ślepa próba na innych parach, bez dostrajania. |
 | S10d · następna bramka, oczekuje na skany | Fizyczna próba S10a | [Kryteria i procedura](docs/S10v/GATE.md); niezależny klucz, zamrożone predykcje przed oceną. |
 | S10 · walidacja fizyczna, wcześniej S09 | Czy wyniki utrzymują się na prawdziwych ścinkach krzyżowych z oryginałami i zweryfikowanym kluczem? | Wynik końcowy, czas od przygotowania do weryfikacji, decyzja produktowa. |
 
