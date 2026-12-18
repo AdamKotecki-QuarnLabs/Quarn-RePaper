@@ -2,6 +2,8 @@
 
 Projekt badawczy QuarnLabs. Badamy, jak odtwarzać dokumenty z fragmentów papieru i jak wskazać, które części wyniku da się potwierdzić na skanach. Każde połączenie powinno dać się sprawdzić w materiale źródłowym. Brakująca treść pozostaje luką.
 
+**S09q · v0.10.21 · 18 grudnia 2026.** [Kontekst słów przy znanym kluczu](docs/S09q/README.md). Pełny obraz 16/16, wąski pas 16/16 odmów. Pozytywna kontrola mechanizmu, bez promocji S09i. S09r: kandydaci i przecięte litery.
+
 **S09p · v0.10.20 · 18 grudnia 2026.** [Pismo kontra geometria](docs/S09p/README.md). 16 dopasowanych par, pełny obraz 12 wystąpień i 9 różnych styków, kontrola 11 i 8; faza oraz losowanie też 12 wystąpień. Bez promocji; potrzeba pełnego klucza i izolacji kontekstu tekstowego.
 
 **S09o · v0.10.19 · 18 grudnia 2026.** [Porównanie różnic](docs/S09o/README.md). Terra rozstrzyga 12/12 zamiast 4/12, 9 vs 7 wystąpień znanych styków, ale prosta preferencja poziomych styków też daje 9. Bez promocji; S09p izoluje wpływ tekstu.

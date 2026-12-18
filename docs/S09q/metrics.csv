@@ -1,0 +1,7 @@
+arm,source,n,correct,incorrect,abstain,accuracy_all,accuracy_decided,p_one_sided,identical_T,swap_consistent
+full,all,16,16,0,0,1.0,1.0,1.52587890625e-05,4,4
+full,D2,8,8,0,0,1.0,1.0,0.00390625,,
+full,Ranca,8,8,0,0,1.0,1.0,0.00390625,,
+local,all,16,0,0,16,0.0,,,4,4
+local,D2,8,0,0,8,0.0,,,,
+local,Ranca,8,0,0,8,0.0,,,,

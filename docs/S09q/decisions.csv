@@ -1,0 +1,49 @@
+arm,id,source,kind,expected,choice,evidence,reason
+full,1,Ranca/p01.png,main,B,B,text,zu erwerben
+full,2,D2/integral/D001.TIF,main,A,A,text,the Covenants
+full,3,D2/integral/D001.TIF,main,A,A,text,"replacement, which"
+full,4,D2/integral/D001.TIF,main,A,A,text,shall not bear interest
+full,5,Ranca/p01.png,main,B,B,text,"Wirtschaft, speziell"
+full,6,Ranca/p01.png,main,B,B,text,Information & Knowledge
+full,7,Ranca/p01.png,main,B,B,text,interdisziplinär ausgebildeten
+full,8,Ranca/p01.png,main,B,B,text,Rate der Studienabbrecher
+full,9,D2/integral/D001.TIF,main,A,A,text,each calendar year
+full,10,D2/integral/D001.TIF,main,B,B,text,called as expeditious
+full,11,Ranca/p01.png,main,A,A,text,aktuellen Trends
+full,12,D2/integral/D001.TIF,main,B,B,text,shall be submitted
+full,13,Ranca/p01.png,main,B,B,text,Software & Information
+full,14,Ranca/p01.png,main,A,A,text,Masterstudien. Diese
+full,15,D2/integral/D001.TIF,main,B,B,text,Reserve for deferred maintenance
+full,16,D2/integral/D001.TIF,main,B,B,text,maintenance which occurs
+full,17,D2/integral/D001.TIF,identical,T,T,none,Same visible wording
+full,18,Ranca/p01.png,identical,T,T,none,Same visible wording
+full,19,D2/integral/D001.TIF,identical,T,T,none,Same visible wording
+full,20,Ranca/p01.png,identical,T,T,none,Same visible wording
+full,21,D2/integral/D001.TIF,swap,B,B,text,"replacement, which"
+full,22,Ranca/p01.png,swap,A,A,text,interdisziplinär ausgebildeten
+full,23,Ranca/p01.png,swap,B,B,text,aktuellen Trends
+full,24,D2/integral/D001.TIF,swap,A,A,text,Reserve for deferred maintenance
+local,1,Ranca/p01.png,main,B,T,none,Only blank panels and seam markers visible.
+local,2,D2/integral/D001.TIF,main,A,T,none,Only blank panels and seam markers visible.
+local,3,D2/integral/D001.TIF,main,A,T,none,Only blank panels and seam markers visible.
+local,4,D2/integral/D001.TIF,main,A,T,none,Only blank panels and seam markers visible.
+local,5,Ranca/p01.png,main,B,T,none,Only blank panels and seam markers visible.
+local,6,Ranca/p01.png,main,B,T,none,Only blank panels and seam markers visible.
+local,7,Ranca/p01.png,main,B,T,none,Only blank panels and seam markers visible.
+local,8,Ranca/p01.png,main,B,T,none,Only blank panels and seam markers visible.
+local,9,D2/integral/D001.TIF,main,A,T,none,Only blank panels and seam markers visible.
+local,10,D2/integral/D001.TIF,main,B,T,none,Only blank panels and seam markers visible.
+local,11,Ranca/p01.png,main,A,T,none,Only blank panels and seam markers visible.
+local,12,D2/integral/D001.TIF,main,B,T,none,Only blank panels and seam markers visible.
+local,13,Ranca/p01.png,main,B,T,none,Only blank panels and seam markers visible.
+local,14,Ranca/p01.png,main,A,T,none,Only blank panels and seam markers visible.
+local,15,D2/integral/D001.TIF,main,B,T,none,Only blank panels and seam markers visible.
+local,16,D2/integral/D001.TIF,main,B,T,none,Only blank panels and seam markers visible.
+local,17,D2/integral/D001.TIF,identical,T,T,none,Only blank panels and seam markers visible.
+local,18,Ranca/p01.png,identical,T,T,none,Only blank panels and seam markers visible.
+local,19,D2/integral/D001.TIF,identical,T,T,none,Only blank panels and seam markers visible.
+local,20,Ranca/p01.png,identical,T,T,none,Only blank panels and seam markers visible.
+local,21,D2/integral/D001.TIF,swap,B,T,none,Only blank panels and seam markers visible.
+local,22,Ranca/p01.png,swap,A,T,none,Only blank panels and seam markers visible.
+local,23,Ranca/p01.png,swap,B,T,none,Only blank panels and seam markers visible.
+local,24,D2/integral/D001.TIF,swap,A,T,none,Only blank panels and seam markers visible.
