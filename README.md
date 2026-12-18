@@ -2,6 +2,8 @@
 
 Projekt badawczy QuarnLabs. Badamy, jak odtwarzać dokumenty z fragmentów papieru i jak wskazać, które części wyniku da się potwierdzić na skanach. Każde połączenie powinno dać się sprawdzić w materiale źródłowym. Brakująca treść pozostaje luką.
 
+**S09y · v0.10.29 · 18 grudnia 2026.** [Niezależna bramka](docs/S09y/README.md). 10 poprawnych akceptacji zachowanych, błędne 2→0, 21/21 odmów przy brakach; oba tryby audytu zgodne. Bez promocji; S10a pakiet walidacji fizycznej.
+
 **S09x · v0.10.28 · 18 grudnia 2026.** [Ochrona budżetu](docs/S09x/README.md). Top1 6/9 przy 8+3+1 vs 4/9 w obu dynamicznych; 2/9 błędne akceptacje na brakach przy silnym vs 0/9. Bez promocji; S09y osobna weryfikacja.
 
 **S09w · v0.10.27 · 18 grudnia 2026.** [Terra w pętli](docs/S09w/README.md). Top1 4/12 w obu ramionach vs 1/12 matematyczny. Końcowe odmowy 12/12 na brakujących; 23/39 poprawnych rozwinięć z zachowanego rodzica. Bez promocji; S09x ochrona budżetu.

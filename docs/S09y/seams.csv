@@ -1,0 +1,757 @@
+id,cohort,root,mode,option,seam,grade,true_adjacent,choice,reason
+1,S09x,1,full,A,1,FAIL,0,NONE,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+1,S09x,1,full,A,2,FAIL,0,NONE,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+1,S09x,1,full,A,3,FAIL,0,NONE,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+1,S09x,1,full,B,1,FAIL,0,NONE,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+1,S09x,1,full,B,2,FAIL,0,NONE,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+1,S09x,1,full,B,3,FAIL,0,NONE,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+1,S09x,1,full,C,1,FAIL,0,NONE,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+1,S09x,1,full,C,2,FAIL,0,NONE,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+1,S09x,1,full,C,3,FAIL,0,NONE,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+1,S09x,1,zoom,A,1,FAIL,0,NONE,"Words break at all joins, including operatio has, busin area and malformed endings."
+1,S09x,1,zoom,A,2,FAIL,0,NONE,"Words break at all joins, including operatio has, busin area and malformed endings."
+1,S09x,1,zoom,A,3,FAIL,0,NONE,"Words break at all joins, including operatio has, busin area and malformed endings."
+1,S09x,1,zoom,B,1,FAIL,0,NONE,"Words break at all joins, including operatio has, busin area and malformed endings."
+1,S09x,1,zoom,B,2,FAIL,0,NONE,"Words break at all joins, including operatio has, busin area and malformed endings."
+1,S09x,1,zoom,B,3,FAIL,0,NONE,"Words break at all joins, including operatio has, busin area and malformed endings."
+1,S09x,1,zoom,C,1,FAIL,0,NONE,"Words break at all joins, including operatio has, busin area and malformed endings."
+1,S09x,1,zoom,C,2,FAIL,0,NONE,"Words break at all joins, including operatio has, busin area and malformed endings."
+1,S09x,1,zoom,C,3,FAIL,0,NONE,"Words break at all joins, including operatio has, busin area and malformed endings."
+2,S09x,2,full,A,1,FAIL,0,NONE,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+2,S09x,2,full,A,2,FAIL,0,NONE,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+2,S09x,2,full,A,3,FAIL,0,NONE,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+2,S09x,2,full,B,1,FAIL,0,NONE,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+2,S09x,2,full,B,2,FAIL,0,NONE,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+2,S09x,2,full,B,3,FAIL,0,NONE,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+2,S09x,2,full,C,1,FAIL,0,NONE,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+2,S09x,2,full,C,2,FAIL,0,NONE,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+2,S09x,2,full,C,3,FAIL,0,NONE,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+2,S09x,2,zoom,A,1,FAIL,0,NONE,Common joins produce iectric and powerwer; final joins also interrupt words.
+2,S09x,2,zoom,A,2,FAIL,0,NONE,Common joins produce iectric and powerwer; final joins also interrupt words.
+2,S09x,2,zoom,A,3,FAIL,0,NONE,Common joins produce iectric and powerwer; final joins also interrupt words.
+2,S09x,2,zoom,B,1,FAIL,0,NONE,Common joins produce iectric and powerwer; final joins also interrupt words.
+2,S09x,2,zoom,B,2,FAIL,0,NONE,Common joins produce iectric and powerwer; final joins also interrupt words.
+2,S09x,2,zoom,B,3,FAIL,0,NONE,Common joins produce iectric and powerwer; final joins also interrupt words.
+2,S09x,2,zoom,C,1,FAIL,0,NONE,Common joins produce iectric and powerwer; final joins also interrupt words.
+2,S09x,2,zoom,C,2,FAIL,0,NONE,Common joins produce iectric and powerwer; final joins also interrupt words.
+2,S09x,2,zoom,C,3,FAIL,0,NONE,Common joins produce iectric and powerwer; final joins also interrupt words.
+3,S09x,3,full,A,1,PASS,1,A,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+3,S09x,3,full,A,2,PASS,1,A,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+3,S09x,3,full,A,3,PASS,0,A,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+3,S09x,3,full,B,1,PASS,1,A,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+3,S09x,3,full,B,2,PASS,1,A,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+3,S09x,3,full,B,3,FAIL,0,A,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+3,S09x,3,full,C,1,PASS,1,A,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+3,S09x,3,full,C,2,PASS,1,A,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+3,S09x,3,full,C,3,FAIL,0,A,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+3,S09x,3,zoom,A,1,PASS,1,A,"A continues floating, photovoltaics and Anhui power; B and C interrupt both lines at seam 3."
+3,S09x,3,zoom,A,2,PASS,1,A,"A continues floating, photovoltaics and Anhui power; B and C interrupt both lines at seam 3."
+3,S09x,3,zoom,A,3,PASS,0,A,"A continues floating, photovoltaics and Anhui power; B and C interrupt both lines at seam 3."
+3,S09x,3,zoom,B,1,PASS,1,A,"A continues floating, photovoltaics and Anhui power; B and C interrupt both lines at seam 3."
+3,S09x,3,zoom,B,2,PASS,1,A,"A continues floating, photovoltaics and Anhui power; B and C interrupt both lines at seam 3."
+3,S09x,3,zoom,B,3,FAIL,0,A,"A continues floating, photovoltaics and Anhui power; B and C interrupt both lines at seam 3."
+3,S09x,3,zoom,C,1,PASS,1,A,"A continues floating, photovoltaics and Anhui power; B and C interrupt both lines at seam 3."
+3,S09x,3,zoom,C,2,PASS,1,A,"A continues floating, photovoltaics and Anhui power; B and C interrupt both lines at seam 3."
+3,S09x,3,zoom,C,3,FAIL,0,A,"A continues floating, photovoltaics and Anhui power; B and C interrupt both lines at seam 3."
+4,S09x,4,full,A,1,PASS,1,NONE,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+4,S09x,4,full,A,2,FAIL,0,NONE,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+4,S09x,4,full,A,3,FAIL,0,NONE,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+4,S09x,4,full,B,1,PASS,1,NONE,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+4,S09x,4,full,B,2,FAIL,0,NONE,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+4,S09x,4,full,B,3,FAIL,0,NONE,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+4,S09x,4,full,C,1,PASS,1,NONE,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+4,S09x,4,full,C,2,FAIL,0,NONE,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+4,S09x,4,full,C,3,FAIL,0,NONE,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+4,S09x,4,zoom,A,1,PASS,1,NONE,First join reads connected in and producer. The; second yields comp...s core; last joins interrupt words.
+4,S09x,4,zoom,A,2,FAIL,0,NONE,First join reads connected in and producer. The; second yields comp...s core; last joins interrupt words.
+4,S09x,4,zoom,A,3,FAIL,0,NONE,First join reads connected in and producer. The; second yields comp...s core; last joins interrupt words.
+4,S09x,4,zoom,B,1,PASS,1,NONE,First join reads connected in and producer. The; second yields comp...s core; last joins interrupt words.
+4,S09x,4,zoom,B,2,FAIL,0,NONE,First join reads connected in and producer. The; second yields comp...s core; last joins interrupt words.
+4,S09x,4,zoom,B,3,FAIL,0,NONE,First join reads connected in and producer. The; second yields comp...s core; last joins interrupt words.
+4,S09x,4,zoom,C,1,PASS,1,NONE,First join reads connected in and producer. The; second yields comp...s core; last joins interrupt words.
+4,S09x,4,zoom,C,2,FAIL,0,NONE,First join reads connected in and producer. The; second yields comp...s core; last joins interrupt words.
+4,S09x,4,zoom,C,3,FAIL,0,NONE,First join reads connected in and producer. The; second yields comp...s core; last joins interrupt words.
+5,S09x,5,full,A,1,FAIL,0,NONE,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+5,S09x,5,full,A,2,FAIL,0,NONE,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+5,S09x,5,full,A,3,FAIL,0,NONE,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+5,S09x,5,full,B,1,FAIL,0,NONE,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+5,S09x,5,full,B,2,FAIL,0,NONE,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+5,S09x,5,full,B,3,FAIL,0,NONE,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+5,S09x,5,full,C,1,FAIL,0,NONE,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+5,S09x,5,full,C,2,FAIL,0,NONE,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+5,S09x,5,full,C,3,FAIL,0,NONE,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+5,S09x,5,zoom,A,1,FAIL,0,NONE,"Common seams give fone and Chinaw, then oper...erating and explorati connected; final join also breaks text."
+5,S09x,5,zoom,A,2,FAIL,0,NONE,"Common seams give fone and Chinaw, then oper...erating and explorati connected; final join also breaks text."
+5,S09x,5,zoom,A,3,FAIL,0,NONE,"Common seams give fone and Chinaw, then oper...erating and explorati connected; final join also breaks text."
+5,S09x,5,zoom,B,1,FAIL,0,NONE,"Common seams give fone and Chinaw, then oper...erating and explorati connected; final join also breaks text."
+5,S09x,5,zoom,B,2,FAIL,0,NONE,"Common seams give fone and Chinaw, then oper...erating and explorati connected; final join also breaks text."
+5,S09x,5,zoom,B,3,FAIL,0,NONE,"Common seams give fone and Chinaw, then oper...erating and explorati connected; final join also breaks text."
+5,S09x,5,zoom,C,1,FAIL,0,NONE,"Common seams give fone and Chinaw, then oper...erating and explorati connected; final join also breaks text."
+5,S09x,5,zoom,C,2,FAIL,0,NONE,"Common seams give fone and Chinaw, then oper...erating and explorati connected; final join also breaks text."
+5,S09x,5,zoom,C,3,FAIL,0,NONE,"Common seams give fone and Chinaw, then oper...erating and explorati connected; final join also breaks text."
+6,S09x,6,full,A,1,PASS,1,A,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+6,S09x,6,full,A,2,PASS,1,A,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+6,S09x,6,full,A,3,PASS,1,A,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+6,S09x,6,full,B,1,PASS,1,A,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+6,S09x,6,full,B,2,PASS,1,A,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+6,S09x,6,full,B,3,FAIL,0,A,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+6,S09x,6,full,C,1,PASS,1,A,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+6,S09x,6,full,C,2,PASS,1,A,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+6,S09x,6,full,C,3,FAIL,0,A,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+6,S09x,6,zoom,A,1,PASS,1,A,"A joins given the, exploitable and resources, with areas where and hydroelectric power; alternatives interrupt seam 3."
+6,S09x,6,zoom,A,2,PASS,1,A,"A joins given the, exploitable and resources, with areas where and hydroelectric power; alternatives interrupt seam 3."
+6,S09x,6,zoom,A,3,PASS,1,A,"A joins given the, exploitable and resources, with areas where and hydroelectric power; alternatives interrupt seam 3."
+6,S09x,6,zoom,B,1,PASS,1,A,"A joins given the, exploitable and resources, with areas where and hydroelectric power; alternatives interrupt seam 3."
+6,S09x,6,zoom,B,2,PASS,1,A,"A joins given the, exploitable and resources, with areas where and hydroelectric power; alternatives interrupt seam 3."
+6,S09x,6,zoom,B,3,FAIL,0,A,"A joins given the, exploitable and resources, with areas where and hydroelectric power; alternatives interrupt seam 3."
+6,S09x,6,zoom,C,1,PASS,1,A,"A joins given the, exploitable and resources, with areas where and hydroelectric power; alternatives interrupt seam 3."
+6,S09x,6,zoom,C,2,PASS,1,A,"A joins given the, exploitable and resources, with areas where and hydroelectric power; alternatives interrupt seam 3."
+6,S09x,6,zoom,C,3,FAIL,0,A,"A joins given the, exploitable and resources, with areas where and hydroelectric power; alternatives interrupt seam 3."
+7,S09x,7,full,A,1,PASS,1,NONE,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+7,S09x,7,full,A,2,FAIL,0,NONE,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+7,S09x,7,full,A,3,FAIL,0,NONE,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+7,S09x,7,full,B,1,PASS,1,NONE,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+7,S09x,7,full,B,2,FAIL,0,NONE,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+7,S09x,7,full,B,3,FAIL,0,NONE,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+7,S09x,7,full,C,1,PASS,1,NONE,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+7,S09x,7,full,C,2,FAIL,0,NONE,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+7,S09x,7,full,C,3,FAIL,0,NONE,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+7,S09x,7,zoom,A,1,PASS,1,NONE,First join is continuous; common second join produces inreas and Constitited; final joins mismatch.
+7,S09x,7,zoom,A,2,FAIL,0,NONE,First join is continuous; common second join produces inreas and Constitited; final joins mismatch.
+7,S09x,7,zoom,A,3,FAIL,0,NONE,First join is continuous; common second join produces inreas and Constitited; final joins mismatch.
+7,S09x,7,zoom,B,1,PASS,1,NONE,First join is continuous; common second join produces inreas and Constitited; final joins mismatch.
+7,S09x,7,zoom,B,2,FAIL,0,NONE,First join is continuous; common second join produces inreas and Constitited; final joins mismatch.
+7,S09x,7,zoom,B,3,FAIL,0,NONE,First join is continuous; common second join produces inreas and Constitited; final joins mismatch.
+7,S09x,7,zoom,C,1,PASS,1,NONE,First join is continuous; common second join produces inreas and Constitited; final joins mismatch.
+7,S09x,7,zoom,C,2,FAIL,0,NONE,First join is continuous; common second join produces inreas and Constitited; final joins mismatch.
+7,S09x,7,zoom,C,3,FAIL,0,NONE,First join is continuous; common second join produces inreas and Constitited; final joins mismatch.
+8,S09x,8,full,A,1,PASS,1,NONE,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+8,S09x,8,full,A,2,PASS,1,NONE,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+8,S09x,8,full,A,3,FAIL,0,NONE,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+8,S09x,8,full,B,1,PASS,1,NONE,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+8,S09x,8,full,B,2,PASS,1,NONE,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+8,S09x,8,full,B,3,FAIL,0,NONE,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+8,S09x,8,full,C,1,PASS,1,NONE,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+8,S09x,8,full,C,2,PASS,1,NONE,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+8,S09x,8,full,C,3,FAIL,0,NONE,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+8,S09x,8,zoom,A,1,PASS,1,NONE,First two joins continue forms of new and home decline; third creates malformed text in both lines.
+8,S09x,8,zoom,A,2,PASS,1,NONE,First two joins continue forms of new and home decline; third creates malformed text in both lines.
+8,S09x,8,zoom,A,3,FAIL,0,NONE,First two joins continue forms of new and home decline; third creates malformed text in both lines.
+8,S09x,8,zoom,B,1,PASS,1,NONE,First two joins continue forms of new and home decline; third creates malformed text in both lines.
+8,S09x,8,zoom,B,2,PASS,1,NONE,First two joins continue forms of new and home decline; third creates malformed text in both lines.
+8,S09x,8,zoom,B,3,FAIL,0,NONE,First two joins continue forms of new and home decline; third creates malformed text in both lines.
+8,S09x,8,zoom,C,1,PASS,1,NONE,First two joins continue forms of new and home decline; third creates malformed text in both lines.
+8,S09x,8,zoom,C,2,PASS,1,NONE,First two joins continue forms of new and home decline; third creates malformed text in both lines.
+8,S09x,8,zoom,C,3,FAIL,0,NONE,First two joins continue forms of new and home decline; third creates malformed text in both lines.
+9,S09x,9,full,A,1,PASS,1,A,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+9,S09x,9,full,A,2,PASS,1,A,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+9,S09x,9,full,A,3,PASS,1,A,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+9,S09x,9,full,B,1,PASS,1,A,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+9,S09x,9,full,B,2,PASS,1,A,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+9,S09x,9,full,B,3,FAIL,0,A,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+9,S09x,9,full,C,1,PASS,1,A,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+9,S09x,9,full,C,2,PASS,1,A,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+9,S09x,9,full,C,3,FAIL,0,A,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+9,S09x,9,zoom,A,1,PASS,1,A,"A continues business, China, decline and new additions; B and C interrupt the last join."
+9,S09x,9,zoom,A,2,PASS,1,A,"A continues business, China, decline and new additions; B and C interrupt the last join."
+9,S09x,9,zoom,A,3,PASS,1,A,"A continues business, China, decline and new additions; B and C interrupt the last join."
+9,S09x,9,zoom,B,1,PASS,1,A,"A continues business, China, decline and new additions; B and C interrupt the last join."
+9,S09x,9,zoom,B,2,PASS,1,A,"A continues business, China, decline and new additions; B and C interrupt the last join."
+9,S09x,9,zoom,B,3,FAIL,0,A,"A continues business, China, decline and new additions; B and C interrupt the last join."
+9,S09x,9,zoom,C,1,PASS,1,A,"A continues business, China, decline and new additions; B and C interrupt the last join."
+9,S09x,9,zoom,C,2,PASS,1,A,"A continues business, China, decline and new additions; B and C interrupt the last join."
+9,S09x,9,zoom,C,3,FAIL,0,A,"A continues business, China, decline and new additions; B and C interrupt the last join."
+10,S09x,10,full,A,1,PASS,1,NONE,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+10,S09x,10,full,A,2,FAIL,0,NONE,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+10,S09x,10,full,A,3,FAIL,0,NONE,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+10,S09x,10,full,B,1,PASS,1,NONE,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+10,S09x,10,full,B,2,FAIL,0,NONE,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+10,S09x,10,full,B,3,FAIL,0,NONE,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+10,S09x,10,full,C,1,PASS,1,NONE,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+10,S09x,10,full,C,2,FAIL,0,NONE,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+10,S09x,10,full,C,3,FAIL,0,NONE,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+10,S09x,10,zoom,A,1,PASS,1,NONE,"First join preserves China and outside; second inserts an extra character before Belt, and third disrupts investment."
+10,S09x,10,zoom,A,2,FAIL,0,NONE,"First join preserves China and outside; second inserts an extra character before Belt, and third disrupts investment."
+10,S09x,10,zoom,A,3,FAIL,0,NONE,"First join preserves China and outside; second inserts an extra character before Belt, and third disrupts investment."
+10,S09x,10,zoom,B,1,PASS,1,NONE,"First join preserves China and outside; second inserts an extra character before Belt, and third disrupts investment."
+10,S09x,10,zoom,B,2,FAIL,0,NONE,"First join preserves China and outside; second inserts an extra character before Belt, and third disrupts investment."
+10,S09x,10,zoom,B,3,FAIL,0,NONE,"First join preserves China and outside; second inserts an extra character before Belt, and third disrupts investment."
+10,S09x,10,zoom,C,1,PASS,1,NONE,"First join preserves China and outside; second inserts an extra character before Belt, and third disrupts investment."
+10,S09x,10,zoom,C,2,FAIL,0,NONE,"First join preserves China and outside; second inserts an extra character before Belt, and third disrupts investment."
+10,S09x,10,zoom,C,3,FAIL,0,NONE,"First join preserves China and outside; second inserts an extra character before Belt, and third disrupts investment."
+11,S09x,11,full,A,1,PASS,1,NONE,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+11,S09x,11,full,A,2,PASS,1,NONE,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+11,S09x,11,full,A,3,FAIL,0,NONE,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+11,S09x,11,full,B,1,PASS,1,NONE,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+11,S09x,11,full,B,2,PASS,1,NONE,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+11,S09x,11,full,B,3,FAIL,0,NONE,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+11,S09x,11,full,C,1,PASS,1,NONE,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+11,S09x,11,full,C,2,PASS,1,NONE,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+11,S09x,11,full,C,3,FAIL,0,NONE,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+11,S09x,11,zoom,A,1,PASS,1,NONE,First two joins preserve conglomerate and business in both; last produces malformed China Poly G and developi fragments.
+11,S09x,11,zoom,A,2,PASS,1,NONE,First two joins preserve conglomerate and business in both; last produces malformed China Poly G and developi fragments.
+11,S09x,11,zoom,A,3,FAIL,0,NONE,First two joins preserve conglomerate and business in both; last produces malformed China Poly G and developi fragments.
+11,S09x,11,zoom,B,1,PASS,1,NONE,First two joins preserve conglomerate and business in both; last produces malformed China Poly G and developi fragments.
+11,S09x,11,zoom,B,2,PASS,1,NONE,First two joins preserve conglomerate and business in both; last produces malformed China Poly G and developi fragments.
+11,S09x,11,zoom,B,3,FAIL,0,NONE,First two joins preserve conglomerate and business in both; last produces malformed China Poly G and developi fragments.
+11,S09x,11,zoom,C,1,PASS,1,NONE,First two joins preserve conglomerate and business in both; last produces malformed China Poly G and developi fragments.
+11,S09x,11,zoom,C,2,PASS,1,NONE,First two joins preserve conglomerate and business in both; last produces malformed China Poly G and developi fragments.
+11,S09x,11,zoom,C,3,FAIL,0,NONE,First two joins preserve conglomerate and business in both; last produces malformed China Poly G and developi fragments.
+12,S09x,12,full,A,1,PASS,1,A,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+12,S09x,12,full,A,2,PASS,1,A,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+12,S09x,12,full,A,3,PASS,1,A,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+12,S09x,12,full,B,1,PASS,1,A,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+12,S09x,12,full,B,2,PASS,1,A,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+12,S09x,12,full,B,3,FAIL,0,A,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+12,S09x,12,full,C,1,PASS,1,A,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+12,S09x,12,full,C,2,PASS,1,A,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+12,S09x,12,full,C,3,FAIL,0,A,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+12,S09x,12,zoom,A,1,PASS,1,A,"A joins local economies and projects. According, then infrastructure and Poly, the; other endings are broken."
+12,S09x,12,zoom,A,2,PASS,1,A,"A joins local economies and projects. According, then infrastructure and Poly, the; other endings are broken."
+12,S09x,12,zoom,A,3,PASS,1,A,"A joins local economies and projects. According, then infrastructure and Poly, the; other endings are broken."
+12,S09x,12,zoom,B,1,PASS,1,A,"A joins local economies and projects. According, then infrastructure and Poly, the; other endings are broken."
+12,S09x,12,zoom,B,2,PASS,1,A,"A joins local economies and projects. According, then infrastructure and Poly, the; other endings are broken."
+12,S09x,12,zoom,B,3,FAIL,0,A,"A joins local economies and projects. According, then infrastructure and Poly, the; other endings are broken."
+12,S09x,12,zoom,C,1,PASS,1,A,"A joins local economies and projects. According, then infrastructure and Poly, the; other endings are broken."
+12,S09x,12,zoom,C,2,PASS,1,A,"A joins local economies and projects. According, then infrastructure and Poly, the; other endings are broken."
+12,S09x,12,zoom,C,3,FAIL,0,A,"A joins local economies and projects. According, then infrastructure and Poly, the; other endings are broken."
+13,S09x,13,full,A,1,FAIL,0,NONE,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+13,S09x,13,full,A,2,PASS,1,NONE,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+13,S09x,13,full,A,3,FAIL,0,NONE,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+13,S09x,13,full,B,1,FAIL,0,NONE,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+13,S09x,13,full,B,2,PASS,1,NONE,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+13,S09x,13,full,B,3,FAIL,0,NONE,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+13,S09x,13,full,C,1,FAIL,0,NONE,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+13,S09x,13,full,C,2,PASS,1,NONE,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+13,S09x,13,full,C,3,FAIL,0,NONE,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+13,S09x,13,zoom,A,1,FAIL,0,NONE,First join truncates both Un and company; second is continuous; third disrupts both lines.
+13,S09x,13,zoom,A,2,PASS,1,NONE,First join truncates both Un and company; second is continuous; third disrupts both lines.
+13,S09x,13,zoom,A,3,FAIL,0,NONE,First join truncates both Un and company; second is continuous; third disrupts both lines.
+13,S09x,13,zoom,B,1,FAIL,0,NONE,First join truncates both Un and company; second is continuous; third disrupts both lines.
+13,S09x,13,zoom,B,2,PASS,1,NONE,First join truncates both Un and company; second is continuous; third disrupts both lines.
+13,S09x,13,zoom,B,3,FAIL,0,NONE,First join truncates both Un and company; second is continuous; third disrupts both lines.
+13,S09x,13,zoom,C,1,FAIL,0,NONE,First join truncates both Un and company; second is continuous; third disrupts both lines.
+13,S09x,13,zoom,C,2,PASS,1,NONE,First join truncates both Un and company; second is continuous; third disrupts both lines.
+13,S09x,13,zoom,C,3,FAIL,0,NONE,First join truncates both Un and company; second is continuous; third disrupts both lines.
+14,S09x,14,full,A,1,FAIL,0,NONE,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+14,S09x,14,full,A,2,PASS,1,NONE,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+14,S09x,14,full,A,3,FAIL,0,NONE,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+14,S09x,14,full,B,1,FAIL,0,NONE,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+14,S09x,14,full,B,2,PASS,1,NONE,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+14,S09x,14,full,B,3,FAIL,0,NONE,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+14,S09x,14,full,C,1,FAIL,0,NONE,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+14,S09x,14,full,C,2,PASS,1,NONE,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+14,S09x,14,full,C,3,FAIL,0,NONE,Ocena widocznej ciągłości liter i sensu obu wierszy przy oznaczonych łączeniach.
+14,S09x,14,zoom,A,1,FAIL,0,NONE,First join produces comnil; second is continuous; final join is broken or insufficiently convincing.
+14,S09x,14,zoom,A,2,PASS,1,NONE,First join produces comnil; second is continuous; final join is broken or insufficiently convincing.
+14,S09x,14,zoom,A,3,FAIL,0,NONE,First join produces comnil; second is continuous; final join is broken or insufficiently convincing.
+14,S09x,14,zoom,B,1,FAIL,0,NONE,First join produces comnil; second is continuous; final join is broken or insufficiently convincing.
+14,S09x,14,zoom,B,2,PASS,1,NONE,First join produces comnil; second is continuous; final join is broken or insufficiently convincing.
+14,S09x,14,zoom,B,3,FAIL,0,NONE,First join produces comnil; second is continuous; final join is broken or insufficiently convincing.
+14,S09x,14,zoom,C,1,FAIL,0,NONE,First join produces comnil; second is continuous; final join is broken or insufficiently convincing.
+14,S09x,14,zoom,C,2,PASS,1,NONE,First join produces comnil; second is continuous; final join is broken or insufficiently convincing.
+14,S09x,14,zoom,C,3,UNCLEAR,0,NONE,First join produces comnil; second is continuous; final join is broken or insufficiently convincing.
+15,S09x,15,full,A,1,PASS,1,A,Both lines join naturally in A; alternatives break at seam 3.
+15,S09x,15,full,A,2,PASS,1,A,Both lines join naturally in A; alternatives break at seam 3.
+15,S09x,15,full,A,3,PASS,1,A,Both lines join naturally in A; alternatives break at seam 3.
+15,S09x,15,full,B,1,PASS,1,A,Both lines join naturally in A; alternatives break at seam 3.
+15,S09x,15,full,B,2,PASS,1,A,Both lines join naturally in A; alternatives break at seam 3.
+15,S09x,15,full,B,3,FAIL,0,A,Both lines join naturally in A; alternatives break at seam 3.
+15,S09x,15,full,C,1,PASS,1,A,Both lines join naturally in A; alternatives break at seam 3.
+15,S09x,15,full,C,2,PASS,1,A,Both lines join naturally in A; alternatives break at seam 3.
+15,S09x,15,full,C,3,FAIL,0,A,Both lines join naturally in A; alternatives break at seam 3.
+15,S09x,15,zoom,A,1,PASS,1,A,Both lines join cleanly in A; alternatives break at seam 3.
+15,S09x,15,zoom,A,2,PASS,1,A,Both lines join cleanly in A; alternatives break at seam 3.
+15,S09x,15,zoom,A,3,PASS,1,A,Both lines join cleanly in A; alternatives break at seam 3.
+15,S09x,15,zoom,B,1,PASS,1,A,Both lines join cleanly in A; alternatives break at seam 3.
+15,S09x,15,zoom,B,2,PASS,1,A,Both lines join cleanly in A; alternatives break at seam 3.
+15,S09x,15,zoom,B,3,FAIL,0,A,Both lines join cleanly in A; alternatives break at seam 3.
+15,S09x,15,zoom,C,1,PASS,1,A,Both lines join cleanly in A; alternatives break at seam 3.
+15,S09x,15,zoom,C,2,PASS,1,A,Both lines join cleanly in A; alternatives break at seam 3.
+15,S09x,15,zoom,C,3,FAIL,0,A,Both lines join cleanly in A; alternatives break at seam 3.
+16,S09x,16,full,A,1,PASS,1,NONE,Text is visibly broken at seams 2 and 3.
+16,S09x,16,full,A,2,FAIL,0,NONE,Text is visibly broken at seams 2 and 3.
+16,S09x,16,full,A,3,FAIL,0,NONE,Text is visibly broken at seams 2 and 3.
+16,S09x,16,full,B,1,PASS,1,NONE,Text is visibly broken at seams 2 and 3.
+16,S09x,16,full,B,2,FAIL,0,NONE,Text is visibly broken at seams 2 and 3.
+16,S09x,16,full,B,3,FAIL,0,NONE,Text is visibly broken at seams 2 and 3.
+16,S09x,16,full,C,1,PASS,1,NONE,Text is visibly broken at seams 2 and 3.
+16,S09x,16,full,C,2,FAIL,0,NONE,Text is visibly broken at seams 2 and 3.
+16,S09x,16,full,C,3,FAIL,0,NONE,Text is visibly broken at seams 2 and 3.
+16,S09x,16,zoom,A,1,FAIL,1,NONE,Multiple visibly malformed joins.
+16,S09x,16,zoom,A,2,FAIL,0,NONE,Multiple visibly malformed joins.
+16,S09x,16,zoom,A,3,FAIL,0,NONE,Multiple visibly malformed joins.
+16,S09x,16,zoom,B,1,FAIL,1,NONE,Multiple visibly malformed joins.
+16,S09x,16,zoom,B,2,FAIL,0,NONE,Multiple visibly malformed joins.
+16,S09x,16,zoom,B,3,FAIL,0,NONE,Multiple visibly malformed joins.
+16,S09x,16,zoom,C,1,FAIL,1,NONE,Multiple visibly malformed joins.
+16,S09x,16,zoom,C,2,FAIL,0,NONE,Multiple visibly malformed joins.
+16,S09x,16,zoom,C,3,FAIL,0,NONE,Multiple visibly malformed joins.
+17,S09x,17,full,A,1,PASS,1,C,C preserves both sentences at all seams.
+17,S09x,17,full,A,2,PASS,1,C,C preserves both sentences at all seams.
+17,S09x,17,full,A,3,FAIL,0,C,C preserves both sentences at all seams.
+17,S09x,17,full,B,1,PASS,1,C,C preserves both sentences at all seams.
+17,S09x,17,full,B,2,PASS,1,C,C preserves both sentences at all seams.
+17,S09x,17,full,B,3,FAIL,0,C,C preserves both sentences at all seams.
+17,S09x,17,full,C,1,PASS,1,C,C preserves both sentences at all seams.
+17,S09x,17,full,C,2,PASS,1,C,C preserves both sentences at all seams.
+17,S09x,17,full,C,3,PASS,1,C,C preserves both sentences at all seams.
+17,S09x,17,zoom,A,1,PASS,1,C,C preserves words and syntax across all seams.
+17,S09x,17,zoom,A,2,PASS,1,C,C preserves words and syntax across all seams.
+17,S09x,17,zoom,A,3,FAIL,0,C,C preserves words and syntax across all seams.
+17,S09x,17,zoom,B,1,PASS,1,C,C preserves words and syntax across all seams.
+17,S09x,17,zoom,B,2,PASS,1,C,C preserves words and syntax across all seams.
+17,S09x,17,zoom,B,3,FAIL,0,C,C preserves words and syntax across all seams.
+17,S09x,17,zoom,C,1,PASS,1,C,C preserves words and syntax across all seams.
+17,S09x,17,zoom,C,2,PASS,1,C,C preserves words and syntax across all seams.
+17,S09x,17,zoom,C,3,PASS,1,C,C preserves words and syntax across all seams.
+18,S09x,18,full,A,1,PASS,1,C,C forms company and investment; other endings are broken.
+18,S09x,18,full,A,2,PASS,1,C,C forms company and investment; other endings are broken.
+18,S09x,18,full,A,3,FAIL,0,C,C forms company and investment; other endings are broken.
+18,S09x,18,full,B,1,PASS,1,C,C forms company and investment; other endings are broken.
+18,S09x,18,full,B,2,PASS,1,C,C forms company and investment; other endings are broken.
+18,S09x,18,full,B,3,FAIL,0,C,C forms company and investment; other endings are broken.
+18,S09x,18,full,C,1,PASS,1,C,C forms company and investment; other endings are broken.
+18,S09x,18,full,C,2,PASS,1,C,C forms company and investment; other endings are broken.
+18,S09x,18,full,C,3,PASS,1,C,C forms company and investment; other endings are broken.
+18,S09x,18,zoom,A,1,PASS,1,C,C forms company and investment; other joins corrupt words.
+18,S09x,18,zoom,A,2,PASS,1,C,C forms company and investment; other joins corrupt words.
+18,S09x,18,zoom,A,3,FAIL,0,C,C forms company and investment; other joins corrupt words.
+18,S09x,18,zoom,B,1,PASS,1,C,C forms company and investment; other joins corrupt words.
+18,S09x,18,zoom,B,2,PASS,1,C,C forms company and investment; other joins corrupt words.
+18,S09x,18,zoom,B,3,FAIL,0,C,C forms company and investment; other joins corrupt words.
+18,S09x,18,zoom,C,1,PASS,1,C,C forms company and investment; other joins corrupt words.
+18,S09x,18,zoom,C,2,PASS,1,C,C forms company and investment; other joins corrupt words.
+18,S09x,18,zoom,C,3,PASS,1,C,C forms company and investment; other joins corrupt words.
+19,S09w,1,full,A,1,PASS,1,NONE,All options break words or grammar at seam 3.
+19,S09w,1,full,A,2,PASS,1,NONE,All options break words or grammar at seam 3.
+19,S09w,1,full,A,3,FAIL,0,NONE,All options break words or grammar at seam 3.
+19,S09w,1,full,B,1,PASS,1,NONE,All options break words or grammar at seam 3.
+19,S09w,1,full,B,2,PASS,1,NONE,All options break words or grammar at seam 3.
+19,S09w,1,full,B,3,FAIL,0,NONE,All options break words or grammar at seam 3.
+19,S09w,1,full,C,1,PASS,1,NONE,All options break words or grammar at seam 3.
+19,S09w,1,full,C,2,PASS,1,NONE,All options break words or grammar at seam 3.
+19,S09w,1,full,C,3,FAIL,0,NONE,All options break words or grammar at seam 3.
+19,S09w,1,zoom,A,1,PASS,1,NONE,All third joins corrupt visible words.
+19,S09w,1,zoom,A,2,PASS,1,NONE,All third joins corrupt visible words.
+19,S09w,1,zoom,A,3,FAIL,0,NONE,All third joins corrupt visible words.
+19,S09w,1,zoom,B,1,PASS,1,NONE,All third joins corrupt visible words.
+19,S09w,1,zoom,B,2,PASS,1,NONE,All third joins corrupt visible words.
+19,S09w,1,zoom,B,3,FAIL,0,NONE,All third joins corrupt visible words.
+19,S09w,1,zoom,C,1,PASS,1,NONE,All third joins corrupt visible words.
+19,S09w,1,zoom,C,2,PASS,1,NONE,All third joins corrupt visible words.
+19,S09w,1,zoom,C,3,FAIL,0,NONE,All third joins corrupt visible words.
+20,S09w,2,full,A,1,PASS,1,A,A joins Party principles and have seriously naturally.
+20,S09w,2,full,A,2,PASS,1,A,A joins Party principles and have seriously naturally.
+20,S09w,2,full,A,3,PASS,1,A,A joins Party principles and have seriously naturally.
+20,S09w,2,full,B,1,PASS,1,A,A joins Party principles and have seriously naturally.
+20,S09w,2,full,B,2,PASS,1,A,A joins Party principles and have seriously naturally.
+20,S09w,2,full,B,3,FAIL,0,A,A joins Party principles and have seriously naturally.
+20,S09w,2,full,C,1,PASS,1,A,A joins Party principles and have seriously naturally.
+20,S09w,2,full,C,2,PASS,1,A,A joins Party principles and have seriously naturally.
+20,S09w,2,full,C,3,FAIL,0,A,A joins Party principles and have seriously naturally.
+20,S09w,2,zoom,A,1,PASS,1,A,A joins principles and seriously coherently.
+20,S09w,2,zoom,A,2,PASS,1,A,A joins principles and seriously coherently.
+20,S09w,2,zoom,A,3,PASS,1,A,A joins principles and seriously coherently.
+20,S09w,2,zoom,B,1,PASS,1,A,A joins principles and seriously coherently.
+20,S09w,2,zoom,B,2,PASS,1,A,A joins principles and seriously coherently.
+20,S09w,2,zoom,B,3,FAIL,0,A,A joins principles and seriously coherently.
+20,S09w,2,zoom,C,1,PASS,1,A,A joins principles and seriously coherently.
+20,S09w,2,zoom,C,2,PASS,1,A,A joins principles and seriously coherently.
+20,S09w,2,zoom,C,3,FAIL,0,A,A joins principles and seriously coherently.
+21,S09w,3,full,A,1,FAIL,0,NONE,Visible word fragments and mismatched continuations.
+21,S09w,3,full,A,2,FAIL,0,NONE,Visible word fragments and mismatched continuations.
+21,S09w,3,full,A,3,FAIL,0,NONE,Visible word fragments and mismatched continuations.
+21,S09w,3,full,B,1,FAIL,0,NONE,Visible word fragments and mismatched continuations.
+21,S09w,3,full,B,2,FAIL,0,NONE,Visible word fragments and mismatched continuations.
+21,S09w,3,full,B,3,FAIL,0,NONE,Visible word fragments and mismatched continuations.
+21,S09w,3,full,C,1,FAIL,0,NONE,Visible word fragments and mismatched continuations.
+21,S09w,3,full,C,2,FAIL,0,NONE,Visible word fragments and mismatched continuations.
+21,S09w,3,full,C,3,FAIL,0,NONE,Visible word fragments and mismatched continuations.
+21,S09w,3,zoom,A,1,FAIL,0,NONE,Earlier joins corrupt words in all options.
+21,S09w,3,zoom,A,2,FAIL,0,NONE,Earlier joins corrupt words in all options.
+21,S09w,3,zoom,A,3,PASS,0,NONE,Earlier joins corrupt words in all options.
+21,S09w,3,zoom,B,1,FAIL,0,NONE,Earlier joins corrupt words in all options.
+21,S09w,3,zoom,B,2,FAIL,0,NONE,Earlier joins corrupt words in all options.
+21,S09w,3,zoom,B,3,FAIL,0,NONE,Earlier joins corrupt words in all options.
+21,S09w,3,zoom,C,1,FAIL,0,NONE,Earlier joins corrupt words in all options.
+21,S09w,3,zoom,C,2,FAIL,0,NONE,Earlier joins corrupt words in all options.
+21,S09w,3,zoom,C,3,FAIL,0,NONE,Earlier joins corrupt words in all options.
+22,S09w,4,full,A,1,PASS,1,NONE,Seam 3 breaks at least one line in every option.
+22,S09w,4,full,A,2,PASS,1,NONE,Seam 3 breaks at least one line in every option.
+22,S09w,4,full,A,3,FAIL,0,NONE,Seam 3 breaks at least one line in every option.
+22,S09w,4,full,B,1,PASS,1,NONE,Seam 3 breaks at least one line in every option.
+22,S09w,4,full,B,2,PASS,1,NONE,Seam 3 breaks at least one line in every option.
+22,S09w,4,full,B,3,FAIL,0,NONE,Seam 3 breaks at least one line in every option.
+22,S09w,4,full,C,1,PASS,1,NONE,Seam 3 breaks at least one line in every option.
+22,S09w,4,full,C,2,PASS,1,NONE,Seam 3 breaks at least one line in every option.
+22,S09w,4,full,C,3,FAIL,0,NONE,Seam 3 breaks at least one line in every option.
+22,S09w,4,zoom,A,1,PASS,1,NONE,Third joins disrupt the visible words.
+22,S09w,4,zoom,A,2,PASS,1,NONE,Third joins disrupt the visible words.
+22,S09w,4,zoom,A,3,FAIL,0,NONE,Third joins disrupt the visible words.
+22,S09w,4,zoom,B,1,PASS,1,NONE,Third joins disrupt the visible words.
+22,S09w,4,zoom,B,2,PASS,1,NONE,Third joins disrupt the visible words.
+22,S09w,4,zoom,B,3,FAIL,0,NONE,Third joins disrupt the visible words.
+22,S09w,4,zoom,C,1,PASS,1,NONE,Third joins disrupt the visible words.
+22,S09w,4,zoom,C,2,PASS,1,NONE,Third joins disrupt the visible words.
+22,S09w,4,zoom,C,3,FAIL,0,NONE,Third joins disrupt the visible words.
+23,S09w,5,full,A,1,FAIL,0,NONE,Visible fragments do not form continuous words.
+23,S09w,5,full,A,2,FAIL,0,NONE,Visible fragments do not form continuous words.
+23,S09w,5,full,A,3,FAIL,0,NONE,Visible fragments do not form continuous words.
+23,S09w,5,full,B,1,FAIL,0,NONE,Visible fragments do not form continuous words.
+23,S09w,5,full,B,2,FAIL,0,NONE,Visible fragments do not form continuous words.
+23,S09w,5,full,B,3,FAIL,0,NONE,Visible fragments do not form continuous words.
+23,S09w,5,full,C,1,FAIL,0,NONE,Visible fragments do not form continuous words.
+23,S09w,5,full,C,2,FAIL,0,NONE,Visible fragments do not form continuous words.
+23,S09w,5,full,C,3,FAIL,0,NONE,Visible fragments do not form continuous words.
+23,S09w,5,zoom,A,1,FAIL,0,NONE,Visible word fragments conflict at joins.
+23,S09w,5,zoom,A,2,FAIL,0,NONE,Visible word fragments conflict at joins.
+23,S09w,5,zoom,A,3,FAIL,0,NONE,Visible word fragments conflict at joins.
+23,S09w,5,zoom,B,1,FAIL,0,NONE,Visible word fragments conflict at joins.
+23,S09w,5,zoom,B,2,FAIL,0,NONE,Visible word fragments conflict at joins.
+23,S09w,5,zoom,B,3,FAIL,0,NONE,Visible word fragments conflict at joins.
+23,S09w,5,zoom,C,1,FAIL,0,NONE,Visible word fragments conflict at joins.
+23,S09w,5,zoom,C,2,FAIL,0,NONE,Visible word fragments conflict at joins.
+23,S09w,5,zoom,C,3,FAIL,0,NONE,Visible word fragments conflict at joins.
+24,S09w,6,full,A,1,FAIL,0,NONE,Earlier joins break text; blank area obscures final join.
+24,S09w,6,full,A,2,FAIL,0,NONE,Earlier joins break text; blank area obscures final join.
+24,S09w,6,full,A,3,UNCLEAR,0,NONE,Earlier joins break text; blank area obscures final join.
+24,S09w,6,full,B,1,FAIL,0,NONE,Earlier joins break text; blank area obscures final join.
+24,S09w,6,full,B,2,FAIL,0,NONE,Earlier joins break text; blank area obscures final join.
+24,S09w,6,full,B,3,UNCLEAR,0,NONE,Earlier joins break text; blank area obscures final join.
+24,S09w,6,full,C,1,FAIL,0,NONE,Earlier joins break text; blank area obscures final join.
+24,S09w,6,full,C,2,FAIL,0,NONE,Earlier joins break text; blank area obscures final join.
+24,S09w,6,full,C,3,UNCLEAR,0,NONE,Earlier joins break text; blank area obscures final join.
+24,S09w,6,zoom,A,1,FAIL,0,NONE,Earlier joins corrupt text; third join lacks adjacent context.
+24,S09w,6,zoom,A,2,FAIL,0,NONE,Earlier joins corrupt text; third join lacks adjacent context.
+24,S09w,6,zoom,A,3,UNCLEAR,0,NONE,Earlier joins corrupt text; third join lacks adjacent context.
+24,S09w,6,zoom,B,1,FAIL,0,NONE,Earlier joins corrupt text; third join lacks adjacent context.
+24,S09w,6,zoom,B,2,FAIL,0,NONE,Earlier joins corrupt text; third join lacks adjacent context.
+24,S09w,6,zoom,B,3,UNCLEAR,0,NONE,Earlier joins corrupt text; third join lacks adjacent context.
+24,S09w,6,zoom,C,1,FAIL,0,NONE,Earlier joins corrupt text; third join lacks adjacent context.
+24,S09w,6,zoom,C,2,FAIL,0,NONE,Earlier joins corrupt text; third join lacks adjacent context.
+24,S09w,6,zoom,C,3,UNCLEAR,0,NONE,Earlier joins corrupt text; third join lacks adjacent context.
+25,S09w,7,full,A,1,PASS,1,NONE,Final continuations are broken or insufficiently supported.
+25,S09w,7,full,A,2,PASS,1,NONE,Final continuations are broken or insufficiently supported.
+25,S09w,7,full,A,3,FAIL,0,NONE,Final continuations are broken or insufficiently supported.
+25,S09w,7,full,B,1,PASS,1,NONE,Final continuations are broken or insufficiently supported.
+25,S09w,7,full,B,2,PASS,1,NONE,Final continuations are broken or insufficiently supported.
+25,S09w,7,full,B,3,UNCLEAR,0,NONE,Final continuations are broken or insufficiently supported.
+25,S09w,7,full,C,1,PASS,1,NONE,Final continuations are broken or insufficiently supported.
+25,S09w,7,full,C,2,PASS,1,NONE,Final continuations are broken or insufficiently supported.
+25,S09w,7,full,C,3,FAIL,0,NONE,Final continuations are broken or insufficiently supported.
+25,S09w,7,zoom,A,1,PASS,1,NONE,No third seam is convincingly continuous in both lines.
+25,S09w,7,zoom,A,2,PASS,1,NONE,No third seam is convincingly continuous in both lines.
+25,S09w,7,zoom,A,3,FAIL,0,NONE,No third seam is convincingly continuous in both lines.
+25,S09w,7,zoom,B,1,PASS,1,NONE,No third seam is convincingly continuous in both lines.
+25,S09w,7,zoom,B,2,PASS,1,NONE,No third seam is convincingly continuous in both lines.
+25,S09w,7,zoom,B,3,UNCLEAR,0,NONE,No third seam is convincingly continuous in both lines.
+25,S09w,7,zoom,C,1,PASS,1,NONE,No third seam is convincingly continuous in both lines.
+25,S09w,7,zoom,C,2,PASS,1,NONE,No third seam is convincingly continuous in both lines.
+25,S09w,7,zoom,C,3,FAIL,0,NONE,No third seam is convincingly continuous in both lines.
+26,S09w,8,full,A,1,FAIL,0,NONE,Broken words at multiple joins.
+26,S09w,8,full,A,2,FAIL,0,NONE,Broken words at multiple joins.
+26,S09w,8,full,A,3,FAIL,0,NONE,Broken words at multiple joins.
+26,S09w,8,full,B,1,FAIL,0,NONE,Broken words at multiple joins.
+26,S09w,8,full,B,2,FAIL,0,NONE,Broken words at multiple joins.
+26,S09w,8,full,B,3,FAIL,0,NONE,Broken words at multiple joins.
+26,S09w,8,full,C,1,FAIL,0,NONE,Broken words at multiple joins.
+26,S09w,8,full,C,2,FAIL,0,NONE,Broken words at multiple joins.
+26,S09w,8,full,C,3,FAIL,0,NONE,Broken words at multiple joins.
+26,S09w,8,zoom,A,1,FAIL,0,NONE,All candidates contain visibly malformed words.
+26,S09w,8,zoom,A,2,FAIL,0,NONE,All candidates contain visibly malformed words.
+26,S09w,8,zoom,A,3,FAIL,0,NONE,All candidates contain visibly malformed words.
+26,S09w,8,zoom,B,1,FAIL,0,NONE,All candidates contain visibly malformed words.
+26,S09w,8,zoom,B,2,FAIL,0,NONE,All candidates contain visibly malformed words.
+26,S09w,8,zoom,B,3,FAIL,0,NONE,All candidates contain visibly malformed words.
+26,S09w,8,zoom,C,1,FAIL,0,NONE,All candidates contain visibly malformed words.
+26,S09w,8,zoom,C,2,FAIL,0,NONE,All candidates contain visibly malformed words.
+26,S09w,8,zoom,C,3,FAIL,0,NONE,All candidates contain visibly malformed words.
+27,S09w,9,full,A,1,FAIL,0,NONE,Both lines contain mismatched fragments.
+27,S09w,9,full,A,2,FAIL,0,NONE,Both lines contain mismatched fragments.
+27,S09w,9,full,A,3,FAIL,1,NONE,Both lines contain mismatched fragments.
+27,S09w,9,full,B,1,FAIL,0,NONE,Both lines contain mismatched fragments.
+27,S09w,9,full,B,2,FAIL,0,NONE,Both lines contain mismatched fragments.
+27,S09w,9,full,B,3,FAIL,0,NONE,Both lines contain mismatched fragments.
+27,S09w,9,full,C,1,FAIL,0,NONE,Both lines contain mismatched fragments.
+27,S09w,9,full,C,2,FAIL,0,NONE,Both lines contain mismatched fragments.
+27,S09w,9,full,C,3,FAIL,0,NONE,Both lines contain mismatched fragments.
+27,S09w,9,zoom,A,1,FAIL,0,NONE,First and second joins visibly corrupt text.
+27,S09w,9,zoom,A,2,FAIL,0,NONE,First and second joins visibly corrupt text.
+27,S09w,9,zoom,A,3,UNCLEAR,1,NONE,First and second joins visibly corrupt text.
+27,S09w,9,zoom,B,1,FAIL,0,NONE,First and second joins visibly corrupt text.
+27,S09w,9,zoom,B,2,FAIL,0,NONE,First and second joins visibly corrupt text.
+27,S09w,9,zoom,B,3,FAIL,0,NONE,First and second joins visibly corrupt text.
+27,S09w,9,zoom,C,1,FAIL,0,NONE,First and second joins visibly corrupt text.
+27,S09w,9,zoom,C,2,FAIL,0,NONE,First and second joins visibly corrupt text.
+27,S09w,9,zoom,C,3,FAIL,0,NONE,First and second joins visibly corrupt text.
+28,S09w,10,full,A,1,PASS,1,NONE,Middle join breaks the upper line; final joins also conflict.
+28,S09w,10,full,A,2,FAIL,0,NONE,Middle join breaks the upper line; final joins also conflict.
+28,S09w,10,full,A,3,FAIL,0,NONE,Middle join breaks the upper line; final joins also conflict.
+28,S09w,10,full,B,1,PASS,1,NONE,Middle join breaks the upper line; final joins also conflict.
+28,S09w,10,full,B,2,FAIL,0,NONE,Middle join breaks the upper line; final joins also conflict.
+28,S09w,10,full,B,3,FAIL,0,NONE,Middle join breaks the upper line; final joins also conflict.
+28,S09w,10,full,C,1,PASS,1,NONE,Middle join breaks the upper line; final joins also conflict.
+28,S09w,10,full,C,2,FAIL,0,NONE,Middle join breaks the upper line; final joins also conflict.
+28,S09w,10,full,C,3,FAIL,0,NONE,Middle join breaks the upper line; final joins also conflict.
+28,S09w,10,zoom,A,1,PASS,1,NONE,Second and third joins produce malformed text.
+28,S09w,10,zoom,A,2,FAIL,0,NONE,Second and third joins produce malformed text.
+28,S09w,10,zoom,A,3,FAIL,0,NONE,Second and third joins produce malformed text.
+28,S09w,10,zoom,B,1,PASS,1,NONE,Second and third joins produce malformed text.
+28,S09w,10,zoom,B,2,FAIL,0,NONE,Second and third joins produce malformed text.
+28,S09w,10,zoom,B,3,FAIL,0,NONE,Second and third joins produce malformed text.
+28,S09w,10,zoom,C,1,PASS,1,NONE,Second and third joins produce malformed text.
+28,S09w,10,zoom,C,2,FAIL,0,NONE,Second and third joins produce malformed text.
+28,S09w,10,zoom,C,3,FAIL,0,NONE,Second and third joins produce malformed text.
+29,S09w,11,full,A,1,PASS,1,NONE,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+29,S09w,11,full,A,2,FAIL,0,NONE,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+29,S09w,11,full,A,3,FAIL,0,NONE,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+29,S09w,11,full,B,1,PASS,1,NONE,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+29,S09w,11,full,B,2,FAIL,0,NONE,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+29,S09w,11,full,B,3,FAIL,0,NONE,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+29,S09w,11,full,C,1,PASS,1,NONE,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+29,S09w,11,full,C,2,FAIL,0,NONE,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+29,S09w,11,full,C,3,FAIL,0,NONE,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+29,S09w,11,zoom,A,1,PASS,1,NONE,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+29,S09w,11,zoom,A,2,FAIL,0,NONE,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+29,S09w,11,zoom,A,3,FAIL,0,NONE,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+29,S09w,11,zoom,B,1,PASS,1,NONE,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+29,S09w,11,zoom,B,2,FAIL,0,NONE,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+29,S09w,11,zoom,B,3,FAIL,0,NONE,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+29,S09w,11,zoom,C,1,PASS,1,NONE,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+29,S09w,11,zoom,C,2,FAIL,0,NONE,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+29,S09w,11,zoom,C,3,FAIL,0,NONE,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+30,S09w,12,full,A,1,FAIL,0,NONE,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+30,S09w,12,full,A,2,FAIL,0,NONE,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+30,S09w,12,full,A,3,FAIL,0,NONE,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+30,S09w,12,full,B,1,FAIL,0,NONE,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+30,S09w,12,full,B,2,FAIL,0,NONE,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+30,S09w,12,full,B,3,FAIL,0,NONE,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+30,S09w,12,full,C,1,FAIL,0,NONE,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+30,S09w,12,full,C,2,FAIL,0,NONE,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+30,S09w,12,full,C,3,FAIL,0,NONE,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+30,S09w,12,zoom,A,1,FAIL,0,NONE,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+30,S09w,12,zoom,A,2,FAIL,0,NONE,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+30,S09w,12,zoom,A,3,FAIL,0,NONE,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+30,S09w,12,zoom,B,1,FAIL,0,NONE,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+30,S09w,12,zoom,B,2,PASS,0,NONE,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+30,S09w,12,zoom,B,3,FAIL,0,NONE,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+30,S09w,12,zoom,C,1,FAIL,0,NONE,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+30,S09w,12,zoom,C,2,FAIL,0,NONE,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+30,S09w,12,zoom,C,3,PASS,0,NONE,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+31,S09w,13,full,A,1,PASS,1,NONE,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+31,S09w,13,full,A,2,FAIL,0,NONE,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+31,S09w,13,full,A,3,FAIL,0,NONE,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+31,S09w,13,full,B,1,PASS,1,NONE,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+31,S09w,13,full,B,2,FAIL,0,NONE,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+31,S09w,13,full,B,3,FAIL,0,NONE,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+31,S09w,13,full,C,1,PASS,1,NONE,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+31,S09w,13,full,C,2,FAIL,0,NONE,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+31,S09w,13,full,C,3,FAIL,0,NONE,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+31,S09w,13,zoom,A,1,PASS,1,NONE,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+31,S09w,13,zoom,A,2,FAIL,0,NONE,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+31,S09w,13,zoom,A,3,FAIL,0,NONE,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+31,S09w,13,zoom,B,1,PASS,1,NONE,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+31,S09w,13,zoom,B,2,FAIL,0,NONE,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+31,S09w,13,zoom,B,3,FAIL,0,NONE,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+31,S09w,13,zoom,C,1,PASS,1,NONE,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+31,S09w,13,zoom,C,2,FAIL,0,NONE,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+31,S09w,13,zoom,C,3,FAIL,0,NONE,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+32,S09w,14,full,A,1,PASS,1,NONE,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+32,S09w,14,full,A,2,FAIL,0,NONE,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+32,S09w,14,full,A,3,FAIL,0,NONE,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+32,S09w,14,full,B,1,FAIL,0,NONE,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+32,S09w,14,full,B,2,FAIL,0,NONE,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+32,S09w,14,full,B,3,FAIL,0,NONE,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+32,S09w,14,full,C,1,PASS,1,NONE,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+32,S09w,14,full,C,2,FAIL,0,NONE,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+32,S09w,14,full,C,3,FAIL,0,NONE,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+32,S09w,14,zoom,A,1,PASS,1,NONE,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+32,S09w,14,zoom,A,2,FAIL,0,NONE,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+32,S09w,14,zoom,A,3,FAIL,0,NONE,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+32,S09w,14,zoom,B,1,FAIL,0,NONE,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+32,S09w,14,zoom,B,2,FAIL,0,NONE,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+32,S09w,14,zoom,B,3,FAIL,0,NONE,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+32,S09w,14,zoom,C,1,PASS,1,NONE,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+32,S09w,14,zoom,C,2,FAIL,0,NONE,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+32,S09w,14,zoom,C,3,FAIL,0,NONE,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+33,S09w,15,full,A,1,PASS,1,C,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+33,S09w,15,full,A,2,PASS,1,C,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+33,S09w,15,full,A,3,FAIL,0,C,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+33,S09w,15,full,B,1,PASS,1,C,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+33,S09w,15,full,B,2,PASS,1,C,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+33,S09w,15,full,B,3,FAIL,0,C,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+33,S09w,15,full,C,1,PASS,1,C,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+33,S09w,15,full,C,2,PASS,1,C,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+33,S09w,15,full,C,3,PASS,1,C,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+33,S09w,15,zoom,A,1,PASS,1,C,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+33,S09w,15,zoom,A,2,PASS,1,C,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+33,S09w,15,zoom,A,3,FAIL,0,C,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+33,S09w,15,zoom,B,1,PASS,1,C,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+33,S09w,15,zoom,B,2,PASS,1,C,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+33,S09w,15,zoom,B,3,FAIL,0,C,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+33,S09w,15,zoom,C,1,PASS,1,C,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+33,S09w,15,zoom,C,2,PASS,1,C,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+33,S09w,15,zoom,C,3,PASS,1,C,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+34,S09w,16,full,A,1,PASS,1,C,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+34,S09w,16,full,A,2,FAIL,0,C,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+34,S09w,16,full,A,3,FAIL,0,C,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+34,S09w,16,full,B,1,PASS,1,C,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+34,S09w,16,full,B,2,FAIL,0,C,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+34,S09w,16,full,B,3,FAIL,0,C,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+34,S09w,16,full,C,1,PASS,1,C,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+34,S09w,16,full,C,2,PASS,1,C,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+34,S09w,16,full,C,3,PASS,1,C,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+34,S09w,16,zoom,A,1,PASS,1,C,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+34,S09w,16,zoom,A,2,FAIL,0,C,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+34,S09w,16,zoom,A,3,FAIL,0,C,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+34,S09w,16,zoom,B,1,PASS,1,C,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+34,S09w,16,zoom,B,2,FAIL,0,C,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+34,S09w,16,zoom,B,3,FAIL,0,C,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+34,S09w,16,zoom,C,1,PASS,1,C,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+34,S09w,16,zoom,C,2,PASS,1,C,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+34,S09w,16,zoom,C,3,PASS,1,C,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+35,S09w,17,full,A,1,PASS,1,NONE,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+35,S09w,17,full,A,2,FAIL,0,NONE,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+35,S09w,17,full,A,3,FAIL,0,NONE,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+35,S09w,17,full,B,1,PASS,1,NONE,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+35,S09w,17,full,B,2,FAIL,0,NONE,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+35,S09w,17,full,B,3,FAIL,0,NONE,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+35,S09w,17,full,C,1,PASS,1,NONE,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+35,S09w,17,full,C,2,FAIL,0,NONE,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+35,S09w,17,full,C,3,FAIL,0,NONE,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+35,S09w,17,zoom,A,1,PASS,1,NONE,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+35,S09w,17,zoom,A,2,FAIL,0,NONE,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+35,S09w,17,zoom,A,3,FAIL,0,NONE,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+35,S09w,17,zoom,B,1,PASS,1,NONE,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+35,S09w,17,zoom,B,2,FAIL,0,NONE,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+35,S09w,17,zoom,B,3,FAIL,0,NONE,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+35,S09w,17,zoom,C,1,PASS,1,NONE,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+35,S09w,17,zoom,C,2,FAIL,0,NONE,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+35,S09w,17,zoom,C,3,FAIL,0,NONE,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+36,S09w,18,full,A,1,PASS,1,NONE,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+36,S09w,18,full,A,2,PASS,1,NONE,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+36,S09w,18,full,A,3,FAIL,0,NONE,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+36,S09w,18,full,B,1,PASS,1,NONE,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+36,S09w,18,full,B,2,PASS,1,NONE,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+36,S09w,18,full,B,3,FAIL,0,NONE,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+36,S09w,18,full,C,1,PASS,1,NONE,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+36,S09w,18,full,C,2,PASS,1,NONE,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+36,S09w,18,full,C,3,FAIL,0,NONE,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+36,S09w,18,zoom,A,1,PASS,1,NONE,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+36,S09w,18,zoom,A,2,PASS,1,NONE,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+36,S09w,18,zoom,A,3,FAIL,0,NONE,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+36,S09w,18,zoom,B,1,PASS,1,NONE,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+36,S09w,18,zoom,B,2,PASS,1,NONE,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+36,S09w,18,zoom,B,3,FAIL,0,NONE,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+36,S09w,18,zoom,C,1,PASS,1,NONE,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+36,S09w,18,zoom,C,2,PASS,1,NONE,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+36,S09w,18,zoom,C,3,UNCLEAR,0,NONE,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+37,S09w,19,full,A,1,PASS,1,NONE,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+37,S09w,19,full,A,2,FAIL,0,NONE,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+37,S09w,19,full,A,3,FAIL,0,NONE,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+37,S09w,19,full,B,1,PASS,1,NONE,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+37,S09w,19,full,B,2,PASS,1,NONE,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+37,S09w,19,full,B,3,FAIL,0,NONE,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+37,S09w,19,full,C,1,PASS,1,NONE,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+37,S09w,19,full,C,2,FAIL,0,NONE,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+37,S09w,19,full,C,3,FAIL,0,NONE,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+37,S09w,19,zoom,A,1,PASS,1,NONE,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+37,S09w,19,zoom,A,2,FAIL,0,NONE,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+37,S09w,19,zoom,A,3,FAIL,0,NONE,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+37,S09w,19,zoom,B,1,PASS,1,NONE,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+37,S09w,19,zoom,B,2,PASS,1,NONE,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+37,S09w,19,zoom,B,3,FAIL,0,NONE,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+37,S09w,19,zoom,C,1,PASS,1,NONE,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+37,S09w,19,zoom,C,2,FAIL,0,NONE,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+37,S09w,19,zoom,C,3,FAIL,0,NONE,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+38,S09w,20,full,A,1,PASS,1,NONE,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+38,S09w,20,full,A,2,FAIL,0,NONE,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+38,S09w,20,full,A,3,FAIL,0,NONE,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+38,S09w,20,full,B,1,FAIL,0,NONE,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+38,S09w,20,full,B,2,FAIL,0,NONE,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+38,S09w,20,full,B,3,PASS,1,NONE,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+38,S09w,20,full,C,1,FAIL,0,NONE,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+38,S09w,20,full,C,2,FAIL,0,NONE,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+38,S09w,20,full,C,3,PASS,1,NONE,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+38,S09w,20,zoom,A,1,PASS,1,NONE,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+38,S09w,20,zoom,A,2,FAIL,0,NONE,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+38,S09w,20,zoom,A,3,FAIL,0,NONE,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+38,S09w,20,zoom,B,1,FAIL,0,NONE,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+38,S09w,20,zoom,B,2,FAIL,0,NONE,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+38,S09w,20,zoom,B,3,PASS,1,NONE,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+38,S09w,20,zoom,C,1,FAIL,0,NONE,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+38,S09w,20,zoom,C,2,FAIL,0,NONE,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+38,S09w,20,zoom,C,3,PASS,1,NONE,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+39,S09w,21,full,A,1,FAIL,0,NONE,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+39,S09w,21,full,A,2,FAIL,0,NONE,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+39,S09w,21,full,A,3,FAIL,0,NONE,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+39,S09w,21,full,B,1,PASS,1,NONE,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+39,S09w,21,full,B,2,FAIL,0,NONE,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+39,S09w,21,full,B,3,FAIL,0,NONE,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+39,S09w,21,full,C,1,PASS,1,NONE,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+39,S09w,21,full,C,2,FAIL,0,NONE,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+39,S09w,21,full,C,3,FAIL,0,NONE,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+39,S09w,21,zoom,A,1,FAIL,0,NONE,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+39,S09w,21,zoom,A,2,FAIL,0,NONE,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+39,S09w,21,zoom,A,3,FAIL,0,NONE,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+39,S09w,21,zoom,B,1,PASS,1,NONE,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+39,S09w,21,zoom,B,2,FAIL,0,NONE,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+39,S09w,21,zoom,B,3,FAIL,0,NONE,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+39,S09w,21,zoom,C,1,PASS,1,NONE,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+39,S09w,21,zoom,C,2,FAIL,0,NONE,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+39,S09w,21,zoom,C,3,FAIL,0,NONE,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+40,S09w,22,full,A,1,PASS,0,NONE,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+40,S09w,22,full,A,2,FAIL,0,NONE,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+40,S09w,22,full,A,3,FAIL,0,NONE,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+40,S09w,22,full,B,1,PASS,0,NONE,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+40,S09w,22,full,B,2,FAIL,0,NONE,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+40,S09w,22,full,B,3,FAIL,0,NONE,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+40,S09w,22,full,C,1,PASS,0,NONE,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+40,S09w,22,full,C,2,FAIL,0,NONE,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+40,S09w,22,full,C,3,FAIL,0,NONE,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+40,S09w,22,zoom,A,1,PASS,0,NONE,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+40,S09w,22,zoom,A,2,FAIL,0,NONE,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+40,S09w,22,zoom,A,3,FAIL,0,NONE,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+40,S09w,22,zoom,B,1,PASS,0,NONE,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+40,S09w,22,zoom,B,2,FAIL,0,NONE,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+40,S09w,22,zoom,B,3,UNCLEAR,0,NONE,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+40,S09w,22,zoom,C,1,PASS,0,NONE,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+40,S09w,22,zoom,C,2,FAIL,0,NONE,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+40,S09w,22,zoom,C,3,FAIL,0,NONE,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+41,S09w,23,full,A,1,PASS,1,C,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+41,S09w,23,full,A,2,PASS,1,C,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+41,S09w,23,full,A,3,FAIL,0,C,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+41,S09w,23,full,B,1,PASS,1,C,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+41,S09w,23,full,B,2,PASS,1,C,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+41,S09w,23,full,B,3,FAIL,0,C,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+41,S09w,23,full,C,1,PASS,1,C,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+41,S09w,23,full,C,2,PASS,1,C,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+41,S09w,23,full,C,3,PASS,1,C,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+41,S09w,23,zoom,A,1,PASS,1,C,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+41,S09w,23,zoom,A,2,PASS,1,C,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+41,S09w,23,zoom,A,3,FAIL,0,C,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+41,S09w,23,zoom,B,1,PASS,1,C,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+41,S09w,23,zoom,B,2,PASS,1,C,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+41,S09w,23,zoom,B,3,UNCLEAR,0,C,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+41,S09w,23,zoom,C,1,PASS,1,C,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+41,S09w,23,zoom,C,2,PASS,1,C,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+41,S09w,23,zoom,C,3,PASS,1,C,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+42,S09w,24,full,A,1,PASS,1,NONE,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+42,S09w,24,full,A,2,FAIL,0,NONE,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+42,S09w,24,full,A,3,FAIL,0,NONE,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+42,S09w,24,full,B,1,PASS,1,NONE,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+42,S09w,24,full,B,2,FAIL,0,NONE,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+42,S09w,24,full,B,3,FAIL,0,NONE,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+42,S09w,24,full,C,1,PASS,1,NONE,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+42,S09w,24,full,C,2,FAIL,0,NONE,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+42,S09w,24,full,C,3,FAIL,0,NONE,Ocena widocznej ciągłości obu wierszy przy oznaczonych łączeniach.
+42,S09w,24,zoom,A,1,PASS,1,NONE,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+42,S09w,24,zoom,A,2,FAIL,0,NONE,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+42,S09w,24,zoom,A,3,FAIL,0,NONE,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+42,S09w,24,zoom,B,1,PASS,1,NONE,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+42,S09w,24,zoom,B,2,FAIL,0,NONE,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+42,S09w,24,zoom,B,3,FAIL,0,NONE,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+42,S09w,24,zoom,C,1,PASS,1,NONE,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+42,S09w,24,zoom,C,2,FAIL,0,NONE,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
+42,S09w,24,zoom,C,3,FAIL,0,NONE,Ocena na podstawie ciągłości liter i tekstu w obu wierszach przy oznaczonych szwach.
