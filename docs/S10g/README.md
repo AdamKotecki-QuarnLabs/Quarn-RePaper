@@ -1,0 +1,16 @@
+# S10g — permutacje w obrębie pasów i kontekst pionowy
+18.12.2026, v0.10.35. Nowy cyfrowy kosz (seed 20261222), 132 fragmenty czterech stron 300 dpi z nominalną siatką 6×6. A pełna, B cztery braki, C dwie silnie podobne strony po cztery braki (częściowo równoległa składnia). Brak danych fizycznych.
+## Protokół
+Scorer S10b i S10c bez zmian: 12 startów i 2 cykle po 12 dzieci, 40 000 prób na dziecko. Rodzic = top1 wiązki 3. W A/B wszystkie unikalne permutacje wiersza (do 720), exact DP łączące punktację poziomą i pionową. Ramię 12 maksimum bez ograniczeń; 13 maksimum z zachowaniem zaakceptowanych połączeń obecnych w rodzicu. Na każdym wierszu pokazano BEFORE, do dwóch różnych propozycji X/Y (optymalne bez/z blokadami, najlepsze lokalne wg geometrii) i po 90 px pionowego kontekstu niezmienionych sąsiadów. Świeży agent, tylko 12 obrazów, bez klucza i kodu, wybór X/Y wyłącznie przy widocznej poprawie. Ramię 14 wszystkie wybory, 15 maksymalny podzbiór chroniący blokady. Nie użyto konkretnego modelu Terra; izolacja proceduralna, nie systemowa. Klucz otwarto do oceny dopiero po zamrożeniu decyzji i układów.
+C: ramię 16 wzajemnie zaakceptowane łańcuchy, 17 rozszerzenie wzajemnym top3 (bez cykli, max 6). Bonus +2 za kierunkową krawędź łańcucha, nie twarda blokada; optymalizacja globalna dwóch stron bez wstępnego klastrowania. Ten sam seed, budżet i funkcja bazowa jak rodzic, modyfikowana tylko funkcja celu. Nie porównywać bonusowej punktacji bezpośrednio z bazową. 
+## Wynik
+| grupa | rodzic | DP | DP chronione | agent | agent chroniony |
+|---|---|---|---|---|---|
+| A pary | 46/60 | 48/60 | 48/60 | 48/60 | 48/60 |
+| B pary | 34/46 | 31/46 | 31/46 | 34/46 | 34/46 |
+| A+B pary | 80/106 | 79/106 | 79/106 | 82/106 | 82/106 |
+Agent wybrał dwa wiersze A, wszystkie pozostałe pozostawił. A +2 poprawne pary, zero utraconych; B matematyka +2/-5, agent +0/-0. 32/32 blokad prawdziwe i zachowane we wszystkich ramionach. Blokady nie wystarczyły do ochrony B; agent powstrzymał pogorszenie. Pozycje dokładne 0/68 we wszystkich ramionach. Oracle po zamrożeniu w przestrzeni permutacji: A 48/60 par, 0/36 pozycji; B 39/46 par, 27/32 pozycji (maksima niezależne). W A konieczna zmiana między wierszami.
+C: łańcuchy zaakceptowane: 25/64 fragmentów w 12 wieloelementowych komponentach, 12/12 czystych, 13/13 poprawnych styków, max długość 3. Rozszerzenie top3: 63/64 w 15 komponentach, 8/15 czystych, 32/48 poprawnych styków, max 6. Globalny rodzic 34/92 par, 34/64 poprawnych przypisań stron, 3/64 pozycje; bonus zaakceptowanych 46/92, 42/64, 8/64; bonus rozszerzonych 41/92, 40/64, 4/64. Zatem ostrożne łańcuchy lepsze niż agresywne rozszerzenie; na tym koszu wiązka szerokości 1 bez bonusu ma 41/92 par i 44/64 przypisania, więc nie każda miara przewyższa kontrolę. Brak akceptacji pełnej strony.
+Testy: 11/11 celowanych, 392 odkryte, 389 zaliczone, 3 importy torch niedostępne (wcześniejsze testy).
+## Decyzja
+Bez promocji; jeden cyfrowy kosz, brak niezależnej próby fizycznej. S10h: operator kolejności całych wierszy i kolumn połączony z zachowaniem wielu hipotez, kontekst wyżej/niżej, kontrola maksimum geometrycznego, test przyrostu komponentów zależnego od marginesu i spójności pionowej zamiast samego top3. S10d czeka na skany fizyczne.

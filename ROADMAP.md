@@ -68,7 +68,8 @@
 | S10c · pilot zakończony | Nowy kosz cyfrowy, globalny top3 układów 2D z perturbacją | [Wynik](docs/S10c/README.md): A+B 76→92/107; C odmowa. Żadna pełna strona zaakceptowana. |
 | S10e · pilot zakończony | Wcześniejsza ocena semantyczna i perturbacje grupowe | [Wynik](docs/S10e/README.md): 54/68 pozycji kompozycja, 38/68 niezależny wybór; C split negatywny. |
 | S10f · pilot zakończony | Lokalna kontrola napraw, łańcuchy przed separacją C | [Wynik](docs/S10f/README.md): A 30/36 pozycji, B pogorszenie; 27/27 blokad; C brak przewagi nad globalnym. |
-| S10g · następny cyfrowy krok | Zamiany wewnątrz pasów, rozszerzanie komponentów, ocena przed/po z kontekstem pionowym | Nowy kosz, kontrola pogorszeń, rozwijanie łańcuchów bez twardej separacji. |
+| S10g · pilot zakończony | Permutacje wierszy i kontekst przed/po | [Wynik](docs/S10g/README.md): 80→82/106 par, B bez pogorszenia, 0 pozycji; C miękki bonus 46/92. Bez promocji. |
+| S10h · następny cyfrowy krok | Kolejność całych wierszy/kolumn, top3 i ostrożne rozwijanie komponentów | Nowy kosz, kontrola geometrii i semantyki, margines oraz spójność pionowa. |
 | S10d · oczekuje na skany | Fizyczna próba S10a | Niezależny klucz, zamrożone predykcje przed oceną. |
 | S10 · walidacja fizyczna, wcześniej S09 | Czy wyniki utrzymują się na prawdziwych ścinkach krzyżowych z oryginałami i zweryfikowanym kluczem? | Wynik końcowy, czas od przygotowania do weryfikacji, decyzja produktowa. |
 

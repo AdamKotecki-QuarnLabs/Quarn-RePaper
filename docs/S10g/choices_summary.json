@@ -1,0 +1,42 @@
+{
+  "A": {
+    "1": {
+      "choice": "Y"
+    },
+    "2": {
+      "choice": "Y"
+    },
+    "3": {
+      "choice": "BEFORE"
+    },
+    "4": {
+      "choice": "BEFORE"
+    },
+    "5": {
+      "choice": "BEFORE"
+    },
+    "6": {
+      "choice": "BEFORE"
+    }
+  },
+  "B": {
+    "1": {
+      "choice": "BEFORE"
+    },
+    "2": {
+      "choice": "BEFORE"
+    },
+    "3": {
+      "choice": "BEFORE"
+    },
+    "4": {
+      "choice": "BEFORE"
+    },
+    "5": {
+      "choice": "BEFORE"
+    },
+    "6": {
+      "choice": "BEFORE"
+    }
+  }
+}
