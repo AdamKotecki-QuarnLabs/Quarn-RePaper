@@ -2,6 +2,8 @@
 
 Projekt badawczy QuarnLabs. Badamy, jak odtwarzać dokumenty z fragmentów papieru i jak wskazać, które części wyniku da się potwierdzić na skanach. Każde połączenie powinno dać się sprawdzić w materiale źródłowym. Brakująca treść pozostaje luką.
 
+**S10h · v0.10.36 · 18 grudnia 2026.** [Dwie rundy top3](docs/S10h/README.md). A+B 84→91/107 par, 20→44/68 pozycji, geometria 85/107 i 24/68; utrata 1 z 19 blokad. C bonus pogorszył wynik. Bez promocji.
+
 **S10g · v0.10.35 · 18 grudnia 2026.** [Permutacje i kontekst](docs/S10g/README.md). A+B 80→82/106 par, agent zapobiegł pogorszeniu B; 32/32 blokad, 0/68 pozycji. C bonus ostrożnych łańcuchów 34→46/92 par. Bez promocji.
 
 **S10f · v0.10.34 · 18 grudnia 2026.** [Lokalna ocena pasów](docs/S10f/README.md). A: 0→30/36 pozycji, 43→51/60 par. A+B chroniona 79/108 par (rodzic 74), 27/27 blokad; B pogorszenie. C łańcuchowy split +3 pary vs split pojedynczy, bez promocji.

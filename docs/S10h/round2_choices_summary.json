@@ -1,0 +1,18 @@
+{
+  "A": {
+    "ranking": [
+      "V",
+      "X",
+      "W"
+    ],
+    "confidence": "medium"
+  },
+  "B": {
+    "ranking": [
+      "X",
+      "U",
+      "Y"
+    ],
+    "confidence": "medium"
+  }
+}

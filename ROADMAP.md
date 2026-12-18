@@ -69,7 +69,8 @@
 | S10e · pilot zakończony | Wcześniejsza ocena semantyczna i perturbacje grupowe | [Wynik](docs/S10e/README.md): 54/68 pozycji kompozycja, 38/68 niezależny wybór; C split negatywny. |
 | S10f · pilot zakończony | Lokalna kontrola napraw, łańcuchy przed separacją C | [Wynik](docs/S10f/README.md): A 30/36 pozycji, B pogorszenie; 27/27 blokad; C brak przewagi nad globalnym. |
 | S10g · pilot zakończony | Permutacje wierszy i kontekst przed/po | [Wynik](docs/S10g/README.md): 80→82/106 par, B bez pogorszenia, 0 pozycji; C miękki bonus 46/92. Bez promocji. |
-| S10h · następny cyfrowy krok | Kolejność całych wierszy/kolumn, top3 i ostrożne rozwijanie komponentów | Nowy kosz, kontrola geometrii i semantyki, margines oraz spójność pionowa. |
+| S10h · pilot zakończony | Kolejność wierszy/kolumn i dwie rundy top3 | [Wynik](docs/S10h/README.md): 84→91/107 par, 20→44/68 pozycji; C bonus pogorszył, jedna blokada utracona. |
+| S10i · następny cyfrowy krok | Weryfikacja zmienionych styków i cofanie, bezpieczny rodzic C | Twarde veto potwierdzonych krawędzi, rozwijanie łańcuchów na top3 bez restartu, nowy kosz. |
 | S10d · oczekuje na skany | Fizyczna próba S10a | Niezależny klucz, zamrożone predykcje przed oceną. |
 | S10 · walidacja fizyczna, wcześniej S09 | Czy wyniki utrzymują się na prawdziwych ścinkach krzyżowych z oryginałami i zweryfikowanym kluczem? | Wynik końcowy, czas od przygotowania do weryfikacji, decyzja produktowa. |
 
