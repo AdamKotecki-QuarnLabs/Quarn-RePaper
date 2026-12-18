@@ -2,6 +2,8 @@
 
 Projekt badawczy QuarnLabs. Badamy, jak odtwarzać dokumenty z fragmentów papieru i jak wskazać, które części wyniku da się potwierdzić na skanach. Każde połączenie powinno dać się sprawdzić w materiale źródłowym. Brakująca treść pozostaje luką.
 
+**S09k · v0.10.15 · 18 grudnia 2026.** [Kontekst czterech ścinków](docs/S09k/README.md). 25/78 kierunków wobec 23, lecz nadal 13/39 par. Kontrola bez domknięcia uzyskała te same trafienia. S09i zachowany; priorytet pełny klucz niezależnych fizycznych cięć.
+
 **S09j · v0.10.14 · 17 grudnia 2026.** [Wybór pionu bez jawnej liniatury](docs/S09j/README.md). Główny wariant 6/39 par, pełna ocena z ponownym pionem pozostaje na 13/39, choć pion poprawia się do 35/39. Zachowujemy S09i.
 
 **S09i · v0.10.13 · 17 grudnia 2026.** [Obrys i kierunek kresek na DARPA](docs/S09i/README.md). Zwiększenie wpływu obrysu pozwoliło odnaleźć 13 z 39 par zamiast 9. Oba dodatki dały 23/78 kierunków. Dodatkowy pomiar kierunku kresek nie zwiększył liczby trafień względem wariantu z dodanym obrysem.

@@ -1,0 +1,5 @@
+mode,id_directions,id_pairs,long_directions,long_pairs,mutual,short_directions,all_directions,all_pairs,pieces,gain,loss
+baseline,29,17,23,13,10,11,34,20,27,0,0
+geometry,32,17,25,13,12,11,36,20,28,2,0
+no_geometry,32,17,25,13,12,11,36,20,28,2,0
+permuted,25,14,21,12,9,11,32,19,27,0,2
