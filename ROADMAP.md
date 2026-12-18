@@ -76,7 +76,8 @@
 | S10l · pilot zakończony | Retencja odmiennych przesunięć i przypisań stron, kontekst wierszy | [Raport](docs/S10l/README.md): oracle top3 2→27 pozycji; agent 45 vs 54 par, przypisania stron 36 vs 42. Bez promocji. |
 | S10m · pilot zakończony | Rekombinacja odmiennych hipotez | [Raport](docs/S10m/README.md): 647 układów, agent 43 vs 42 par, 36 vs 32 przypisań, 0 vs 1 pozycji; strata 15→1 przed rekombinacją. Bez promocji. |
 | S10n · pilot zakończony | Chronić szerszy kosz przed redukcją | [Raport](docs/S10n/README.md): 426/457 układów, agent 36→31 par, 1→2 pozycji, 34→36 przypisań; osobna retencja ról gorsza. 447/447 testów. Bez promocji. |
-| S10o · następny cyfrowy krok | Podział stron przed układaniem | Alternatywne partycje oparte na stykach i łańcuchach, następnie położenia w każdej; test równoległy z optymalizacją wspólną i oddzielny pomiar stron/pozycji. |
+| S10o · pilot zakończony | Podział stron przed układaniem | [Raport](docs/S10o/README.md): 30→31 par, 1→0 pozycji i 34→34 przypisań; idealny podział diagnostycznie max 53 par i 21 pozycji. 451/451 testów. Bez promocji. |
+| S10p · następny cyfrowy krok | Weryfikacja sygnału przynależności strony | Oddzielny trening/nowe strony testowe, klasyfikator PyTorch cech ścinków i styków, kontrola losowa i metryka podziału przed układaniem. |
 | S10d · oczekuje na skany | Fizyczna próba S10a | Niezależny klucz, zamrożone predykcje przed oceną. |
 | S10 · walidacja fizyczna, wcześniej S09 | Czy wyniki utrzymują się na prawdziwych ścinkach krzyżowych z oryginałami i zweryfikowanym kluczem? | Wynik końcowy, czas od przygotowania do weryfikacji, decyzja produktowa. |
 
