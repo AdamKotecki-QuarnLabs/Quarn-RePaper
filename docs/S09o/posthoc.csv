@@ -1,0 +1,13 @@
+seed,top_X,alt_X,top_diff,alt_diff,terra,more_X,more_X_known,always_alt_known,agree
+2,3,4,1,1,alt,alt,2,2,True
+22,2,3,1,1,alt,alt,0,0,True
+34,2,2,2,2,alt,top,0,0,False
+37,5,4,1,1,top,top,0,0,True
+52,1,2,1,1,alt,alt,2,2,True
+65,3,4,1,1,alt,alt,1,1,True
+73,2,2,1,1,top,top,1,1,True
+104,3,4,1,1,alt,alt,1,1,True
+129,3,4,1,1,alt,alt,0,0,True
+145,2,3,1,1,alt,alt,2,2,True
+168,1,2,1,1,alt,alt,0,0,True
+189,5,4,1,1,top,top,0,0,True

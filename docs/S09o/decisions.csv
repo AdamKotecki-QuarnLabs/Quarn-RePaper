@@ -1,0 +1,41 @@
+arm,panel,seed,kind,choice,decision,evidence,reason,top_known,alt_known,picked_known
+global,P01,52,same,T,T,none,No discernible difference at joins.,1,2,1
+global,P02,2,swap,B,alt,stroke,Orientation 1 central writing continues across adjacent strips.,2,2,2
+global,P03,22,swap,B,alt,stroke,Orientation 1 rightmost added strip continues central black strokes.,0,0,0
+global,P04,104,main,B,alt,stroke,Orientation 1 lower left writing extends onto adjacent strip.,0,1,1
+global,P05,104,swap,A,alt,stroke,Orientation 1 lower left writing extends onto adjacent strip.,0,1,1
+global,P06,34,main,T,T,none,Changed joins provide insufficient clear continuity.,0,0,0
+global,P07,2,same,T,T,none,No discernible difference at joins.,2,2,2
+global,P08,52,main,T,T,none,Different added strips do not show decisive continuation.,1,2,1
+global,P09,65,main,B,alt,stroke,Orientation 2 upper central writing crosses the strip join.,1,1,1
+global,P10,22,main,A,alt,stroke,Orientation 1 rightmost strip continues central black strokes.,0,0,0
+global,P11,2,main,A,alt,stroke,Orientation 1 central writing continues across adjacent strips.,2,2,2
+global,P12,104,same,T,T,none,No discernible difference at joins.,0,1,0
+global,P13,145,main,T,T,none,Changed joins do not show decisive continuity.,2,2,2
+global,P14,129,main,T,T,none,Changed joins do not show decisive continuity.,0,0,0
+global,P15,22,same,T,T,none,No discernible difference at joins.,0,0,0
+global,P16,52,swap,T,T,none,Different added strips do not show decisive continuation.,1,2,1
+global,P17,189,main,T,T,none,Changed joins do not show decisive continuity.,0,0,0
+global,P18,168,main,T,T,none,Changed joins do not show decisive continuity.,0,0,0
+global,P19,73,main,T,T,none,Changed joins do not show decisive continuity.,1,1,1
+global,P20,37,main,T,T,none,Changed joins do not show decisive continuity.,0,0,0
+contrast,P01,52,same,T,T,none,Displayed joins look the same.,1,2,1
+contrast,P02,2,swap,B,alt,line,B side-by-side join has aligned ruled lines; A end join has limited evidence.,2,2,2
+contrast,P03,22,swap,B,alt,line,B side join aligns the ruled line at the handwriting.,0,0,0
+contrast,P04,104,main,B,alt,line,B side join aligns two ruled lines across the seam.,0,1,1
+contrast,P05,104,swap,A,alt,line,A side join aligns two ruled lines across the seam.,0,1,1
+contrast,P06,34,main,B,alt,line,B side join aligns several ruled lines.,0,0,0
+contrast,P07,2,same,T,T,none,Displayed joins look the same.,2,2,2
+contrast,P08,52,main,B,alt,line,B side join aligns several ruled lines across the seam.,1,2,2
+contrast,P09,65,main,B,alt,line,B side join aligns multiple ruled lines.,1,1,1
+contrast,P10,22,main,A,alt,line,A side join aligns the ruled line at the handwriting.,0,0,0
+contrast,P11,2,main,A,alt,line,A side join aligns multiple ruled lines.,2,2,2
+contrast,P12,104,same,T,T,none,Displayed joins look the same.,0,1,0
+contrast,P13,145,main,A,alt,line,A side join aligns ruled lines at the handwriting.,2,2,2
+contrast,P14,129,main,A,alt,line,A side join aligns multiple ruled lines.,0,0,0
+contrast,P15,22,same,T,T,none,Displayed joins look the same.,0,0,0
+contrast,P16,52,swap,A,alt,line,A side join aligns several ruled lines.,1,2,2
+contrast,P17,189,main,A,top,line,A side join aligns ruled lines across the handwriting.,0,0,0
+contrast,P18,168,main,B,alt,line,B side join aligns three ruled lines.,0,0,0
+contrast,P19,73,main,A,top,line,A side join aligns four ruled lines.,1,1,1
+contrast,P20,37,main,B,top,line,B side join aligns several ruled lines.,0,0,0
