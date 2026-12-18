@@ -107,7 +107,8 @@
 | S10aq · zakończony pilot | Uczenie z trudnymi negatywami | [Raport](docs/S10aq/README.md): syntetyczne top1 107→116/192, realny top3 10→11 i top12 21→18/72 względem S10ap. P4 segmentacja 2317 regionów. Bez promocji. |
 | S10ar · zakończony pilot | Niezależny transfer P4 | [Raport](docs/S10ar/README.md): 44 kierunki, 8,82 mln hipotez, top12 0→1, top200 ID 2/44, oracle 26/44. Bez promocji. |
 | S10as · zakończony pilot | Nowy generator kandydatów | [Raport](docs/S10as/README.md): Top200 ID 67→77/116, aligned 61→70/116; P4 ID 2→9/44. Bez promocji. |
-| S10at · następny | Lokalne zdarzenia kreski | Deskryptory punktów przecięcia kreski z brzegiem i głosowanie przesunięcia; P2/P3/P4 rozwojowe, P5 niezależny. |
+| S10at · zakończony pilot | Lokalne zdarzenia kreski | [Raport](docs/S10at/README.md): P4 top200 ID 9→17/44, aligned 7→13, regresja P2/P3. Bez promocji. |
+| S10au · następny | Warunkowa alokacja kandydatów | Cechy obserwowalne, równe budżety, P2/P3/P4 rozwojowe; P5 niezależny po zamrożeniu. |
 | S10d · następna bramka, oczekuje na skany | Fizyczna próba S10a | [Kryteria i procedura](docs/S10v/GATE.md); niezależny klucz, zamrożone predykcje przed oceną. |
 | S10 · walidacja fizyczna, wcześniej S09 | Czy wyniki utrzymują się na prawdziwych ścinkach krzyżowych z oryginałami i zweryfikowanym kluczem? | Wynik końcowy, czas od przygotowania do weryfikacji, decyzja produktowa. |
 

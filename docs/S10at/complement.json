@@ -1,0 +1,80 @@
+{
+  "p2": {
+    "id": {
+      "color": 41,
+      "vote": 35,
+      "both": 35,
+      "color_only": 6,
+      "vote_only": 0,
+      "either": 41
+    },
+    "aligned": {
+      "color": 36,
+      "vote": 22,
+      "both": 22,
+      "color_only": 14,
+      "vote_only": 0,
+      "either": 36
+    },
+    "oracle": {
+      "color": 36,
+      "vote": 28,
+      "both": 28,
+      "color_only": 8,
+      "vote_only": 0,
+      "either": 36
+    }
+  },
+  "p3": {
+    "id": {
+      "color": 27,
+      "vote": 23,
+      "both": 23,
+      "color_only": 4,
+      "vote_only": 0,
+      "either": 27
+    },
+    "aligned": {
+      "color": 27,
+      "vote": 12,
+      "both": 12,
+      "color_only": 15,
+      "vote_only": 0,
+      "either": 27
+    },
+    "oracle": {
+      "color": 30,
+      "vote": 14,
+      "both": 14,
+      "color_only": 16,
+      "vote_only": 0,
+      "either": 30
+    }
+  },
+  "p4": {
+    "id": {
+      "color": 9,
+      "vote": 17,
+      "both": 6,
+      "color_only": 3,
+      "vote_only": 11,
+      "either": 20
+    },
+    "aligned": {
+      "color": 7,
+      "vote": 13,
+      "both": 4,
+      "color_only": 3,
+      "vote_only": 9,
+      "either": 16
+    },
+    "oracle": {
+      "color": 28,
+      "vote": 24,
+      "both": 18,
+      "color_only": 10,
+      "vote_only": 6,
+      "either": 34
+    }
+  }
+}

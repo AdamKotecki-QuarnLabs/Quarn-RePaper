@@ -2,6 +2,8 @@
 
 Projekt badawczy QuarnLabs. Badamy, jak odtwarzać dokumenty z fragmentów papieru i jak wskazać, które części wyniku da się potwierdzić na skanach. Każde połączenie powinno dać się sprawdzić w materiale źródłowym. Brakująca treść pozostaje luką.
 
+**S10at · v0.10.74 · 18 grudnia 2026.** [Głosowanie lokalnych zdarzeń](docs/S10at/README.md). P4 top200 ID 9→17/44, aligned 7→13; regresja P2/P3. 590/590. Bez promocji.
+
 **S10as · v0.10.73 · 18 grudnia 2026.** [Generator 2D](docs/S10as/README.md). Top200 color ID 67→77/116, aligned 61→70/116; P4 ID 2→9/44. 586/586. Bez promocji.
 
 **S10ar · v0.10.72 · 18 grudnia 2026.** [Niezależny transfer P4](docs/S10ar/README.md). 44 kierunki, 8,82 mln hipotez; top12 0→1/44, top200 ID 2/44, oracle lag 26/44. Brak promocji; 582/582.
