@@ -2,6 +2,8 @@
 
 Projekt badawczy QuarnLabs. Badamy, jak odtwarzać dokumenty z fragmentów papieru i jak wskazać, które części wyniku da się potwierdzić na skanach. Każde połączenie powinno dać się sprawdzić w materiale źródłowym. Brakująca treść pozostaje luką.
 
+**S10af · v0.10.60 · 18 grudnia 2026.** [Retencja i ślepa ocena](docs/S10af/README.md). Top3 35→38 korzeni z nowym potwierdzonym stykiem, top12 45, pełna pula 51; agent 5→6 potwierdzonych wystąpień na 12 planszach. 526/526 testów. Bez promocji.
+
 **S10ae · v0.10.59 · 18 grudnia 2026.** [Wzrost o jeden ścinek](docs/S10ae/README.md). 5082 grup, 173 korzenie, 38/72 znanych, 7/72 top3; 18 różnych nowych kierunków w top3. Ślepa ocena S10ad nierozstrzygnięta. 519/519 testów. Bez promocji.
 
 **S10ad · v0.10.58 · 18 grudnia 2026.** [Grupy 2×3](docs/S10ad/README.md). 249→24 globalne, 20 korzeni, 5/72 pokrytych, 3 ślepe plansze. 514/514 testów. Bez promocji.

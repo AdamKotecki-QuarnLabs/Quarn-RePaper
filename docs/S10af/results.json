@@ -1,0 +1,1556 @@
+{
+  "physical": {
+    "score": {
+      "first": 7,
+      "new_roots": 36,
+      "new_dirs": 19,
+      "new_pairs": 13,
+      "new_diverse": 173,
+      "first_diverse": 46,
+      "new_occurrences": 37
+    },
+    "first": {
+      "first": 7,
+      "new_roots": 35,
+      "new_dirs": 18,
+      "new_pairs": 13,
+      "new_diverse": 173,
+      "first_diverse": 54,
+      "new_occurrences": 36
+    },
+    "new": {
+      "first": 7,
+      "new_roots": 38,
+      "new_dirs": 19,
+      "new_pairs": 13,
+      "new_diverse": 173,
+      "first_diverse": 46,
+      "new_occurrences": 39
+    },
+    "joint": {
+      "first": 7,
+      "new_roots": 37,
+      "new_dirs": 18,
+      "new_pairs": 13,
+      "new_diverse": 173,
+      "first_diverse": 54,
+      "new_occurrences": 38
+    },
+    "rank_1": {
+      "first": 7,
+      "new_roots": 14,
+      "new_dirs": 8,
+      "new_pairs": 6,
+      "new_diverse": 0,
+      "first_diverse": 0,
+      "new_occurrences": 14
+    },
+    "rank_3": {
+      "first": 7,
+      "new_roots": 36,
+      "new_dirs": 19,
+      "new_pairs": 13,
+      "new_diverse": 173,
+      "first_diverse": 46,
+      "new_occurrences": 37
+    },
+    "rank_12": {
+      "first": 7,
+      "new_roots": 45,
+      "new_dirs": 22,
+      "new_pairs": 15,
+      "new_diverse": 173,
+      "first_diverse": 53,
+      "new_occurrences": 47
+    },
+    "rank_None": {
+      "first": 7,
+      "new_roots": 51,
+      "new_dirs": 28,
+      "new_pairs": 19,
+      "new_diverse": 173,
+      "first_diverse": 54,
+      "new_occurrences": 61
+    }
+  },
+  "null00": {
+    "score": {
+      "first": 1,
+      "new_roots": 18,
+      "new_dirs": 13,
+      "new_pairs": 10,
+      "new_diverse": 100,
+      "first_diverse": 23,
+      "new_occurrences": 18
+    },
+    "first": {
+      "first": 1,
+      "new_roots": 18,
+      "new_dirs": 13,
+      "new_pairs": 10,
+      "new_diverse": 100,
+      "first_diverse": 24,
+      "new_occurrences": 18
+    },
+    "new": {
+      "first": 1,
+      "new_roots": 18,
+      "new_dirs": 13,
+      "new_pairs": 10,
+      "new_diverse": 100,
+      "first_diverse": 23,
+      "new_occurrences": 18
+    },
+    "joint": {
+      "first": 1,
+      "new_roots": 18,
+      "new_dirs": 13,
+      "new_pairs": 10,
+      "new_diverse": 100,
+      "first_diverse": 24,
+      "new_occurrences": 18
+    },
+    "rank_1": {
+      "first": 1,
+      "new_roots": 9,
+      "new_dirs": 8,
+      "new_pairs": 6,
+      "new_diverse": 0,
+      "first_diverse": 0,
+      "new_occurrences": 9
+    },
+    "rank_3": {
+      "first": 1,
+      "new_roots": 18,
+      "new_dirs": 13,
+      "new_pairs": 10,
+      "new_diverse": 100,
+      "first_diverse": 23,
+      "new_occurrences": 18
+    },
+    "rank_12": {
+      "first": 1,
+      "new_roots": 26,
+      "new_dirs": 16,
+      "new_pairs": 13,
+      "new_diverse": 100,
+      "first_diverse": 24,
+      "new_occurrences": 30
+    },
+    "rank_None": {
+      "first": 1,
+      "new_roots": 33,
+      "new_dirs": 21,
+      "new_pairs": 17,
+      "new_diverse": 100,
+      "first_diverse": 24,
+      "new_occurrences": 39
+    }
+  },
+  "null01": {
+    "score": {
+      "first": 0,
+      "new_roots": 16,
+      "new_dirs": 9,
+      "new_pairs": 8,
+      "new_diverse": 109,
+      "first_diverse": 24,
+      "new_occurrences": 16
+    },
+    "first": {
+      "first": 0,
+      "new_roots": 15,
+      "new_dirs": 9,
+      "new_pairs": 8,
+      "new_diverse": 109,
+      "first_diverse": 25,
+      "new_occurrences": 15
+    },
+    "new": {
+      "first": 0,
+      "new_roots": 16,
+      "new_dirs": 9,
+      "new_pairs": 8,
+      "new_diverse": 109,
+      "first_diverse": 24,
+      "new_occurrences": 16
+    },
+    "joint": {
+      "first": 0,
+      "new_roots": 15,
+      "new_dirs": 9,
+      "new_pairs": 8,
+      "new_diverse": 109,
+      "first_diverse": 25,
+      "new_occurrences": 15
+    },
+    "rank_1": {
+      "first": 0,
+      "new_roots": 11,
+      "new_dirs": 6,
+      "new_pairs": 6,
+      "new_diverse": 0,
+      "first_diverse": 0,
+      "new_occurrences": 11
+    },
+    "rank_3": {
+      "first": 0,
+      "new_roots": 16,
+      "new_dirs": 9,
+      "new_pairs": 8,
+      "new_diverse": 109,
+      "first_diverse": 24,
+      "new_occurrences": 16
+    },
+    "rank_12": {
+      "first": 0,
+      "new_roots": 19,
+      "new_dirs": 13,
+      "new_pairs": 12,
+      "new_diverse": 109,
+      "first_diverse": 25,
+      "new_occurrences": 20
+    },
+    "rank_None": {
+      "first": 0,
+      "new_roots": 26,
+      "new_dirs": 19,
+      "new_pairs": 15,
+      "new_diverse": 109,
+      "first_diverse": 25,
+      "new_occurrences": 28
+    }
+  },
+  "null02": {
+    "score": {
+      "first": 1,
+      "new_roots": 12,
+      "new_dirs": 10,
+      "new_pairs": 7,
+      "new_diverse": 108,
+      "first_diverse": 18,
+      "new_occurrences": 12
+    },
+    "first": {
+      "first": 1,
+      "new_roots": 11,
+      "new_dirs": 9,
+      "new_pairs": 7,
+      "new_diverse": 108,
+      "first_diverse": 21,
+      "new_occurrences": 11
+    },
+    "new": {
+      "first": 1,
+      "new_roots": 12,
+      "new_dirs": 10,
+      "new_pairs": 7,
+      "new_diverse": 108,
+      "first_diverse": 18,
+      "new_occurrences": 12
+    },
+    "joint": {
+      "first": 1,
+      "new_roots": 11,
+      "new_dirs": 9,
+      "new_pairs": 7,
+      "new_diverse": 108,
+      "first_diverse": 21,
+      "new_occurrences": 11
+    },
+    "rank_1": {
+      "first": 1,
+      "new_roots": 7,
+      "new_dirs": 7,
+      "new_pairs": 5,
+      "new_diverse": 0,
+      "first_diverse": 0,
+      "new_occurrences": 7
+    },
+    "rank_3": {
+      "first": 1,
+      "new_roots": 12,
+      "new_dirs": 10,
+      "new_pairs": 7,
+      "new_diverse": 108,
+      "first_diverse": 18,
+      "new_occurrences": 12
+    },
+    "rank_12": {
+      "first": 1,
+      "new_roots": 19,
+      "new_dirs": 16,
+      "new_pairs": 12,
+      "new_diverse": 108,
+      "first_diverse": 21,
+      "new_occurrences": 21
+    },
+    "rank_None": {
+      "first": 1,
+      "new_roots": 23,
+      "new_dirs": 19,
+      "new_pairs": 15,
+      "new_diverse": 108,
+      "first_diverse": 21,
+      "new_occurrences": 27
+    }
+  },
+  "null03": {
+    "score": {
+      "first": 1,
+      "new_roots": 12,
+      "new_dirs": 10,
+      "new_pairs": 8,
+      "new_diverse": 91,
+      "first_diverse": 12,
+      "new_occurrences": 13
+    },
+    "first": {
+      "first": 1,
+      "new_roots": 12,
+      "new_dirs": 10,
+      "new_pairs": 8,
+      "new_diverse": 91,
+      "first_diverse": 17,
+      "new_occurrences": 13
+    },
+    "new": {
+      "first": 1,
+      "new_roots": 12,
+      "new_dirs": 10,
+      "new_pairs": 8,
+      "new_diverse": 91,
+      "first_diverse": 12,
+      "new_occurrences": 13
+    },
+    "joint": {
+      "first": 1,
+      "new_roots": 12,
+      "new_dirs": 10,
+      "new_pairs": 8,
+      "new_diverse": 91,
+      "first_diverse": 17,
+      "new_occurrences": 13
+    },
+    "rank_1": {
+      "first": 1,
+      "new_roots": 8,
+      "new_dirs": 7,
+      "new_pairs": 6,
+      "new_diverse": 0,
+      "first_diverse": 0,
+      "new_occurrences": 8
+    },
+    "rank_3": {
+      "first": 1,
+      "new_roots": 12,
+      "new_dirs": 10,
+      "new_pairs": 8,
+      "new_diverse": 91,
+      "first_diverse": 12,
+      "new_occurrences": 13
+    },
+    "rank_12": {
+      "first": 1,
+      "new_roots": 20,
+      "new_dirs": 15,
+      "new_pairs": 11,
+      "new_diverse": 91,
+      "first_diverse": 17,
+      "new_occurrences": 22
+    },
+    "rank_None": {
+      "first": 1,
+      "new_roots": 23,
+      "new_dirs": 18,
+      "new_pairs": 13,
+      "new_diverse": 91,
+      "first_diverse": 17,
+      "new_occurrences": 26
+    }
+  },
+  "null04": {
+    "score": {
+      "first": 0,
+      "new_roots": 15,
+      "new_dirs": 10,
+      "new_pairs": 8,
+      "new_diverse": 100,
+      "first_diverse": 14,
+      "new_occurrences": 16
+    },
+    "first": {
+      "first": 0,
+      "new_roots": 15,
+      "new_dirs": 10,
+      "new_pairs": 8,
+      "new_diverse": 100,
+      "first_diverse": 16,
+      "new_occurrences": 16
+    },
+    "new": {
+      "first": 0,
+      "new_roots": 15,
+      "new_dirs": 10,
+      "new_pairs": 8,
+      "new_diverse": 101,
+      "first_diverse": 13,
+      "new_occurrences": 16
+    },
+    "joint": {
+      "first": 0,
+      "new_roots": 15,
+      "new_dirs": 10,
+      "new_pairs": 8,
+      "new_diverse": 101,
+      "first_diverse": 16,
+      "new_occurrences": 16
+    },
+    "rank_1": {
+      "first": 0,
+      "new_roots": 8,
+      "new_dirs": 5,
+      "new_pairs": 4,
+      "new_diverse": 0,
+      "first_diverse": 0,
+      "new_occurrences": 8
+    },
+    "rank_3": {
+      "first": 0,
+      "new_roots": 15,
+      "new_dirs": 10,
+      "new_pairs": 8,
+      "new_diverse": 100,
+      "first_diverse": 14,
+      "new_occurrences": 16
+    },
+    "rank_12": {
+      "first": 0,
+      "new_roots": 24,
+      "new_dirs": 15,
+      "new_pairs": 13,
+      "new_diverse": 101,
+      "first_diverse": 16,
+      "new_occurrences": 26
+    },
+    "rank_None": {
+      "first": 0,
+      "new_roots": 28,
+      "new_dirs": 19,
+      "new_pairs": 16,
+      "new_diverse": 101,
+      "first_diverse": 16,
+      "new_occurrences": 33
+    }
+  },
+  "null05": {
+    "score": {
+      "first": 2,
+      "new_roots": 20,
+      "new_dirs": 12,
+      "new_pairs": 9,
+      "new_diverse": 104,
+      "first_diverse": 21,
+      "new_occurrences": 22
+    },
+    "first": {
+      "first": 2,
+      "new_roots": 20,
+      "new_dirs": 12,
+      "new_pairs": 9,
+      "new_diverse": 104,
+      "first_diverse": 22,
+      "new_occurrences": 22
+    },
+    "new": {
+      "first": 2,
+      "new_roots": 21,
+      "new_dirs": 13,
+      "new_pairs": 10,
+      "new_diverse": 104,
+      "first_diverse": 22,
+      "new_occurrences": 22
+    },
+    "joint": {
+      "first": 2,
+      "new_roots": 21,
+      "new_dirs": 13,
+      "new_pairs": 10,
+      "new_diverse": 104,
+      "first_diverse": 22,
+      "new_occurrences": 22
+    },
+    "rank_1": {
+      "first": 0,
+      "new_roots": 14,
+      "new_dirs": 9,
+      "new_pairs": 7,
+      "new_diverse": 0,
+      "first_diverse": 0,
+      "new_occurrences": 14
+    },
+    "rank_3": {
+      "first": 2,
+      "new_roots": 20,
+      "new_dirs": 12,
+      "new_pairs": 9,
+      "new_diverse": 104,
+      "first_diverse": 21,
+      "new_occurrences": 22
+    },
+    "rank_12": {
+      "first": 2,
+      "new_roots": 24,
+      "new_dirs": 14,
+      "new_pairs": 11,
+      "new_diverse": 104,
+      "first_diverse": 22,
+      "new_occurrences": 26
+    },
+    "rank_None": {
+      "first": 2,
+      "new_roots": 31,
+      "new_dirs": 19,
+      "new_pairs": 15,
+      "new_diverse": 104,
+      "first_diverse": 22,
+      "new_occurrences": 34
+    }
+  },
+  "null06": {
+    "score": {
+      "first": 3,
+      "new_roots": 16,
+      "new_dirs": 12,
+      "new_pairs": 11,
+      "new_diverse": 97,
+      "first_diverse": 18,
+      "new_occurrences": 17
+    },
+    "first": {
+      "first": 4,
+      "new_roots": 16,
+      "new_dirs": 12,
+      "new_pairs": 11,
+      "new_diverse": 97,
+      "first_diverse": 19,
+      "new_occurrences": 17
+    },
+    "new": {
+      "first": 3,
+      "new_roots": 16,
+      "new_dirs": 12,
+      "new_pairs": 11,
+      "new_diverse": 97,
+      "first_diverse": 18,
+      "new_occurrences": 17
+    },
+    "joint": {
+      "first": 4,
+      "new_roots": 16,
+      "new_dirs": 12,
+      "new_pairs": 11,
+      "new_diverse": 97,
+      "first_diverse": 19,
+      "new_occurrences": 17
+    },
+    "rank_1": {
+      "first": 1,
+      "new_roots": 9,
+      "new_dirs": 6,
+      "new_pairs": 6,
+      "new_diverse": 0,
+      "first_diverse": 0,
+      "new_occurrences": 9
+    },
+    "rank_3": {
+      "first": 3,
+      "new_roots": 16,
+      "new_dirs": 12,
+      "new_pairs": 11,
+      "new_diverse": 97,
+      "first_diverse": 18,
+      "new_occurrences": 17
+    },
+    "rank_12": {
+      "first": 4,
+      "new_roots": 23,
+      "new_dirs": 18,
+      "new_pairs": 15,
+      "new_diverse": 97,
+      "first_diverse": 19,
+      "new_occurrences": 26
+    },
+    "rank_None": {
+      "first": 4,
+      "new_roots": 27,
+      "new_dirs": 21,
+      "new_pairs": 17,
+      "new_diverse": 97,
+      "first_diverse": 19,
+      "new_occurrences": 31
+    }
+  },
+  "null07": {
+    "score": {
+      "first": 0,
+      "new_roots": 8,
+      "new_dirs": 6,
+      "new_pairs": 6,
+      "new_diverse": 98,
+      "first_diverse": 17,
+      "new_occurrences": 8
+    },
+    "first": {
+      "first": 0,
+      "new_roots": 9,
+      "new_dirs": 7,
+      "new_pairs": 6,
+      "new_diverse": 98,
+      "first_diverse": 19,
+      "new_occurrences": 9
+    },
+    "new": {
+      "first": 0,
+      "new_roots": 8,
+      "new_dirs": 6,
+      "new_pairs": 6,
+      "new_diverse": 98,
+      "first_diverse": 18,
+      "new_occurrences": 8
+    },
+    "joint": {
+      "first": 0,
+      "new_roots": 9,
+      "new_dirs": 7,
+      "new_pairs": 6,
+      "new_diverse": 98,
+      "first_diverse": 19,
+      "new_occurrences": 9
+    },
+    "rank_1": {
+      "first": 0,
+      "new_roots": 4,
+      "new_dirs": 4,
+      "new_pairs": 4,
+      "new_diverse": 0,
+      "first_diverse": 0,
+      "new_occurrences": 4
+    },
+    "rank_3": {
+      "first": 0,
+      "new_roots": 8,
+      "new_dirs": 6,
+      "new_pairs": 6,
+      "new_diverse": 98,
+      "first_diverse": 17,
+      "new_occurrences": 8
+    },
+    "rank_12": {
+      "first": 0,
+      "new_roots": 12,
+      "new_dirs": 9,
+      "new_pairs": 8,
+      "new_diverse": 98,
+      "first_diverse": 19,
+      "new_occurrences": 12
+    },
+    "rank_None": {
+      "first": 0,
+      "new_roots": 17,
+      "new_dirs": 13,
+      "new_pairs": 12,
+      "new_diverse": 98,
+      "first_diverse": 19,
+      "new_occurrences": 17
+    }
+  },
+  "null08": {
+    "score": {
+      "first": 1,
+      "new_roots": 21,
+      "new_dirs": 15,
+      "new_pairs": 12,
+      "new_diverse": 115,
+      "first_diverse": 21,
+      "new_occurrences": 23
+    },
+    "first": {
+      "first": 1,
+      "new_roots": 21,
+      "new_dirs": 15,
+      "new_pairs": 12,
+      "new_diverse": 115,
+      "first_diverse": 23,
+      "new_occurrences": 23
+    },
+    "new": {
+      "first": 1,
+      "new_roots": 21,
+      "new_dirs": 15,
+      "new_pairs": 12,
+      "new_diverse": 115,
+      "first_diverse": 21,
+      "new_occurrences": 23
+    },
+    "joint": {
+      "first": 1,
+      "new_roots": 21,
+      "new_dirs": 15,
+      "new_pairs": 12,
+      "new_diverse": 115,
+      "first_diverse": 23,
+      "new_occurrences": 23
+    },
+    "rank_1": {
+      "first": 1,
+      "new_roots": 8,
+      "new_dirs": 7,
+      "new_pairs": 4,
+      "new_diverse": 0,
+      "first_diverse": 0,
+      "new_occurrences": 8
+    },
+    "rank_3": {
+      "first": 1,
+      "new_roots": 21,
+      "new_dirs": 15,
+      "new_pairs": 12,
+      "new_diverse": 115,
+      "first_diverse": 21,
+      "new_occurrences": 23
+    },
+    "rank_12": {
+      "first": 1,
+      "new_roots": 29,
+      "new_dirs": 19,
+      "new_pairs": 15,
+      "new_diverse": 115,
+      "first_diverse": 23,
+      "new_occurrences": 31
+    },
+    "rank_None": {
+      "first": 1,
+      "new_roots": 33,
+      "new_dirs": 22,
+      "new_pairs": 17,
+      "new_diverse": 115,
+      "first_diverse": 23,
+      "new_occurrences": 37
+    }
+  },
+  "null09": {
+    "score": {
+      "first": 0,
+      "new_roots": 18,
+      "new_dirs": 13,
+      "new_pairs": 11,
+      "new_diverse": 108,
+      "first_diverse": 20,
+      "new_occurrences": 18
+    },
+    "first": {
+      "first": 0,
+      "new_roots": 18,
+      "new_dirs": 13,
+      "new_pairs": 10,
+      "new_diverse": 108,
+      "first_diverse": 22,
+      "new_occurrences": 18
+    },
+    "new": {
+      "first": 0,
+      "new_roots": 18,
+      "new_dirs": 13,
+      "new_pairs": 11,
+      "new_diverse": 108,
+      "first_diverse": 20,
+      "new_occurrences": 18
+    },
+    "joint": {
+      "first": 0,
+      "new_roots": 18,
+      "new_dirs": 13,
+      "new_pairs": 10,
+      "new_diverse": 108,
+      "first_diverse": 22,
+      "new_occurrences": 18
+    },
+    "rank_1": {
+      "first": 0,
+      "new_roots": 9,
+      "new_dirs": 8,
+      "new_pairs": 6,
+      "new_diverse": 0,
+      "first_diverse": 0,
+      "new_occurrences": 9
+    },
+    "rank_3": {
+      "first": 0,
+      "new_roots": 18,
+      "new_dirs": 13,
+      "new_pairs": 11,
+      "new_diverse": 108,
+      "first_diverse": 20,
+      "new_occurrences": 18
+    },
+    "rank_12": {
+      "first": 0,
+      "new_roots": 23,
+      "new_dirs": 17,
+      "new_pairs": 12,
+      "new_diverse": 108,
+      "first_diverse": 22,
+      "new_occurrences": 23
+    },
+    "rank_None": {
+      "first": 0,
+      "new_roots": 29,
+      "new_dirs": 23,
+      "new_pairs": 17,
+      "new_diverse": 108,
+      "first_diverse": 22,
+      "new_occurrences": 30
+    }
+  },
+  "null10": {
+    "score": {
+      "first": 0,
+      "new_roots": 19,
+      "new_dirs": 13,
+      "new_pairs": 11,
+      "new_diverse": 103,
+      "first_diverse": 15,
+      "new_occurrences": 19
+    },
+    "first": {
+      "first": 0,
+      "new_roots": 19,
+      "new_dirs": 13,
+      "new_pairs": 11,
+      "new_diverse": 103,
+      "first_diverse": 15,
+      "new_occurrences": 19
+    },
+    "new": {
+      "first": 0,
+      "new_roots": 19,
+      "new_dirs": 13,
+      "new_pairs": 11,
+      "new_diverse": 103,
+      "first_diverse": 14,
+      "new_occurrences": 19
+    },
+    "joint": {
+      "first": 0,
+      "new_roots": 19,
+      "new_dirs": 13,
+      "new_pairs": 11,
+      "new_diverse": 103,
+      "first_diverse": 15,
+      "new_occurrences": 19
+    },
+    "rank_1": {
+      "first": 0,
+      "new_roots": 12,
+      "new_dirs": 8,
+      "new_pairs": 8,
+      "new_diverse": 0,
+      "first_diverse": 0,
+      "new_occurrences": 12
+    },
+    "rank_3": {
+      "first": 0,
+      "new_roots": 19,
+      "new_dirs": 13,
+      "new_pairs": 11,
+      "new_diverse": 103,
+      "first_diverse": 15,
+      "new_occurrences": 19
+    },
+    "rank_12": {
+      "first": 0,
+      "new_roots": 25,
+      "new_dirs": 17,
+      "new_pairs": 15,
+      "new_diverse": 103,
+      "first_diverse": 15,
+      "new_occurrences": 26
+    },
+    "rank_None": {
+      "first": 0,
+      "new_roots": 35,
+      "new_dirs": 21,
+      "new_pairs": 18,
+      "new_diverse": 103,
+      "first_diverse": 15,
+      "new_occurrences": 36
+    }
+  },
+  "null11": {
+    "score": {
+      "first": 0,
+      "new_roots": 9,
+      "new_dirs": 8,
+      "new_pairs": 7,
+      "new_diverse": 105,
+      "first_diverse": 14,
+      "new_occurrences": 9
+    },
+    "first": {
+      "first": 0,
+      "new_roots": 9,
+      "new_dirs": 8,
+      "new_pairs": 7,
+      "new_diverse": 105,
+      "first_diverse": 14,
+      "new_occurrences": 9
+    },
+    "new": {
+      "first": 0,
+      "new_roots": 10,
+      "new_dirs": 9,
+      "new_pairs": 7,
+      "new_diverse": 105,
+      "first_diverse": 14,
+      "new_occurrences": 10
+    },
+    "joint": {
+      "first": 0,
+      "new_roots": 10,
+      "new_dirs": 9,
+      "new_pairs": 7,
+      "new_diverse": 105,
+      "first_diverse": 14,
+      "new_occurrences": 10
+    },
+    "rank_1": {
+      "first": 0,
+      "new_roots": 6,
+      "new_dirs": 6,
+      "new_pairs": 6,
+      "new_diverse": 0,
+      "first_diverse": 0,
+      "new_occurrences": 6
+    },
+    "rank_3": {
+      "first": 0,
+      "new_roots": 9,
+      "new_dirs": 8,
+      "new_pairs": 7,
+      "new_diverse": 105,
+      "first_diverse": 14,
+      "new_occurrences": 9
+    },
+    "rank_12": {
+      "first": 0,
+      "new_roots": 14,
+      "new_dirs": 12,
+      "new_pairs": 10,
+      "new_diverse": 105,
+      "first_diverse": 14,
+      "new_occurrences": 14
+    },
+    "rank_None": {
+      "first": 0,
+      "new_roots": 21,
+      "new_dirs": 16,
+      "new_pairs": 13,
+      "new_diverse": 105,
+      "first_diverse": 14,
+      "new_occurrences": 22
+    }
+  },
+  "null12": {
+    "score": {
+      "first": 2,
+      "new_roots": 16,
+      "new_dirs": 10,
+      "new_pairs": 8,
+      "new_diverse": 120,
+      "first_diverse": 29,
+      "new_occurrences": 16
+    },
+    "first": {
+      "first": 2,
+      "new_roots": 16,
+      "new_dirs": 10,
+      "new_pairs": 8,
+      "new_diverse": 120,
+      "first_diverse": 31,
+      "new_occurrences": 16
+    },
+    "new": {
+      "first": 2,
+      "new_roots": 16,
+      "new_dirs": 10,
+      "new_pairs": 8,
+      "new_diverse": 120,
+      "first_diverse": 29,
+      "new_occurrences": 16
+    },
+    "joint": {
+      "first": 2,
+      "new_roots": 17,
+      "new_dirs": 11,
+      "new_pairs": 9,
+      "new_diverse": 120,
+      "first_diverse": 31,
+      "new_occurrences": 17
+    },
+    "rank_1": {
+      "first": 2,
+      "new_roots": 7,
+      "new_dirs": 6,
+      "new_pairs": 6,
+      "new_diverse": 0,
+      "first_diverse": 0,
+      "new_occurrences": 7
+    },
+    "rank_3": {
+      "first": 2,
+      "new_roots": 16,
+      "new_dirs": 10,
+      "new_pairs": 8,
+      "new_diverse": 120,
+      "first_diverse": 29,
+      "new_occurrences": 16
+    },
+    "rank_12": {
+      "first": 2,
+      "new_roots": 21,
+      "new_dirs": 16,
+      "new_pairs": 12,
+      "new_diverse": 120,
+      "first_diverse": 31,
+      "new_occurrences": 22
+    },
+    "rank_None": {
+      "first": 2,
+      "new_roots": 31,
+      "new_dirs": 22,
+      "new_pairs": 16,
+      "new_diverse": 120,
+      "first_diverse": 31,
+      "new_occurrences": 32
+    }
+  },
+  "null13": {
+    "score": {
+      "first": 1,
+      "new_roots": 10,
+      "new_dirs": 8,
+      "new_pairs": 8,
+      "new_diverse": 90,
+      "first_diverse": 13,
+      "new_occurrences": 10
+    },
+    "first": {
+      "first": 1,
+      "new_roots": 10,
+      "new_dirs": 8,
+      "new_pairs": 8,
+      "new_diverse": 90,
+      "first_diverse": 13,
+      "new_occurrences": 10
+    },
+    "new": {
+      "first": 1,
+      "new_roots": 10,
+      "new_dirs": 8,
+      "new_pairs": 8,
+      "new_diverse": 90,
+      "first_diverse": 13,
+      "new_occurrences": 10
+    },
+    "joint": {
+      "first": 1,
+      "new_roots": 10,
+      "new_dirs": 8,
+      "new_pairs": 8,
+      "new_diverse": 90,
+      "first_diverse": 13,
+      "new_occurrences": 10
+    },
+    "rank_1": {
+      "first": 1,
+      "new_roots": 2,
+      "new_dirs": 2,
+      "new_pairs": 2,
+      "new_diverse": 0,
+      "first_diverse": 0,
+      "new_occurrences": 2
+    },
+    "rank_3": {
+      "first": 1,
+      "new_roots": 10,
+      "new_dirs": 8,
+      "new_pairs": 8,
+      "new_diverse": 90,
+      "first_diverse": 13,
+      "new_occurrences": 10
+    },
+    "rank_12": {
+      "first": 1,
+      "new_roots": 17,
+      "new_dirs": 14,
+      "new_pairs": 12,
+      "new_diverse": 90,
+      "first_diverse": 13,
+      "new_occurrences": 18
+    },
+    "rank_None": {
+      "first": 1,
+      "new_roots": 23,
+      "new_dirs": 18,
+      "new_pairs": 15,
+      "new_diverse": 90,
+      "first_diverse": 13,
+      "new_occurrences": 25
+    }
+  },
+  "null14": {
+    "score": {
+      "first": 1,
+      "new_roots": 18,
+      "new_dirs": 12,
+      "new_pairs": 9,
+      "new_diverse": 92,
+      "first_diverse": 18,
+      "new_occurrences": 19
+    },
+    "first": {
+      "first": 1,
+      "new_roots": 18,
+      "new_dirs": 12,
+      "new_pairs": 9,
+      "new_diverse": 92,
+      "first_diverse": 18,
+      "new_occurrences": 19
+    },
+    "new": {
+      "first": 1,
+      "new_roots": 18,
+      "new_dirs": 12,
+      "new_pairs": 9,
+      "new_diverse": 92,
+      "first_diverse": 18,
+      "new_occurrences": 19
+    },
+    "joint": {
+      "first": 1,
+      "new_roots": 18,
+      "new_dirs": 12,
+      "new_pairs": 9,
+      "new_diverse": 92,
+      "first_diverse": 18,
+      "new_occurrences": 19
+    },
+    "rank_1": {
+      "first": 1,
+      "new_roots": 7,
+      "new_dirs": 7,
+      "new_pairs": 7,
+      "new_diverse": 0,
+      "first_diverse": 0,
+      "new_occurrences": 7
+    },
+    "rank_3": {
+      "first": 1,
+      "new_roots": 18,
+      "new_dirs": 12,
+      "new_pairs": 9,
+      "new_diverse": 92,
+      "first_diverse": 18,
+      "new_occurrences": 19
+    },
+    "rank_12": {
+      "first": 1,
+      "new_roots": 19,
+      "new_dirs": 15,
+      "new_pairs": 11,
+      "new_diverse": 92,
+      "first_diverse": 18,
+      "new_occurrences": 24
+    },
+    "rank_None": {
+      "first": 1,
+      "new_roots": 24,
+      "new_dirs": 20,
+      "new_pairs": 15,
+      "new_diverse": 92,
+      "first_diverse": 18,
+      "new_occurrences": 32
+    }
+  },
+  "null15": {
+    "score": {
+      "first": 1,
+      "new_roots": 11,
+      "new_dirs": 9,
+      "new_pairs": 8,
+      "new_diverse": 103,
+      "first_diverse": 16,
+      "new_occurrences": 12
+    },
+    "first": {
+      "first": 1,
+      "new_roots": 10,
+      "new_dirs": 8,
+      "new_pairs": 7,
+      "new_diverse": 103,
+      "first_diverse": 16,
+      "new_occurrences": 11
+    },
+    "new": {
+      "first": 1,
+      "new_roots": 11,
+      "new_dirs": 9,
+      "new_pairs": 8,
+      "new_diverse": 103,
+      "first_diverse": 16,
+      "new_occurrences": 11
+    },
+    "joint": {
+      "first": 1,
+      "new_roots": 10,
+      "new_dirs": 8,
+      "new_pairs": 7,
+      "new_diverse": 103,
+      "first_diverse": 16,
+      "new_occurrences": 10
+    },
+    "rank_1": {
+      "first": 1,
+      "new_roots": 3,
+      "new_dirs": 3,
+      "new_pairs": 3,
+      "new_diverse": 0,
+      "first_diverse": 0,
+      "new_occurrences": 3
+    },
+    "rank_3": {
+      "first": 1,
+      "new_roots": 11,
+      "new_dirs": 9,
+      "new_pairs": 8,
+      "new_diverse": 103,
+      "first_diverse": 16,
+      "new_occurrences": 12
+    },
+    "rank_12": {
+      "first": 1,
+      "new_roots": 14,
+      "new_dirs": 13,
+      "new_pairs": 11,
+      "new_diverse": 103,
+      "first_diverse": 16,
+      "new_occurrences": 17
+    },
+    "rank_None": {
+      "first": 1,
+      "new_roots": 19,
+      "new_dirs": 17,
+      "new_pairs": 14,
+      "new_diverse": 103,
+      "first_diverse": 16,
+      "new_occurrences": 23
+    }
+  },
+  "null16": {
+    "score": {
+      "first": 0,
+      "new_roots": 18,
+      "new_dirs": 12,
+      "new_pairs": 11,
+      "new_diverse": 104,
+      "first_diverse": 12,
+      "new_occurrences": 18
+    },
+    "first": {
+      "first": 0,
+      "new_roots": 18,
+      "new_dirs": 12,
+      "new_pairs": 11,
+      "new_diverse": 104,
+      "first_diverse": 12,
+      "new_occurrences": 18
+    },
+    "new": {
+      "first": 0,
+      "new_roots": 18,
+      "new_dirs": 12,
+      "new_pairs": 11,
+      "new_diverse": 104,
+      "first_diverse": 12,
+      "new_occurrences": 18
+    },
+    "joint": {
+      "first": 0,
+      "new_roots": 18,
+      "new_dirs": 12,
+      "new_pairs": 11,
+      "new_diverse": 104,
+      "first_diverse": 12,
+      "new_occurrences": 18
+    },
+    "rank_1": {
+      "first": 0,
+      "new_roots": 7,
+      "new_dirs": 7,
+      "new_pairs": 7,
+      "new_diverse": 0,
+      "first_diverse": 0,
+      "new_occurrences": 7
+    },
+    "rank_3": {
+      "first": 0,
+      "new_roots": 18,
+      "new_dirs": 12,
+      "new_pairs": 11,
+      "new_diverse": 104,
+      "first_diverse": 12,
+      "new_occurrences": 18
+    },
+    "rank_12": {
+      "first": 0,
+      "new_roots": 25,
+      "new_dirs": 19,
+      "new_pairs": 14,
+      "new_diverse": 104,
+      "first_diverse": 12,
+      "new_occurrences": 26
+    },
+    "rank_None": {
+      "first": 0,
+      "new_roots": 25,
+      "new_dirs": 19,
+      "new_pairs": 14,
+      "new_diverse": 104,
+      "first_diverse": 12,
+      "new_occurrences": 26
+    }
+  },
+  "null17": {
+    "score": {
+      "first": 0,
+      "new_roots": 12,
+      "new_dirs": 10,
+      "new_pairs": 7,
+      "new_diverse": 98,
+      "first_diverse": 16,
+      "new_occurrences": 13
+    },
+    "first": {
+      "first": 0,
+      "new_roots": 12,
+      "new_dirs": 10,
+      "new_pairs": 7,
+      "new_diverse": 98,
+      "first_diverse": 18,
+      "new_occurrences": 13
+    },
+    "new": {
+      "first": 0,
+      "new_roots": 12,
+      "new_dirs": 10,
+      "new_pairs": 7,
+      "new_diverse": 98,
+      "first_diverse": 16,
+      "new_occurrences": 13
+    },
+    "joint": {
+      "first": 0,
+      "new_roots": 12,
+      "new_dirs": 10,
+      "new_pairs": 7,
+      "new_diverse": 98,
+      "first_diverse": 18,
+      "new_occurrences": 13
+    },
+    "rank_1": {
+      "first": 0,
+      "new_roots": 7,
+      "new_dirs": 6,
+      "new_pairs": 5,
+      "new_diverse": 0,
+      "first_diverse": 0,
+      "new_occurrences": 7
+    },
+    "rank_3": {
+      "first": 0,
+      "new_roots": 12,
+      "new_dirs": 10,
+      "new_pairs": 7,
+      "new_diverse": 98,
+      "first_diverse": 16,
+      "new_occurrences": 13
+    },
+    "rank_12": {
+      "first": 0,
+      "new_roots": 13,
+      "new_dirs": 12,
+      "new_pairs": 9,
+      "new_diverse": 98,
+      "first_diverse": 18,
+      "new_occurrences": 15
+    },
+    "rank_None": {
+      "first": 0,
+      "new_roots": 20,
+      "new_dirs": 17,
+      "new_pairs": 13,
+      "new_diverse": 98,
+      "first_diverse": 18,
+      "new_occurrences": 25
+    }
+  },
+  "null18": {
+    "score": {
+      "first": 0,
+      "new_roots": 10,
+      "new_dirs": 8,
+      "new_pairs": 8,
+      "new_diverse": 101,
+      "first_diverse": 23,
+      "new_occurrences": 11
+    },
+    "first": {
+      "first": 0,
+      "new_roots": 10,
+      "new_dirs": 8,
+      "new_pairs": 8,
+      "new_diverse": 101,
+      "first_diverse": 23,
+      "new_occurrences": 11
+    },
+    "new": {
+      "first": 0,
+      "new_roots": 10,
+      "new_dirs": 8,
+      "new_pairs": 8,
+      "new_diverse": 101,
+      "first_diverse": 23,
+      "new_occurrences": 11
+    },
+    "joint": {
+      "first": 0,
+      "new_roots": 10,
+      "new_dirs": 8,
+      "new_pairs": 8,
+      "new_diverse": 101,
+      "first_diverse": 23,
+      "new_occurrences": 11
+    },
+    "rank_1": {
+      "first": 0,
+      "new_roots": 5,
+      "new_dirs": 3,
+      "new_pairs": 3,
+      "new_diverse": 0,
+      "first_diverse": 0,
+      "new_occurrences": 5
+    },
+    "rank_3": {
+      "first": 0,
+      "new_roots": 10,
+      "new_dirs": 8,
+      "new_pairs": 8,
+      "new_diverse": 101,
+      "first_diverse": 23,
+      "new_occurrences": 11
+    },
+    "rank_12": {
+      "first": 0,
+      "new_roots": 16,
+      "new_dirs": 10,
+      "new_pairs": 9,
+      "new_diverse": 101,
+      "first_diverse": 23,
+      "new_occurrences": 17
+    },
+    "rank_None": {
+      "first": 0,
+      "new_roots": 17,
+      "new_dirs": 13,
+      "new_pairs": 12,
+      "new_diverse": 101,
+      "first_diverse": 23,
+      "new_occurrences": 20
+    }
+  },
+  "null19": {
+    "score": {
+      "first": 0,
+      "new_roots": 10,
+      "new_dirs": 8,
+      "new_pairs": 7,
+      "new_diverse": 96,
+      "first_diverse": 17,
+      "new_occurrences": 10
+    },
+    "first": {
+      "first": 0,
+      "new_roots": 10,
+      "new_dirs": 8,
+      "new_pairs": 7,
+      "new_diverse": 96,
+      "first_diverse": 17,
+      "new_occurrences": 10
+    },
+    "new": {
+      "first": 0,
+      "new_roots": 10,
+      "new_dirs": 8,
+      "new_pairs": 7,
+      "new_diverse": 96,
+      "first_diverse": 17,
+      "new_occurrences": 10
+    },
+    "joint": {
+      "first": 0,
+      "new_roots": 10,
+      "new_dirs": 8,
+      "new_pairs": 7,
+      "new_diverse": 96,
+      "first_diverse": 17,
+      "new_occurrences": 10
+    },
+    "rank_1": {
+      "first": 0,
+      "new_roots": 9,
+      "new_dirs": 7,
+      "new_pairs": 7,
+      "new_diverse": 0,
+      "first_diverse": 0,
+      "new_occurrences": 9
+    },
+    "rank_3": {
+      "first": 0,
+      "new_roots": 10,
+      "new_dirs": 8,
+      "new_pairs": 7,
+      "new_diverse": 96,
+      "first_diverse": 17,
+      "new_occurrences": 10
+    },
+    "rank_12": {
+      "first": 0,
+      "new_roots": 14,
+      "new_dirs": 11,
+      "new_pairs": 10,
+      "new_diverse": 96,
+      "first_diverse": 17,
+      "new_occurrences": 14
+    },
+    "rank_None": {
+      "first": 0,
+      "new_roots": 20,
+      "new_dirs": 16,
+      "new_pairs": 14,
+      "new_diverse": 96,
+      "first_diverse": 17,
+      "new_occurrences": 21
+    }
+  }
+}
