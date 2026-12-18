@@ -2,6 +2,8 @@
 
 Projekt badawczy QuarnLabs. Badamy, jak odtwarzać dokumenty z fragmentów papieru i jak wskazać, które części wyniku da się potwierdzić na skanach. Każde połączenie powinno dać się sprawdzić w materiale źródłowym. Brakująca treść pozostaje luką.
 
+**S09w · v0.10.27 · 18 grudnia 2026.** [Terra w pętli](docs/S09w/README.md). Top1 4/12 w obu ramionach vs 1/12 matematyczny. Końcowe odmowy 12/12 na brakujących; 23/39 poprawnych rozwinięć z zachowanego rodzica. Bez promocji; S09x ochrona budżetu.
+
 **S09v · v0.10.26 · 18 grudnia 2026.** [Generator na nowych tekstach](docs/S09v/README.md). Top12 z podanym prefiksem 44/48 kreska, 45/48 okno i linie. Pętla geometryczna 2/12 top3 we wszystkich wariantach, bez Terra. Bez promocji; S09w ślepa ocena.
 
 **S09u · v0.10.25 · 18 grudnia 2026.** [Adaptacyjny budżet](docs/S09u/README.md). Top1 końcowy dynamiczny 4/6, 8+3+1 3/6, oba pozostałe 2/6. Dynamiczny jeden błędny na brakujących. Bez promocji; S09v ranking propozycji.
