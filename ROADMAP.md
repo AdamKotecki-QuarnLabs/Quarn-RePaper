@@ -89,6 +89,8 @@
 | S10y · pilot fizyczny | Top12 i archiwum rodzin | [Raport](docs/S10y/README.md): 27→36/78 kierunków; 25→34/72 oracle z archiwum, top1 21. Bez promocji. |
 | S10z · pilot fizyczny | Adaptacyjny powrót i kontrola krótkich boków | [Raport](docs/S10z/README.md): 21/72 pierwszych, 68,1% mniej logicznych odwiedzin względem top12; krótkie 6/54 rank1. Bez promocji. |
 | S10aa · pilot fizyczny | Czwórki, domknięcie pionowe i kontrola null | [Raport](docs/S10aa/README.md): 21→23/72 rank1 (jedna fizyczna para), top3 25 bez zmian. Challenger, bez promocji. |
+| S10ab · audyt częściowy | Wzajemność i rozszerzenia 2×3 | [Raport](docs/S10ab/README.md): 1100→505 wspieranych przy 23/72 rank1. Maski niedostępne. Bez promocji. |
+| S10ac · otwarty | Domknięcie XY i kolizje | Odtworzyć źródłowe maski; ocenić 2D i większe grupy bez utraty archiwum. |
 | S10d · następna bramka, oczekuje na skany | Fizyczna próba S10a | [Kryteria i procedura](docs/S10v/GATE.md); niezależny klucz, zamrożone predykcje przed oceną. |
 | S10 · walidacja fizyczna, wcześniej S09 | Czy wyniki utrzymują się na prawdziwych ścinkach krzyżowych z oryginałami i zweryfikowanym kluczem? | Wynik końcowy, czas od przygotowania do weryfikacji, decyzja produktowa. |
 

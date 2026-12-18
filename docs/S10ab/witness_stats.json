@@ -1,0 +1,212 @@
+{
+  "physical": {
+    "witness_counts": {
+      "original": 1333,
+      "vertical16": 1045,
+      "long_recip": 915,
+      "all_recip": 551
+    },
+    "groups_2x3": 249,
+    "group_roots": 158
+  },
+  "null00": {
+    "witness_counts": {
+      "original": 826,
+      "vertical16": 424,
+      "long_recip": 536,
+      "all_recip": 265
+    },
+    "groups_2x3": 96,
+    "group_roots": 77
+  },
+  "null01": {
+    "witness_counts": {
+      "original": 852,
+      "vertical16": 415,
+      "long_recip": 591,
+      "all_recip": 285
+    },
+    "groups_2x3": 118,
+    "group_roots": 85
+  },
+  "null02": {
+    "witness_counts": {
+      "original": 869,
+      "vertical16": 408,
+      "long_recip": 587,
+      "all_recip": 300
+    },
+    "groups_2x3": 127,
+    "group_roots": 96
+  },
+  "null03": {
+    "witness_counts": {
+      "original": 806,
+      "vertical16": 401,
+      "long_recip": 569,
+      "all_recip": 266
+    },
+    "groups_2x3": 97,
+    "group_roots": 83
+  },
+  "null04": {
+    "witness_counts": {
+      "original": 822,
+      "vertical16": 406,
+      "long_recip": 534,
+      "all_recip": 270
+    },
+    "groups_2x3": 88,
+    "group_roots": 67
+  },
+  "null05": {
+    "witness_counts": {
+      "original": 796,
+      "vertical16": 418,
+      "long_recip": 496,
+      "all_recip": 270
+    },
+    "groups_2x3": 122,
+    "group_roots": 86
+  },
+  "null06": {
+    "witness_counts": {
+      "original": 835,
+      "vertical16": 416,
+      "long_recip": 580,
+      "all_recip": 326
+    },
+    "groups_2x3": 116,
+    "group_roots": 90
+  },
+  "null07": {
+    "witness_counts": {
+      "original": 764,
+      "vertical16": 380,
+      "long_recip": 482,
+      "all_recip": 246
+    },
+    "groups_2x3": 92,
+    "group_roots": 70
+  },
+  "null08": {
+    "witness_counts": {
+      "original": 791,
+      "vertical16": 406,
+      "long_recip": 544,
+      "all_recip": 261
+    },
+    "groups_2x3": 100,
+    "group_roots": 85
+  },
+  "null09": {
+    "witness_counts": {
+      "original": 860,
+      "vertical16": 429,
+      "long_recip": 584,
+      "all_recip": 260
+    },
+    "groups_2x3": 98,
+    "group_roots": 80
+  },
+  "null10": {
+    "witness_counts": {
+      "original": 846,
+      "vertical16": 398,
+      "long_recip": 576,
+      "all_recip": 266
+    },
+    "groups_2x3": 99,
+    "group_roots": 81
+  },
+  "null11": {
+    "witness_counts": {
+      "original": 771,
+      "vertical16": 375,
+      "long_recip": 537,
+      "all_recip": 267
+    },
+    "groups_2x3": 97,
+    "group_roots": 75
+  },
+  "null12": {
+    "witness_counts": {
+      "original": 957,
+      "vertical16": 461,
+      "long_recip": 641,
+      "all_recip": 356
+    },
+    "groups_2x3": 147,
+    "group_roots": 99
+  },
+  "null13": {
+    "witness_counts": {
+      "original": 799,
+      "vertical16": 393,
+      "long_recip": 533,
+      "all_recip": 250
+    },
+    "groups_2x3": 86,
+    "group_roots": 76
+  },
+  "null14": {
+    "witness_counts": {
+      "original": 759,
+      "vertical16": 390,
+      "long_recip": 471,
+      "all_recip": 224
+    },
+    "groups_2x3": 98,
+    "group_roots": 72
+  },
+  "null15": {
+    "witness_counts": {
+      "original": 856,
+      "vertical16": 416,
+      "long_recip": 569,
+      "all_recip": 310
+    },
+    "groups_2x3": 109,
+    "group_roots": 84
+  },
+  "null16": {
+    "witness_counts": {
+      "original": 775,
+      "vertical16": 403,
+      "long_recip": 488,
+      "all_recip": 228
+    },
+    "groups_2x3": 81,
+    "group_roots": 69
+  },
+  "null17": {
+    "witness_counts": {
+      "original": 897,
+      "vertical16": 424,
+      "long_recip": 564,
+      "all_recip": 310
+    },
+    "groups_2x3": 113,
+    "group_roots": 87
+  },
+  "null18": {
+    "witness_counts": {
+      "original": 811,
+      "vertical16": 401,
+      "long_recip": 548,
+      "all_recip": 242
+    },
+    "groups_2x3": 91,
+    "group_roots": 78
+  },
+  "null19": {
+    "witness_counts": {
+      "original": 752,
+      "vertical16": 351,
+      "long_recip": 520,
+      "all_recip": 233
+    },
+    "groups_2x3": 77,
+    "group_roots": 58
+  }
+}
