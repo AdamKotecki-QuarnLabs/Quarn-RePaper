@@ -1,0 +1,30 @@
+{
+  "horizontal": {
+    "true_directed": 198,
+    "top1": 150,
+    "top3": 187,
+    "top12": 198,
+    "correct_accepted": 52
+  },
+  "vertical": {
+    "true_directed": 206,
+    "top1": 97,
+    "top3": 136,
+    "top12": 198,
+    "correct_accepted": 24
+  },
+  "orientation": {
+    "A": {
+      "correct": 36,
+      "count": 36
+    },
+    "B": {
+      "correct": 32,
+      "count": 32
+    },
+    "C": {
+      "correct": 64,
+      "count": 64
+    }
+  }
+}

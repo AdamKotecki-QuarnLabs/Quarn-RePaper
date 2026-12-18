@@ -2,6 +2,8 @@
 
 Projekt badawczy QuarnLabs. Badamy, jak odtwarzać dokumenty z fragmentów papieru i jak wskazać, które części wyniku da się potwierdzić na skanach. Każde połączenie powinno dać się sprawdzić w materiale źródłowym. Brakująca treść pozostaje luką.
 
+**S10b · v0.10.31 · 18 grudnia 2026.** [Ślepa próba cyfrowa](docs/S10b/README.md). 132 fragmenty, 323/404 top3, 396/404 top12, 38/38 zaakceptowanych par poprawnych (18,8% odzysku). Bez testu fizycznego i promocji; S10c globalna wiązka 2D.
+
 **S10a · v0.10.30 · 18 grudnia 2026.** [Pakiet fizycznej próby](docs/S10a/README.md). Harness, klucz poza repo, 5/5 testów; 68 fragmentów w pilocie, 132 w pełnym zestawie. Nie wykonano skanowania. Bez promocji; S10b intake i pomiar.
 
 **S09y · v0.10.29 · 18 grudnia 2026.** [Niezależna bramka](docs/S09y/README.md). 10 poprawnych akceptacji zachowanych, błędne 2→0, 21/21 odmów przy brakach; oba tryby audytu zgodne. Bez promocji; S10a pakiet walidacji fizycznej.
