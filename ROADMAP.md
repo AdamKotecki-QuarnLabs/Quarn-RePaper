@@ -81,7 +81,9 @@
 | S10q · pilot zakończony | Wyrównana typografia i repulsywne dowody duplikatu | [Raport](docs/S10q/README.md): 23/28 par homologicznych Q1, 0 błędnych wykluczeń; Q2/Q3 brak detekcji. Rank i repulsja 100/192, bez promocji. 459/459 testów. |
 | S10r · pilot zakończony | Wspólne pozycje i przynależność | [Raport](docs/S10r/README.md): 106→117/282 styków i 2→23/192 pozycji w różnych ramionach; 35 trafnych par, bez promocji. 462/462 testów. |
 | S10s · pilot zakończony | Kotwice absolutnej współrzędnej | [Raport](docs/S10s/README.md): 125→130/279 styków, 10→23/192 pozycji; top AUC słabe, bez promocji. 468/468 testów. |
-| S10t · następny cyfrowy krok | Granice dłuższych pasów i ocena w pętli | Kontekst połączonych wierszy, odróżnianie luk od marginesu, miękka ocena granic w wyszukiwaniu, równy budżet na nowych grupach. |
+| S10t · pilot zakończony | Granice dłuższych pasów i ocena w pętli | [Raport](docs/S10t/README.md): 122→148/282 styków, 3→21/192 pozycji; 471/471 testów, bez promocji. |
+| S10u · następny cyfrowy krok | Lokalna semantyczna naprawa w pętli top3 | Ślepy wybór i celowe perturbacje kontra równy budżet bez semantyki, audyt akceptacji. |
+| S10v · przegląd strategii | Replikacja, kontrola seedów i decyzja o dalszym kierunku | Trzeci sprint po przeglądzie S10s, bez dalszej optymalizacji na tych samych koszach. |
 | S10d · oczekuje na skany | Fizyczna próba S10a | Niezależny klucz, zamrożone predykcje przed oceną. |
 | S10 · walidacja fizyczna, wcześniej S09 | Czy wyniki utrzymują się na prawdziwych ścinkach krzyżowych z oryginałami i zweryfikowanym kluczem? | Wynik końcowy, czas od przygotowania do weryfikacji, decyzja produktowa. |
 
