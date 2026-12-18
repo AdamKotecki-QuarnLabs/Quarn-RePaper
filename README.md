@@ -2,6 +2,8 @@
 
 Projekt badawczy QuarnLabs. Badamy, jak odtwarzać dokumenty z fragmentów papieru i jak wskazać, które części wyniku da się potwierdzić na skanach. Każde połączenie powinno dać się sprawdzić w materiale źródłowym. Brakująca treść pozostaje luką.
 
+**S10r · v0.10.46 · 18 grudnia 2026.** [Wspólne pozycje i przynależność](docs/S10r/README.md). 106→117/282 styków (operator par); 2→23/192 dokładnych pozycji (tylko premia), dwa osobne ramiona. 35 poprawnych detekcji homologicznych; 462/462 testów; bez promocji.
+
 **S10q · v0.10.45 · 18 grudnia 2026.** [Graf z dowodami negatywnymi](docs/S10q/README.md). 23/28 par homologicznych Q1, zero fałszywych wykluczeń w tej próbie; Q2/Q3 brak detekcji. Rank i miękka repulsja 100/192 przypisań; 459/459 testów. Bez promocji.
 
 **S10p · v0.10.44 · 18 grudnia 2026.** [Klasyfikator przynależności stron](docs/S10p/README.md). 9 koszy treningowych, 2 walidacyjne, 3 nowe testowe; rank 128/192 vs PyTorch 130/192 przypisań. Trudne C nadal nierozwiązane (34/64, 32/64), T3 oba 64/64. 456/456 testów. Bez promocji.
