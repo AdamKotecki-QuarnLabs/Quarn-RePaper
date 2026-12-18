@@ -1,0 +1,17 @@
+{
+  "A": {
+    "ranking": ["V", "U", "W"],
+    "confidence": "high",
+    "reason": "V starts at the top left with the article opening, retains correct-looking early full lines and a final sentence at the bottom, but its right edge is mixed lower down. U has the same apparent vertical sequence but displaced horizontally: the left edge consists of unrelated line endings, and the right edge is clipped. W begins mid-sentence and places the article opening much lower on the page."
+  },
+  "B": {
+    "ranking": ["W", "V", "U"],
+    "confidence": "medium",
+    "reason": "W puts the recognizable museum article opening at the upper left and has the most plausible horizontal layout for the surviving upper blocks; some adjacent pieces are still mismatched and several blanks remain. V has a similar layout but the opening is displaced to the right behind a blank left column. U instead places the opening about halfway across the top row, with subsequent text wrongly wrapped across that row and the next. All three have an identical coherent lower section."
+  },
+  "C": {
+    "ranking": ["V", "U", "W"],
+    "confidence": "low",
+    "reason": "V and U are very close and both badly mixed. V maintains longer continuous text segments near the bottom of page 1 and especially page 2; U has competing or missing left-side material at those positions. W has identifiable laboratory openings in the middle of page 1, but begins with fragments from later sentences and places mismatched fragments across page 2, including near its bottom. Neither V nor U has a clean opening or ending on both pages; the V versus U distinction is weak."
+  }
+}

@@ -1,0 +1,341 @@
+{
+  "A": {
+    "pool_count": 180,
+    "shortlist": [
+      {
+        "pool_index": 1,
+        "geometry": 369.92398348428424,
+        "boundary": 0.4774305555555555,
+        "ocr": 1333.0250033900004,
+        "characters": 1660,
+        "words": 257,
+        "lines": 27
+      },
+      {
+        "pool_index": 145,
+        "geometry": 374.2035755161838,
+        "boundary": 0.5098379629629629,
+        "ocr": 1334.5252759600005,
+        "characters": 1656,
+        "words": 259,
+        "lines": 27
+      },
+      {
+        "pool_index": 111,
+        "geometry": 373.9967520367388,
+        "boundary": 0.49363425925925924,
+        "ocr": 1321.8122555799998,
+        "characters": 1664,
+        "words": 255,
+        "lines": 27
+      },
+      {
+        "pool_index": 109,
+        "geometry": 368.57596064963434,
+        "boundary": 0.513888888888889,
+        "ocr": 1328.666636639999,
+        "characters": 1666,
+        "words": 262,
+        "lines": 27
+      },
+      {
+        "pool_index": 110,
+        "geometry": 367.9546403060747,
+        "boundary": 0.5978009259259259,
+        "ocr": 1364.0017093200004,
+        "characters": 1660,
+        "words": 246,
+        "lines": 27
+      },
+      {
+        "pool_index": 150,
+        "geometry": 367.1433808856104,
+        "boundary": 0.625,
+        "ocr": 1373.2822433900008,
+        "characters": 1656,
+        "words": 239,
+        "lines": 27
+      },
+      {
+        "pool_index": 6,
+        "geometry": 359.97451931772,
+        "boundary": 0.5815972222222222,
+        "ocr": 1352.8435770800006,
+        "characters": 1659,
+        "words": 247,
+        "lines": 27
+      },
+      {
+        "pool_index": 174,
+        "geometry": 343.5926109020551,
+        "boundary": 0.6365740740740741,
+        "ocr": 1411.27883727,
+        "characters": 1662,
+        "words": 239,
+        "lines": 27
+      },
+      {
+        "pool_index": 134,
+        "geometry": 347.3339478580972,
+        "boundary": 0.6105324074074074,
+        "ocr": 1388.4855823100006,
+        "characters": 1664,
+        "words": 245,
+        "lines": 27
+      },
+      {
+        "pool_index": 162,
+        "geometry": 342.86039952190424,
+        "boundary": 0.6927083333333334,
+        "ocr": 1389.3140183000003,
+        "characters": 1664,
+        "words": 239,
+        "lines": 27
+      },
+      {
+        "pool_index": 180,
+        "geometry": 335.9707438401012,
+        "boundary": 0.6504629629629629,
+        "ocr": 1391.5744623000003,
+        "characters": 1663,
+        "words": 239,
+        "lines": 27
+      },
+      {
+        "pool_index": 18,
+        "geometry": 335.64738868969664,
+        "boundary": 0.6493055555555555,
+        "ocr": 1368.5375510699998,
+        "characters": 1665,
+        "words": 246,
+        "lines": 27
+      }
+    ]
+  },
+  "B": {
+    "pool_count": 144,
+    "shortlist": [
+      {
+        "pool_index": 1,
+        "geometry": 309.5393891026939,
+        "boundary": 0.5904947916666666,
+        "ocr": 1136.4655794499997,
+        "characters": 1430,
+        "words": 212,
+        "lines": 27
+      },
+      {
+        "pool_index": 2,
+        "geometry": 304.91806875913426,
+        "boundary": 0.51171875,
+        "ocr": 1115.6720038400003,
+        "characters": 1432,
+        "words": 221,
+        "lines": 27
+      },
+      {
+        "pool_index": 37,
+        "geometry": 304.86829445934995,
+        "boundary": 0.5904947916666666,
+        "ocr": 1125.60754794,
+        "characters": 1425,
+        "words": 214,
+        "lines": 27
+      },
+      {
+        "pool_index": 109,
+        "geometry": 303.92673993750975,
+        "boundary": 0.6263020833333334,
+        "ocr": 1142.9336801800002,
+        "characters": 1431,
+        "words": 206,
+        "lines": 27
+      },
+      {
+        "pool_index": 73,
+        "geometry": 302.2458520125456,
+        "boundary": 0.6360677083333334,
+        "ocr": 1148.25526676,
+        "characters": 1431,
+        "words": 206,
+        "lines": 27
+      },
+      {
+        "pool_index": 25,
+        "geometry": 293.6733636989095,
+        "boundary": 0.5970052083333334,
+        "ocr": 1131.0143515599998,
+        "characters": 1429,
+        "words": 213,
+        "lines": 27
+      },
+      {
+        "pool_index": 61,
+        "geometry": 291.53816744042786,
+        "boundary": 0.5970052083333334,
+        "ocr": 1123.5107762600003,
+        "characters": 1425,
+        "words": 214,
+        "lines": 27
+      },
+      {
+        "pool_index": 139,
+        "geometry": 291.45112455479426,
+        "boundary": 0.5911458333333334,
+        "ocr": 1157.1030723999995,
+        "characters": 1430,
+        "words": 205,
+        "lines": 27
+      },
+      {
+        "pool_index": 103,
+        "geometry": 288.90421122604573,
+        "boundary": 0.6009114583333334,
+        "ocr": 1162.8407705499994,
+        "characters": 1430,
+        "words": 205,
+        "lines": 27
+      },
+      {
+        "pool_index": 91,
+        "geometry": 271.7828908824861,
+        "boundary": 0.6243489583333334,
+        "ocr": 1154.3240213,
+        "characters": 1430,
+        "words": 206,
+        "lines": 27
+      },
+      {
+        "pool_index": 97,
+        "geometry": 284.4215611697923,
+        "boundary": 0.6243489583333334,
+        "ocr": 1146.6907115799993,
+        "characters": 1427,
+        "words": 206,
+        "lines": 27
+      },
+      {
+        "pool_index": 127,
+        "geometry": 274.32980421123466,
+        "boundary": 0.6145833333333334,
+        "ocr": 1148.5863231499998,
+        "characters": 1430,
+        "words": 206,
+        "lines": 27
+      }
+    ]
+  },
+  "C": {
+    "pool_count": 228,
+    "shortlist": [
+      {
+        "pool_index": 1,
+        "geometry": 454.17915388305096,
+        "boundary": 0.5099283854166666,
+        "ocr": 2224.983837149999,
+        "characters": 2585,
+        "words": 585,
+        "lines": 81
+      },
+      {
+        "pool_index": 97,
+        "geometry": 466.5073874359226,
+        "boundary": 0.4697265625,
+        "ocr": 2242.9135313299985,
+        "characters": 2570,
+        "words": 587,
+        "lines": 76
+      },
+      {
+        "pool_index": 169,
+        "geometry": 464.32342601215186,
+        "boundary": 0.55859375,
+        "ocr": 2189.4762853799994,
+        "characters": 2527,
+        "words": 503,
+        "lines": 54
+      },
+      {
+        "pool_index": 133,
+        "geometry": 463.4790437832297,
+        "boundary": 0.4803059895833333,
+        "ocr": 2224.813119659999,
+        "characters": 2567,
+        "words": 535,
+        "lines": 59
+      },
+      {
+        "pool_index": 193,
+        "geometry": 463.40439835543737,
+        "boundary": 0.4807942708333333,
+        "ocr": 2247.5872371699993,
+        "characters": 2582,
+        "words": 587,
+        "lines": 73
+      },
+      {
+        "pool_index": 173,
+        "geometry": 457.3234260121519,
+        "boundary": 0.5833333333333334,
+        "ocr": 2219.64838385,
+        "characters": 2544,
+        "words": 506,
+        "lines": 55
+      },
+      {
+        "pool_index": 136,
+        "geometry": 446.4566688911104,
+        "boundary": 0.6025390625,
+        "ocr": 2232.4916632199997,
+        "characters": 2562,
+        "words": 535,
+        "lines": 59
+      },
+      {
+        "pool_index": 46,
+        "geometry": 438.5318034477111,
+        "boundary": 0.6370442708333334,
+        "ocr": 2275.3153980399993,
+        "characters": 2562,
+        "words": 550,
+        "lines": 68
+      },
+      {
+        "pool_index": 176,
+        "geometry": 451.044835370912,
+        "boundary": 0.5857747395833334,
+        "ocr": 2219.61080809,
+        "characters": 2544,
+        "words": 506,
+        "lines": 55
+      },
+      {
+        "pool_index": 82,
+        "geometry": 397.11218319084435,
+        "boundary": 0.6569010416666666,
+        "ocr": 2216.303464099997,
+        "characters": 2560,
+        "words": 554,
+        "lines": 59
+      },
+      {
+        "pool_index": 184,
+        "geometry": 427.17889114431546,
+        "boundary": 0.65625,
+        "ocr": 2213.3646602700005,
+        "characters": 2534,
+        "words": 506,
+        "lines": 55
+      },
+      {
+        "pool_index": 181,
+        "geometry": 433.45748178555533,
+        "boundary": 0.65380859375,
+        "ocr": 2213.4022360300005,
+        "characters": 2534,
+        "words": 506,
+        "lines": 55
+      }
+    ]
+  }
+}

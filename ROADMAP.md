@@ -72,7 +72,8 @@
 | S10h · pilot zakończony | Kolejność wierszy/kolumn i dwie rundy top3 | [Wynik](docs/S10h/README.md): 84→91/107 par, 20→44/68 pozycji; C bonus pogorszył, jedna blokada utracona. |
 | S10i · pilot zakończony | Weryfikacja zmienionych styków i cofanie, bezpieczny rodzic C | [Wynik](docs/S10i/README.md): 116→131/204 par (po audycie 124), 42→76/132 pozycji (po audycie 58); 1 błędna blokada. |
 | S10j · pilot zakończony | Selektywne naprawy i dwa poziomy zaufania | [Wynik](docs/S10j/README.md): 113/204 lokalna semantyka (zero utrat prawdziwych par), 128/204 geometria chroniona kosztem pozycji. Bez promocji. |
-| S10k · następny cyfrowy krok | Wielokryterialna retencja hipotez, granice strony i kolejność tekstu | Nowy kosz; pełny vs ograniczony kosz, oddzielny pomiar generacji i wyboru. |
+| S10k · pilot zakończony | Wielokryterialna retencja hipotez, granice strony i kolejność tekstu | [Raport](docs/S10k/README.md): 140/202 par i 57/132 pozycji vs 138 i 22 w geometrii + agent; C strata przed shortlistą. Bez promocji. |
+| S10l · następny cyfrowy krok | Retencja odmiennych przesunięć i przypisań stron, kontekst wierszy | Nowy kosz, identyczny budżet, ochrona alternatyw C, oddzielny pomiar generacji, retencji i wyboru. |
 | S10d · oczekuje na skany | Fizyczna próba S10a | Niezależny klucz, zamrożone predykcje przed oceną. |
 | S10 · walidacja fizyczna, wcześniej S09 | Czy wyniki utrzymują się na prawdziwych ścinkach krzyżowych z oryginałami i zweryfikowanym kluczem? | Wynik końcowy, czas od przygotowania do weryfikacji, decyzja produktowa. |
 

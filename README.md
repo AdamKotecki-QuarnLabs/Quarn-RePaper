@@ -2,6 +2,8 @@
 
 Projekt badawczy QuarnLabs. Badamy, jak odtwarzać dokumenty z fragmentów papieru i jak wskazać, które części wyniku da się potwierdzić na skanach. Każde połączenie powinno dać się sprawdzić w materiale źródłowym. Brakująca treść pozostaje luką.
 
+**S10k · v0.10.39 · 18 grudnia 2026.** [Wielokryterialna retencja](docs/S10k/README.md). 125→140/202 par, 25→57/132 pozycji; geometria + agent 138/202 i 22/132. Oracle top3 59 vs 26 pozycji. C nadal stanowi problem. Bez promocji.
+
 **S10j · v0.10.38 · 18 grudnia 2026.** [Odwracalne zmiany](docs/S10j/README.md). 109→128/204 par (geometria chroniona, pozycje 29→5); lokalna semantyka 113/204, 29/132 pozycji, zero poprawnych styków utraconych. Końcowy wybór 118/204 i 22/132. Bez promocji.
 
 **S10i · v0.10.37 · 18 grudnia 2026.** [Weryfikacja zmian i cofanie](docs/S10i/README.md). 116→131/204 par (po audycie 124), 42→76/132 pozycji (po audycie 58); 52/53 blokad prawdziwe. C warm-start bonus +9 par, gorszy rozdział stron. Bez promocji.
