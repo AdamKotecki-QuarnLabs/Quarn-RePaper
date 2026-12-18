@@ -2,6 +2,8 @@
 
 Projekt badawczy QuarnLabs. Badamy, jak odtwarzać dokumenty z fragmentów papieru i jak wskazać, które części wyniku da się potwierdzić na skanach. Każde połączenie powinno dać się sprawdzić w materiale źródłowym. Brakująca treść pozostaje luką.
 
+**S10p · v0.10.44 · 18 grudnia 2026.** [Klasyfikator przynależności stron](docs/S10p/README.md). 9 koszy treningowych, 2 walidacyjne, 3 nowe testowe; rank 128/192 vs PyTorch 130/192 przypisań. Trudne C nadal nierozwiązane (34/64, 32/64), T3 oba 64/64. 456/456 testów. Bez promocji.
+
 **S10o · v0.10.43 · 18 grudnia 2026.** [Podział stron przed układaniem](docs/S10o/README.md). Joint/split agent 30→31/93 par, 1→0/64 pozycji, 34→34 przypisań. Diagnostyka z prawdziwym podziałem 53/93 par i 21/64 pozycji oracle. 451/451 testów. Bez promocji.
 
 **S10n · v0.10.42 · 18 grudnia 2026.** [Archiwum hipotez](docs/S10n/README.md). Elite vs archive 426/457 układów; agent 36→31/92 par, 1→2/64 pozycji, 34→36 przypisań. Stare top3 oracle 36→41 par, role pogarszają do 33. 447/447 testów. Bez promocji.

@@ -77,7 +77,8 @@
 | S10m · pilot zakończony | Rekombinacja odmiennych hipotez | [Raport](docs/S10m/README.md): 647 układów, agent 43 vs 42 par, 36 vs 32 przypisań, 0 vs 1 pozycji; strata 15→1 przed rekombinacją. Bez promocji. |
 | S10n · pilot zakończony | Chronić szerszy kosz przed redukcją | [Raport](docs/S10n/README.md): 426/457 układów, agent 36→31 par, 1→2 pozycji, 34→36 przypisań; osobna retencja ról gorsza. 447/447 testów. Bez promocji. |
 | S10o · pilot zakończony | Podział stron przed układaniem | [Raport](docs/S10o/README.md): 30→31 par, 1→0 pozycji i 34→34 przypisań; idealny podział diagnostycznie max 53 par i 21 pozycji. 451/451 testów. Bez promocji. |
-| S10p · następny cyfrowy krok | Weryfikacja sygnału przynależności strony | Oddzielny trening/nowe strony testowe, klasyfikator PyTorch cech ścinków i styków, kontrola losowa i metryka podziału przed układaniem. |
+| S10p · pilot zakończony | Weryfikacja sygnału przynależności strony | [Raport](docs/S10p/README.md): 9/2/3 grupy train/val/test; rank 128/192 vs learned 130/192; trudne grupy blisko losowych, bez promocji. 456/456 testów. |
+| S10q · następny cyfrowy krok | Wyrównana typografia i repulsywne dowody duplikatu | Ablacja cech, dodatnie/ujemne relacje w grafie i nowe trudne strony; kontrola powtarzalnych fraz, brak twardych wykluczeń. |
 | S10d · oczekuje na skany | Fizyczna próba S10a | Niezależny klucz, zamrożone predykcje przed oceną. |
 | S10 · walidacja fizyczna, wcześniej S09 | Czy wyniki utrzymują się na prawdziwych ścinkach krzyżowych z oryginałami i zweryfikowanym kluczem? | Wynik końcowy, czas od przygotowania do weryfikacji, decyzja produktowa. |
 

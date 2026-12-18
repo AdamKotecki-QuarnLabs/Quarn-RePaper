@@ -1,0 +1,138 @@
+{
+  "test": {
+    "T1": {
+      "rank": {
+        "auc": 0.49958948935231856,
+        "nonadj_same_page_auc": 0.47218697858731923,
+        "adjacent_auc": 0.7751525114768031
+      },
+      "lexical": {
+        "auc": 0.48080493557837706,
+        "nonadj_same_page_auc": 0.4846710103239711,
+        "adjacent_auc": 0.44963906083125044
+      },
+      "learned": {
+        "auc": 0.5246148878528226,
+        "nonadj_same_page_auc": 0.49849116205506117,
+        "adjacent_auc": 0.7820497766147205,
+        "balanced_accuracy": 0.518491683467742,
+        "brier": 0.2519673705101013
+      },
+      "hybrid": {
+        "auc": 0.5165267452116935,
+        "nonadj_same_page_auc": 0.48493877746106784,
+        "adjacent_auc": 0.8317872499846231
+      },
+      "assignment": {
+        "rank": 32,
+        "lexical": 32,
+        "learned": 34,
+        "hybrid": 32,
+        "random": 34
+      },
+      "top3_rank_pair_same_page_rate": 0.48623853211009177,
+      "top3_rank_pair_adjacent_rate": 0.26146788990825687,
+      "same_page_pairs": 992,
+      "adjacent_pairs": 93,
+      "pairs": 2016
+    },
+    "T2": {
+      "rank": {
+        "auc": 0.529877201203377,
+        "nonadj_same_page_auc": 0.4970523289271763,
+        "adjacent_auc": 0.8369710286458334
+      },
+      "lexical": {
+        "auc": 0.4984918409778226,
+        "nonadj_same_page_auc": 0.49920981270926335,
+        "adjacent_auc": 0.4917914496527778
+      },
+      "learned": {
+        "auc": 0.5497564500378025,
+        "nonadj_same_page_auc": 0.5196129935128347,
+        "adjacent_auc": 0.8254014756944444,
+        "balanced_accuracy": 0.5316280241935484,
+        "brier": 0.24839052557945251
+      },
+      "hybrid": {
+        "auc": 0.5506936350176411,
+        "nonadj_same_page_auc": 0.5166680472237724,
+        "adjacent_auc": 0.8660590277777779
+      },
+      "assignment": {
+        "rank": 32,
+        "lexical": 38,
+        "learned": 32,
+        "hybrid": 32,
+        "random": 38
+      },
+      "top3_rank_pair_same_page_rate": 0.6244131455399061,
+      "top3_rank_pair_adjacent_rate": 0.3192488262910798,
+      "same_page_pairs": 992,
+      "adjacent_pairs": 96,
+      "pairs": 2016
+    },
+    "T3": {
+      "rank": {
+        "auc": 0.6015546244959677,
+        "nonadj_same_page_auc": 0.5718246493944877,
+        "adjacent_auc": 0.8691162795846524
+      },
+      "lexical": {
+        "auc": 0.5098896641885081,
+        "nonadj_same_page_auc": 0.5082551068346325,
+        "adjacent_auc": 0.5212627582084265
+      },
+      "learned": {
+        "auc": 0.9765418268019153,
+        "nonadj_same_page_auc": 0.9757621102449888,
+        "adjacent_auc": 0.9120209444948746,
+        "balanced_accuracy": 0.8102791078629032,
+        "brier": 0.1112242192029953
+      },
+      "hybrid": {
+        "auc": 0.9751488470262095,
+        "nonadj_same_page_auc": 0.9741069564309576,
+        "adjacent_auc": 0.9386388292337327
+      },
+      "assignment": {
+        "rank": 64,
+        "lexical": 38,
+        "learned": 64,
+        "hybrid": 64,
+        "random": 34
+      },
+      "top3_rank_pair_same_page_rate": 0.9547511312217195,
+      "top3_rank_pair_adjacent_rate": 0.33031674208144796,
+      "same_page_pairs": 992,
+      "adjacent_pairs": 94,
+      "pairs": 2016
+    }
+  },
+  "macro": {
+    "rank": {
+      "auc": 0.5436737716838878,
+      "nonadj_auc": 0.5136879856363278,
+      "assignment": 128
+    },
+    "lexical": {
+      "auc": 0.496395480248236,
+      "nonadj_auc": 0.497378643289289,
+      "assignment": 108
+    },
+    "learned": {
+      "auc": 0.68363772156418,
+      "nonadj_auc": 0.664622088604295,
+      "assignment": 130
+    },
+    "hybrid": {
+      "auc": 0.6807897424185146,
+      "nonadj_auc": 0.6585712603719326,
+      "assignment": 128
+    },
+    "random": {
+      "auc": 0.5,
+      "assignment": 106
+    }
+  }
+}
