@@ -105,7 +105,8 @@
 | S10ao · zakończony pilot | Ocena szerokiej puli | [Raport](docs/S10ao/README.md): 5,28 mln hipotez, 32/42 i 27/30 dostępnych; top3 4→5 i 4→3 kontekst. Bez promocji. |
 | S10ap · zakończony pilot | Ślepy wybór i uczony dyskryminator | [Raport](docs/S10ap/README.md): agent 2→7/12 wzbogaconych, 1 utrata; AUC .9795 syntetyczne, blend top12 14→21/72, model sam P3 0. Bez promocji. |
 | S10aq · zakończony pilot | Uczenie z trudnymi negatywami | [Raport](docs/S10aq/README.md): syntetyczne top1 107→116/192, realny top3 10→11 i top12 21→18/72 względem S10ap. P4 segmentacja 2317 regionów. Bez promocji. |
-| S10ar · następny | Niezależny transfer P4 | Zamrożone S10ap/S10aq i bazowy ranking; pełna skala z nieetykietowanej geometrii, predykcje i odrębny klucz, bez dostrajania. |
+| S10ar · zakończony pilot | Niezależny transfer P4 | [Raport](docs/S10ar/README.md): 44 kierunki, 8,82 mln hipotez, top12 0→1, top200 ID 2/44, oracle 26/44. Bez promocji. |
+| S10as · następny | Nowy generator kandydatów | Cechy 2D kontynuacji kresek, kolor, obrys; rozwój P2/P3/P4, P5 niezależny. Top200 i oracle lag przed rerankingiem. |
 | S10d · następna bramka, oczekuje na skany | Fizyczna próba S10a | [Kryteria i procedura](docs/S10v/GATE.md); niezależny klucz, zamrożone predykcje przed oceną. |
 | S10 · walidacja fizyczna, wcześniej S09 | Czy wyniki utrzymują się na prawdziwych ścinkach krzyżowych z oryginałami i zweryfikowanym kluczem? | Wynik końcowy, czas od przygotowania do weryfikacji, decyzja produktowa. |
 

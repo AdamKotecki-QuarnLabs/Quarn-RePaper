@@ -2,6 +2,8 @@
 
 Projekt badawczy QuarnLabs. Badamy, jak odtwarzać dokumenty z fragmentów papieru i jak wskazać, które części wyniku da się potwierdzić na skanach. Każde połączenie powinno dać się sprawdzić w materiale źródłowym. Brakująca treść pozostaje luką.
 
+**S10ar · v0.10.72 · 18 grudnia 2026.** [Niezależny transfer P4](docs/S10ar/README.md). 44 kierunki, 8,82 mln hipotez; top12 0→1/44, top200 ID 2/44, oracle lag 26/44. Brak promocji; 582/582.
+
 **S10aq · v0.10.71 · 18 grudnia 2026.** [Trudne negatywy](docs/S10aq/README.md). Syntetyczny retrieval top1 107→116/192; realny blend top3 10→11, top12 21→18/72 względem S10ap. P4 2317 regionów, test odłożony. 580/580. Bez promocji.
 
 **S10ap · v0.10.70 · 18 grudnia 2026.** [Ślepy wybór i uczony dyskryminator](docs/S10ap/README.md). Agent 2→7/12 wzbogaconych, 1 utrata. Syntetyczne AUC .9795; blend realny top12 14→21/72, top3 8→10/72; sam model P3 0. Bez promocji. 576/576 testów.
