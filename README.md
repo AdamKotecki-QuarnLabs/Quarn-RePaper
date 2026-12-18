@@ -2,6 +2,8 @@
 
 Projekt badawczy QuarnLabs. Badamy, jak odtwarzać dokumenty z fragmentów papieru i jak wskazać, które części wyniku da się potwierdzić na skanach. Każde połączenie powinno dać się sprawdzić w materiale źródłowym. Brakująca treść pozostaje luką.
 
+**S09n · v0.10.18 · 18 grudnia 2026.** [Ślepa ocena do 10 ścinków](docs/S09n/README.md). 144 oceny Terra na czterech korzeniach; wszystkie cztery ramiona odzyskały ten sam znany styk, sędzia nie rozróżnił opcji w 8/8 końcowych panelach. Bez promocji; przechodzimy do oceny różnic między hipotezami.
+
 **S09m · v0.10.17 · 18 grudnia 2026.** [Cofanie i wiersze](docs/S09m/README.md). 67 zamiast 46 wystąpień znanych styków, ale 8 zamiast 10 różnych. H daje 12 różnych w top3 zamiast 11 przy niemal niezmienionym koszcie. Bez promocji; S09n test Terra na szerszym kontekście.
 
 **S09l · v0.10.16 · 18 grudnia 2026.** [Pętla hipotez z Terra](docs/S09l/README.md). Top 3: 46 zamiast 41 wystąpień znanych styków przy 189 korzeniach; Terra na sześciu korzeniach odzyskała 1 dodatkowy styk względem geometrycznej wiązki, bez przewagi nad top 1. S09i zachowany.
