@@ -1,0 +1,104 @@
+{
+  "baseline": {
+    "1": {
+      "recovered": 0,
+      "lost": 1,
+      "unchanged": 2
+    },
+    "3": {
+      "recovered": 0,
+      "lost": 2,
+      "unchanged": 4
+    },
+    "12": {
+      "recovered": 0,
+      "lost": 3,
+      "unchanged": 8
+    }
+  },
+  "old_blend": {
+    "1": {
+      "recovered": 0,
+      "lost": 0,
+      "unchanged": 3
+    },
+    "3": {
+      "recovered": 0,
+      "lost": 0,
+      "unchanged": 6
+    },
+    "12": {
+      "recovered": 0,
+      "lost": 0,
+      "unchanged": 11
+    }
+  },
+  "old_relative": {
+    "1": {
+      "recovered": 0,
+      "lost": 1,
+      "unchanged": 2
+    },
+    "3": {
+      "recovered": 0,
+      "lost": 1,
+      "unchanged": 5
+    },
+    "12": {
+      "recovered": 0,
+      "lost": 1,
+      "unchanged": 10
+    }
+  },
+  "new_model": {
+    "1": {
+      "recovered": 3,
+      "lost": 1,
+      "unchanged": 2
+    },
+    "3": {
+      "recovered": 3,
+      "lost": 4,
+      "unchanged": 2
+    },
+    "12": {
+      "recovered": 2,
+      "lost": 3,
+      "unchanged": 8
+    }
+  },
+  "new_blend": {
+    "1": {
+      "recovered": 0,
+      "lost": 1,
+      "unchanged": 2
+    },
+    "3": {
+      "recovered": 1,
+      "lost": 0,
+      "unchanged": 6
+    },
+    "12": {
+      "recovered": 0,
+      "lost": 1,
+      "unchanged": 10
+    }
+  },
+  "new_relative": {
+    "1": {
+      "recovered": 1,
+      "lost": 0,
+      "unchanged": 3
+    },
+    "3": {
+      "recovered": 1,
+      "lost": 1,
+      "unchanged": 5
+    },
+    "12": {
+      "recovered": 0,
+      "lost": 1,
+      "unchanged": 10
+    }
+  }
+}
