@@ -92,7 +92,8 @@
 | S10ab · audyt częściowy | Wzajemność i rozszerzenia 2×3 | [Raport](docs/S10ab/README.md): 1100→505 wspieranych przy 23/72 rank1. Maski niedostępne. Bez promocji. |
 | S10ac · pilot fizyczny | Domknięcie XY i kolizje | [Raport](docs/S10ac/README.md): 1100→220 wsparć przy 23/72, top3 25. 508/508 testów. Bez promocji. |
 | S10ad · pilot fizyczny | Zgodne grupy 2×3 | [Raport](docs/S10ad/README.md): 249→24, 5/72 pokrytych, 3 ślepe plansze. Bez promocji. |
-| S10ae · otwarty | Ślepa ocena i adaptacyjne rozszerzanie | Trzy przypadki; następnie rozszerzać czwórkę pojedynczo, zachować alternatywy. |
+| S10ae · pilot fizyczny | Ślepa ocena i wzrost pojedynczy | [Raport](docs/S10ae/README.md): 173 korzeni, 38/72 pokrytych, 18 kierunków nowych w top3; audyt S10ad nierozstrzygnięty. Bez promocji. |
+| S10af · otwarty | Ocena semantyczna i różnorodność | Ślepy agent na 12 planszach, ocena dostępności nowych styków i różnicowanie top3. |
 | S10d · następna bramka, oczekuje na skany | Fizyczna próba S10a | [Kryteria i procedura](docs/S10v/GATE.md); niezależny klucz, zamrożone predykcje przed oceną. |
 | S10 · walidacja fizyczna, wcześniej S09 | Czy wyniki utrzymują się na prawdziwych ścinkach krzyżowych z oryginałami i zweryfikowanym kluczem? | Wynik końcowy, czas od przygotowania do weryfikacji, decyzja produktowa. |
 

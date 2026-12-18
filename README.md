@@ -2,6 +2,8 @@
 
 Projekt badawczy QuarnLabs. Badamy, jak odtwarzać dokumenty z fragmentów papieru i jak wskazać, które części wyniku da się potwierdzić na skanach. Każde połączenie powinno dać się sprawdzić w materiale źródłowym. Brakująca treść pozostaje luką.
 
+**S10ae · v0.10.59 · 18 grudnia 2026.** [Wzrost o jeden ścinek](docs/S10ae/README.md). 5082 grup, 173 korzenie, 38/72 znanych, 7/72 top3; 18 różnych nowych kierunków w top3. Ślepa ocena S10ad nierozstrzygnięta. 519/519 testów. Bez promocji.
+
 **S10ad · v0.10.58 · 18 grudnia 2026.** [Grupy 2×3](docs/S10ad/README.md). 249→24 globalne, 20 korzeni, 5/72 pokrytych, 3 ślepe plansze. 514/514 testów. Bez promocji.
 
 **S10ac · v0.10.57 · 18 grudnia 2026.** [Domknięcie XY i kolizje](docs/S10ac/README.md). 1100→220 wspieranych przy 23/72 rank1, top3 25. Próg 1% traci zysk. OpenCV i PyTorch CPU, 508/508 testów. Bez promocji.

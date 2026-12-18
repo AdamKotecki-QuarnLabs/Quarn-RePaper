@@ -1,0 +1,548 @@
+{
+  "physical": {
+    "four": {
+      "groups": 257,
+      "roots": 173,
+      "multiple": 61,
+      "diverse": 54
+    },
+    "five": {
+      "groups": 5082,
+      "roots": 173,
+      "multiple": 173,
+      "diverse": 54
+    },
+    "strict": {
+      "groups": 33,
+      "roots": 8,
+      "multiple": 7,
+      "diverse": 0
+    },
+    "recip": {
+      "groups": 1613,
+      "roots": 81,
+      "multiple": 81,
+      "diverse": 15
+    }
+  },
+  "null00": {
+    "four": {
+      "groups": 131,
+      "roots": 100,
+      "multiple": 25,
+      "diverse": 24
+    },
+    "five": {
+      "groups": 2554,
+      "roots": 100,
+      "multiple": 100,
+      "diverse": 24
+    },
+    "strict": {
+      "groups": 6,
+      "roots": 1,
+      "multiple": 1,
+      "diverse": 0
+    },
+    "recip": {
+      "groups": 566,
+      "roots": 38,
+      "multiple": 38,
+      "diverse": 0
+    }
+  },
+  "null01": {
+    "four": {
+      "groups": 142,
+      "roots": 109,
+      "multiple": 27,
+      "diverse": 25
+    },
+    "five": {
+      "groups": 2732,
+      "roots": 109,
+      "multiple": 109,
+      "diverse": 25
+    },
+    "strict": {
+      "groups": 8,
+      "roots": 4,
+      "multiple": 3,
+      "diverse": 0
+    },
+    "recip": {
+      "groups": 548,
+      "roots": 34,
+      "multiple": 34,
+      "diverse": 2
+    }
+  },
+  "null02": {
+    "four": {
+      "groups": 135,
+      "roots": 108,
+      "multiple": 22,
+      "diverse": 21
+    },
+    "five": {
+      "groups": 2554,
+      "roots": 108,
+      "multiple": 108,
+      "diverse": 21
+    },
+    "strict": {
+      "groups": 31,
+      "roots": 6,
+      "multiple": 6,
+      "diverse": 0
+    },
+    "recip": {
+      "groups": 586,
+      "roots": 36,
+      "multiple": 36,
+      "diverse": 5
+    }
+  },
+  "null03": {
+    "four": {
+      "groups": 110,
+      "roots": 91,
+      "multiple": 18,
+      "diverse": 17
+    },
+    "five": {
+      "groups": 2069,
+      "roots": 91,
+      "multiple": 91,
+      "diverse": 17
+    },
+    "strict": {
+      "groups": 24,
+      "roots": 4,
+      "multiple": 4,
+      "diverse": 0
+    },
+    "recip": {
+      "groups": 456,
+      "roots": 28,
+      "multiple": 28,
+      "diverse": 4
+    }
+  },
+  "null04": {
+    "four": {
+      "groups": 126,
+      "roots": 101,
+      "multiple": 20,
+      "diverse": 16
+    },
+    "five": {
+      "groups": 2436,
+      "roots": 101,
+      "multiple": 101,
+      "diverse": 16
+    },
+    "strict": {
+      "groups": 19,
+      "roots": 5,
+      "multiple": 4,
+      "diverse": 0
+    },
+    "recip": {
+      "groups": 455,
+      "roots": 29,
+      "multiple": 29,
+      "diverse": 1
+    }
+  },
+  "null05": {
+    "four": {
+      "groups": 131,
+      "roots": 104,
+      "multiple": 24,
+      "diverse": 22
+    },
+    "five": {
+      "groups": 2480,
+      "roots": 104,
+      "multiple": 104,
+      "diverse": 22
+    },
+    "strict": {
+      "groups": 40,
+      "roots": 7,
+      "multiple": 7,
+      "diverse": 0
+    },
+    "recip": {
+      "groups": 500,
+      "roots": 33,
+      "multiple": 33,
+      "diverse": 1
+    }
+  },
+  "null06": {
+    "four": {
+      "groups": 121,
+      "roots": 97,
+      "multiple": 20,
+      "diverse": 19
+    },
+    "five": {
+      "groups": 2363,
+      "roots": 97,
+      "multiple": 97,
+      "diverse": 19
+    },
+    "strict": {
+      "groups": 23,
+      "roots": 4,
+      "multiple": 4,
+      "diverse": 1
+    },
+    "recip": {
+      "groups": 581,
+      "roots": 34,
+      "multiple": 34,
+      "diverse": 3
+    }
+  },
+  "null07": {
+    "four": {
+      "groups": 125,
+      "roots": 98,
+      "multiple": 19,
+      "diverse": 19
+    },
+    "five": {
+      "groups": 2398,
+      "roots": 98,
+      "multiple": 98,
+      "diverse": 19
+    },
+    "strict": {
+      "groups": 21,
+      "roots": 3,
+      "multiple": 3,
+      "diverse": 0
+    },
+    "recip": {
+      "groups": 595,
+      "roots": 37,
+      "multiple": 37,
+      "diverse": 3
+    }
+  },
+  "null08": {
+    "four": {
+      "groups": 146,
+      "roots": 115,
+      "multiple": 24,
+      "diverse": 23
+    },
+    "five": {
+      "groups": 2813,
+      "roots": 115,
+      "multiple": 115,
+      "diverse": 23
+    },
+    "strict": {
+      "groups": 24,
+      "roots": 6,
+      "multiple": 5,
+      "diverse": 0
+    },
+    "recip": {
+      "groups": 622,
+      "roots": 34,
+      "multiple": 34,
+      "diverse": 5
+    }
+  },
+  "null09": {
+    "four": {
+      "groups": 134,
+      "roots": 108,
+      "multiple": 23,
+      "diverse": 22
+    },
+    "five": {
+      "groups": 2568,
+      "roots": 108,
+      "multiple": 108,
+      "diverse": 22
+    },
+    "strict": {
+      "groups": 10,
+      "roots": 2,
+      "multiple": 2,
+      "diverse": 0
+    },
+    "recip": {
+      "groups": 596,
+      "roots": 36,
+      "multiple": 36,
+      "diverse": 2
+    }
+  },
+  "null10": {
+    "four": {
+      "groups": 123,
+      "roots": 103,
+      "multiple": 15,
+      "diverse": 15
+    },
+    "five": {
+      "groups": 2356,
+      "roots": 103,
+      "multiple": 103,
+      "diverse": 15
+    },
+    "strict": {
+      "groups": 30,
+      "roots": 5,
+      "multiple": 4,
+      "diverse": 0
+    },
+    "recip": {
+      "groups": 477,
+      "roots": 30,
+      "multiple": 30,
+      "diverse": 1
+    }
+  },
+  "null11": {
+    "four": {
+      "groups": 122,
+      "roots": 105,
+      "multiple": 15,
+      "diverse": 14
+    },
+    "five": {
+      "groups": 2367,
+      "roots": 105,
+      "multiple": 105,
+      "diverse": 14
+    },
+    "strict": {
+      "groups": 18,
+      "roots": 3,
+      "multiple": 3,
+      "diverse": 0
+    },
+    "recip": {
+      "groups": 548,
+      "roots": 31,
+      "multiple": 31,
+      "diverse": 4
+    }
+  },
+  "null12": {
+    "four": {
+      "groups": 164,
+      "roots": 120,
+      "multiple": 32,
+      "diverse": 31
+    },
+    "five": {
+      "groups": 3187,
+      "roots": 120,
+      "multiple": 120,
+      "diverse": 31
+    },
+    "strict": {
+      "groups": 42,
+      "roots": 6,
+      "multiple": 6,
+      "diverse": 0
+    },
+    "recip": {
+      "groups": 775,
+      "roots": 42,
+      "multiple": 42,
+      "diverse": 9
+    }
+  },
+  "null13": {
+    "four": {
+      "groups": 105,
+      "roots": 90,
+      "multiple": 13,
+      "diverse": 13
+    },
+    "five": {
+      "groups": 1934,
+      "roots": 90,
+      "multiple": 90,
+      "diverse": 13
+    },
+    "strict": {
+      "groups": 13,
+      "roots": 4,
+      "multiple": 3,
+      "diverse": 0
+    },
+    "recip": {
+      "groups": 487,
+      "roots": 30,
+      "multiple": 30,
+      "diverse": 3
+    }
+  },
+  "null14": {
+    "four": {
+      "groups": 112,
+      "roots": 92,
+      "multiple": 20,
+      "diverse": 18
+    },
+    "five": {
+      "groups": 2155,
+      "roots": 92,
+      "multiple": 92,
+      "diverse": 18
+    },
+    "strict": {
+      "groups": 17,
+      "roots": 2,
+      "multiple": 2,
+      "diverse": 0
+    },
+    "recip": {
+      "groups": 450,
+      "roots": 28,
+      "multiple": 28,
+      "diverse": 0
+    }
+  },
+  "null15": {
+    "four": {
+      "groups": 124,
+      "roots": 103,
+      "multiple": 18,
+      "diverse": 16
+    },
+    "five": {
+      "groups": 2395,
+      "roots": 103,
+      "multiple": 103,
+      "diverse": 16
+    },
+    "strict": {
+      "groups": 14,
+      "roots": 3,
+      "multiple": 3,
+      "diverse": 0
+    },
+    "recip": {
+      "groups": 586,
+      "roots": 34,
+      "multiple": 34,
+      "diverse": 2
+    }
+  },
+  "null16": {
+    "four": {
+      "groups": 121,
+      "roots": 104,
+      "multiple": 15,
+      "diverse": 12
+    },
+    "five": {
+      "groups": 2312,
+      "roots": 104,
+      "multiple": 104,
+      "diverse": 12
+    },
+    "strict": {
+      "groups": 15,
+      "roots": 3,
+      "multiple": 2,
+      "diverse": 0
+    },
+    "recip": {
+      "groups": 356,
+      "roots": 23,
+      "multiple": 23,
+      "diverse": 1
+    }
+  },
+  "null17": {
+    "four": {
+      "groups": 125,
+      "roots": 98,
+      "multiple": 22,
+      "diverse": 18
+    },
+    "five": {
+      "groups": 2424,
+      "roots": 98,
+      "multiple": 98,
+      "diverse": 18
+    },
+    "strict": {
+      "groups": 19,
+      "roots": 3,
+      "multiple": 3,
+      "diverse": 0
+    },
+    "recip": {
+      "groups": 504,
+      "roots": 31,
+      "multiple": 31,
+      "diverse": 3
+    }
+  },
+  "null18": {
+    "four": {
+      "groups": 129,
+      "roots": 101,
+      "multiple": 25,
+      "diverse": 23
+    },
+    "five": {
+      "groups": 2508,
+      "roots": 101,
+      "multiple": 101,
+      "diverse": 23
+    },
+    "strict": {
+      "groups": 44,
+      "roots": 6,
+      "multiple": 6,
+      "diverse": 0
+    },
+    "recip": {
+      "groups": 516,
+      "roots": 28,
+      "multiple": 28,
+      "diverse": 2
+    }
+  },
+  "null19": {
+    "four": {
+      "groups": 120,
+      "roots": 96,
+      "multiple": 18,
+      "diverse": 17
+    },
+    "five": {
+      "groups": 2242,
+      "roots": 96,
+      "multiple": 96,
+      "diverse": 17
+    },
+    "strict": {
+      "groups": 26,
+      "roots": 4,
+      "multiple": 4,
+      "diverse": 0
+    },
+    "recip": {
+      "groups": 368,
+      "roots": 26,
+      "multiple": 26,
+      "diverse": 1
+    }
+  }
+}

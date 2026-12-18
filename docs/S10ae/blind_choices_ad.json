@@ -1,0 +1,23 @@
+[
+  {
+    "plansza": "01",
+    "wybor": "B",
+    "widoczny_tekst": "F K na przedostatnim zapisanym wierszu; pozostałych znaków lub ich części nie odczytuję jednoznacznie.",
+    "powod": "W B widoczny znak po F tworzy wyraźne K i leży na tej samej wysokości. W A w tym miejscu pozostają urwane ślady atramentu. Linie papieru są podobnie zbieżne w obu wariantach, ale B lepiej porządkuje zapis.",
+    "pewnosc": "wysoka"
+  },
+  {
+    "plansza": "02",
+    "wybor": "B",
+    "widoczny_tekst": "E w dolnej części środkowego pasa; obok widoczny poziomy i ukośny ślad atramentu. Pozostałe znaki nie są jednoznacznie czytelne.",
+    "powod": "W B poziome kreski atramentu na środkowym i prawym dolnym fragmencie tworzą prawie nieprzerwany ślad, a ukośne pociągnięcie pisma dochodzi do styku. W C przy tym styku prawa strona jest pusta. A dodatkowo ma mniej spójne położenie zapisanych znaków względem siebie. W B linie papieru są zbieżne.",
+    "pewnosc": "wysoka"
+  },
+  {
+    "plansza": "03",
+    "wybor": "A",
+    "widoczny_tekst": "P w górnym wierszu, K w kolejnym zapisanym wierszu; obok dalsze niepełne lub niejednoznaczne znaki.",
+    "powod": "A skupia zapis w dwóch rzędach, a atrament w górnym wierszu dochodzi do granicy między środkowym i prawym fragmentem i układa się z drugą częścią znaku. Przy K również widać kontynuację zapisu na sąsiednim fragmencie. Linie papieru pozostają spójne. B pozostawia rozproszone urwane pociągnięcia atramentu.",
+    "pewnosc": "wysoka"
+  }
+]

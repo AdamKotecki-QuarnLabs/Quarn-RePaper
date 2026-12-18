@@ -1,0 +1,88 @@
+[
+  {
+    "case": "01",
+    "geometric": "A",
+    "blind": "B",
+    "geometry": {
+      "long": 0,
+      "short": 0,
+      "first": false
+    },
+    "agent": {
+      "long": 0,
+      "short": 0,
+      "first": false
+    },
+    "all": {
+      "A": {
+        "long": 0,
+        "short": 0,
+        "first": false
+      },
+      "B": {
+        "long": 0,
+        "short": 0,
+        "first": false
+      }
+    }
+  },
+  {
+    "case": "02",
+    "geometric": "B",
+    "blind": "B",
+    "geometry": {
+      "long": 0,
+      "short": 0,
+      "first": false
+    },
+    "agent": {
+      "long": 0,
+      "short": 0,
+      "first": false
+    },
+    "all": {
+      "A": {
+        "long": 0,
+        "short": 0,
+        "first": false
+      },
+      "B": {
+        "long": 0,
+        "short": 0,
+        "first": false
+      },
+      "C": {
+        "long": 0,
+        "short": 0,
+        "first": false
+      }
+    }
+  },
+  {
+    "case": "03",
+    "geometric": "B",
+    "blind": "A",
+    "geometry": {
+      "long": 0,
+      "short": 0,
+      "first": false
+    },
+    "agent": {
+      "long": 0,
+      "short": 0,
+      "first": false
+    },
+    "all": {
+      "A": {
+        "long": 0,
+        "short": 0,
+        "first": false
+      },
+      "B": {
+        "long": 0,
+        "short": 0,
+        "first": false
+      }
+    }
+  }
+]
