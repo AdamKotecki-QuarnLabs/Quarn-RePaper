@@ -1,0 +1,62 @@
+[
+  {
+    "root": 214,
+    "old": 91,
+    "new": 318,
+    "old_confirmed": false,
+    "new_confirmed": false,
+    "below": {
+      "upper_known": false,
+      "lower_known_at_implied_lag": false,
+      "tip_ac_known": false,
+      "tip_bd_known": false,
+      "residual": 1.0
+    },
+    "above": null
+  },
+  {
+    "root": 48,
+    "old": 181,
+    "new": 95,
+    "old_confirmed": false,
+    "new_confirmed": true,
+    "below": {
+      "upper_known": true,
+      "lower_known_at_implied_lag": false,
+      "tip_ac_known": false,
+      "tip_bd_known": true,
+      "residual": 0.0
+    },
+    "above": null
+  },
+  {
+    "root": 94,
+    "old": 371,
+    "new": 49,
+    "old_confirmed": false,
+    "new_confirmed": true,
+    "below": null,
+    "above": {
+      "upper_known": true,
+      "lower_known_at_implied_lag": false,
+      "tip_ac_known": false,
+      "tip_bd_known": true,
+      "residual": 0.0
+    }
+  },
+  {
+    "root": 308,
+    "old": 42,
+    "new": 78,
+    "old_confirmed": false,
+    "new_confirmed": false,
+    "below": {
+      "upper_known": false,
+      "lower_known_at_implied_lag": false,
+      "tip_ac_known": false,
+      "tip_bd_known": false,
+      "residual": 8.0
+    },
+    "above": null
+  }
+]
