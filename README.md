@@ -2,6 +2,8 @@
 
 Projekt badawczy QuarnLabs. Badamy, jak odtwarzać dokumenty z fragmentów papieru i jak wskazać, które części wyniku da się potwierdzić na skanach. Każde połączenie powinno dać się sprawdzić w materiale źródłowym. Brakująca treść pozostaje luką.
 
+**S10z · v0.10.54 · 18 grudnia 2026.** [Powrót do archiwum](docs/S10z/README.md). G1 1356 vs 4248 odwiedzin, 21 pierwszych styków bez poprawy; krótkie 6/54 rank1. 491/491 testów. Bez promocji.
+
 **S10y · v0.10.53 · 18 grudnia 2026.** [Szersze fizyczne rodziny DARPA](docs/S10y/README.md). Top5→12: 27→36/78 kierunków; 3→12 rodzin oracle 25→34/72, top1 21. Bez promocji.
 
 **S10x · v0.10.52 · 18 grudnia 2026.** [Fizyczne układy DARPA top3](docs/S10x/README.md). 21→23/72 pierwszy styk oracle top3, pełna pula 26; ślepa pętla 3 vs 5 potwierdzonych styków. 482/482 testów. Bez promocji.

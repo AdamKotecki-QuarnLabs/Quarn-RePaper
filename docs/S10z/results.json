@@ -1,0 +1,174 @@
+{
+  "roots": 354,
+  "known_roots": 72,
+  "arms": {
+    "g1_adaptive": {
+      "all": {
+        "visited": 1356,
+        "reopened": 42,
+        "proposed": 332
+      },
+      "known": {
+        "visited": 225,
+        "reopened": 3,
+        "proposed": 72,
+        "first": 21,
+        "styki": 32,
+        "fallback_first": 21,
+        "fallback_styki": 32,
+        "active_first": 25,
+        "visited_first": 26,
+        "geometry_first": 21,
+        "lost_first": 0,
+        "gained_first": 0
+      }
+    },
+    "g1_fixed12": {
+      "all": {
+        "visited": 4248,
+        "reopened": 354,
+        "proposed": 332
+      },
+      "known": {
+        "visited": 864,
+        "reopened": 72,
+        "proposed": 72,
+        "first": 21,
+        "styki": 32,
+        "fallback_first": 21,
+        "fallback_styki": 32,
+        "active_first": 25,
+        "visited_first": 34,
+        "geometry_first": 21,
+        "lost_first": 0,
+        "gained_first": 0
+      }
+    },
+    "g1_fixed3": {
+      "all": {
+        "visited": 1062,
+        "reopened": 0,
+        "proposed": 312
+      },
+      "known": {
+        "visited": 216,
+        "reopened": 0,
+        "proposed": 69,
+        "first": 21,
+        "styki": 31,
+        "fallback_first": 21,
+        "fallback_styki": 31,
+        "active_first": 25,
+        "visited_first": 25,
+        "geometry_first": 21,
+        "lost_first": 0,
+        "gained_first": 0
+      }
+    },
+    "g1_fixed6": {
+      "all": {
+        "visited": 2124,
+        "reopened": 354,
+        "proposed": 323
+      },
+      "known": {
+        "visited": 432,
+        "reopened": 72,
+        "proposed": 72,
+        "first": 21,
+        "styki": 32,
+        "fallback_first": 21,
+        "fallback_styki": 32,
+        "active_first": 26,
+        "visited_first": 30,
+        "geometry_first": 21,
+        "lost_first": 0,
+        "gained_first": 0
+      }
+    },
+    "g2_adaptive": {
+      "all": {
+        "visited": 1434,
+        "reopened": 50,
+        "proposed": 321
+      },
+      "known": {
+        "visited": 231,
+        "reopened": 3,
+        "proposed": 71,
+        "first": 20,
+        "styki": 31,
+        "fallback_first": 20,
+        "fallback_styki": 31,
+        "active_first": 25,
+        "visited_first": 26,
+        "geometry_first": 21,
+        "lost_first": 1,
+        "gained_first": 0
+      }
+    },
+    "g2_fixed12": {
+      "all": {
+        "visited": 4248,
+        "reopened": 354,
+        "proposed": 321
+      },
+      "known": {
+        "visited": 864,
+        "reopened": 72,
+        "proposed": 71,
+        "first": 20,
+        "styki": 31,
+        "fallback_first": 20,
+        "fallback_styki": 31,
+        "active_first": 23,
+        "visited_first": 34,
+        "geometry_first": 21,
+        "lost_first": 1,
+        "gained_first": 0
+      }
+    },
+    "g2_fixed3": {
+      "all": {
+        "visited": 1062,
+        "reopened": 0,
+        "proposed": 304
+      },
+      "known": {
+        "visited": 216,
+        "reopened": 0,
+        "proposed": 69,
+        "first": 20,
+        "styki": 30,
+        "fallback_first": 20,
+        "fallback_styki": 30,
+        "active_first": 25,
+        "visited_first": 25,
+        "geometry_first": 21,
+        "lost_first": 1,
+        "gained_first": 0
+      }
+    },
+    "g2_fixed6": {
+      "all": {
+        "visited": 2124,
+        "reopened": 354,
+        "proposed": 315
+      },
+      "known": {
+        "visited": 432,
+        "reopened": 72,
+        "proposed": 71,
+        "first": 20,
+        "styki": 31,
+        "fallback_first": 20,
+        "fallback_styki": 31,
+        "active_first": 24,
+        "visited_first": 30,
+        "geometry_first": 21,
+        "lost_first": 1,
+        "gained_first": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "plain": {
+    "root": 378,
+    "proposed": 378,
+    "known_directions": 54,
+    "first": 6,
+    "oracle": 22
+  },
+  "r3": {
+    "root": 378,
+    "proposed": 333,
+    "known_directions": 54,
+    "first": 6,
+    "oracle": 15
+  },
+  "r5": {
+    "root": 378,
+    "proposed": 357,
+    "known_directions": 54,
+    "first": 6,
+    "oracle": 18
+  }
+}
