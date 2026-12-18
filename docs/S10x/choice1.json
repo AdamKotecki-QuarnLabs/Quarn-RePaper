@@ -1,0 +1,62 @@
+{
+  "10": {
+    "choice": "A",
+    "confidence": "low",
+    "reason": "Middle right curved mark and third left dark stroke have overlapping heights; B is also plausible."
+  },
+  "11": {
+    "choice": "C",
+    "confidence": "medium",
+    "reason": "Middle bottom horizontal stroke aligns with the right fragment's curved baseline."
+  },
+  "12": {
+    "choice": "C",
+    "confidence": "medium",
+    "reason": "Middle right dark marks align to the third fragment's two strokes; lower ruled lines lie nearly level."
+  },
+  "01": {
+    "choice": "C",
+    "confidence": "low",
+    "reason": "Central and right ink occupy the same narrow ruled row; C has more plausible stroke placement."
+  },
+  "02": {
+    "choice": "B",
+    "confidence": "high",
+    "reason": "Three fragments have writing at a common height with nearly continuous green rules."
+  },
+  "03": {
+    "choice": "A",
+    "confidence": "low",
+    "reason": "Middle horizontal stroke and right lower stroke align closely; B has similar alignment."
+  },
+  "04": {
+    "choice": "C",
+    "confidence": "low",
+    "reason": "First and second fragments have similarly placed lower-row ink and nearly level rules."
+  },
+  "05": {
+    "choice": "B",
+    "confidence": "medium",
+    "reason": "Both joins show dark writing near the matching row and edge heights."
+  },
+  "06": {
+    "choice": "B",
+    "confidence": "low",
+    "reason": "First and middle curved marks fit the same ruled row; third has a small adjacent edge mark."
+  },
+  "07": {
+    "choice": "C",
+    "confidence": "medium",
+    "reason": "Middle dot and following writing are aligned in the same row; left and middle ink match in height."
+  },
+  "08": {
+    "choice": "C",
+    "confidence": "high",
+    "reason": "Central curved ink reaches the right fragment at matching upper and lower stroke heights; rules nearly meet."
+  },
+  "09": {
+    "choice": "B",
+    "confidence": "medium",
+    "reason": "Central and right ink align at upper and lower cut-edge heights."
+  }
+}

@@ -1,0 +1,446 @@
+[
+  {
+    "case": "01",
+    "r1_geo": [
+      0,
+      0
+    ],
+    "r1_agent": [
+      0,
+      0
+    ],
+    "r2_geo": [
+      0,
+      0
+    ],
+    "r2_agent_geo": [
+      0,
+      0
+    ],
+    "r2_agent": [
+      0,
+      0
+    ],
+    "r1_oracle": [
+      0,
+      0
+    ],
+    "r2_control_oracle": [
+      0,
+      0
+    ],
+    "r2_agent_pool_oracle": [
+      0,
+      0
+    ],
+    "r1_choice": "C",
+    "r2_choice": "C"
+  },
+  {
+    "case": "02",
+    "r1_geo": [
+      0,
+      1
+    ],
+    "r1_agent": [
+      0,
+      1
+    ],
+    "r2_geo": [
+      0,
+      1
+    ],
+    "r2_agent_geo": [
+      0,
+      1
+    ],
+    "r2_agent": [
+      0,
+      1
+    ],
+    "r1_oracle": [
+      0,
+      1
+    ],
+    "r2_control_oracle": [
+      0,
+      1
+    ],
+    "r2_agent_pool_oracle": [
+      0,
+      1
+    ],
+    "r1_choice": "B",
+    "r2_choice": "B"
+  },
+  {
+    "case": "03",
+    "r1_geo": [
+      0,
+      0
+    ],
+    "r1_agent": [
+      0,
+      0
+    ],
+    "r2_geo": [
+      0,
+      0
+    ],
+    "r2_agent_geo": [
+      0,
+      0
+    ],
+    "r2_agent": [
+      0,
+      0
+    ],
+    "r1_oracle": [
+      0,
+      0
+    ],
+    "r2_control_oracle": [
+      0,
+      0
+    ],
+    "r2_agent_pool_oracle": [
+      0,
+      0
+    ],
+    "r1_choice": "A",
+    "r2_choice": "C"
+  },
+  {
+    "case": "04",
+    "r1_geo": [
+      0,
+      0
+    ],
+    "r1_agent": [
+      0,
+      0
+    ],
+    "r2_geo": [
+      0,
+      0
+    ],
+    "r2_agent_geo": [
+      0,
+      0
+    ],
+    "r2_agent": [
+      0,
+      0
+    ],
+    "r1_oracle": [
+      0,
+      0
+    ],
+    "r2_control_oracle": [
+      0,
+      0
+    ],
+    "r2_agent_pool_oracle": [
+      0,
+      0
+    ],
+    "r1_choice": "C",
+    "r2_choice": "A"
+  },
+  {
+    "case": "05",
+    "r1_geo": [
+      1,
+      0
+    ],
+    "r1_agent": [
+      0,
+      0
+    ],
+    "r2_geo": [
+      1,
+      0
+    ],
+    "r2_agent_geo": [
+      0,
+      0
+    ],
+    "r2_agent": [
+      0,
+      0
+    ],
+    "r1_oracle": [
+      1,
+      0
+    ],
+    "r2_control_oracle": [
+      1,
+      0
+    ],
+    "r2_agent_pool_oracle": [
+      0,
+      0
+    ],
+    "r1_choice": "B",
+    "r2_choice": "C"
+  },
+  {
+    "case": "06",
+    "r1_geo": [
+      1,
+      0
+    ],
+    "r1_agent": [
+      0,
+      0
+    ],
+    "r2_geo": [
+      1,
+      0
+    ],
+    "r2_agent_geo": [
+      0,
+      0
+    ],
+    "r2_agent": [
+      0,
+      0
+    ],
+    "r1_oracle": [
+      1,
+      0
+    ],
+    "r2_control_oracle": [
+      1,
+      1
+    ],
+    "r2_agent_pool_oracle": [
+      0,
+      0
+    ],
+    "r1_choice": "B",
+    "r2_choice": "C"
+  },
+  {
+    "case": "07",
+    "r1_geo": [
+      0,
+      1
+    ],
+    "r1_agent": [
+      0,
+      0
+    ],
+    "r2_geo": [
+      0,
+      1
+    ],
+    "r2_agent_geo": [
+      0,
+      0
+    ],
+    "r2_agent": [
+      0,
+      0
+    ],
+    "r1_oracle": [
+      0,
+      1
+    ],
+    "r2_control_oracle": [
+      0,
+      1
+    ],
+    "r2_agent_pool_oracle": [
+      0,
+      1
+    ],
+    "r1_choice": "C",
+    "r2_choice": "B"
+  },
+  {
+    "case": "08",
+    "r1_geo": [
+      0,
+      0
+    ],
+    "r1_agent": [
+      0,
+      1
+    ],
+    "r2_geo": [
+      0,
+      0
+    ],
+    "r2_agent_geo": [
+      0,
+      0
+    ],
+    "r2_agent": [
+      0,
+      1
+    ],
+    "r1_oracle": [
+      0,
+      1
+    ],
+    "r2_control_oracle": [
+      0,
+      1
+    ],
+    "r2_agent_pool_oracle": [
+      0,
+      1
+    ],
+    "r1_choice": "C",
+    "r2_choice": "A"
+  },
+  {
+    "case": "09",
+    "r1_geo": [
+      0,
+      0
+    ],
+    "r1_agent": [
+      0,
+      0
+    ],
+    "r2_geo": [
+      0,
+      0
+    ],
+    "r2_agent_geo": [
+      0,
+      0
+    ],
+    "r2_agent": [
+      0,
+      0
+    ],
+    "r1_oracle": [
+      0,
+      0
+    ],
+    "r2_control_oracle": [
+      0,
+      0
+    ],
+    "r2_agent_pool_oracle": [
+      0,
+      0
+    ],
+    "r1_choice": "B",
+    "r2_choice": "B"
+  },
+  {
+    "case": "10",
+    "r1_geo": [
+      0,
+      0
+    ],
+    "r1_agent": [
+      0,
+      0
+    ],
+    "r2_geo": [
+      0,
+      0
+    ],
+    "r2_agent_geo": [
+      0,
+      0
+    ],
+    "r2_agent": [
+      0,
+      0
+    ],
+    "r1_oracle": [
+      0,
+      0
+    ],
+    "r2_control_oracle": [
+      0,
+      0
+    ],
+    "r2_agent_pool_oracle": [
+      0,
+      0
+    ],
+    "r1_choice": "A",
+    "r2_choice": "B"
+  },
+  {
+    "case": "11",
+    "r1_geo": [
+      1,
+      0
+    ],
+    "r1_agent": [
+      1,
+      0
+    ],
+    "r2_geo": [
+      1,
+      0
+    ],
+    "r2_agent_geo": [
+      1,
+      0
+    ],
+    "r2_agent": [
+      1,
+      0
+    ],
+    "r1_oracle": [
+      1,
+      0
+    ],
+    "r2_control_oracle": [
+      1,
+      0
+    ],
+    "r2_agent_pool_oracle": [
+      1,
+      0
+    ],
+    "r1_choice": "C",
+    "r2_choice": "C"
+  },
+  {
+    "case": "12",
+    "r1_geo": [
+      0,
+      0
+    ],
+    "r1_agent": [
+      0,
+      0
+    ],
+    "r2_geo": [
+      0,
+      0
+    ],
+    "r2_agent_geo": [
+      0,
+      0
+    ],
+    "r2_agent": [
+      0,
+      0
+    ],
+    "r1_oracle": [
+      0,
+      0
+    ],
+    "r2_control_oracle": [
+      0,
+      0
+    ],
+    "r2_agent_pool_oracle": [
+      0,
+      0
+    ],
+    "r1_choice": "C",
+    "r2_choice": "A"
+  }
+]

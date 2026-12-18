@@ -2,6 +2,8 @@
 
 Projekt badawczy QuarnLabs. Badamy, jak odtwarzać dokumenty z fragmentów papieru i jak wskazać, które części wyniku da się potwierdzić na skanach. Każde połączenie powinno dać się sprawdzić w materiale źródłowym. Brakująca treść pozostaje luką.
 
+**S10x · v0.10.52 · 18 grudnia 2026.** [Fizyczne układy DARPA top3](docs/S10x/README.md). 21→23/72 pierwszy styk oracle top3, pełna pula 26; ślepa pętla 3 vs 5 potwierdzonych styków. 482/482 testów. Bez promocji.
+
 **S10w · v0.10.51 · 18 grudnia 2026.** [Fizyczne paski z brakami](docs/S10w/README.md). Obrys wzajemny 566/826 poprawnych, 41 błędów; próg umiarkowany 298/826 i 0 błędów na jednym arkuszu. Bez promocji; S10d nadal otwarty.
 
 **S10v · v0.10.50 · 18 grudnia 2026.** [Replikacja i bramka fizyczna](docs/S10v/README.md). A0→A2 145→157/388 styków, przewaga 2/4 przebiegów; agent 77 vs 76/194, brak spełnienia kryteriów. 475/475 testów. Wstrzymanie cyfrowego strojenia do S10d.

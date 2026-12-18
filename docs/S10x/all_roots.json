@@ -1,0 +1,12 @@
+{
+  "roots_total": 378,
+  "roots_with_candidates": 354,
+  "known_roots": 72,
+  "known_directions": 78,
+  "direct_top5_first": 26,
+  "r1_top1": 21,
+  "r1_oracle": 23,
+  "full_pool_oracle": 26,
+  "r2_control_top1": 21,
+  "r2_control_oracle": 21
+}

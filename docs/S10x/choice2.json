@@ -1,0 +1,62 @@
+{
+  "10": {
+    "choice": "B",
+    "confidence": "medium",
+    "reason": "Green rules align closely in all three strips; other choices shift the third strip's rules noticeably."
+  },
+  "11": {
+    "choice": "C",
+    "confidence": "low",
+    "reason": "Lower right-edge ink of second strip lines up with lower curved black stroke of third."
+  },
+  "12": {
+    "choice": "A",
+    "confidence": "low",
+    "reason": "Left-edge horizontal black stroke meets the height of the second strip's lower curved right-edge ink; green rules align."
+  },
+  "01": {
+    "choice": "C",
+    "confidence": "low",
+    "reason": "Third strip's left-side curved ink falls within the same writing band as the second strip's right-side ink."
+  },
+  "02": {
+    "choice": "B",
+    "confidence": "medium",
+    "reason": "Third strip has slanted handwriting at the same ruled interval as the preceding two strips; alternatives are blank there."
+  },
+  "03": {
+    "choice": "C",
+    "confidence": "high",
+    "reason": "Lower horizontal black stroke and successive green rules align across the second and third strips."
+  },
+  "04": {
+    "choice": "A",
+    "confidence": "medium",
+    "reason": "Dark slanted handwriting on third strip continues the lower writing band, with aligned green rules."
+  },
+  "05": {
+    "choice": "C",
+    "confidence": "high",
+    "reason": "Lower ink strokes run across the second-to-third join, and the horizontal rules coincide."
+  },
+  "06": {
+    "choice": "C",
+    "confidence": "medium",
+    "reason": "Third strip carries substantial black strokes in the same ruled writing band; alternative B has a vertical ruling and A is blank."
+  },
+  "07": {
+    "choice": "B",
+    "confidence": "medium",
+    "reason": "Low round dot on second strip precedes slanted and rounded marks at the same height on the third strip."
+  },
+  "08": {
+    "choice": "A",
+    "confidence": "low",
+    "reason": "Curved black strokes at adjoining edges align at both the upper and lower portions of the lower writing band."
+  },
+  "09": {
+    "choice": "B",
+    "confidence": "low",
+    "reason": "Curved left edge of third strip and following slanted stroke align with the preceding rounded writing."
+  }
+}
