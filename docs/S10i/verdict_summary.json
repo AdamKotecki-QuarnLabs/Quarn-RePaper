@@ -1,0 +1,11 @@
+{
+  "A": {
+    "decision": "ABSTAIN"
+  },
+  "B": {
+    "decision": "IMPROVE"
+  },
+  "C": {
+    "decision": "ABSTAIN"
+  }
+}

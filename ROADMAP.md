@@ -70,7 +70,8 @@
 | S10f · pilot zakończony | Lokalna kontrola napraw, łańcuchy przed separacją C | [Wynik](docs/S10f/README.md): A 30/36 pozycji, B pogorszenie; 27/27 blokad; C brak przewagi nad globalnym. |
 | S10g · pilot zakończony | Permutacje wierszy i kontekst przed/po | [Wynik](docs/S10g/README.md): 80→82/106 par, B bez pogorszenia, 0 pozycji; C miękki bonus 46/92. Bez promocji. |
 | S10h · pilot zakończony | Kolejność wierszy/kolumn i dwie rundy top3 | [Wynik](docs/S10h/README.md): 84→91/107 par, 20→44/68 pozycji; C bonus pogorszył, jedna blokada utracona. |
-| S10i · następny cyfrowy krok | Weryfikacja zmienionych styków i cofanie, bezpieczny rodzic C | Twarde veto potwierdzonych krawędzi, rozwijanie łańcuchów na top3 bez restartu, nowy kosz. |
+| S10i · pilot zakończony | Weryfikacja zmienionych styków i cofanie, bezpieczny rodzic C | [Wynik](docs/S10i/README.md): 116→131/204 par (po audycie 124), 42→76/132 pozycji (po audycie 58); 1 błędna blokada. |
+| S10j · następny cyfrowy krok | Selektywne naprawy, różne poziomy zaufania i zachowanie alternatyw | Nowy kosz, odwracalne poprawki komponentów i miękkie blokady, osobno wybór i generacja. |
 | S10d · oczekuje na skany | Fizyczna próba S10a | Niezależny klucz, zamrożone predykcje przed oceną. |
 | S10 · walidacja fizyczna, wcześniej S09 | Czy wyniki utrzymują się na prawdziwych ścinkach krzyżowych z oryginałami i zweryfikowanym kluczem? | Wynik końcowy, czas od przygotowania do weryfikacji, decyzja produktowa. |
 

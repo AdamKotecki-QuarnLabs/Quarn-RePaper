@@ -1,0 +1,29 @@
+{
+  "A": {
+    "label": "U",
+    "primary": "U",
+    "lost": 26,
+    "added": 26,
+    "lost_locks": 0,
+    "locks": 21,
+    "unchanged": false
+  },
+  "B": {
+    "label": "X",
+    "primary": "X",
+    "lost": 8,
+    "added": 8,
+    "lost_locks": 0,
+    "locks": 14,
+    "unchanged": false
+  },
+  "C": {
+    "label": "X",
+    "primary": "X",
+    "lost": 58,
+    "added": 56,
+    "lost_locks": 0,
+    "locks": 18,
+    "unchanged": false
+  }
+}
