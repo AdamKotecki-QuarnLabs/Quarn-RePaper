@@ -1,0 +1,25 @@
+{
+  "A": {
+    "choice": "X",
+    "ranking": [
+      "X",
+      "Y",
+      "Z"
+    ],
+    "accept_whole": false
+  },
+  "B": {
+    "choice": "X",
+    "ranking": [
+      "X",
+      "Y",
+      "Z"
+    ],
+    "accept_whole": false
+  },
+  "C": {
+    "choice": "NONE",
+    "ranking": [],
+    "accept_whole": false
+  }
+}

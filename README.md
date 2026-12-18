@@ -2,6 +2,8 @@
 
 Projekt badawczy QuarnLabs. Badamy, jak odtwarzać dokumenty z fragmentów papieru i jak wskazać, które części wyniku da się potwierdzić na skanach. Każde połączenie powinno dać się sprawdzić w materiale źródłowym. Brakująca treść pozostaje luką.
 
+**S10c · v0.10.32 · 18 grudnia 2026.** [Globalne układy 2D](docs/S10c/README.md). Ślepa ocena: A+B 76→92/107 poprawnych par, pozycje 28→58/68; C odmowa. 12 wariantów/iterację, top3. Bez promocji; sprzężenie semantyczne w pętli.
+
 **S10b · v0.10.31 · 18 grudnia 2026.** [Ślepa próba cyfrowa](docs/S10b/README.md). 132 fragmenty, 323/404 top3, 396/404 top12, 38/38 zaakceptowanych par poprawnych (18,8% odzysku). Bez testu fizycznego i promocji; S10c globalna wiązka 2D.
 
 **S10a · v0.10.30 · 18 grudnia 2026.** [Pakiet fizycznej próby](docs/S10a/README.md). Harness, klucz poza repo, 5/5 testów; 68 fragmentów w pilocie, 132 w pełnym zestawie. Nie wykonano skanowania. Bez promocji; S10b intake i pomiar.

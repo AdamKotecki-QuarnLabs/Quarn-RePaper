@@ -65,7 +65,8 @@
 | S09y · pomiar zakończony | Czy osobny weryfikator zatrzyma błędną akceptację bez utraty odzysku? | [Raport](docs/S09y/README.md). 10 poprawnych zachowanych, 2 błędne wyeliminowane, 21/21 odmów na brakach. Próba wtórna, bez promocji. |
 | S10a · przygotowanie zakończone | Przygotowanie walidacji na rzeczywistych ścinkach | [Protokół i harness](docs/S10a/README.md), 5/5 testów; bez skanów i promocji. |
 | S10b · cyfrowy pilot zakończony | Ślepy agent, kontrolowana siatka symulowana | [Wynik](docs/S10b/README.md): 396/404 top12, 38/38 zaakceptowanych par, odzysk 18,8%. Bez promocji. |
-| S10c · następny krok | Nowy kosz cyfrowy, globalny top3 układów 2D z perturbacją | Porównanie przy identycznym budżecie, niezależna weryfikacja i pomiar błędnych akceptacji. |
+| S10c · pilot zakończony | Nowy kosz cyfrowy, globalny top3 układów 2D z perturbacją | [Wynik](docs/S10c/README.md): A+B 76→92/107; C odmowa. Żadna pełna strona zaakceptowana. |
+| S10e · następny cyfrowy krok | Wcześniejsza ocena semantyczna, perturbacje grupowe i rozdzielenie stron | Nowy materiał, porównanie przy równym budżecie; niezależna kontrola. |
 | S10d · oczekuje na skany | Fizyczna próba S10a | Niezależny klucz, zamrożone predykcje przed oceną. |
 | S10 · walidacja fizyczna, wcześniej S09 | Czy wyniki utrzymują się na prawdziwych ścinkach krzyżowych z oryginałami i zweryfikowanym kluczem? | Wynik końcowy, czas od przygotowania do weryfikacji, decyzja produktowa. |
 
