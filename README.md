@@ -2,6 +2,8 @@
 
 Projekt badawczy QuarnLabs. Badamy, jak odtwarzać dokumenty z fragmentów papieru i jak wskazać, które części wyniku da się potwierdzić na skanach. Każde połączenie powinno dać się sprawdzić w materiale źródłowym. Brakująca treść pozostaje luką.
 
+**S10u · v0.10.49 · 18 grudnia 2026.** [Ślepa selekcja top3](docs/S10u/README.md). Wtórny T2: 44→45/93 styków (kontrola 41), bez zmian pozycji i stron; 474/474 testów, bez promocji.
+
 **S10t · v0.10.48 · 18 grudnia 2026.** [Kontekst pasów w pętli](docs/S10t/README.md). Rank1 122→148/282 styków, 3→21/192 pozycji, 122→138/192 przypisań. Oracle top3 155/23/142; 471/471 testów. Bez promocji.
 
 **S10s · v0.10.47 · 18 grudnia 2026.** [Kotwice absolutnych współrzędnych](docs/S10s/README.md). 125→130/279 styków i 10→23/192 pozycji przy heurystyce marginesów; uczony klasyfikator 130/19. 468/468 testów, bez promocji.

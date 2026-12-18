@@ -82,7 +82,7 @@
 | S10r · pilot zakończony | Wspólne pozycje i przynależność | [Raport](docs/S10r/README.md): 106→117/282 styków i 2→23/192 pozycji w różnych ramionach; 35 trafnych par, bez promocji. 462/462 testów. |
 | S10s · pilot zakończony | Kotwice absolutnej współrzędnej | [Raport](docs/S10s/README.md): 125→130/279 styków, 10→23/192 pozycji; top AUC słabe, bez promocji. 468/468 testów. |
 | S10t · pilot zakończony | Granice dłuższych pasów i ocena w pętli | [Raport](docs/S10t/README.md): 122→148/282 styków, 3→21/192 pozycji; 471/471 testów, bez promocji. |
-| S10u · następny cyfrowy krok | Lokalna semantyczna naprawa w pętli top3 | Ślepy wybór i celowe perturbacje kontra równy budżet bez semantyki, audyt akceptacji. |
+| S10u · pilot zakończony | Lokalna semantyczna naprawa w pętli top3 | [Raport](docs/S10u/README.md): wtórny T2 start 44, kontrola 41, agent 45/93; 474/474 testów, bez promocji. |
 | S10v · przegląd strategii | Replikacja, kontrola seedów i decyzja o dalszym kierunku | Trzeci sprint po przeglądzie S10s, bez dalszej optymalizacji na tych samych koszach. |
 | S10d · oczekuje na skany | Fizyczna próba S10a | Niezależny klucz, zamrożone predykcje przed oceną. |
 | S10 · walidacja fizyczna, wcześniej S09 | Czy wyniki utrzymują się na prawdziwych ścinkach krzyżowych z oryginałami i zweryfikowanym kluczem? | Wynik końcowy, czas od przygotowania do weryfikacji, decyzja produktowa. |
