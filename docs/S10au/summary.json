@@ -1,0 +1,575 @@
+{
+  "p2": {
+    "directions": 42,
+    "roots": 41,
+    "train_roots": 72,
+    "train_constant": 0.0,
+    "choices": [
+      6,
+      24,
+      0,
+      7,
+      4
+    ],
+    "metrics": {
+      "fixed_0.0": {
+        "12": {
+          "id": 18,
+          "aligned": 14,
+          "strict": 13
+        },
+        "50": {
+          "id": 29,
+          "aligned": 23,
+          "strict": 21
+        },
+        "100": {
+          "id": 35,
+          "aligned": 25,
+          "strict": 22
+        },
+        "200": {
+          "id": 41,
+          "aligned": 30,
+          "strict": 26
+        }
+      },
+      "fixed_0.25": {
+        "12": {
+          "id": 18,
+          "aligned": 13,
+          "strict": 12
+        },
+        "50": {
+          "id": 31,
+          "aligned": 23,
+          "strict": 21
+        },
+        "100": {
+          "id": 34,
+          "aligned": 24,
+          "strict": 22
+        },
+        "200": {
+          "id": 40,
+          "aligned": 29,
+          "strict": 25
+        }
+      },
+      "fixed_0.5": {
+        "12": {
+          "id": 18,
+          "aligned": 12,
+          "strict": 11
+        },
+        "50": {
+          "id": 30,
+          "aligned": 20,
+          "strict": 18
+        },
+        "100": {
+          "id": 33,
+          "aligned": 20,
+          "strict": 18
+        },
+        "200": {
+          "id": 39,
+          "aligned": 25,
+          "strict": 21
+        }
+      },
+      "fixed_0.75": {
+        "12": {
+          "id": 16,
+          "aligned": 11,
+          "strict": 10
+        },
+        "50": {
+          "id": 28,
+          "aligned": 16,
+          "strict": 15
+        },
+        "100": {
+          "id": 34,
+          "aligned": 20,
+          "strict": 17
+        },
+        "200": {
+          "id": 37,
+          "aligned": 21,
+          "strict": 18
+        }
+      },
+      "fixed_1.0": {
+        "12": {
+          "id": 12,
+          "aligned": 9,
+          "strict": 9
+        },
+        "50": {
+          "id": 22,
+          "aligned": 11,
+          "strict": 11
+        },
+        "100": {
+          "id": 29,
+          "aligned": 13,
+          "strict": 12
+        },
+        "200": {
+          "id": 35,
+          "aligned": 15,
+          "strict": 12
+        }
+      },
+      "train_constant": {
+        "12": {
+          "id": 18,
+          "aligned": 14,
+          "strict": 13
+        },
+        "50": {
+          "id": 29,
+          "aligned": 23,
+          "strict": 21
+        },
+        "100": {
+          "id": 35,
+          "aligned": 25,
+          "strict": 22
+        },
+        "200": {
+          "id": 41,
+          "aligned": 30,
+          "strict": 26
+        }
+      },
+      "adaptive": {
+        "12": {
+          "id": 17,
+          "aligned": 12,
+          "strict": 11
+        },
+        "50": {
+          "id": 31,
+          "aligned": 22,
+          "strict": 20
+        },
+        "100": {
+          "id": 34,
+          "aligned": 23,
+          "strict": 21
+        },
+        "200": {
+          "id": 38,
+          "aligned": 25,
+          "strict": 23
+        }
+      },
+      "oracle_exploratory": {
+        "12": {
+          "id": 18,
+          "aligned": 14,
+          "strict": 13
+        },
+        "50": {
+          "id": 32,
+          "aligned": 23,
+          "strict": 21
+        },
+        "100": {
+          "id": 36,
+          "aligned": 27,
+          "strict": 23
+        },
+        "200": {
+          "id": 41,
+          "aligned": 31,
+          "strict": 26
+        }
+      }
+    }
+  },
+  "p3": {
+    "directions": 30,
+    "roots": 29,
+    "train_roots": 84,
+    "train_constant": 0.25,
+    "choices": [
+      9,
+      0,
+      16,
+      0,
+      4
+    ],
+    "metrics": {
+      "fixed_0.0": {
+        "12": {
+          "id": 10,
+          "aligned": 9,
+          "strict": 7
+        },
+        "50": {
+          "id": 22,
+          "aligned": 20,
+          "strict": 16
+        },
+        "100": {
+          "id": 25,
+          "aligned": 22,
+          "strict": 18
+        },
+        "200": {
+          "id": 27,
+          "aligned": 24,
+          "strict": 20
+        }
+      },
+      "fixed_0.25": {
+        "12": {
+          "id": 9,
+          "aligned": 8,
+          "strict": 6
+        },
+        "50": {
+          "id": 20,
+          "aligned": 18,
+          "strict": 14
+        },
+        "100": {
+          "id": 23,
+          "aligned": 20,
+          "strict": 16
+        },
+        "200": {
+          "id": 27,
+          "aligned": 22,
+          "strict": 18
+        }
+      },
+      "fixed_0.5": {
+        "12": {
+          "id": 9,
+          "aligned": 7,
+          "strict": 6
+        },
+        "50": {
+          "id": 16,
+          "aligned": 13,
+          "strict": 10
+        },
+        "100": {
+          "id": 24,
+          "aligned": 18,
+          "strict": 14
+        },
+        "200": {
+          "id": 26,
+          "aligned": 19,
+          "strict": 15
+        }
+      },
+      "fixed_0.75": {
+        "12": {
+          "id": 8,
+          "aligned": 6,
+          "strict": 5
+        },
+        "50": {
+          "id": 13,
+          "aligned": 9,
+          "strict": 7
+        },
+        "100": {
+          "id": 23,
+          "aligned": 17,
+          "strict": 11
+        },
+        "200": {
+          "id": 26,
+          "aligned": 18,
+          "strict": 11
+        }
+      },
+      "fixed_1.0": {
+        "12": {
+          "id": 1,
+          "aligned": 0,
+          "strict": 0
+        },
+        "50": {
+          "id": 8,
+          "aligned": 3,
+          "strict": 2
+        },
+        "100": {
+          "id": 18,
+          "aligned": 5,
+          "strict": 2
+        },
+        "200": {
+          "id": 23,
+          "aligned": 8,
+          "strict": 2
+        }
+      },
+      "train_constant": {
+        "12": {
+          "id": 9,
+          "aligned": 8,
+          "strict": 6
+        },
+        "50": {
+          "id": 20,
+          "aligned": 18,
+          "strict": 14
+        },
+        "100": {
+          "id": 23,
+          "aligned": 20,
+          "strict": 16
+        },
+        "200": {
+          "id": 27,
+          "aligned": 22,
+          "strict": 18
+        }
+      },
+      "adaptive": {
+        "12": {
+          "id": 8,
+          "aligned": 7,
+          "strict": 6
+        },
+        "50": {
+          "id": 17,
+          "aligned": 15,
+          "strict": 12
+        },
+        "100": {
+          "id": 23,
+          "aligned": 19,
+          "strict": 15
+        },
+        "200": {
+          "id": 25,
+          "aligned": 20,
+          "strict": 15
+        }
+      },
+      "oracle_exploratory": {
+        "12": {
+          "id": 9,
+          "aligned": 9,
+          "strict": 7
+        },
+        "50": {
+          "id": 22,
+          "aligned": 20,
+          "strict": 16
+        },
+        "100": {
+          "id": 26,
+          "aligned": 23,
+          "strict": 18
+        },
+        "200": {
+          "id": 27,
+          "aligned": 24,
+          "strict": 19
+        }
+      }
+    }
+  },
+  "p4": {
+    "directions": 44,
+    "roots": 43,
+    "train_roots": 70,
+    "train_constant": 0.0,
+    "choices": [
+      42,
+      1,
+      0,
+      0,
+      0
+    ],
+    "metrics": {
+      "fixed_0.0": {
+        "12": {
+          "id": 3,
+          "aligned": 2,
+          "strict": 1
+        },
+        "50": {
+          "id": 6,
+          "aligned": 4,
+          "strict": 2
+        },
+        "100": {
+          "id": 6,
+          "aligned": 4,
+          "strict": 2
+        },
+        "200": {
+          "id": 9,
+          "aligned": 5,
+          "strict": 3
+        }
+      },
+      "fixed_0.25": {
+        "12": {
+          "id": 2,
+          "aligned": 1,
+          "strict": 1
+        },
+        "50": {
+          "id": 7,
+          "aligned": 4,
+          "strict": 2
+        },
+        "100": {
+          "id": 8,
+          "aligned": 4,
+          "strict": 2
+        },
+        "200": {
+          "id": 12,
+          "aligned": 5,
+          "strict": 3
+        }
+      },
+      "fixed_0.5": {
+        "12": {
+          "id": 2,
+          "aligned": 1,
+          "strict": 1
+        },
+        "50": {
+          "id": 7,
+          "aligned": 3,
+          "strict": 2
+        },
+        "100": {
+          "id": 9,
+          "aligned": 4,
+          "strict": 2
+        },
+        "200": {
+          "id": 13,
+          "aligned": 5,
+          "strict": 3
+        }
+      },
+      "fixed_0.75": {
+        "12": {
+          "id": 3,
+          "aligned": 1,
+          "strict": 1
+        },
+        "50": {
+          "id": 8,
+          "aligned": 3,
+          "strict": 1
+        },
+        "100": {
+          "id": 10,
+          "aligned": 3,
+          "strict": 1
+        },
+        "200": {
+          "id": 14,
+          "aligned": 5,
+          "strict": 3
+        }
+      },
+      "fixed_1.0": {
+        "12": {
+          "id": 2,
+          "aligned": 0,
+          "strict": 0
+        },
+        "50": {
+          "id": 7,
+          "aligned": 2,
+          "strict": 0
+        },
+        "100": {
+          "id": 10,
+          "aligned": 2,
+          "strict": 0
+        },
+        "200": {
+          "id": 17,
+          "aligned": 6,
+          "strict": 4
+        }
+      },
+      "train_constant": {
+        "12": {
+          "id": 3,
+          "aligned": 2,
+          "strict": 1
+        },
+        "50": {
+          "id": 6,
+          "aligned": 4,
+          "strict": 2
+        },
+        "100": {
+          "id": 6,
+          "aligned": 4,
+          "strict": 2
+        },
+        "200": {
+          "id": 9,
+          "aligned": 5,
+          "strict": 3
+        }
+      },
+      "adaptive": {
+        "12": {
+          "id": 3,
+          "aligned": 2,
+          "strict": 1
+        },
+        "50": {
+          "id": 6,
+          "aligned": 4,
+          "strict": 2
+        },
+        "100": {
+          "id": 7,
+          "aligned": 4,
+          "strict": 2
+        },
+        "200": {
+          "id": 10,
+          "aligned": 5,
+          "strict": 3
+        }
+      },
+      "oracle_exploratory": {
+        "12": {
+          "id": 3,
+          "aligned": 2,
+          "strict": 1
+        },
+        "50": {
+          "id": 9,
+          "aligned": 4,
+          "strict": 2
+        },
+        "100": {
+          "id": 12,
+          "aligned": 4,
+          "strict": 2
+        },
+        "200": {
+          "id": 20,
+          "aligned": 8,
+          "strict": 6
+        }
+      }
+    }
+  }
+}

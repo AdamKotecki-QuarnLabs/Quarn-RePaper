@@ -108,7 +108,8 @@
 | S10ar · zakończony pilot | Niezależny transfer P4 | [Raport](docs/S10ar/README.md): 44 kierunki, 8,82 mln hipotez, top12 0→1, top200 ID 2/44, oracle 26/44. Bez promocji. |
 | S10as · zakończony pilot | Nowy generator kandydatów | [Raport](docs/S10as/README.md): Top200 ID 67→77/116, aligned 61→70/116; P4 ID 2→9/44. Bez promocji. |
 | S10at · zakończony pilot | Lokalne zdarzenia kreski | [Raport](docs/S10at/README.md): P4 top200 ID 9→17/44, aligned 7→13, regresja P2/P3. Bez promocji. |
-| S10au · następny | Warunkowa alokacja kandydatów | Cechy obserwowalne, równe budżety, P2/P3/P4 rozwojowe; P5 niezależny po zamrożeniu. |
+| S10au · zakończony pilot | Warunkowa alokacja kandydatów | [Raport](docs/S10au/README.md): 59→50/116 przy jednej wybranej orientacji i 3 lagach; brak promocji. |
+| S10av · następny | Rozdział budżetu orientacji i przesunięć | Maks. 600 hipotez, lokalna weryfikacja geometrii; P5 dopiero po bramce rozwojowej. |
 | S10d · następna bramka, oczekuje na skany | Fizyczna próba S10a | [Kryteria i procedura](docs/S10v/GATE.md); niezależny klucz, zamrożone predykcje przed oceną. |
 | S10 · walidacja fizyczna, wcześniej S09 | Czy wyniki utrzymują się na prawdziwych ścinkach krzyżowych z oryginałami i zweryfikowanym kluczem? | Wynik końcowy, czas od przygotowania do weryfikacji, decyzja produktowa. |
 
