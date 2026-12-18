@@ -1,0 +1,79 @@
+{
+  "directions": 42,
+  "candidate_variants": 1277205,
+  "elapsed": 23.378514608999467,
+  "metrics": {
+    "baseline": {
+      "1": {
+        "aligned": 2,
+        "identity": 3,
+        "pairs_any": 1,
+        "pairs_both": 1
+      },
+      "3": {
+        "aligned": 4,
+        "identity": 6,
+        "pairs_any": 2,
+        "pairs_both": 2
+      },
+      "change_vs_base": {
+        "recovered": 0,
+        "lost": 0
+      },
+      "12": {
+        "aligned": 8,
+        "identity": 11,
+        "pairs_any": 4,
+        "pairs_both": 4
+      }
+    },
+    "model": {
+      "1": {
+        "aligned": 0,
+        "identity": 1,
+        "pairs_any": 0,
+        "pairs_both": 0
+      },
+      "3": {
+        "aligned": 3,
+        "identity": 5,
+        "pairs_any": 3,
+        "pairs_both": 0
+      },
+      "change_vs_base": {
+        "recovered": 2,
+        "lost": 3
+      },
+      "12": {
+        "aligned": 6,
+        "identity": 8,
+        "pairs_any": 4,
+        "pairs_both": 2
+      }
+    },
+    "blend": {
+      "1": {
+        "aligned": 3,
+        "identity": 4,
+        "pairs_any": 2,
+        "pairs_both": 1
+      },
+      "3": {
+        "aligned": 6,
+        "identity": 8,
+        "pairs_any": 4,
+        "pairs_both": 2
+      },
+      "change_vs_base": {
+        "recovered": 2,
+        "lost": 0
+      },
+      "12": {
+        "aligned": 11,
+        "identity": 14,
+        "pairs_any": 7,
+        "pairs_both": 4
+      }
+    }
+  }
+}

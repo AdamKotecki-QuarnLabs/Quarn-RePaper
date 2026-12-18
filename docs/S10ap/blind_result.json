@@ -1,0 +1,102 @@
+{
+  "natural": {
+    "all": {
+      "cases": 12,
+      "available": 0,
+      "baseline": 0,
+      "agent": 0,
+      "fallback": 0,
+      "abstain": 2,
+      "replaced": 5,
+      "recovered": 0,
+      "lost": 0,
+      "both": 0
+    },
+    "p2": {
+      "cases": 6,
+      "available": 0,
+      "baseline": 0,
+      "agent": 0,
+      "fallback": 0,
+      "abstain": 2,
+      "replaced": 2,
+      "recovered": 0,
+      "lost": 0,
+      "both": 0
+    },
+    "p3": {
+      "cases": 6,
+      "available": 0,
+      "baseline": 0,
+      "agent": 0,
+      "fallback": 0,
+      "abstain": 0,
+      "replaced": 3,
+      "recovered": 0,
+      "lost": 0,
+      "both": 0
+    }
+  },
+  "enriched": {
+    "all": {
+      "cases": 12,
+      "available": 12,
+      "baseline": 2,
+      "agent": 7,
+      "fallback": 7,
+      "abstain": 1,
+      "replaced": 8,
+      "recovered": 6,
+      "lost": 1,
+      "both": 0
+    },
+    "p2": {
+      "cases": 6,
+      "available": 6,
+      "baseline": 2,
+      "agent": 3,
+      "fallback": 3,
+      "abstain": 0,
+      "replaced": 4,
+      "recovered": 2,
+      "lost": 1,
+      "both": 0
+    },
+    "p3": {
+      "cases": 6,
+      "available": 6,
+      "baseline": 0,
+      "agent": 4,
+      "fallback": 4,
+      "abstain": 1,
+      "replaced": 4,
+      "recovered": 4,
+      "lost": 0,
+      "both": 0
+    },
+    "preservation": {
+      "cases": 2,
+      "available": 2,
+      "baseline": 2,
+      "agent": 1,
+      "fallback": 1,
+      "abstain": 0,
+      "replaced": 1,
+      "recovered": 0,
+      "lost": 1,
+      "both": 0
+    },
+    "recovery": {
+      "cases": 10,
+      "available": 10,
+      "baseline": 0,
+      "agent": 6,
+      "fallback": 6,
+      "abstain": 1,
+      "replaced": 7,
+      "recovered": 6,
+      "lost": 0,
+      "both": 0
+    }
+  }
+}
