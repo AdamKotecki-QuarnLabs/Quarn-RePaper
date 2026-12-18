@@ -1,0 +1,20 @@
+{
+  "12": {
+    "first_top1": 2,
+    "first_top3": 4,
+    "known_unique_any": 4,
+    "chains_with_2_known": 0
+  },
+  "50": {
+    "first_top1": 2,
+    "first_top3": 4,
+    "known_unique_any": 4,
+    "chains_with_2_known": 0
+  },
+  "delayed50": {
+    "first_top1": 1,
+    "first_top3": 2,
+    "known_unique_any": 3,
+    "chains_with_2_known": 0
+  }
+}

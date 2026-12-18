@@ -1,0 +1,32 @@
+{
+  "winning.pdf": {
+    "url": "http://www.johnculp.net/sc/dnloads/Winning%20Teams%20Submissions.pdf",
+    "bytes": 3110319,
+    "sha256": "b9e5557ab28a53296ee34827d221d650568d034f469b1108b4a3de1ea34661e7"
+  },
+  "honorable.pdf": {
+    "url": "http://www.johnculp.net/sc/dnloads/Honorable%20Mentions.pdf",
+    "bytes": 3595931,
+    "sha256": "bbca33fadfcc33d9d622201ce7e2fa3cb292461b4d97147e4f5dc30b6bf0027f"
+  },
+  "p2-003.jpg": {
+    "source": "winning.pdf",
+    "page": 3,
+    "sha256": "14d387561b4c4c98fbea2751347a3d4972bd965635ff3f4c104d54e3d2017747"
+  },
+  "p2-004.jpg": {
+    "source": "winning.pdf",
+    "page": 3,
+    "sha256": "87ed993761def8e41d2b5f5ca55163b2d36c624b060f57bd618f79e7ebddf8aa"
+  },
+  "p3-003.jpg": {
+    "source": "winning.pdf",
+    "page": 4,
+    "sha256": "970468107aaf4939660c513e9af728ac55cef507e19737aa2948f96360d821ea"
+  },
+  "p3-004.jpg": {
+    "source": "winning.pdf",
+    "page": 4,
+    "sha256": "8ffc0be9badf3b16b0a06b54246a9c049da1862ba60bdad3c7332d228f438020"
+  }
+}

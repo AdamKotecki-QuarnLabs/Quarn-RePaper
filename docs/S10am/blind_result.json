@@ -1,0 +1,150 @@
+{
+  "stats": {
+    "base": {
+      "confirmed": 0,
+      "gained": 0,
+      "lost": 0,
+      "changed": 0
+    },
+    "agent": {
+      "confirmed": 4,
+      "gained": 4,
+      "lost": 0,
+      "changed": 5
+    },
+    "contour": {
+      "confirmed": 3,
+      "gained": 3,
+      "lost": 0,
+      "changed": 4
+    }
+  },
+  "details": [
+    {
+      "id": "01",
+      "kind": "recover",
+      "known": {
+        "A": false,
+        "B": true,
+        "C": false
+      },
+      "choices": {
+        "base": "C",
+        "agent": "C",
+        "contour": "C"
+      }
+    },
+    {
+      "id": "02",
+      "kind": "recover",
+      "known": {
+        "A": false,
+        "B": true,
+        "C": false
+      },
+      "choices": {
+        "base": "A",
+        "agent": "B",
+        "contour": "A"
+      }
+    },
+    {
+      "id": "03",
+      "kind": "recover",
+      "known": {
+        "A": true,
+        "B": false,
+        "C": false
+      },
+      "choices": {
+        "base": "B",
+        "agent": "A",
+        "contour": "A"
+      }
+    },
+    {
+      "id": "04",
+      "kind": "unknown",
+      "known": {
+        "A": false,
+        "B": false,
+        "C": false
+      },
+      "choices": {
+        "base": "B",
+        "agent": "A",
+        "contour": "A"
+      }
+    },
+    {
+      "id": "05",
+      "kind": "recover",
+      "known": {
+        "A": false,
+        "B": true,
+        "C": false
+      },
+      "choices": {
+        "base": "A",
+        "agent": "B",
+        "contour": "B"
+      }
+    },
+    {
+      "id": "06",
+      "kind": "unknown",
+      "known": {
+        "A": false,
+        "B": false,
+        "C": false
+      },
+      "choices": {
+        "base": "A",
+        "agent": "A",
+        "contour": "A"
+      }
+    },
+    {
+      "id": "07",
+      "kind": "unknown",
+      "known": {
+        "A": false,
+        "B": false,
+        "C": false
+      },
+      "choices": {
+        "base": "B",
+        "agent": "B",
+        "contour": "B"
+      }
+    },
+    {
+      "id": "08",
+      "kind": "recover",
+      "known": {
+        "A": true,
+        "B": false,
+        "C": false
+      },
+      "choices": {
+        "base": "B",
+        "agent": "B",
+        "contour": "B"
+      }
+    },
+    {
+      "id": "09",
+      "kind": "recover",
+      "known": {
+        "A": true,
+        "B": false,
+        "C": false
+      },
+      "choices": {
+        "base": "C",
+        "agent": "A",
+        "contour": "A"
+      }
+    }
+  ]
+}
