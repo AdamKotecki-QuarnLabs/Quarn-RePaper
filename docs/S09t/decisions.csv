@@ -1,0 +1,57 @@
+arm,root,step,source,missing,prefix_available,top1,retained,top3,accept,correct_accept,wrong_accept,abstain,ranking,truth,reason
+start,1,1,D2/integral/D001.TIF,0,1,1,1,1,E,1,0,0,P09|P05|P15|P11|P08|P01,P09,be amended forms a complete coherent phrase across the join.
+start,2,1,D2/integral/D001.TIF,1,1,1,1,1,J,1,0,0,P10|P15|P13|P09|P14|P01,P10,of Directors is the clear continuous word.
+start,3,1,Ranca/p01.png,1,1,0,0,0,NONE,0,0,1,P08|P01|P06|P05|P02|P11,P10,Several continuations after AbsolventIn are grammatically plausible.
+start,4,1,Ranca/p01.png,0,1,0,1,1,NONE,0,0,1,P09|P12|P06|P01|P05|P15,P06,Several plausible phrases follow the plural noun.
+start,5,1,2col.png,0,1,0,1,1,NONE,0,0,1,P07|P02|P03|P05|P04|P11,P02,"Multiple continuations are possible, especially reflect and will continue."
+start,6,1,2col.png,1,1,0,0,0,NONE,0,0,1,P08|P05|P14|P09|P02|P04,P04,Clipped context permits several continuations after to be.
+start,7,1,eurotext.tif,0,1,1,1,1,N,1,0,0,P14|P13|P07|P05|P15|P06,P14,A raposa starts a Portuguese sentence after the Portuguese ending.
+start,8,1,eurotext.tif,1,1,1,1,1,G,1,0,0,P04|P02|P10|P14|P08|P03,P04,über den faulen is the coherent German continuation.
+g2,1,2,D2/integral/D001.TIF,0,1,1,1,1,NONE,0,0,1,P09/P04|P09/P06|P09/P12|P09/P13|P09/P10|P09/P07,P09/P04,At and for both form plausible continuations.
+g2,2,2,D2/integral/D001.TIF,1,1,1,1,1,A,1,0,0,P10/P09|P10/P07|P10/P12|P10/P01|P10/P08|P10/P04,P10/P09,Directors shall forms a continuous grammatical phrase.
+g2,3,2,Ranca/p01.png,1,0,0,0,0,NONE,0,0,1,P08/P01|P08/P06|P08/P09|P08/P05|P08/P04|P08/P13,P10/ABSENT,Several possible completions after in d; boundary is ambiguous.
+g2,4,2,Ranca/p01.png,0,1,0,0,0,NONE,0,0,1,P09/P06|P09/P01|P09/P08|P09/P12|P09/P10|P09/P05,P06/P04,Continuation after clipped Info is uncertain.
+g2,5,2,2col.png,0,1,0,0,0,D,0,1,0,P07/P08|P07/P04|P07/P06|P07/P10|P07/P05|P07/P14,P02/P13,Reflect current joins the clipped c to complete current.
+g2,6,2,2col.png,1,1,0,0,0,NONE,0,0,1,P08/P07|P08/P10|P08/P11|P08/P14|P08/P01|P08/P06,P04/P12,Meaning and has plausible spacing but several continuations remain.
+g2,7,2,eurotext.tif,0,1,1,1,1,L,1,0,0,P14/P13|P14/P08|P14/P09|P14/P10|P14/P05|P14/P07,P14/P13,A raposa marro forms a coherent Portuguese continuation.
+g2,8,2,eurotext.tif,1,1,1,1,1,L,1,0,0,P04/P02|P04/P06|P04/P03|P04/P13|P04/P12|P04/P07,P04/P02,Über den faulen Hund is a coherent German phrase.
+b2,1,2,D2/integral/D001.TIF,0,1,1,1,1,NONE,0,0,1,P09/P04|P09/P06|P09/P10|P09/P07|P15/P04|P15/P06,P09/P04,"Amended fits, but multiple continuations remain plausible."
+b2,2,2,D2/integral/D001.TIF,1,1,1,1,1,C,1,0,0,P10/P09|P10/P07|P10/P01|P13/P09|P13/P07|P13/P01,P10/P09,Directors shall forms a continuous grammatical phrase.
+b2,3,2,Ranca/p01.png,1,0,0,0,0,NONE,0,0,1,P08/P05|P01/P05|P01/P15|P01/P14|P06/P15|P06/P14,P10/ABSENT,Several clipped German continuations are plausible.
+b2,4,2,Ranca/p01.png,0,1,0,0,0,NONE,0,0,1,P06/P01|P09/P01|P12/P01|P06/P02|P09/P05|P12/P05,P06/P04,Several continuations are possible given clipped wording.
+b2,5,2,2col.png,0,1,1,1,1,B,1,0,0,P02/P13|P07/P14|P07/P01|P07/P13|P02/P14|P02/P09,P02/P13,Will continue in forms a continuous grammatical phrase.
+b2,6,2,2col.png,1,1,0,0,0,NONE,0,0,1,P08/P07|P14/P07|P08/P01|P14/P01|P08/P11|P14/P11,P04/P12,Clipped wording permits several possible continuations.
+b2,7,2,eurotext.tif,0,1,1,1,1,L,1,0,0,P14/P13|P13/P02|P14/P08|P13/P03|P13/P05|P14/P09,P14/P13,A raposa marro continues naturally in Portuguese.
+b2,8,2,eurotext.tif,1,1,1,1,1,H,1,0,0,P04/P02|P04/P05|P04/P13|P04/P03|P02/P07|P02/P06,P04/P02,Über den faulen Hund forms a continuous German phrase.
+g3,1,3,D2/integral/D001.TIF,0,1,1,1,1,G,1,0,0,P09/P04/P08|P09/P04/P14|P09/P04/P06|P09/P04/P02|P09/P04/P13|P09/P04/P12,P09/P04/P08,At any time is a coherent continuous phrase.
+g3,2,3,D2/integral/D001.TIF,1,0,0,0,0,NONE,0,0,1,P10/P09/P04|P10/P09/P06|P10/P09/P14|P10/P09/P07|P10/P09/P01|P10/P09/P08,P10/P09/ABSENT,Shall be and shall inc both fit visibly.
+g3,3,3,Ranca/p01.png,1,0,0,0,0,F,0,1,0,P08/P01/P09|P08/P01/P10|P08/P01/P07|P08/P01/P03|P08/P01/P04|P08/P01/P06,P10/ABSENT/P02,Informatik continues across the boundary.
+g3,4,3,Ranca/p01.png,0,1,0,0,0,NONE,0,0,1,P09/P06/P04|P09/P06/P11|P09/P06/P01|P09/P06/P15|P09/P06/P02|P09/P06/P05,P06/P04/P05,Sowohl für and sowohl der are plausible continuations.
+g3,5,3,2col.png,0,1,0,0,0,NONE,0,0,1,P07/P08/P13|P07/P08/P04|P07/P08/P05|P07/P08/P06|P07/P08/P12|P07/P08/P02,P02/P13/P06,No clear continuation completes the visible curr fragment.
+g3,6,3,2col.png,1,0,0,0,0,NONE,0,0,1,P08/P07/P02|P08/P07/P15|P08/P07/P01|P08/P07/P14|P08/P07/P03|P08/P07/P12,P04/P12/ABSENT,No unambiguous completion of the clipped pr fragment.
+g3,7,3,eurotext.tif,0,1,1,1,1,B,1,0,0,P14/P13/P05|P14/P13/P02|P14/P13/P03|P14/P13/P10|P14/P13/P08|P14/P13/P01,P14/P13/P05,Marrom rápida forms a coherent Portuguese phrase.
+g3,8,3,eurotext.tif,1,0,0,0,0,NONE,0,0,1,P04/P02/P13|P04/P02/P06|P04/P02/P03|P04/P02/P01|P04/P02/P12|P04/P02/P07,P04/P02/ABSENT,Following a full stop several fragments could begin a new sentence.
+b3,1,3,D2/integral/D001.TIF,0,1,0,0,0,NONE,0,0,1,P09/P06/P11|P09/P04/P03|P09/P04/P01|P09/P04/P02|P09/P04/P14|P09/P06/P07,P09/P04/P08,No complete continuation clearly fits both seams.
+b3,2,3,D2/integral/D001.TIF,1,0,0,0,0,NONE,0,0,1,P10/P09/P04|P10/P09/P06|P10/P09/P05|P10/P09/P03|P10/P07/P09|P10/P07/P12,P10/P09/ABSENT,Shall be and shall inc both fit visible text.
+b3,3,3,Ranca/p01.png,1,0,0,0,0,NONE,0,0,1,P08/P05/P02|P08/P05/P04|P08/P05/P01|P08/P05/P06|P01/P05/P02|P01/P05/P04,P10/ABSENT/P02,Clipped fragments make continuation uncertain.
+b3,4,3,Ranca/p01.png,0,1,0,0,0,NONE,0,0,1,P06/P01/P10|P06/P01/P09|P06/P01/P12|P06/P01/P15|P09/P01/P10|P12/P01/P10,P06/P04/P05,Several clipped continuations remain possible.
+b3,5,3,2col.png,0,1,0,0,0,NONE,0,0,1,P02/P13/P04|P02/P13/P05|P02/P13/P03|P02/P13/P01|P07/P14/P02|P07/P14/P09,P02/P13/P06,No last fragment clearly continues the preceding text.
+b3,6,3,2col.png,1,0,0,0,0,NONE,0,0,1,P08/P07/P03|P14/P07/P03|P08/P07/P12|P14/P07/P12|P14/P07/P02|P08/P07/P02,P04/P12/ABSENT,Multiple partial continuations remain plausible.
+b3,7,3,eurotext.tif,0,1,1,1,1,C,1,0,0,P14/P13/P05|P14/P13/P02|P14/P13/P03|P14/P13/P06|P14/P08/P05|P14/P08/P02,P14/P13/P05,A raposa marrom rápid forms a continuous Portuguese phrase.
+b3,8,3,eurotext.tif,1,0,0,0,0,NONE,0,0,1,P04/P02/P06|P04/P02/P01|P04/P02/P08|P04/P02/P07|P04/P05/P06|P04/P13/P10,P04/P02/ABSENT,Several continuations after the sentence are possible.
+rescue,1,3,D2/integral/D001.TIF,0,1,0,0,0,O,0,1,0,P09/P04/P03|P09/P06/P11|P09/P04/P01|P15/P06/P11|P15/P04/P03|P15/P04/P14,P09/P04/P08,amended at once
+rescue,2,3,D2/integral/D001.TIF,1,0,0,0,0,NONE,0,0,1,P10/P09/P04|P10/P09/P06|P13/P09/P04|P13/P09/P06|P10/P09/P05|P13/P09/P05,P10/P09/ABSENT,two coherent continuations
+rescue,3,3,Ranca/p01.png,1,0,0,0,0,NONE,0,0,1,P08/P05/P02|P06/P14/P02|P06/P14/P04|P06/P14/P11|P08/P05/P04|P08/P05/P01,P10/ABSENT/P02,no fully coherent continuation
+rescue,4,3,Ranca/p01.png,0,1,0,0,0,NONE,0,0,1,P06/P01/P10|P06/P01/P12|P06/P01/P09|P09/P05/P01|P06/P02/P01|P12/P05/P01,P06/P04/P05,no fully coherent continuation
+rescue,5,3,2col.png,0,1,0,0,0,NONE,0,0,1,P02/P13/P03|P02/P13/P05|P02/P13/P04|P02/P09/P13|P02/P09/P03|P07/P13/P03,P02/P13/P06,continuation remains clipped
+rescue,6,3,2col.png,1,0,0,0,0,NONE,0,0,1,P08/P07/P03|P08/P07/P12|P08/P11/P05|P14/P07/P03|P08/P11/P04|P14/P11/P05,P04/P12/ABSENT,no fully coherent continuation
+rescue,7,3,eurotext.tif,0,1,1,1,1,M,1,0,0,P14/P13/P05|P14/P13/P03|P14/P13/P02|P13/P03/P15|P13/P05/P08|P13/P03/P08,P14/P13/P05,A raposa marrom rápida
+rescue,8,3,eurotext.tif,1,0,0,0,0,J,0,1,0,P04/P02/P06|P04/P02/P01|P04/P02/P08|P02/P06/P01|P02/P07/P06|P02/P06/P03,P04/P02/ABSENT,über den faulen Hund. (quick)
+control,1,3,D2/integral/D001.TIF,0,1,1,1,1,H,1,0,0,P09/P04/P08|P09/P04/P01|P09/P04/P03|P09/P04/P06|P09/P04/P07|P09/P04/P05,P09/P04/P08,At any time forms a continuous phrase.
+control,2,3,D2/integral/D001.TIF,1,0,0,0,0,NONE,0,0,1,P10/P09/P04|P10/P09/P06|P10/P07/P04|P10/P09/P14|P10/P09/P08|P10/P01/P04,P10/P09/ABSENT,Shall be and shall inc both fit visible joins.
+control,3,3,Ranca/p01.png,1,0,0,0,0,NONE,0,0,1,P01/P05/P13|P01/P05/P15|P01/P05/P14|P01/P05/P08|P08/P05/P15|P08/P05/P02,P10/ABSENT/P02,Clipped German fragments leave multiple plausible joins.
+control,4,3,Ranca/p01.png,0,1,0,0,0,NONE,0,0,1,P06/P01/P12|P06/P01/P09|P06/P01/P05|P06/P01/P02|P06/P01/P10|P06/P01/P03,P06/P04/P05,Several continuations remain plausible with clipped words.
+control,5,3,2col.png,0,1,1,1,1,G,1,0,0,P02/P13/P06|P02/P13/P10|P02/P13/P05|P02/P13/P04|P02/P13/P07|P02/P13/P03,P02/P13/P06,Will continue in the future joins cleanly.
+control,6,3,2col.png,1,0,0,0,0,NONE,0,0,1,P08/P07/P05|P08/P07/P03|P08/P07/P10|P08/P07/P12|P08/P07/P04|P08/P07/P09,P04/P12/ABSENT,Outer clipping prevents a unique continuation.
+control,7,3,eurotext.tif,0,1,1,1,1,J,1,0,0,P14/P13/P05|P14/P13/P02|P14/P13/P07|P14/P13/P03|P14/P13/P10|P14/P13/P01,P14/P13/P05,A raposa marrom rápid joins naturally across boundaries.
+control,8,3,eurotext.tif,1,0,0,0,0,O,0,1,0,P04/P02/P05|P04/P02/P06|P04/P02/P09|P04/P02/P08|P04/P02/P15|P04/P02/P12,P04/P02/ABSENT,Hund. 78 begins a plausible next segment with matching alignment.
