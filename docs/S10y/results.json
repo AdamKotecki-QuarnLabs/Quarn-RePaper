@@ -1,0 +1,109 @@
+{
+  "known_roots": 72,
+  "known_directions": 78,
+  "edge": {
+    "5": {
+      "directions": 27,
+      "roots": 26
+    },
+    "12": {
+      "directions": 36,
+      "roots": 34
+    }
+  },
+  "arms": {
+    "balanced_diverse": {
+      "count": 2564,
+      "top1_first": 21,
+      "top1_styki": 31,
+      "oracle_first": 25,
+      "oracle_styki": 43
+    },
+    "balanced_plain": {
+      "count": 2564,
+      "top1_first": 21,
+      "top1_styki": 32,
+      "oracle_first": 23,
+      "oracle_styki": 44
+    },
+    "breadth_diverse": {
+      "count": 2572,
+      "top1_first": 21,
+      "top1_styki": 31,
+      "oracle_first": 25,
+      "oracle_styki": 44
+    },
+    "breadth_plain": {
+      "count": 2572,
+      "top1_first": 21,
+      "top1_styki": 32,
+      "oracle_first": 23,
+      "oracle_styki": 44
+    },
+    "depth_diverse": {
+      "count": 2566,
+      "top1_first": 21,
+      "top1_styki": 31,
+      "oracle_first": 25,
+      "oracle_styki": 38
+    },
+    "depth_plain": {
+      "count": 2566,
+      "top1_first": 21,
+      "top1_styki": 31,
+      "oracle_first": 23,
+      "oracle_styki": 40
+    },
+    "full_diverse": {
+      "count": 10284,
+      "top1_first": 21,
+      "top1_styki": 31,
+      "oracle_first": 25,
+      "oracle_styki": 44
+    },
+    "full_plain": {
+      "count": 10284,
+      "top1_first": 21,
+      "top1_styki": 32,
+      "oracle_first": 23,
+      "oracle_styki": 44
+    },
+    "old3_diverse": {
+      "count": 640,
+      "top1_first": 21,
+      "top1_styki": 31,
+      "oracle_first": 25,
+      "oracle_styki": 38
+    },
+    "old3_plain": {
+      "count": 640,
+      "top1_first": 21,
+      "top1_styki": 31,
+      "oracle_first": 23,
+      "oracle_styki": 40
+    },
+    "old5_diverse": {
+      "count": 1783,
+      "top1_first": 21,
+      "top1_styki": 31,
+      "oracle_first": 25,
+      "oracle_styki": 42
+    },
+    "old5_plain": {
+      "count": 1783,
+      "top1_first": 21,
+      "top1_styki": 32,
+      "oracle_first": 23,
+      "oracle_styki": 43
+    },
+    "protected6": {
+      "count": 270,
+      "top1_first": 21,
+      "top1_styki": 31,
+      "oracle_first": 25,
+      "oracle_styki": 45
+    }
+  },
+  "all_roots": 354,
+  "whole_pair_mutations": 11562
+}

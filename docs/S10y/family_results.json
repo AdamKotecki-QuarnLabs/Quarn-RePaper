@@ -1,0 +1,22 @@
+{
+  "1": {
+    "first": 21,
+    "styki": 32,
+    "retained": 72
+  },
+  "3": {
+    "first": 25,
+    "styki": 44,
+    "retained": 216
+  },
+  "6": {
+    "first": 30,
+    "styki": 56,
+    "retained": 432
+  },
+  "12": {
+    "first": 34,
+    "styki": 66,
+    "retained": 864
+  }
+}

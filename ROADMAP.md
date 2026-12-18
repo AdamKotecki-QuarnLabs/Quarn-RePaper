@@ -86,6 +86,7 @@
 | S10v · zamknięty przegląd strategii | Replikacja, kontrola seedów i decyzja | [Raport](docs/S10v/README.md): 2/4 przewaga A2, semantyka 77 vs 76/194; brak spełnienia kryteriów, stop cyfrowego strojenia. |
 | S10w · pomocniczy pilot fizyczny | Odmowa przy brakujących rzeczywistych paskach | [Raport](docs/S10w/README.md): 566/826 i 41 błędów → 298/826 i 0; jeden arkusz, bez promocji. |
 | S10x · pilot fizyczny | Lokalne top3 DARPA i perturbacja | [Raport](docs/S10x/README.md): 21→23/72 top3, pula 26; model 3 vs geometria 5 potwierdzonych styków. Bez promocji. |
+| S10y · pilot fizyczny | Top12 i archiwum rodzin | [Raport](docs/S10y/README.md): 27→36/78 kierunków; 25→34/72 oracle z archiwum, top1 21. Bez promocji. |
 | S10d · następna bramka, oczekuje na skany | Fizyczna próba S10a | [Kryteria i procedura](docs/S10v/GATE.md); niezależny klucz, zamrożone predykcje przed oceną. |
 | S10 · walidacja fizyczna, wcześniej S09 | Czy wyniki utrzymują się na prawdziwych ścinkach krzyżowych z oryginałami i zweryfikowanym kluczem? | Wynik końcowy, czas od przygotowania do weryfikacji, decyzja produktowa. |
 
