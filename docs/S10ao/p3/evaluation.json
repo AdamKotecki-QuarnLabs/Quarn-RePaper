@@ -1,0 +1,132 @@
+{
+  "directions": 30,
+  "physical_pairs": 15,
+  "roots": 2210,
+  "candidate_variants": 4008903,
+  "roots_with_candidates": 2156,
+  "coverage200": 27,
+  "identity200": 27,
+  "metrics": {
+    "baseline": {
+      "1": {
+        "aligned": 0,
+        "identity": 0,
+        "pairs_any": 0,
+        "pairs_both": 0
+      },
+      "3": {
+        "aligned": 4,
+        "identity": 4,
+        "pairs_any": 3,
+        "pairs_both": 1
+      },
+      "change_vs_base": {
+        "recovered": 0,
+        "lost": 0
+      },
+      "12": {
+        "aligned": 6,
+        "identity": 6,
+        "pairs_any": 4,
+        "pairs_both": 2
+      }
+    },
+    "ink": {
+      "1": {
+        "aligned": 2,
+        "identity": 2,
+        "pairs_any": 1,
+        "pairs_both": 1
+      },
+      "3": {
+        "aligned": 4,
+        "identity": 4,
+        "pairs_any": 2,
+        "pairs_both": 2
+      },
+      "change_vs_base": {
+        "recovered": 1,
+        "lost": 1
+      },
+      "12": {
+        "aligned": 6,
+        "identity": 6,
+        "pairs_any": 4,
+        "pairs_both": 2
+      }
+    },
+    "grid": {
+      "1": {
+        "aligned": 0,
+        "identity": 1,
+        "pairs_any": 0,
+        "pairs_both": 0
+      },
+      "3": {
+        "aligned": 1,
+        "identity": 2,
+        "pairs_any": 1,
+        "pairs_both": 0
+      },
+      "change_vs_base": {
+        "recovered": 0,
+        "lost": 3
+      },
+      "12": {
+        "aligned": 7,
+        "identity": 9,
+        "pairs_any": 4,
+        "pairs_both": 3
+      }
+    },
+    "combined": {
+      "1": {
+        "aligned": 1,
+        "identity": 1,
+        "pairs_any": 1,
+        "pairs_both": 0
+      },
+      "3": {
+        "aligned": 4,
+        "identity": 4,
+        "pairs_any": 2,
+        "pairs_both": 2
+      },
+      "change_vs_base": {
+        "recovered": 1,
+        "lost": 1
+      },
+      "12": {
+        "aligned": 8,
+        "identity": 8,
+        "pairs_any": 5,
+        "pairs_both": 3
+      }
+    },
+    "context": {
+      "1": {
+        "aligned": 1,
+        "identity": 1,
+        "pairs_any": 1,
+        "pairs_both": 0
+      },
+      "3": {
+        "aligned": 3,
+        "identity": 3,
+        "pairs_any": 2,
+        "pairs_both": 1
+      },
+      "change_vs_base": {
+        "recovered": 0,
+        "lost": 1
+      }
+    }
+  },
+  "layout": {
+    "count": 6464,
+    "at_least_one_confirmed": 4,
+    "both_confirmed": 0,
+    "unique_confirmed_edges": 3
+  },
+  "elapsed": 78.5113878660004
+}

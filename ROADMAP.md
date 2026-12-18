@@ -102,7 +102,8 @@
 | S10al · zakończony pilot | Transfer na DARPA 2 | [Raport](docs/S10al/README.md): 370 regionów, 21 par /42 kierunki, top12 8 zgodnych, obrys top3 4→7, agent 1→4 z/bez bramki. Bez promocji. |
 | S10am · zakończony pilot | Poszerzenie wyszukiwania | [Raport](docs/S10am/README.md): 8→20/42 ID+lag; beam3 bez poprawy, agent 4/6 wzbogaconych, obrys 3/6. P3 segmentacja 1105 regionów. Bez promocji. |
 | S10an · zakończony pilot | Transfer na DARPA 3 | [Raport](docs/S10an/README.md): 15 par/30 kierunków, top12 6→top50 10, top200 ID 27; znana para oracle 30/30 z 3 lagami. Bez promocji. |
-| S10ao · następny | Ocena szerokiej puli | Top200, niezależne sygnały ciągłości kreski/siatki i kontekstu wielostykowego; pomiar na P2/P3 rozwojowo, P4 odrębny test. |
+| S10ao · zakończony pilot | Ocena szerokiej puli | [Raport](docs/S10ao/README.md): 5,28 mln hipotez, 32/42 i 27/30 dostępnych; top3 4→5 i 4→3 kontekst. Bez promocji. |
+| S10ap · następny | Ślepy wybór układu | 12 naturalnych anonimowych plansz, diagnostyka wzbogacona, niezależna ocena i odmowa; następnie uczony dyskryminator na sztucznych przecięciach rzeczywistych ścinków. P4 niezależny test. |
 | S10d · następna bramka, oczekuje na skany | Fizyczna próba S10a | [Kryteria i procedura](docs/S10v/GATE.md); niezależny klucz, zamrożone predykcje przed oceną. |
 | S10 · walidacja fizyczna, wcześniej S09 | Czy wyniki utrzymują się na prawdziwych ścinkach krzyżowych z oryginałami i zweryfikowanym kluczem? | Wynik końcowy, czas od przygotowania do weryfikacji, decyzja produktowa. |
 
