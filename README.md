@@ -2,6 +2,8 @@
 
 Projekt badawczy QuarnLabs. Badamy, jak odtwarzać dokumenty z fragmentów papieru i jak wskazać, które części wyniku da się potwierdzić na skanach. Każde połączenie powinno dać się sprawdzić w materiale źródłowym. Brakująca treść pozostaje luką.
 
+**S10ac · v0.10.57 · 18 grudnia 2026.** [Domknięcie XY i kolizje](docs/S10ac/README.md). 1100→220 wspieranych przy 23/72 rank1, top3 25. Próg 1% traci zysk. OpenCV i PyTorch CPU, 508/508 testów. Bez promocji.
+
 **S10ab · v0.10.56 · 18 grudnia 2026.** [Wzajemność czwórek](docs/S10ab/README.md). 1100→505 wspieranych, top1 23/72 i top3 25 bez zmian. Brak masek, test XY i kolizji otwarty. Bez promocji.
 
 **S10aa · v0.10.55 · 18 grudnia 2026.** [Spójność 2D](docs/S10aa/README.md). Rank1 21→23/72 (jedna nowa fizyczna para), top3 bez zmian 25; 20 kontroli null po 21. 496/496 testów. Bez promocji.

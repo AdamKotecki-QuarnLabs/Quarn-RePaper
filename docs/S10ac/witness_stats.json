@@ -1,0 +1,149 @@
+{
+  "physical": {
+    "original": 1333,
+    "xy": 882,
+    "strict": 15,
+    "loose": 518,
+    "recip_loose": 230
+  },
+  "null00": {
+    "original": 826,
+    "xy": 331,
+    "strict": 5,
+    "loose": 269,
+    "recip_loose": 89
+  },
+  "null01": {
+    "original": 852,
+    "xy": 351,
+    "strict": 1,
+    "loose": 270,
+    "recip_loose": 86
+  },
+  "null02": {
+    "original": 869,
+    "xy": 359,
+    "strict": 5,
+    "loose": 262,
+    "recip_loose": 90
+  },
+  "null03": {
+    "original": 806,
+    "xy": 323,
+    "strict": 6,
+    "loose": 223,
+    "recip_loose": 74
+  },
+  "null04": {
+    "original": 822,
+    "xy": 312,
+    "strict": 3,
+    "loose": 242,
+    "recip_loose": 75
+  },
+  "null05": {
+    "original": 796,
+    "xy": 350,
+    "strict": 7,
+    "loose": 255,
+    "recip_loose": 82
+  },
+  "null06": {
+    "original": 835,
+    "xy": 347,
+    "strict": 8,
+    "loose": 230,
+    "recip_loose": 81
+  },
+  "null07": {
+    "original": 764,
+    "xy": 308,
+    "strict": 6,
+    "loose": 253,
+    "recip_loose": 90
+  },
+  "null08": {
+    "original": 791,
+    "xy": 328,
+    "strict": 6,
+    "loose": 276,
+    "recip_loose": 90
+  },
+  "null09": {
+    "original": 860,
+    "xy": 364,
+    "strict": 0,
+    "loose": 266,
+    "recip_loose": 84
+  },
+  "null10": {
+    "original": 846,
+    "xy": 315,
+    "strict": 4,
+    "loose": 234,
+    "recip_loose": 77
+  },
+  "null11": {
+    "original": 771,
+    "xy": 346,
+    "strict": 0,
+    "loose": 245,
+    "recip_loose": 89
+  },
+  "null12": {
+    "original": 957,
+    "xy": 382,
+    "strict": 5,
+    "loose": 321,
+    "recip_loose": 117
+  },
+  "null13": {
+    "original": 799,
+    "xy": 324,
+    "strict": 2,
+    "loose": 212,
+    "recip_loose": 73
+  },
+  "null14": {
+    "original": 759,
+    "xy": 284,
+    "strict": 1,
+    "loose": 208,
+    "recip_loose": 64
+  },
+  "null15": {
+    "original": 856,
+    "xy": 353,
+    "strict": 0,
+    "loose": 250,
+    "recip_loose": 82
+  },
+  "null16": {
+    "original": 775,
+    "xy": 316,
+    "strict": 1,
+    "loose": 242,
+    "recip_loose": 62
+  },
+  "null17": {
+    "original": 897,
+    "xy": 362,
+    "strict": 1,
+    "loose": 243,
+    "recip_loose": 84
+  },
+  "null18": {
+    "original": 811,
+    "xy": 361,
+    "strict": 7,
+    "loose": 267,
+    "recip_loose": 73
+  },
+  "null19": {
+    "original": 752,
+    "xy": 297,
+    "strict": 7,
+    "loose": 237,
+    "recip_loose": 59
+  }
+}
