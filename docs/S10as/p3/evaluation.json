@@ -1,0 +1,2152 @@
+{
+  "directions": 30,
+  "roots": 29,
+  "physical_pool": 1105,
+  "metrics": {
+    "baseline": {
+      "id": {
+        "1": 0,
+        "3": 4,
+        "12": 6,
+        "50": 10,
+        "100": 17,
+        "200": 27,
+        "500": 30
+      },
+      "aligned_pool": {
+        "1": 0,
+        "3": 4,
+        "12": 6,
+        "50": 10,
+        "100": 17,
+        "200": 27,
+        "500": 30
+      },
+      "aligned_top1lag": {
+        "1": 0,
+        "3": 4,
+        "12": 6,
+        "50": 10,
+        "100": 15,
+        "200": 20,
+        "500": 23
+      },
+      "oracle1": 26,
+      "oracle_pool": 30,
+      "equal_pool_mean_top50": 0.7388888888888888,
+      "equal_pool_mean_top100": 0.9366666666666668
+    },
+    "baseline_raw": {
+      "id": {
+        "1": 1,
+        "3": 2,
+        "12": 7,
+        "50": 11,
+        "100": 18,
+        "200": 26,
+        "500": 29
+      },
+      "aligned_pool": {
+        "1": 1,
+        "3": 2,
+        "12": 7,
+        "50": 11,
+        "100": 18,
+        "200": 26,
+        "500": 29
+      },
+      "aligned_top1lag": {
+        "1": 1,
+        "3": 2,
+        "12": 7,
+        "50": 10,
+        "100": 16,
+        "200": 21,
+        "500": 23
+      },
+      "oracle1": 26,
+      "oracle_pool": 30,
+      "equal_pool_mean_top50": 0.76,
+      "equal_pool_mean_top100": 0.9299999999999999
+    },
+    "stroke": {
+      "id": {
+        "1": 3,
+        "3": 6,
+        "12": 8,
+        "50": 15,
+        "100": 23,
+        "200": 26,
+        "500": 30
+      },
+      "aligned_pool": {
+        "1": 3,
+        "3": 6,
+        "12": 8,
+        "50": 15,
+        "100": 23,
+        "200": 26,
+        "500": 30
+      },
+      "aligned_top1lag": {
+        "1": 3,
+        "3": 6,
+        "12": 8,
+        "50": 13,
+        "100": 18,
+        "200": 21,
+        "500": 23
+      },
+      "oracle1": 28,
+      "oracle_pool": 30,
+      "equal_pool_mean_top50": 0.8666666666666667,
+      "equal_pool_mean_top100": 0.9666666666666667
+    },
+    "color": {
+      "id": {
+        "1": 3,
+        "3": 6,
+        "12": 10,
+        "50": 22,
+        "100": 25,
+        "200": 27,
+        "500": 30
+      },
+      "aligned_pool": {
+        "1": 3,
+        "3": 6,
+        "12": 10,
+        "50": 22,
+        "100": 25,
+        "200": 27,
+        "500": 30
+      },
+      "aligned_top1lag": {
+        "1": 3,
+        "3": 5,
+        "12": 7,
+        "50": 16,
+        "100": 18,
+        "200": 20,
+        "500": 22
+      },
+      "oracle1": 26,
+      "oracle_pool": 30,
+      "equal_pool_mean_top50": 0.8833333333333333,
+      "equal_pool_mean_top100": 0.9577777777777778
+    },
+    "fused": {
+      "id": {
+        "1": 3,
+        "3": 6,
+        "12": 11,
+        "50": 21,
+        "100": 26,
+        "200": 28,
+        "500": 30
+      },
+      "aligned_pool": {
+        "1": 3,
+        "3": 6,
+        "12": 11,
+        "50": 21,
+        "100": 26,
+        "200": 28,
+        "500": 30
+      },
+      "aligned_top1lag": {
+        "1": 3,
+        "3": 6,
+        "12": 8,
+        "50": 15,
+        "100": 18,
+        "200": 19,
+        "500": 20
+      },
+      "oracle1": 24,
+      "oracle_pool": 30,
+      "equal_pool_mean_top50": 0.8866666666666666,
+      "equal_pool_mean_top100": 0.9611111111111111
+    },
+    "shape": {
+      "id": {
+        "1": 0,
+        "3": 0,
+        "12": 1,
+        "50": 2,
+        "100": 4,
+        "200": 4,
+        "500": 12
+      },
+      "aligned_pool": {
+        "1": 0,
+        "3": 0,
+        "12": 0,
+        "50": 0,
+        "100": 0,
+        "200": 0,
+        "500": 2
+      },
+      "aligned_top1lag": {
+        "1": 0,
+        "3": 0,
+        "12": 0,
+        "50": 0,
+        "100": 0,
+        "200": 0,
+        "500": 0
+      },
+      "oracle1": 2,
+      "oracle_pool": 6,
+      "equal_pool_mean_top50": 0.13333333333333333,
+      "equal_pool_mean_top100": 0.18444444444444444
+    },
+    "union": {
+      "id": {
+        "1": 0,
+        "3": 5,
+        "12": 12,
+        "50": 22,
+        "100": 25,
+        "200": 27,
+        "500": 30
+      },
+      "aligned_pool": {
+        "1": 0,
+        "3": 5,
+        "12": 12,
+        "50": 22,
+        "100": 25,
+        "200": 27,
+        "500": 30
+      },
+      "aligned_top1lag": null,
+      "oracle1": null,
+      "oracle_pool": 30,
+      "equal_pool_mean_top50": 0.8988888888888888,
+      "equal_pool_mean_top100": 0.9344444444444444
+    }
+  },
+  "details": [
+    {
+      "root": "P3-1-045:1",
+      "dst": "P3-1-207",
+      "turn": 0,
+      "lag": -68.78,
+      "modes": {
+        "baseline": {
+          "rank": 135,
+          "chosen_hit": false,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 0.7666666666666667,
+          "equal100": 1.0
+        },
+        "baseline_raw": {
+          "rank": 150,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 0.5,
+          "equal100": 1.0
+        },
+        "stroke": {
+          "rank": 103,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "color": {
+          "rank": 37,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "fused": {
+          "rank": 41,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "shape": {
+          "rank": 710,
+          "chosen_hit": false,
+          "oracle1": false,
+          "oracle_pool": false,
+          "equal50": 0.0,
+          "equal100": 0.0
+        },
+        "union": {
+          "rank": 71,
+          "chosen_hit": null,
+          "oracle1": null,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        }
+      }
+    },
+    {
+      "root": "P3-1-207:1",
+      "dst": "P3-1-045",
+      "turn": 0,
+      "lag": -70.78,
+      "modes": {
+        "baseline": {
+          "rank": 158,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 0.4,
+          "equal100": 1.0
+        },
+        "baseline_raw": {
+          "rank": 146,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 0.7,
+          "equal100": 1.0
+        },
+        "stroke": {
+          "rank": 51,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "color": {
+          "rank": 10,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "fused": {
+          "rank": 15,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "shape": {
+          "rank": 888,
+          "chosen_hit": false,
+          "oracle1": false,
+          "oracle_pool": false,
+          "equal50": 0.0,
+          "equal100": 0.0
+        },
+        "union": {
+          "rank": 29,
+          "chosen_hit": null,
+          "oracle1": null,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        }
+      }
+    },
+    {
+      "root": "P3-1-082:0",
+      "dst": "P3-3-209",
+      "turn": 0,
+      "lag": -76.28,
+      "modes": {
+        "baseline": {
+          "rank": 15,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "baseline_raw": {
+          "rank": 32,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "stroke": {
+          "rank": 51,
+          "chosen_hit": false,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "color": {
+          "rank": 82,
+          "chosen_hit": false,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "fused": {
+          "rank": 51,
+          "chosen_hit": false,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "shape": {
+          "rank": 779,
+          "chosen_hit": false,
+          "oracle1": false,
+          "oracle_pool": false,
+          "equal50": 0.0,
+          "equal100": 0.0
+        },
+        "union": {
+          "rank": 28,
+          "chosen_hit": null,
+          "oracle1": null,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        }
+      }
+    },
+    {
+      "root": "P3-3-209:1",
+      "dst": "P3-1-082",
+      "turn": 1,
+      "lag": -72.28,
+      "modes": {
+        "baseline": {
+          "rank": 5,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "baseline_raw": {
+          "rank": 4,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "stroke": {
+          "rank": 48,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "color": {
+          "rank": 41,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "fused": {
+          "rank": 42,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "shape": {
+          "rank": 76,
+          "chosen_hit": false,
+          "oracle1": false,
+          "oracle_pool": false,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "union": {
+          "rank": 9,
+          "chosen_hit": null,
+          "oracle1": null,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        }
+      }
+    },
+    {
+      "root": "P3-1-086:1",
+      "dst": "P3-1-089",
+      "turn": 1,
+      "lag": 76.97,
+      "modes": {
+        "baseline": {
+          "rank": 414,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 0.0,
+          "equal100": 0.0
+        },
+        "baseline_raw": {
+          "rank": 322,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 0.0,
+          "equal100": 0.13333333333333333
+        },
+        "stroke": {
+          "rank": 3,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "color": {
+          "rank": 2,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "fused": {
+          "rank": 1,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "shape": {
+          "rank": 551,
+          "chosen_hit": false,
+          "oracle1": false,
+          "oracle_pool": false,
+          "equal50": 0.0,
+          "equal100": 0.0
+        },
+        "union": {
+          "rank": 2,
+          "chosen_hit": null,
+          "oracle1": null,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        }
+      }
+    },
+    {
+      "root": "P3-1-089:0",
+      "dst": "P3-1-086",
+      "turn": 0,
+      "lag": 67.97000000000003,
+      "modes": {
+        "baseline": {
+          "rank": 96,
+          "chosen_hit": false,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "baseline_raw": {
+          "rank": 187,
+          "chosen_hit": false,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 0.03333333333333333,
+          "equal100": 1.0
+        },
+        "stroke": {
+          "rank": 59,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "color": {
+          "rank": 28,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "fused": {
+          "rank": 24,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "shape": {
+          "rank": 1066,
+          "chosen_hit": false,
+          "oracle1": false,
+          "oracle_pool": false,
+          "equal50": 0.0,
+          "equal100": 0.0
+        },
+        "union": {
+          "rank": 44,
+          "chosen_hit": null,
+          "oracle1": null,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        }
+      }
+    },
+    {
+      "root": "P3-1-137:0",
+      "dst": "P3-1-200",
+      "turn": 1,
+      "lag": -73.25,
+      "modes": {
+        "baseline": {
+          "rank": 13,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "baseline_raw": {
+          "rank": 68,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "stroke": {
+          "rank": 49,
+          "chosen_hit": false,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "color": {
+          "rank": 43,
+          "chosen_hit": false,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "fused": {
+          "rank": 35,
+          "chosen_hit": false,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "shape": {
+          "rank": 918,
+          "chosen_hit": false,
+          "oracle1": false,
+          "oracle_pool": false,
+          "equal50": 0.0,
+          "equal100": 0.0
+        },
+        "union": {
+          "rank": 22,
+          "chosen_hit": null,
+          "oracle1": null,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        }
+      }
+    },
+    {
+      "root": "P3-1-200:0",
+      "dst": "P3-1-137",
+      "turn": 1,
+      "lag": -63.25,
+      "modes": {
+        "baseline": {
+          "rank": 16,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "baseline_raw": {
+          "rank": 6,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "stroke": {
+          "rank": 93,
+          "chosen_hit": false,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "color": {
+          "rank": 21,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "fused": {
+          "rank": 57,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "shape": {
+          "rank": 709,
+          "chosen_hit": false,
+          "oracle1": false,
+          "oracle_pool": false,
+          "equal50": 0.0,
+          "equal100": 0.0
+        },
+        "union": {
+          "rank": 30,
+          "chosen_hit": null,
+          "oracle1": null,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        }
+      }
+    },
+    {
+      "root": "P3-1-144:1",
+      "dst": "P3-1-314",
+      "turn": 1,
+      "lag": -147.9,
+      "modes": {
+        "baseline": {
+          "rank": 3,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "baseline_raw": {
+          "rank": 6,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "stroke": {
+          "rank": 33,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "color": {
+          "rank": 30,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "fused": {
+          "rank": 20,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "shape": {
+          "rank": 861,
+          "chosen_hit": false,
+          "oracle1": false,
+          "oracle_pool": true,
+          "equal50": 0.0,
+          "equal100": 0.0
+        },
+        "union": {
+          "rank": 5,
+          "chosen_hit": null,
+          "oracle1": null,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        }
+      }
+    },
+    {
+      "root": "P3-1-314:0",
+      "dst": "P3-1-144",
+      "turn": 0,
+      "lag": -142.9,
+      "modes": {
+        "baseline": {
+          "rank": 13,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "baseline_raw": {
+          "rank": 27,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "stroke": {
+          "rank": 4,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "color": {
+          "rank": 2,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "fused": {
+          "rank": 2,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "shape": {
+          "rank": 606,
+          "chosen_hit": false,
+          "oracle1": false,
+          "oracle_pool": true,
+          "equal50": 0.0,
+          "equal100": 0.0
+        },
+        "union": {
+          "rank": 4,
+          "chosen_hit": null,
+          "oracle1": null,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        }
+      }
+    },
+    {
+      "root": "P3-1-302:0",
+      "dst": "P3-1-282",
+      "turn": 0,
+      "lag": -70.25,
+      "modes": {
+        "baseline": {
+          "rank": 83,
+          "chosen_hit": false,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "baseline_raw": {
+          "rank": 49,
+          "chosen_hit": false,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "stroke": {
+          "rank": 6,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "color": {
+          "rank": 1,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "fused": {
+          "rank": 2,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "shape": {
+          "rank": 810,
+          "chosen_hit": false,
+          "oracle1": false,
+          "oracle_pool": false,
+          "equal50": 0.0,
+          "equal100": 0.0
+        },
+        "union": {
+          "rank": 4,
+          "chosen_hit": null,
+          "oracle1": null,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        }
+      }
+    },
+    {
+      "root": "P3-1-282:1",
+      "dst": "P3-1-302",
+      "turn": 1,
+      "lag": -66.25,
+      "modes": {
+        "baseline": {
+          "rank": 78,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "baseline_raw": {
+          "rank": 67,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "stroke": {
+          "rank": 17,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "color": {
+          "rank": 27,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "fused": {
+          "rank": 14,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "shape": {
+          "rank": 856,
+          "chosen_hit": false,
+          "oracle1": false,
+          "oracle_pool": false,
+          "equal50": 0.0,
+          "equal100": 0.0
+        },
+        "union": {
+          "rank": 25,
+          "chosen_hit": null,
+          "oracle1": null,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        }
+      }
+    },
+    {
+      "root": "P3-1-339:0",
+      "dst": "P3-2-062",
+      "turn": 1,
+      "lag": 74.32,
+      "modes": {
+        "baseline": {
+          "rank": 103,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "baseline_raw": {
+          "rank": 66,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "stroke": {
+          "rank": 23,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "color": {
+          "rank": 6,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "fused": {
+          "rank": 3,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "shape": {
+          "rank": 484,
+          "chosen_hit": false,
+          "oracle1": false,
+          "oracle_pool": false,
+          "equal50": 0.0,
+          "equal100": 0.0
+        },
+        "union": {
+          "rank": 6,
+          "chosen_hit": null,
+          "oracle1": null,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        }
+      }
+    },
+    {
+      "root": "P3-2-062:0",
+      "dst": "P3-1-339",
+      "turn": 1,
+      "lag": 74.32,
+      "modes": {
+        "baseline": {
+          "rank": 176,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 0.0,
+          "equal100": 1.0
+        },
+        "baseline_raw": {
+          "rank": 287,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 0.0,
+          "equal100": 0.7666666666666667
+        },
+        "stroke": {
+          "rank": 73,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "color": {
+          "rank": 22,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "fused": {
+          "rank": 15,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "shape": {
+          "rank": 709,
+          "chosen_hit": false,
+          "oracle1": false,
+          "oracle_pool": false,
+          "equal50": 0.0,
+          "equal100": 0.0
+        },
+        "union": {
+          "rank": 27,
+          "chosen_hit": null,
+          "oracle1": null,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        }
+      }
+    },
+    {
+      "root": "P3-2-145:1",
+      "dst": "P3-2-021",
+      "turn": 1,
+      "lag": -138.95,
+      "modes": {
+        "baseline": {
+          "rank": 220,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 0.0,
+          "equal100": 1.0
+        },
+        "baseline_raw": {
+          "rank": 121,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 0.9666666666666667,
+          "equal100": 1.0
+        },
+        "stroke": {
+          "rank": 381,
+          "chosen_hit": false,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 0.0,
+          "equal100": 0.0
+        },
+        "color": {
+          "rank": 331,
+          "chosen_hit": false,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 0.0,
+          "equal100": 0.06666666666666667
+        },
+        "fused": {
+          "rank": 364,
+          "chosen_hit": false,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 0.0,
+          "equal100": 0.0
+        },
+        "shape": {
+          "rank": 11,
+          "chosen_hit": false,
+          "oracle1": false,
+          "oracle_pool": false,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "union": {
+          "rank": 354,
+          "chosen_hit": null,
+          "oracle1": null,
+          "oracle_pool": true,
+          "equal50": 0.0,
+          "equal100": 0.0
+        }
+      }
+    },
+    {
+      "root": "P3-2-021:0",
+      "dst": "P3-2-145",
+      "turn": 0,
+      "lag": -142.95,
+      "modes": {
+        "baseline": {
+          "rank": 330,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 0.0,
+          "equal100": 0.1
+        },
+        "baseline_raw": {
+          "rank": 515,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 0.0,
+          "equal100": 0.0
+        },
+        "stroke": {
+          "rank": 268,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 0.0,
+          "equal100": 1.0
+        },
+        "color": {
+          "rank": 291,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 0.0,
+          "equal100": 0.6666666666666666
+        },
+        "fused": {
+          "rank": 281,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 0.0,
+          "equal100": 0.8333333333333334
+        },
+        "shape": {
+          "rank": 291,
+          "chosen_hit": false,
+          "oracle1": false,
+          "oracle_pool": false,
+          "equal50": 0.0,
+          "equal100": 0.5333333333333333
+        },
+        "union": {
+          "rank": 355,
+          "chosen_hit": null,
+          "oracle1": null,
+          "oracle_pool": true,
+          "equal50": 0.0,
+          "equal100": 0.03333333333333333
+        }
+      }
+    },
+    {
+      "root": "P3-2-354:1",
+      "dst": "P3-1-061",
+      "turn": 1,
+      "lag": -70.25,
+      "modes": {
+        "baseline": {
+          "rank": 73,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "baseline_raw": {
+          "rank": 73,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "stroke": {
+          "rank": 118,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "color": {
+          "rank": 59,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "fused": {
+          "rank": 67,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "shape": {
+          "rank": 664,
+          "chosen_hit": false,
+          "oracle1": false,
+          "oracle_pool": false,
+          "equal50": 0.0,
+          "equal100": 0.0
+        },
+        "union": {
+          "rank": 104,
+          "chosen_hit": null,
+          "oracle1": null,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        }
+      }
+    },
+    {
+      "root": "P3-1-061:0",
+      "dst": "P3-2-354",
+      "turn": 0,
+      "lag": -66.25,
+      "modes": {
+        "baseline": {
+          "rank": 86,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "baseline_raw": {
+          "rank": 83,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "stroke": {
+          "rank": 13,
+          "chosen_hit": false,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "color": {
+          "rank": 2,
+          "chosen_hit": false,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "fused": {
+          "rank": 6,
+          "chosen_hit": false,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "shape": {
+          "rank": 99,
+          "chosen_hit": false,
+          "oracle1": false,
+          "oracle_pool": false,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "union": {
+          "rank": 12,
+          "chosen_hit": null,
+          "oracle1": null,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        }
+      }
+    },
+    {
+      "root": "P3-3-002:0",
+      "dst": "P3-3-219",
+      "turn": 0,
+      "lag": -145.68,
+      "modes": {
+        "baseline": {
+          "rank": 187,
+          "chosen_hit": false,
+          "oracle1": false,
+          "oracle_pool": true,
+          "equal50": 0.0,
+          "equal100": 1.0
+        },
+        "baseline_raw": {
+          "rank": 188,
+          "chosen_hit": false,
+          "oracle1": false,
+          "oracle_pool": true,
+          "equal50": 0.0,
+          "equal100": 1.0
+        },
+        "stroke": {
+          "rank": 204,
+          "chosen_hit": false,
+          "oracle1": false,
+          "oracle_pool": true,
+          "equal50": 0.0,
+          "equal100": 1.0
+        },
+        "color": {
+          "rank": 19,
+          "chosen_hit": false,
+          "oracle1": false,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "fused": {
+          "rank": 31,
+          "chosen_hit": false,
+          "oracle1": false,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "shape": {
+          "rank": 411,
+          "chosen_hit": false,
+          "oracle1": false,
+          "oracle_pool": false,
+          "equal50": 0.0,
+          "equal100": 0.0
+        },
+        "union": {
+          "rank": 55,
+          "chosen_hit": null,
+          "oracle1": null,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        }
+      }
+    },
+    {
+      "root": "P3-3-219:1",
+      "dst": "P3-3-002",
+      "turn": 1,
+      "lag": -147.68,
+      "modes": {
+        "baseline": {
+          "rank": 127,
+          "chosen_hit": false,
+          "oracle1": false,
+          "oracle_pool": true,
+          "equal50": 0.9666666666666667,
+          "equal100": 1.0
+        },
+        "baseline_raw": {
+          "rank": 88,
+          "chosen_hit": false,
+          "oracle1": false,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "stroke": {
+          "rank": 88,
+          "chosen_hit": false,
+          "oracle1": false,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "color": {
+          "rank": 4,
+          "chosen_hit": false,
+          "oracle1": false,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "fused": {
+          "rank": 7,
+          "chosen_hit": false,
+          "oracle1": false,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "shape": {
+          "rank": 21,
+          "chosen_hit": false,
+          "oracle1": false,
+          "oracle_pool": false,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "union": {
+          "rank": 13,
+          "chosen_hit": null,
+          "oracle1": null,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        }
+      }
+    },
+    {
+      "root": "P3-3-101:1",
+      "dst": "P3-3-002",
+      "turn": 0,
+      "lag": -70.77,
+      "modes": {
+        "baseline": {
+          "rank": 2,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "baseline_raw": {
+          "rank": 1,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "stroke": {
+          "rank": 119,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "color": {
+          "rank": 147,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 0.6,
+          "equal100": 1.0
+        },
+        "fused": {
+          "rank": 150,
+          "chosen_hit": false,
+          "oracle1": false,
+          "oracle_pool": true,
+          "equal50": 0.5333333333333333,
+          "equal100": 1.0
+        },
+        "shape": {
+          "rank": 490,
+          "chosen_hit": false,
+          "oracle1": false,
+          "oracle_pool": false,
+          "equal50": 0.0,
+          "equal100": 0.0
+        },
+        "union": {
+          "rank": 3,
+          "chosen_hit": null,
+          "oracle1": null,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        }
+      }
+    },
+    {
+      "root": "P3-3-002:1",
+      "dst": "P3-3-101",
+      "turn": 0,
+      "lag": -62.76999999999998,
+      "modes": {
+        "baseline": {
+          "rank": 2,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "baseline_raw": {
+          "rank": 4,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "stroke": {
+          "rank": 60,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "color": {
+          "rank": 89,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "fused": {
+          "rank": 89,
+          "chosen_hit": false,
+          "oracle1": false,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "shape": {
+          "rank": 246,
+          "chosen_hit": false,
+          "oracle1": false,
+          "oracle_pool": false,
+          "equal50": 0.0,
+          "equal100": 1.0
+        },
+        "union": {
+          "rank": 3,
+          "chosen_hit": null,
+          "oracle1": null,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        }
+      }
+    },
+    {
+      "root": "P3-3-127:0",
+      "dst": "P3-1-081",
+      "turn": 1,
+      "lag": -68.32,
+      "modes": {
+        "baseline": {
+          "rank": 84,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "baseline_raw": {
+          "rank": 39,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "stroke": {
+          "rank": 1,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "color": {
+          "rank": 9,
+          "chosen_hit": false,
+          "oracle1": false,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "fused": {
+          "rank": 5,
+          "chosen_hit": false,
+          "oracle1": false,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "shape": {
+          "rank": 796,
+          "chosen_hit": false,
+          "oracle1": false,
+          "oracle_pool": false,
+          "equal50": 0.0,
+          "equal100": 0.0
+        },
+        "union": {
+          "rank": 10,
+          "chosen_hit": null,
+          "oracle1": null,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        }
+      }
+    },
+    {
+      "root": "P3-1-081:0",
+      "dst": "P3-3-127",
+      "turn": 1,
+      "lag": -65.32,
+      "modes": {
+        "baseline": {
+          "rank": 189,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 0.0,
+          "equal100": 1.0
+        },
+        "baseline_raw": {
+          "rank": 147,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 0.6666666666666666,
+          "equal100": 1.0
+        },
+        "stroke": {
+          "rank": 19,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "color": {
+          "rank": 30,
+          "chosen_hit": false,
+          "oracle1": false,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "fused": {
+          "rank": 32,
+          "chosen_hit": false,
+          "oracle1": false,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "shape": {
+          "rank": 853,
+          "chosen_hit": false,
+          "oracle1": false,
+          "oracle_pool": false,
+          "equal50": 0.0,
+          "equal100": 0.0
+        },
+        "union": {
+          "rank": 56,
+          "chosen_hit": null,
+          "oracle1": null,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        }
+      }
+    },
+    {
+      "root": "P3-3-208:1",
+      "dst": "P3-1-144",
+      "turn": 1,
+      "lag": -68.22,
+      "modes": {
+        "baseline": {
+          "rank": 81,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "baseline_raw": {
+          "rank": 67,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "stroke": {
+          "rank": 3,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "color": {
+          "rank": 32,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "fused": {
+          "rank": 12,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "shape": {
+          "rank": 476,
+          "chosen_hit": false,
+          "oracle1": false,
+          "oracle_pool": false,
+          "equal50": 0.0,
+          "equal100": 0.0
+        },
+        "union": {
+          "rank": 22,
+          "chosen_hit": null,
+          "oracle1": null,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        }
+      }
+    },
+    {
+      "root": "P3-1-144:0",
+      "dst": "P3-3-208",
+      "turn": 0,
+      "lag": -74.22,
+      "modes": {
+        "baseline": {
+          "rank": 109,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "baseline_raw": {
+          "rank": 124,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 0.9333333333333333,
+          "equal100": 1.0
+        },
+        "stroke": {
+          "rank": 3,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "color": {
+          "rank": 26,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "fused": {
+          "rank": 9,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "shape": {
+          "rank": 555,
+          "chosen_hit": false,
+          "oracle1": false,
+          "oracle_pool": false,
+          "equal50": 0.0,
+          "equal100": 0.0
+        },
+        "union": {
+          "rank": 17,
+          "chosen_hit": null,
+          "oracle1": null,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        }
+      }
+    },
+    {
+      "root": "P3-3-254:0",
+      "dst": "P3-1-314",
+      "turn": 1,
+      "lag": 76.68,
+      "modes": {
+        "baseline": {
+          "rank": 3,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "baseline_raw": {
+          "rank": 2,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "stroke": {
+          "rank": 1,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "color": {
+          "rank": 1,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "fused": {
+          "rank": 1,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "shape": {
+          "rank": 445,
+          "chosen_hit": false,
+          "oracle1": false,
+          "oracle_pool": true,
+          "equal50": 0.0,
+          "equal100": 0.0
+        },
+        "union": {
+          "rank": 2,
+          "chosen_hit": null,
+          "oracle1": null,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        }
+      }
+    },
+    {
+      "root": "P3-1-314:0",
+      "dst": "P3-3-254",
+      "turn": 1,
+      "lag": 71.68,
+      "modes": {
+        "baseline": {
+          "rank": 5,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "baseline_raw": {
+          "rank": 11,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "stroke": {
+          "rank": 1,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "color": {
+          "rank": 1,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "fused": {
+          "rank": 1,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "shape": {
+          "rank": 993,
+          "chosen_hit": false,
+          "oracle1": false,
+          "oracle_pool": true,
+          "equal50": 0.0,
+          "equal100": 0.0
+        },
+        "union": {
+          "rank": 2,
+          "chosen_hit": null,
+          "oracle1": null,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        }
+      }
+    },
+    {
+      "root": "P3-3-276:0",
+      "dst": "P3-1-363",
+      "turn": 0,
+      "lag": -151.89,
+      "modes": {
+        "baseline": {
+          "rank": 181,
+          "chosen_hit": false,
+          "oracle1": false,
+          "oracle_pool": true,
+          "equal50": 0.06666666666666667,
+          "equal100": 1.0
+        },
+        "baseline_raw": {
+          "rank": 241,
+          "chosen_hit": false,
+          "oracle1": false,
+          "oracle_pool": true,
+          "equal50": 0.0,
+          "equal100": 1.0
+        },
+        "stroke": {
+          "rank": 233,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 0.0,
+          "equal100": 1.0
+        },
+        "color": {
+          "rank": 203,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 0.0,
+          "equal100": 1.0
+        },
+        "fused": {
+          "rank": 177,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 0.06666666666666667,
+          "equal100": 1.0
+        },
+        "shape": {
+          "rank": 895,
+          "chosen_hit": false,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 0.0,
+          "equal100": 0.0
+        },
+        "union": {
+          "rank": 238,
+          "chosen_hit": null,
+          "oracle1": null,
+          "oracle_pool": true,
+          "equal50": 0.0,
+          "equal100": 1.0
+        }
+      }
+    },
+    {
+      "root": "P3-1-363:1",
+      "dst": "P3-3-276",
+      "turn": 1,
+      "lag": -147.89,
+      "modes": {
+        "baseline": {
+          "rank": 122,
+          "chosen_hit": false,
+          "oracle1": false,
+          "oracle_pool": true,
+          "equal50": 0.9666666666666667,
+          "equal100": 1.0
+        },
+        "baseline_raw": {
+          "rank": 111,
+          "chosen_hit": false,
+          "oracle1": false,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "stroke": {
+          "rank": 93,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "color": {
+          "rank": 133,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 0.9,
+          "equal100": 1.0
+        },
+        "fused": {
+          "rank": 71,
+          "chosen_hit": true,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 1.0,
+          "equal100": 1.0
+        },
+        "shape": {
+          "rank": 416,
+          "chosen_hit": false,
+          "oracle1": true,
+          "oracle_pool": true,
+          "equal50": 0.0,
+          "equal100": 0.0
+        },
+        "union": {
+          "rank": 124,
+          "chosen_hit": null,
+          "oracle1": null,
+          "oracle_pool": true,
+          "equal50": 0.9666666666666667,
+          "equal100": 1.0
+        }
+      }
+    }
+  ]
+}
