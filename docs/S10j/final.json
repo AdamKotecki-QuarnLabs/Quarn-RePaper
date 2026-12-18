@@ -1,0 +1,689 @@
+{
+  "A": {
+    "U": {
+      "group": "A",
+      "arm": 47,
+      "rank": 3,
+      "objective": 366.64084970806493,
+      "boards": [
+        [
+          [
+            "dec45f96dcfd6bcc",
+            "3dfcd8f2e37d9e1e",
+            "4a76634a74b1e703",
+            "4627ef9e6c5c63dc",
+            "da8d55de3d1413d3",
+            "f54cb6b11386380e"
+          ],
+          [
+            "21dc9398b205d8c8",
+            "8479a7848411a686",
+            "fbb32446783dc7b2",
+            "f518ad6a089e0a5f",
+            "f9ce555d850a40a4",
+            "54fa018db53bd159"
+          ],
+          [
+            "9b42c745b9210dfa",
+            "08f8153d9d4a1eb8",
+            "a358600595f282af",
+            "e5edf70acfcf3245",
+            "538c0cacc0956b65",
+            "4991371148be9041"
+          ],
+          [
+            "e409847e7b426397",
+            "6f393e4aa3a2ebc8",
+            "346004c46f7a5882",
+            "285c69b79002805a",
+            "42b5ff7147d2a366",
+            "19e839c0a6a4f0c4"
+          ],
+          [
+            "8518a21bff601ce3",
+            "255f5d5cef232714",
+            "7bb0160737e6c9cc",
+            "76a3c4ddb8e6dfe5",
+            "7c44d788ee2a7ff7",
+            "6c29bd9c28abb9ee"
+          ],
+          [
+            "4610b1312109c8f6",
+            "aa8408f975dee3bd",
+            "e491946731c688ec",
+            "f16d595170c7bd08",
+            "3f0eed83b11821b8",
+            "9a56620caf9b32fe"
+          ]
+        ]
+      ],
+      "source_arm": 46
+    },
+    "V": {
+      "group": "A",
+      "arm": 47,
+      "rank": 2,
+      "objective": 373.7352101584719,
+      "boards": [
+        [
+          [
+            "dec45f96dcfd6bcc",
+            "3dfcd8f2e37d9e1e",
+            "4a76634a74b1e703",
+            "4627ef9e6c5c63dc",
+            "da8d55de3d1413d3",
+            "f54cb6b11386380e"
+          ],
+          [
+            "21dc9398b205d8c8",
+            "8479a7848411a686",
+            "fbb32446783dc7b2",
+            "f518ad6a089e0a5f",
+            "f9ce555d850a40a4",
+            "54fa018db53bd159"
+          ],
+          [
+            "08f8153d9d4a1eb8",
+            "a358600595f282af",
+            "e5edf70acfcf3245",
+            "538c0cacc0956b65",
+            "4991371148be9041",
+            "9b42c745b9210dfa"
+          ],
+          [
+            "6f393e4aa3a2ebc8",
+            "346004c46f7a5882",
+            "285c69b79002805a",
+            "42b5ff7147d2a366",
+            "19e839c0a6a4f0c4",
+            "e409847e7b426397"
+          ],
+          [
+            "6c29bd9c28abb9ee",
+            "8518a21bff601ce3",
+            "255f5d5cef232714",
+            "7bb0160737e6c9cc",
+            "76a3c4ddb8e6dfe5",
+            "7c44d788ee2a7ff7"
+          ],
+          [
+            "9a56620caf9b32fe",
+            "4610b1312109c8f6",
+            "aa8408f975dee3bd",
+            "e491946731c688ec",
+            "f16d595170c7bd08",
+            "3f0eed83b11821b8"
+          ]
+        ]
+      ],
+      "source_arm": 40
+    },
+    "W": {
+      "group": "A",
+      "arm": 47,
+      "rank": 1,
+      "objective": 355.26969258485286,
+      "boards": [
+        [
+          [
+            "4a76634a74b1e703",
+            "dec45f96dcfd6bcc",
+            "3dfcd8f2e37d9e1e",
+            "4627ef9e6c5c63dc",
+            "da8d55de3d1413d3",
+            "f54cb6b11386380e"
+          ],
+          [
+            "fbb32446783dc7b2",
+            "21dc9398b205d8c8",
+            "8479a7848411a686",
+            "f518ad6a089e0a5f",
+            "f9ce555d850a40a4",
+            "54fa018db53bd159"
+          ],
+          [
+            "9b42c745b9210dfa",
+            "08f8153d9d4a1eb8",
+            "a358600595f282af",
+            "e5edf70acfcf3245",
+            "538c0cacc0956b65",
+            "4991371148be9041"
+          ],
+          [
+            "e409847e7b426397",
+            "6f393e4aa3a2ebc8",
+            "346004c46f7a5882",
+            "285c69b79002805a",
+            "42b5ff7147d2a366",
+            "19e839c0a6a4f0c4"
+          ],
+          [
+            "8518a21bff601ce3",
+            "255f5d5cef232714",
+            "7bb0160737e6c9cc",
+            "76a3c4ddb8e6dfe5",
+            "7c44d788ee2a7ff7",
+            "6c29bd9c28abb9ee"
+          ],
+          [
+            "4610b1312109c8f6",
+            "aa8408f975dee3bd",
+            "e491946731c688ec",
+            "f16d595170c7bd08",
+            "3f0eed83b11821b8",
+            "9a56620caf9b32fe"
+          ]
+        ]
+      ],
+      "source_arm": 0
+    }
+  },
+  "B": {
+    "U": {
+      "group": "B",
+      "arm": 47,
+      "rank": 3,
+      "objective": 284.35542009316487,
+      "boards": [
+        [
+          [
+            "e6d7a7c4b327f271",
+            "a93b5fa1ba832429",
+            "e63363e54bda2eb0",
+            "68978bba552f4dad",
+            "2a2bb7d590bfa209",
+            null
+          ],
+          [
+            "0ac2a78e973233fe",
+            "58d89144e246d862",
+            "af62fd7e204646be",
+            "89e11f6c7ff7e9a9",
+            "9f100dcdc767d74a",
+            null
+          ],
+          [
+            "5b290e098a6f9dd2",
+            "8d797ca4abcea364",
+            "3d6bf634ae7bb3c7",
+            "5d8f58831edc61f7",
+            "8d999efd344af591",
+            "f4fe779603c72597"
+          ],
+          [
+            "cd7f5e214933d350",
+            "2088f72eff20bcc0",
+            "08f504764eb67b32",
+            "f8421955bba0ec41",
+            "a5753c178163ad92",
+            "55889eddf5eb077e"
+          ],
+          [
+            "b3cf9aa42b62ffac",
+            "0159a1f6279c8c5b",
+            "a1bfc11bbb46087e",
+            "e24e0871f67274bb",
+            "85b38bc450290574",
+            null
+          ],
+          [
+            "35c006a7ebead283",
+            "7f870783634fcf11",
+            "874283d2e78faea2",
+            "7323bd2ae5306f83",
+            "26acef6dc9606668",
+            null
+          ]
+        ]
+      ],
+      "source_arm": 44
+    },
+    "V": {
+      "group": "B",
+      "arm": 47,
+      "rank": 1,
+      "objective": 271.3421845940444,
+      "boards": [
+        [
+          [
+            "68978bba552f4dad",
+            "2a2bb7d590bfa209",
+            "e63363e54bda2eb0",
+            "e6d7a7c4b327f271",
+            "a93b5fa1ba832429",
+            null
+          ],
+          [
+            "89e11f6c7ff7e9a9",
+            "9f100dcdc767d74a",
+            "af62fd7e204646be",
+            "0ac2a78e973233fe",
+            "58d89144e246d862",
+            null
+          ],
+          [
+            "5b290e098a6f9dd2",
+            "8d797ca4abcea364",
+            "3d6bf634ae7bb3c7",
+            "5d8f58831edc61f7",
+            "8d999efd344af591",
+            "f4fe779603c72597"
+          ],
+          [
+            "cd7f5e214933d350",
+            "2088f72eff20bcc0",
+            "08f504764eb67b32",
+            "f8421955bba0ec41",
+            "a5753c178163ad92",
+            "55889eddf5eb077e"
+          ],
+          [
+            "b3cf9aa42b62ffac",
+            "0159a1f6279c8c5b",
+            "a1bfc11bbb46087e",
+            "e24e0871f67274bb",
+            "85b38bc450290574",
+            null
+          ],
+          [
+            "35c006a7ebead283",
+            "7f870783634fcf11",
+            "874283d2e78faea2",
+            "7323bd2ae5306f83",
+            "26acef6dc9606668",
+            null
+          ]
+        ]
+      ],
+      "source_arm": 0
+    },
+    "W": {
+      "group": "B",
+      "arm": 47,
+      "rank": 2,
+      "objective": 285.58771532392063,
+      "boards": [
+        [
+          [
+            "e6d7a7c4b327f271",
+            "a93b5fa1ba832429",
+            "e63363e54bda2eb0",
+            "68978bba552f4dad",
+            "2a2bb7d590bfa209",
+            null
+          ],
+          [
+            "0ac2a78e973233fe",
+            "58d89144e246d862",
+            "af62fd7e204646be",
+            "89e11f6c7ff7e9a9",
+            "9f100dcdc767d74a",
+            null
+          ],
+          [
+            "5b290e098a6f9dd2",
+            "8d797ca4abcea364",
+            "3d6bf634ae7bb3c7",
+            "5d8f58831edc61f7",
+            "8d999efd344af591",
+            "f4fe779603c72597"
+          ],
+          [
+            "cd7f5e214933d350",
+            "2088f72eff20bcc0",
+            "08f504764eb67b32",
+            "f8421955bba0ec41",
+            "a5753c178163ad92",
+            "55889eddf5eb077e"
+          ],
+          [
+            null,
+            "b3cf9aa42b62ffac",
+            "0159a1f6279c8c5b",
+            "a1bfc11bbb46087e",
+            "e24e0871f67274bb",
+            "85b38bc450290574"
+          ],
+          [
+            null,
+            "35c006a7ebead283",
+            "7f870783634fcf11",
+            "874283d2e78faea2",
+            "7323bd2ae5306f83",
+            "26acef6dc9606668"
+          ]
+        ]
+      ],
+      "source_arm": 40
+    }
+  },
+  "C": {
+    "U": {
+      "group": "C",
+      "arm": 47,
+      "rank": 2,
+      "objective": 501.6556730018207,
+      "boards": [
+        [
+          [
+            "d1853ee0ce2d1acf",
+            "1384c8ec664b5296",
+            "955279a17e4ab32a",
+            "0f73a7b565aa51c5",
+            "2ad4c8e4ee8a7c67",
+            "a1fe2cc30c089867"
+          ],
+          [
+            "b469ce37cace399e",
+            "d7d60dc814875017",
+            "1a8d39c573f6a97a",
+            "3c17f12c635e95b8",
+            "77692ef7dd5799e9",
+            "3b34e1d008675ae8"
+          ],
+          [
+            "57e15b272077fec2",
+            "2d98bdb7c070d057",
+            "c04153bc691d6144",
+            "b6a191a0df29973d",
+            "8cbbcfd3be16d37e",
+            null
+          ],
+          [
+            null,
+            "36e133fca0ecd60c",
+            "02b19b0aa167e9f2",
+            "455febecda8f4c80",
+            "db532bae82f2eb0b",
+            null
+          ],
+          [
+            null,
+            "8591bef836444b7e",
+            "85928c8242a1c10f",
+            "badb6e78be7a2f9e",
+            "9f26755273419659",
+            "2346ba506604a2b2"
+          ],
+          [
+            "720ed141c6089ce9",
+            "cb3cf0883dbb5829",
+            "15fe402772d451a9",
+            "9e5e383bf7b14c0d",
+            "940b2f1d775b62aa",
+            "8e2c902dee86f389"
+          ]
+        ],
+        [
+          [
+            "ebfe455ddab0a1f4",
+            "e097dc51cd54ee49",
+            "7e28e1f006f424da",
+            "93d9aff00c9c3b6f",
+            "15640beaa6b5bfbf",
+            "eaba21d408dba0c7"
+          ],
+          [
+            "261afc0dbab73523",
+            "54ca6554241380fe",
+            "14fc80fee08fd499",
+            "6b460892ab2d68e3",
+            "169d2dfa104e52a1",
+            null
+          ],
+          [
+            "9305290f7b2df1d0",
+            "e8f4692b8d6e35a6",
+            "937d8d046e3b24be",
+            "d562057a6c5df531",
+            "40a3642c53e0eb3a",
+            null
+          ],
+          [
+            "33516450d3161ddf",
+            "5bb18c4ff96dc8f4",
+            "8d52909490b3a279",
+            "fcceb6b19d1e3884",
+            "6895eb72dc630385",
+            "57584fb21a2d58b9"
+          ],
+          [
+            "db91014da0889c5d",
+            "ec98638bb65eeddf",
+            "9b603d126b75cb24",
+            "495d5ea138e9d2c4",
+            "1604ea0f0846629b",
+            null
+          ],
+          [
+            "b9e1d189d8e5cd5d",
+            "6409e8a2e7ca2aa6",
+            "ab026a7ae7704a7f",
+            "58612dec28f9ddb7",
+            "fdda4d40d23069e8",
+            null
+          ]
+        ]
+      ],
+      "source_arm": 40
+    },
+    "V": {
+      "group": "C",
+      "arm": 47,
+      "rank": 3,
+      "objective": 501.31817997453504,
+      "boards": [
+        [
+          [
+            "d1853ee0ce2d1acf",
+            "1384c8ec664b5296",
+            "955279a17e4ab32a",
+            "2346ba506604a2b2",
+            "3b34e1d008675ae8",
+            null
+          ],
+          [
+            null,
+            "d7d60dc814875017",
+            "1a8d39c573f6a97a",
+            "8e2c902dee86f389",
+            "b9e1d189d8e5cd5d",
+            "720ed141c6089ce9"
+          ],
+          [
+            "eaba21d408dba0c7",
+            "2d98bdb7c070d057",
+            "c04153bc691d6144",
+            "b6a191a0df29973d",
+            "8cbbcfd3be16d37e",
+            null
+          ],
+          [
+            "14fc80fee08fd499",
+            "b469ce37cace399e",
+            "58612dec28f9ddb7",
+            "455febecda8f4c80",
+            "db532bae82f2eb0b",
+            null
+          ],
+          [
+            "937d8d046e3b24be",
+            "57e15b272077fec2",
+            "db91014da0889c5d",
+            "badb6e78be7a2f9e",
+            "9e5e383bf7b14c0d",
+            "940b2f1d775b62aa"
+          ],
+          [
+            "8d52909490b3a279",
+            "fcceb6b19d1e3884",
+            "0f73a7b565aa51c5",
+            "2ad4c8e4ee8a7c67",
+            "1604ea0f0846629b",
+            "3c17f12c635e95b8"
+          ]
+        ],
+        [
+          [
+            "ebfe455ddab0a1f4",
+            "e097dc51cd54ee49",
+            "7e28e1f006f424da",
+            "93d9aff00c9c3b6f",
+            "15640beaa6b5bfbf",
+            null
+          ],
+          [
+            "261afc0dbab73523",
+            "54ca6554241380fe",
+            "02b19b0aa167e9f2",
+            "6b460892ab2d68e3",
+            "169d2dfa104e52a1",
+            "36e133fca0ecd60c"
+          ],
+          [
+            "9305290f7b2df1d0",
+            "e8f4692b8d6e35a6",
+            "85928c8242a1c10f",
+            "d562057a6c5df531",
+            "40a3642c53e0eb3a",
+            "8591bef836444b7e"
+          ],
+          [
+            "6895eb72dc630385",
+            "57584fb21a2d58b9",
+            "33516450d3161ddf",
+            "5bb18c4ff96dc8f4",
+            "a1fe2cc30c089867",
+            "fdda4d40d23069e8"
+          ],
+          [
+            "9f26755273419659",
+            "77692ef7dd5799e9",
+            "ec98638bb65eeddf",
+            "9b603d126b75cb24",
+            "495d5ea138e9d2c4",
+            null
+          ],
+          [
+            null,
+            null,
+            "6409e8a2e7ca2aa6",
+            "ab026a7ae7704a7f",
+            "cb3cf0883dbb5829",
+            "15fe402772d451a9"
+          ]
+        ]
+      ],
+      "source_arm": 41
+    },
+    "W": {
+      "group": "C",
+      "arm": 47,
+      "rank": 1,
+      "objective": 493.889376922588,
+      "boards": [
+        [
+          [
+            "d1853ee0ce2d1acf",
+            "1384c8ec664b5296",
+            "955279a17e4ab32a",
+            "33516450d3161ddf",
+            "5bb18c4ff96dc8f4",
+            "0f73a7b565aa51c5"
+          ],
+          [
+            "b469ce37cace399e",
+            "d7d60dc814875017",
+            "1a8d39c573f6a97a",
+            "9f26755273419659",
+            "db91014da0889c5d",
+            "3c17f12c635e95b8"
+          ],
+          [
+            "57e15b272077fec2",
+            "2d98bdb7c070d057",
+            "c04153bc691d6144",
+            "b6a191a0df29973d",
+            "8cbbcfd3be16d37e",
+            null
+          ],
+          [
+            null,
+            "36e133fca0ecd60c",
+            "02b19b0aa167e9f2",
+            "455febecda8f4c80",
+            "db532bae82f2eb0b",
+            null
+          ],
+          [
+            null,
+            "8591bef836444b7e",
+            "85928c8242a1c10f",
+            "badb6e78be7a2f9e",
+            "9e5e383bf7b14c0d",
+            "940b2f1d775b62aa"
+          ],
+          [
+            "720ed141c6089ce9",
+            "cb3cf0883dbb5829",
+            "15fe402772d451a9",
+            "a1fe2cc30c089867",
+            "fdda4d40d23069e8",
+            "3b34e1d008675ae8"
+          ]
+        ],
+        [
+          [
+            "ebfe455ddab0a1f4",
+            "e097dc51cd54ee49",
+            "7e28e1f006f424da",
+            "93d9aff00c9c3b6f",
+            "15640beaa6b5bfbf",
+            "eaba21d408dba0c7"
+          ],
+          [
+            "261afc0dbab73523",
+            "54ca6554241380fe",
+            "14fc80fee08fd499",
+            "6b460892ab2d68e3",
+            "169d2dfa104e52a1",
+            "2ad4c8e4ee8a7c67"
+          ],
+          [
+            "9305290f7b2df1d0",
+            "e8f4692b8d6e35a6",
+            "937d8d046e3b24be",
+            "d562057a6c5df531",
+            "40a3642c53e0eb3a",
+            "1604ea0f0846629b"
+          ],
+          [
+            "8e2c902dee86f389",
+            "b9e1d189d8e5cd5d",
+            "8d52909490b3a279",
+            "fcceb6b19d1e3884",
+            "6895eb72dc630385",
+            "57584fb21a2d58b9"
+          ],
+          [
+            null,
+            "77692ef7dd5799e9",
+            "ec98638bb65eeddf",
+            "9b603d126b75cb24",
+            "495d5ea138e9d2c4",
+            "2346ba506604a2b2"
+          ],
+          [
+            "6409e8a2e7ca2aa6",
+            "ab026a7ae7704a7f",
+            "58612dec28f9ddb7",
+            null,
+            null,
+            null
+          ]
+        ]
+      ],
+      "source_arm": 0
+    }
+  }
+}

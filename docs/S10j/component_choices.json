@@ -1,0 +1,50 @@
+{
+  "A": {
+    "U": {
+      "decision": "ABSTAIN"
+    },
+    "V": {
+      "decision": "WORSE"
+    },
+    "W": {
+      "decision": "IMPROVE"
+    },
+    "X": {
+      "decision": "IMPROVE"
+    },
+    "Y": {
+      "decision": "ABSTAIN"
+    }
+  },
+  "B": {
+    "U": {
+      "decision": "WORSE"
+    },
+    "V": {
+      "decision": "WORSE"
+    },
+    "W": {
+      "decision": "WORSE"
+    },
+    "X": {
+      "decision": "WORSE"
+    },
+    "Y": {
+      "decision": "WORSE"
+    }
+  },
+  "C": {
+    "U": {
+      "decision": "WORSE"
+    },
+    "V": {
+      "decision": "WORSE"
+    },
+    "W": {
+      "decision": "WORSE"
+    },
+    "X": {
+      "decision": "WORSE"
+    }
+  }
+}
