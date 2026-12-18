@@ -1,4 +1,4 @@
-# Plan badań • v0.10.15
+# Plan badań • v0.10.16
 
 **Korekta po S08h · 17 grudnia 2026.** Wyniki główne wymagają skanów fizycznie zniszczonych dokumentów i odpowiadających im oryginałów. Wycofujemy plan dodawania sztucznych formularzy. [Rozliczenie materiału i protokół](docs/S08i/protocol.md).
 
@@ -49,7 +49,8 @@
 | S09i · pomiar zakończony | Czy kierunek przeciętych kresek i lokalny obrys pozwalają wyróżnić sąsiada? | [Raport](docs/S09i/README.md). Przy stałym pionie 23/78 kierunków i 13/39 par. Większość poprawy dało zwiększenie wagi obrysu. |
 | S09j · pomiar zakończony | Czy obrys pomaga ustalić pion bez pomiaru liniatury? | [Raport](docs/S09j/README.md). Bez jawnej liniatury 6/39 par. Z liniaturą pion 35/39, nadal 13/39 trafień. S09i zachowany. |
 | S09k · pomiar zakończony | Czy zgodność małych układów 2D poprawia wybór sąsiadów? | [Raport](docs/S09k/README.md). 25/78 kierunków, nadal 13/39 par; bez geometrii te same trafienia. S09i zachowany. |
-| S09l · następny krok | Czy kontekst daje poprawne czwórki na niezależnym materiale? | Zakończyć strojenie na DARPA, pozyskać fizyczne cięcia 2D z pełnym kluczem lub przygotować próbę fizyczną S09c/S10. Osobno materiał rozwojowy i walidacyjny. |
+| S09l · pilot zakończony | Czy top 3 i Terra pomagają w iteracyjnej rekonstrukcji? | [Raport](docs/S09l/README.md). 46 vs 41 wystąpień styków, Terra 2 vs 1 na sześciu korzeniach, bez przewagi nad top 1. Tylko pilot DARPA, niezależny materiał nadal wymagany. |
+| S09m · następny krok | Czy zamiana, cofanie i rozwijanie układów wzdłuż wierszy daje lepszy kontekst semantyczny? | Oddzielić wpływ rozszerzenia puli kandydatów i korekty wcześniejszych wyborów; pozyskać fizyczne cięcia 2D z pełnym kluczem. |
 | S10 · walidacja fizyczna, wcześniej S09 | Czy wyniki utrzymują się na prawdziwych ścinkach krzyżowych z oryginałami i zweryfikowanym kluczem? | Wynik końcowy, czas od przygotowania do weryfikacji, decyzja produktowa. |
 
 W S01 przygotowano generator oraz sprawdzono etykiety i pomiar. Próba kalibracyjna S01b może poczekać. W S02 wykorzystano publiczne paski z ukrytą kolejnością. W S02b dodatkowo zmierzono ranking pojedynczych sąsiadów z puli wielu stron. W S08 połączyliśmy fragmenty w częściowe grupy, bez przymusowego wypełnienia luk. Pełne przypisanie grup do stron pozostaje otwarte. W S03 dane DARPA posłużyły do kontroli segmentacji. Przed S10 potrzebne są fizyczne cięcia krzyżowe z potwierdzonymi pozycjami. Sam generator pozwala sprawdzić poprawność oceny, lecz nie potwierdzi istnienia sygnału fizycznego. 17 grudnia S09 przeznaczono na symulator. Niezależną walidację przeniesiono bez zmiany wymagań do S10. S08b dodano po zaobserwowaniu spadku pokrycia na binarnych obrazach D3.
