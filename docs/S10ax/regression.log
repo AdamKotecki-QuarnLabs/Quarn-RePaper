@@ -1,0 +1,1026 @@
+...........E.....EE....................EE..........................E....E..............................................................................................................................................................................EEEEEEEEEEEEEEEEEEEEEEEEEE............................E.........................................EEEEEEEEEEEEE.....EE.....E
+======================================================================
+ERROR: test_bands_s10t (unittest.loader._FailedTest.test_bands_s10t)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_bands_s10t
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+  File "/workspace/scratch/487374c68de1/current/test_bands_s10t.py", line 5, in <module>
+    from bands_s10t import cues,band_score
+  File "/workspace/scratch/487374c68de1/current/bands_s10t.py", line 6, in <module>
+    from signed_s10q import duplicate
+  File "/workspace/scratch/487374c68de1/current/signed_s10q.py", line 5, in <module>
+    import torch
+ModuleNotFoundError: No module named 'torch'
+
+
+======================================================================
+ERROR: test_coupled_s10r (unittest.loader._FailedTest.test_coupled_s10r)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_coupled_s10r
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+  File "/workspace/scratch/487374c68de1/current/test_coupled_s10r.py", line 4, in <module>
+    from coupled_s10r import pair_candidates
+  File "/workspace/scratch/487374c68de1/current/coupled_s10r.py", line 5, in <module>
+    from signed_s10q import duplicate
+  File "/workspace/scratch/487374c68de1/current/signed_s10q.py", line 5, in <module>
+    import torch
+ModuleNotFoundError: No module named 'torch'
+
+
+======================================================================
+ERROR: test_cycle_s10aa (unittest.loader._FailedTest.test_cycle_s10aa)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_cycle_s10aa
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+  File "/workspace/scratch/487374c68de1/current/test_cycle_s10aa.py", line 3, in <module>
+    from cycle_s10aa import bottom,support,permute,rankrows,evaluate
+  File "/workspace/scratch/487374c68de1/current/cycle_s10aa.py", line 5, in <module>
+    from context_s09e import images
+  File "/workspace/scratch/487374c68de1/current/context_s09e.py", line 5, in <module>
+    from paper_s09d import parts, lateral, ends, ranking
+  File "/workspace/scratch/487374c68de1/current/paper_s09d.py", line 8, in <module>
+    from ends_s08l2 import parts,describe
+  File "/workspace/scratch/487374c68de1/current/ends_s08l2.py", line 6, in <module>
+    import cv2 as cv
+ModuleNotFoundError: No module named 'cv2'
+
+
+======================================================================
+ERROR: test_loop_s10x (unittest.loader._FailedTest.test_loop_s10x)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_loop_s10x
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+  File "/workspace/scratch/487374c68de1/current/test_loop_s10x.py", line 2, in <module>
+    from loop_s10x import candidates, mutate, assess, select
+  File "/workspace/scratch/487374c68de1/current/loop_s10x.py", line 6, in <module>
+    from context_s09e import images
+  File "/workspace/scratch/487374c68de1/current/context_s09e.py", line 5, in <module>
+    from paper_s09d import parts, lateral, ends, ranking
+  File "/workspace/scratch/487374c68de1/current/paper_s09d.py", line 8, in <module>
+    from ends_s08l2 import parts,describe
+  File "/workspace/scratch/487374c68de1/current/ends_s08l2.py", line 6, in <module>
+    import cv2 as cv
+ModuleNotFoundError: No module named 'cv2'
+
+
+======================================================================
+ERROR: test_membership_s10p (unittest.loader._FailedTest.test_membership_s10p)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_membership_s10p
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+  File "/workspace/scratch/487374c68de1/current/test_membership_s10p.py", line 3, in <module>
+    import torch
+ModuleNotFoundError: No module named 'torch'
+
+
+======================================================================
+ERROR: test_replicate_s10v (unittest.loader._FailedTest.test_replicate_s10v)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_replicate_s10v
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+  File "/workspace/scratch/487374c68de1/current/test_replicate_s10v.py", line 4, in <module>
+    from local_control_s10v import run
+  File "/workspace/scratch/487374c68de1/current/local_control_s10v.py", line 5, in <module>
+    from semantic_s10u import expand,select,decode,entry
+  File "/workspace/scratch/487374c68de1/current/semantic_s10u.py", line 7, in <module>
+    from bands_s10t import band_score
+  File "/workspace/scratch/487374c68de1/current/bands_s10t.py", line 6, in <module>
+    from signed_s10q import duplicate
+  File "/workspace/scratch/487374c68de1/current/signed_s10q.py", line 5, in <module>
+    import torch
+ModuleNotFoundError: No module named 'torch'
+
+
+======================================================================
+ERROR: test_revisit_s10z (unittest.loader._FailedTest.test_revisit_s10z)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_revisit_s10z
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+  File "/workspace/scratch/487374c68de1/current/test_revisit_s10z.py", line 2, in <module>
+    from revisit_s10z import reciprocal,select,evaluate,inverse_lag
+  File "/workspace/scratch/487374c68de1/current/revisit_s10z.py", line 4, in <module>
+    from context_s09e import images
+  File "/workspace/scratch/487374c68de1/current/context_s09e.py", line 5, in <module>
+    from paper_s09d import parts, lateral, ends, ranking
+  File "/workspace/scratch/487374c68de1/current/paper_s09d.py", line 8, in <module>
+    from ends_s08l2 import parts,describe
+  File "/workspace/scratch/487374c68de1/current/ends_s08l2.py", line 6, in <module>
+    import cv2 as cv
+ModuleNotFoundError: No module named 'cv2'
+
+
+======================================================================
+ERROR: test_s08i (unittest.loader._FailedTest.test_s08i)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_s08i
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+  File "/workspace/scratch/487374c68de1/current/test_s08i.py", line 5, in <module>
+    from assess_s08i import FIELDS,evaluate,localize
+  File "/workspace/scratch/487374c68de1/current/assess_s08i.py", line 7, in <module>
+    from match_s08i import H,BANDS,save
+  File "/workspace/scratch/487374c68de1/current/match_s08i.py", line 5, in <module>
+    import cv2
+ModuleNotFoundError: No module named 'cv2'
+
+
+======================================================================
+ERROR: test_s08k (unittest.loader._FailedTest.test_s08k)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_s08k
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+  File "/workspace/scratch/487374c68de1/current/test_s08k.py", line 2, in <module>
+    from report_s08k import OUT,load,tables,proposals
+  File "/workspace/scratch/487374c68de1/current/report_s08k.py", line 6, in <module>
+    from freeze_s08i import ROOT
+  File "/workspace/scratch/487374c68de1/current/freeze_s08i.py", line 5, in <module>
+    import cv2
+ModuleNotFoundError: No module named 'cv2'
+
+
+======================================================================
+ERROR: test_s08l (unittest.loader._FailedTest.test_s08l)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_s08l
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+  File "/workspace/scratch/487374c68de1/current/test_s08l.py", line 4, in <module>
+    from audit_s08l import OUT,ROOT,readrows,report,digest
+  File "/workspace/scratch/487374c68de1/current/audit_s08l.py", line 5, in <module>
+    from gaps_s08l import OUT,digest,readrows,ROOT
+  File "/workspace/scratch/487374c68de1/current/gaps_s08l.py", line 5, in <module>
+    import cv2 as cv
+ModuleNotFoundError: No module named 'cv2'
+
+
+======================================================================
+ERROR: test_s08l1 (unittest.loader._FailedTest.test_s08l1)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_s08l1
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+  File "/workspace/scratch/487374c68de1/current/test_s08l1.py", line 4, in <module>
+    from context_s08l1 import OUT,ROOT,readrows,digest,classify
+  File "/workspace/scratch/487374c68de1/current/context_s08l1.py", line 6, in <module>
+    import cv2 as cv
+ModuleNotFoundError: No module named 'cv2'
+
+
+======================================================================
+ERROR: test_s08l2 (unittest.loader._FailedTest.test_s08l2)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_s08l2
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+  File "/workspace/scratch/487374c68de1/current/test_s08l2.py", line 5, in <module>
+    from seat_s08l2 import OUT,readrows,summarize
+  File "/workspace/scratch/487374c68de1/current/seat_s08l2.py", line 4, in <module>
+    import cv2 as cv
+ModuleNotFoundError: No module named 'cv2'
+
+
+======================================================================
+ERROR: test_s09 (unittest.loader._FailedTest.test_s09)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_s09
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+  File "/workspace/scratch/487374c68de1/current/test_s09.py", line 5, in <module>
+    from shred_s09 import export,partition,contacts,verify_output,PROFILES,FIT
+  File "/workspace/scratch/487374c68de1/current/shred_s09.py", line 4, in <module>
+    import cv2 as cv
+ModuleNotFoundError: No module named 'cv2'
+
+
+======================================================================
+ERROR: test_s09a (unittest.loader._FailedTest.test_s09a)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_s09a
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+  File "/workspace/scratch/487374c68de1/current/test_s09a.py", line 5, in <module>
+    from edges_s09a import read,OUT,features
+  File "/workspace/scratch/487374c68de1/current/edges_s09a.py", line 6, in <module>
+    from ends_s08l2 import parts,straighten
+  File "/workspace/scratch/487374c68de1/current/ends_s08l2.py", line 6, in <module>
+    import cv2 as cv
+ModuleNotFoundError: No module named 'cv2'
+
+
+======================================================================
+ERROR: test_s09b (unittest.loader._FailedTest.test_s09b)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_s09b
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+  File "/workspace/scratch/487374c68de1/current/test_s09b.py", line 4, in <module>
+    from model_s09b import OUT,features,select,disturb,net,SEEDS,MODES,torch
+  File "/workspace/scratch/487374c68de1/current/model_s09b.py", line 4, in <module>
+    from cnn_s09a import inputs,torch,nn
+  File "/workspace/scratch/487374c68de1/current/cnn_s09a.py", line 6, in <module>
+    import torch
+ModuleNotFoundError: No module named 'torch'
+
+
+======================================================================
+ERROR: test_s09c (unittest.loader._FailedTest.test_s09c)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_s09c
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+  File "/workspace/scratch/487374c68de1/current/test_s09c.py", line 6, in <module>
+    from score_s09c import OUT,read,threshold,combine,confidence,folds
+  File "/workspace/scratch/487374c68de1/current/score_s09c.py", line 5, in <module>
+    from profiles_s09c import OUT,read,SHIFTS
+  File "/workspace/scratch/487374c68de1/current/profiles_s09c.py", line 7, in <module>
+    from extract_s09b import edge,verify,index,readstrip,read
+  File "/workspace/scratch/487374c68de1/current/extract_s09b.py", line 6, in <module>
+    import cv2 as cv
+ModuleNotFoundError: No module named 'cv2'
+
+
+======================================================================
+ERROR: test_s09c1 (unittest.loader._FailedTest.test_s09c1)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_s09c1
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+  File "/workspace/scratch/487374c68de1/current/test_s09c1.py", line 3, in <module>
+    from compare_s09c1 import judge,OUT,sha
+  File "/workspace/scratch/487374c68de1/current/compare_s09c1.py", line 6, in <module>
+    from blind_s09c1 import OUT,sha,verify,index,readstrip
+  File "/workspace/scratch/487374c68de1/current/blind_s09c1.py", line 6, in <module>
+    from freeze_s08i import index,readstrip,verify
+  File "/workspace/scratch/487374c68de1/current/freeze_s08i.py", line 5, in <module>
+    import cv2
+ModuleNotFoundError: No module named 'cv2'
+
+
+======================================================================
+ERROR: test_s09c2 (unittest.loader._FailedTest.test_s09c2)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_s09c2
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+  File "/workspace/scratch/487374c68de1/current/test_s09c2.py", line 2, in <module>
+    from score_s09c2 import OUT,sha,read,physical,simulated,score_groups,evaluate,edges
+  File "/workspace/scratch/487374c68de1/current/score_s09c2.py", line 2, in <module>
+    from plates_s09c2 import OUT,cut,sha
+  File "/workspace/scratch/487374c68de1/current/plates_s09c2.py", line 6, in <module>
+    from ends_s08l2 import parts
+  File "/workspace/scratch/487374c68de1/current/ends_s08l2.py", line 6, in <module>
+    import cv2 as cv
+ModuleNotFoundError: No module named 'cv2'
+
+
+======================================================================
+ERROR: test_s09c3 (unittest.loader._FailedTest.test_s09c3)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_s09c3
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+  File "/workspace/scratch/487374c68de1/current/test_s09c3.py", line 3, in <module>
+    import eval_s09c3 as ev
+  File "/workspace/scratch/487374c68de1/current/eval_s09c3.py", line 2, in <module>
+    from trial_s09c3 import OUT,maskmap,savecsv,sha
+  File "/workspace/scratch/487374c68de1/current/trial_s09c3.py", line 7, in <module>
+    from shred_s09 import partition,pieces
+  File "/workspace/scratch/487374c68de1/current/shred_s09.py", line 4, in <module>
+    import cv2 as cv
+ModuleNotFoundError: No module named 'cv2'
+
+
+======================================================================
+ERROR: test_s09c4 (unittest.loader._FailedTest.test_s09c4)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_s09c4
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+  File "/workspace/scratch/487374c68de1/current/test_s09c4.py", line 4, in <module>
+    from score_s09c4 import OUT,sha,expected,table
+  File "/workspace/scratch/487374c68de1/current/score_s09c4.py", line 6, in <module>
+    from trial_s09c3 import pages,maskmap,savecsv,sha
+  File "/workspace/scratch/487374c68de1/current/trial_s09c3.py", line 7, in <module>
+    from shred_s09 import partition,pieces
+  File "/workspace/scratch/487374c68de1/current/shred_s09.py", line 4, in <module>
+    import cv2 as cv
+ModuleNotFoundError: No module named 'cv2'
+
+
+======================================================================
+ERROR: test_s09d (unittest.loader._FailedTest.test_s09d)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_s09d
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+  File "/workspace/scratch/487374c68de1/current/test_s09d.py", line 5, in <module>
+    from prepare_s09d import OUT,read,permutation
+  File "/workspace/scratch/487374c68de1/current/prepare_s09d.py", line 6, in <module>
+    from extract_s09b import read,verify,index,readstrip,edge
+  File "/workspace/scratch/487374c68de1/current/extract_s09b.py", line 6, in <module>
+    import cv2 as cv
+ModuleNotFoundError: No module named 'cv2'
+
+
+======================================================================
+ERROR: test_s09e (unittest.loader._FailedTest.test_s09e)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_s09e
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+  File "/workspace/scratch/487374c68de1/current/test_s09e.py", line 2, in <module>
+    from context_s09e import OUT,apply,permute
+  File "/workspace/scratch/487374c68de1/current/context_s09e.py", line 5, in <module>
+    from paper_s09d import parts, lateral, ends, ranking
+  File "/workspace/scratch/487374c68de1/current/paper_s09d.py", line 8, in <module>
+    from ends_s08l2 import parts,describe
+  File "/workspace/scratch/487374c68de1/current/ends_s08l2.py", line 6, in <module>
+    import cv2 as cv
+ModuleNotFoundError: No module named 'cv2'
+
+
+======================================================================
+ERROR: test_s09f (unittest.loader._FailedTest.test_s09f)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_s09f
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+  File "/workspace/scratch/487374c68de1/current/test_s09f.py", line 3, in <module>
+    from smooth_s09f import average,WEIGHTS,OUT
+  File "/workspace/scratch/487374c68de1/current/smooth_s09f.py", line 4, in <module>
+    from context_s09e import images,rows,apply,write
+  File "/workspace/scratch/487374c68de1/current/context_s09e.py", line 5, in <module>
+    from paper_s09d import parts, lateral, ends, ranking
+  File "/workspace/scratch/487374c68de1/current/paper_s09d.py", line 8, in <module>
+    from ends_s08l2 import parts,describe
+  File "/workspace/scratch/487374c68de1/current/ends_s08l2.py", line 6, in <module>
+    import cv2 as cv
+ModuleNotFoundError: No module named 'cv2'
+
+
+======================================================================
+ERROR: test_s09g (unittest.loader._FailedTest.test_s09g)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_s09g
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+  File "/workspace/scratch/487374c68de1/current/test_s09g.py", line 3, in <module>
+    from eval_s09g import verify,OUT,read,geometry,key,vertex
+  File "/workspace/scratch/487374c68de1/current/eval_s09g.py", line 2, in <module>
+    from rank_s09g import OUT,bank,strips,take,neural,list5,write
+  File "/workspace/scratch/487374c68de1/current/rank_s09g.py", line 7, in <module>
+    from strip_s09f import strips,desc
+  File "/workspace/scratch/487374c68de1/current/strip_s09f.py", line 3, in <module>
+    import cv2 as cv
+ModuleNotFoundError: No module named 'cv2'
+
+
+======================================================================
+ERROR: test_s09h (unittest.loader._FailedTest.test_s09h)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_s09h
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+  File "/workspace/scratch/487374c68de1/current/test_s09h.py", line 4, in <module>
+    from audit_s09h import OUT, read, group, stage, STAGES, verify
+  File "/workspace/scratch/487374c68de1/current/audit_s09h.py", line 2, in <module>
+    from replay_s09h import OUT,LAG,images,read,write,long_edge,profiles,curve,Path,np,sys
+  File "/workspace/scratch/487374c68de1/current/replay_s09h.py", line 6, in <module>
+    from context_s09e import images,rows,write
+  File "/workspace/scratch/487374c68de1/current/context_s09e.py", line 5, in <module>
+    from paper_s09d import parts, lateral, ends, ranking
+  File "/workspace/scratch/487374c68de1/current/paper_s09d.py", line 8, in <module>
+    from ends_s08l2 import parts,describe
+  File "/workspace/scratch/487374c68de1/current/ends_s08l2.py", line 6, in <module>
+    import cv2 as cv
+ModuleNotFoundError: No module named 'cv2'
+
+
+======================================================================
+ERROR: test_s09i (unittest.loader._FailedTest.test_s09i)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_s09i
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+  File "/workspace/scratch/487374c68de1/current/test_s09i.py", line 2, in <module>
+    from rank_s09i import OUT, np, MODES, compatibility
+  File "/workspace/scratch/487374c68de1/current/rank_s09i.py", line 6, in <module>
+    from replay_s09h import lists, images, ranking, write
+  File "/workspace/scratch/487374c68de1/current/replay_s09h.py", line 6, in <module>
+    from context_s09e import images,rows,write
+  File "/workspace/scratch/487374c68de1/current/context_s09e.py", line 5, in <module>
+    from paper_s09d import parts, lateral, ends, ranking
+  File "/workspace/scratch/487374c68de1/current/paper_s09d.py", line 8, in <module>
+    from ends_s08l2 import parts,describe
+  File "/workspace/scratch/487374c68de1/current/ends_s08l2.py", line 6, in <module>
+    import cv2 as cv
+ModuleNotFoundError: No module named 'cv2'
+
+
+======================================================================
+ERROR: test_s09j (unittest.loader._FailedTest.test_s09j)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_s09j
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+  File "/workspace/scratch/487374c68de1/current/test_s09j.py", line 4, in <module>
+    from rank_s09j import curves
+  File "/workspace/scratch/487374c68de1/current/rank_s09j.py", line 6, in <module>
+    from replay_s09h import LAG, images, ranking, long_edge
+  File "/workspace/scratch/487374c68de1/current/replay_s09h.py", line 6, in <module>
+    from context_s09e import images,rows,write
+  File "/workspace/scratch/487374c68de1/current/context_s09e.py", line 5, in <module>
+    from paper_s09d import parts, lateral, ends, ranking
+  File "/workspace/scratch/487374c68de1/current/paper_s09d.py", line 8, in <module>
+    from ends_s08l2 import parts,describe
+  File "/workspace/scratch/487374c68de1/current/ends_s08l2.py", line 6, in <module>
+    import cv2 as cv
+ModuleNotFoundError: No module named 'cv2'
+
+
+======================================================================
+ERROR: test_s09k (unittest.loader._FailedTest.test_s09k)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_s09k
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+  File "/workspace/scratch/487374c68de1/current/test_s09k.py", line 4, in <module>
+    from rank_s09k import Geometry,short_neighbors,top_ranks
+  File "/workspace/scratch/487374c68de1/current/rank_s09k.py", line 6, in <module>
+    from context_s09e import images
+  File "/workspace/scratch/487374c68de1/current/context_s09e.py", line 5, in <module>
+    from paper_s09d import parts, lateral, ends, ranking
+  File "/workspace/scratch/487374c68de1/current/paper_s09d.py", line 8, in <module>
+    from ends_s08l2 import parts,describe
+  File "/workspace/scratch/487374c68de1/current/ends_s08l2.py", line 6, in <module>
+    import cv2 as cv
+ModuleNotFoundError: No module named 'cv2'
+
+
+======================================================================
+ERROR: test_s09l (unittest.loader._FailedTest.test_s09l)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_s09l
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+  File "/workspace/scratch/487374c68de1/current/test_s09l.py", line 3, in <module>
+    from beam_s09l import Beam
+  File "/workspace/scratch/487374c68de1/current/beam_s09l.py", line 8, in <module>
+    from context_s09e import images
+  File "/workspace/scratch/487374c68de1/current/context_s09e.py", line 5, in <module>
+    from paper_s09d import parts, lateral, ends, ranking
+  File "/workspace/scratch/487374c68de1/current/paper_s09d.py", line 8, in <module>
+    from ends_s08l2 import parts,describe
+  File "/workspace/scratch/487374c68de1/current/ends_s08l2.py", line 6, in <module>
+    import cv2 as cv
+ModuleNotFoundError: No module named 'cv2'
+
+
+======================================================================
+ERROR: test_s09m (unittest.loader._FailedTest.test_s09m)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_s09m
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+  File "/workspace/scratch/487374c68de1/current/test_s09m.py", line 2, in <module>
+    from beam_s09m import *
+  File "/workspace/scratch/487374c68de1/current/beam_s09m.py", line 2, in <module>
+    from beam_s09l import Beam, dump, load
+  File "/workspace/scratch/487374c68de1/current/beam_s09l.py", line 8, in <module>
+    from context_s09e import images
+  File "/workspace/scratch/487374c68de1/current/context_s09e.py", line 5, in <module>
+    from paper_s09d import parts, lateral, ends, ranking
+  File "/workspace/scratch/487374c68de1/current/paper_s09d.py", line 8, in <module>
+    from ends_s08l2 import parts,describe
+  File "/workspace/scratch/487374c68de1/current/ends_s08l2.py", line 6, in <module>
+    import cv2 as cv
+ModuleNotFoundError: No module named 'cv2'
+
+
+======================================================================
+ERROR: test_s09n (unittest.loader._FailedTest.test_s09n)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_s09n
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+  File "/workspace/scratch/487374c68de1/current/test_s09n.py", line 2, in <module>
+    from beam_s09n import *
+  File "/workspace/scratch/487374c68de1/current/beam_s09n.py", line 2, in <module>
+    from beam_s09m import Search,ROOT,images,read,dump,load
+  File "/workspace/scratch/487374c68de1/current/beam_s09m.py", line 2, in <module>
+    from beam_s09l import Beam, dump, load
+  File "/workspace/scratch/487374c68de1/current/beam_s09l.py", line 8, in <module>
+    from context_s09e import images
+  File "/workspace/scratch/487374c68de1/current/context_s09e.py", line 5, in <module>
+    from paper_s09d import parts, lateral, ends, ranking
+  File "/workspace/scratch/487374c68de1/current/paper_s09d.py", line 8, in <module>
+    from ends_s08l2 import parts,describe
+  File "/workspace/scratch/487374c68de1/current/ends_s08l2.py", line 6, in <module>
+    import cv2 as cv
+ModuleNotFoundError: No module named 'cv2'
+
+
+======================================================================
+ERROR: test_s09o (unittest.loader._FailedTest.test_s09o)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_s09o
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+  File "/workspace/scratch/487374c68de1/current/test_s09o.py", line 2, in <module>
+    from contrast_s09o import *
+  File "/workspace/scratch/487374c68de1/current/contrast_s09o.py", line 2, in <module>
+    from beam_s09n import engine,state,images,read,dump,load,ROOT
+  File "/workspace/scratch/487374c68de1/current/beam_s09n.py", line 2, in <module>
+    from beam_s09m import Search,ROOT,images,read,dump,load
+  File "/workspace/scratch/487374c68de1/current/beam_s09m.py", line 2, in <module>
+    from beam_s09l import Beam, dump, load
+  File "/workspace/scratch/487374c68de1/current/beam_s09l.py", line 8, in <module>
+    from context_s09e import images
+  File "/workspace/scratch/487374c68de1/current/context_s09e.py", line 5, in <module>
+    from paper_s09d import parts, lateral, ends, ranking
+  File "/workspace/scratch/487374c68de1/current/paper_s09d.py", line 8, in <module>
+    from ends_s08l2 import parts,describe
+  File "/workspace/scratch/487374c68de1/current/ends_s08l2.py", line 6, in <module>
+    import cv2 as cv
+ModuleNotFoundError: No module named 'cv2'
+
+
+======================================================================
+ERROR: test_s09p (unittest.loader._FailedTest.test_s09p)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_s09p
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+  File "/workspace/scratch/487374c68de1/current/test_s09p.py", line 2, in <module>
+    from matched_s09p import *
+  File "/workspace/scratch/487374c68de1/current/matched_s09p.py", line 2, in <module>
+    from contrast_s09o import *
+  File "/workspace/scratch/487374c68de1/current/contrast_s09o.py", line 2, in <module>
+    from beam_s09n import engine,state,images,read,dump,load,ROOT
+  File "/workspace/scratch/487374c68de1/current/beam_s09n.py", line 2, in <module>
+    from beam_s09m import Search,ROOT,images,read,dump,load
+  File "/workspace/scratch/487374c68de1/current/beam_s09m.py", line 2, in <module>
+    from beam_s09l import Beam, dump, load
+  File "/workspace/scratch/487374c68de1/current/beam_s09l.py", line 8, in <module>
+    from context_s09e import images
+  File "/workspace/scratch/487374c68de1/current/context_s09e.py", line 5, in <module>
+    from paper_s09d import parts, lateral, ends, ranking
+  File "/workspace/scratch/487374c68de1/current/paper_s09d.py", line 8, in <module>
+    from ends_s08l2 import parts,describe
+  File "/workspace/scratch/487374c68de1/current/ends_s08l2.py", line 6, in <module>
+    import cv2 as cv
+ModuleNotFoundError: No module named 'cv2'
+
+
+======================================================================
+ERROR: test_cycle (test_s10ac.TestS10ac.test_cycle)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/487374c68de1/current/test_s10ac.py", line 30, in test_cycle
+    with patch('color_s09e.profile',return_value=None):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/mock.py", line 1451, in __enter__
+    self.target = self.getter()
+                  ^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pkgutil.py", line 513, in resolve_name
+    mod = importlib.import_module(modname)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/importlib/__init__.py", line 90, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/workspace/scratch/487374c68de1/current/color_s09e.py", line 5, in <module>
+    from context_s09e import images,rows,OUT,apply,write,ranking
+  File "/workspace/scratch/487374c68de1/current/context_s09e.py", line 5, in <module>
+    from paper_s09d import parts, lateral, ends, ranking
+  File "/workspace/scratch/487374c68de1/current/paper_s09d.py", line 8, in <module>
+    from ends_s08l2 import parts,describe
+  File "/workspace/scratch/487374c68de1/current/ends_s08l2.py", line 6, in <module>
+    import cv2 as cv
+ModuleNotFoundError: No module named 'cv2'
+
+======================================================================
+ERROR: test_s10ak (unittest.loader._FailedTest.test_s10ak)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_s10ak
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+  File "/workspace/scratch/487374c68de1/current/test_s10ak.py", line 4, in <module>
+    from inventory_s10ak import components
+  File "/workspace/scratch/487374c68de1/current/inventory_s10ak.py", line 4, in <module>
+    import cv2,numpy as np
+ModuleNotFoundError: No module named 'cv2'
+
+
+======================================================================
+ERROR: test_s10al (unittest.loader._FailedTest.test_s10al)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_s10al
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+  File "/workspace/scratch/487374c68de1/current/test_s10al.py", line 2, in <module>
+    from segment_s10al import segment,rectify
+  File "/workspace/scratch/487374c68de1/current/segment_s10al.py", line 4, in <module>
+    import cv2,numpy as np
+ModuleNotFoundError: No module named 'cv2'
+
+
+======================================================================
+ERROR: test_s10am (unittest.loader._FailedTest.test_s10am)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_s10am
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+  File "/workspace/scratch/487374c68de1/current/test_s10am.py", line 2, in <module>
+    from search_s10am import peaks,physical_order,pool
+  File "/workspace/scratch/487374c68de1/current/search_s10am.py", line 4, in <module>
+    import cv2,numpy as np
+ModuleNotFoundError: No module named 'cv2'
+
+
+======================================================================
+ERROR: test_s10an (unittest.loader._FailedTest.test_s10an)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_s10an
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+  File "/workspace/scratch/487374c68de1/current/test_s10an.py", line 2, in <module>
+    from search_s10an import peaks,profiles,MIN_ROWS,SEP,TOLERANCE
+  File "/workspace/scratch/487374c68de1/current/search_s10an.py", line 4, in <module>
+    import cv2,numpy as np
+ModuleNotFoundError: No module named 'cv2'
+
+
+======================================================================
+ERROR: test_s10ao (unittest.loader._FailedTest.test_s10ao)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_s10ao
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+  File "/workspace/scratch/487374c68de1/current/test_s10ao.py", line 2, in <module>
+    from rerank_s10ao import phase_score,seam,diverse,context,extract
+  File "/workspace/scratch/487374c68de1/current/rerank_s10ao.py", line 4, in <module>
+    import cv2,numpy as np
+ModuleNotFoundError: No module named 'cv2'
+
+
+======================================================================
+ERROR: test_s10ap (unittest.loader._FailedTest.test_s10ap)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_s10ap
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+  File "/workspace/scratch/487374c68de1/current/test_s10ap.py", line 1, in <module>
+    import unittest,numpy as np,torch
+ModuleNotFoundError: No module named 'torch'
+
+
+======================================================================
+ERROR: test_s10aq (unittest.loader._FailedTest.test_s10aq)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_s10aq
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+  File "/workspace/scratch/487374c68de1/current/test_s10aq.py", line 2, in <module>
+    from learn_s10aq import logit,relative_logit,damage,retrieval
+  File "/workspace/scratch/487374c68de1/current/learn_s10aq.py", line 4, in <module>
+    import cv2,numpy as np,torch
+ModuleNotFoundError: No module named 'cv2'
+
+
+======================================================================
+ERROR: test_s10ar (unittest.loader._FailedTest.test_s10ar)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_s10ar
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+  File "/workspace/scratch/487374c68de1/current/test_s10ar.py", line 6, in <module>
+    import search_s10ar,matrix_s10ar
+  File "/workspace/scratch/487374c68de1/current/search_s10ar.py", line 4, in <module>
+    import search_s10an as search
+  File "/workspace/scratch/487374c68de1/current/search_s10an.py", line 4, in <module>
+    import cv2,numpy as np
+ModuleNotFoundError: No module named 'cv2'
+
+
+======================================================================
+ERROR: test_s10as (unittest.loader._FailedTest.test_s10as)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_s10as
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+  File "/workspace/scratch/487374c68de1/current/test_s10as.py", line 2, in <module>
+    import numpy as np,cv2
+ModuleNotFoundError: No module named 'cv2'
+
+
+======================================================================
+ERROR: test_s10at (unittest.loader._FailedTest.test_s10at)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_s10at
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+  File "/workspace/scratch/487374c68de1/current/test_s10at.py", line 1, in <module>
+    import unittest,numpy as np,cv2
+ModuleNotFoundError: No module named 'cv2'
+
+
+======================================================================
+ERROR: test_s10au (unittest.loader._FailedTest.test_s10au)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_s10au
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+  File "/workspace/scratch/487374c68de1/current/test_s10au.py", line 3, in <module>
+    from router_s10au import allocate,profile_features
+  File "/workspace/scratch/487374c68de1/current/router_s10au.py", line 7, in <module>
+    import cv2,numpy as np
+ModuleNotFoundError: No module named 'cv2'
+
+
+======================================================================
+ERROR: test_s10av (unittest.loader._FailedTest.test_s10av)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_s10av
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+  File "/workspace/scratch/487374c68de1/current/test_s10av.py", line 3, in <module>
+    from geometry_s10av import hypotheses,local
+  File "/workspace/scratch/487374c68de1/current/geometry_s10av.py", line 6, in <module>
+    import cv2,numpy as np
+ModuleNotFoundError: No module named 'cv2'
+
+
+======================================================================
+ERROR: test_s10aw (unittest.loader._FailedTest.test_s10aw)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_s10aw
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+  File "/workspace/scratch/487374c68de1/current/test_s10aw.py", line 3, in <module>
+    from context_s10aw import geometry,offset,collision,desc
+  File "/workspace/scratch/487374c68de1/current/context_s10aw.py", line 8, in <module>
+    import cv2,numpy as np
+ModuleNotFoundError: No module named 'cv2'
+
+
+======================================================================
+ERROR: test_semantic_s10u (unittest.loader._FailedTest.test_semantic_s10u)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_semantic_s10u
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+  File "/workspace/scratch/487374c68de1/current/test_semantic_s10u.py", line 4, in <module>
+    from semantic_s10u import proposals,expand,select,score,choose
+  File "/workspace/scratch/487374c68de1/current/semantic_s10u.py", line 7, in <module>
+    from bands_s10t import band_score
+  File "/workspace/scratch/487374c68de1/current/bands_s10t.py", line 6, in <module>
+    from signed_s10q import duplicate
+  File "/workspace/scratch/487374c68de1/current/signed_s10q.py", line 5, in <module>
+    import torch
+ModuleNotFoundError: No module named 'torch'
+
+
+======================================================================
+ERROR: test_signed_s10q (unittest.loader._FailedTest.test_signed_s10q)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_signed_s10q
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+  File "/workspace/scratch/487374c68de1/current/test_signed_s10q.py", line 4, in <module>
+    from signed_s10q import duplicate,signed_optimize
+  File "/workspace/scratch/487374c68de1/current/signed_s10q.py", line 5, in <module>
+    import torch
+ModuleNotFoundError: No module named 'torch'
+
+
+======================================================================
+ERROR: test_wide_s10y (unittest.loader._FailedTest.test_wide_s10y)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_wide_s10y
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+  File "/workspace/scratch/487374c68de1/current/test_wide_s10y.py", line 3, in <module>
+    from wide_s10y import wide_edges,chain_pool,diverse,unique,generate
+  File "/workspace/scratch/487374c68de1/current/wide_s10y.py", line 5, in <module>
+    from paper_s09d import ranking
+  File "/workspace/scratch/487374c68de1/current/paper_s09d.py", line 8, in <module>
+    from ends_s08l2 import parts,describe
+  File "/workspace/scratch/487374c68de1/current/ends_s08l2.py", line 6, in <module>
+    import cv2 as cv
+ModuleNotFoundError: No module named 'cv2'
+
+
+----------------------------------------------------------------------
+Ran 369 tests in 3.509s
+
+FAILED (errors=50)

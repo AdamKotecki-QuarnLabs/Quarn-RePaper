@@ -2,6 +2,8 @@
 
 Projekt badawczy QuarnLabs. Badamy, jak odtwarzać dokumenty z fragmentów papieru i jak wskazać, które części wyniku da się potwierdzić na skanach. Każde połączenie powinno dać się sprawdzić w materiale źródłowym. Brakująca treść pozostaje luką.
 
+**S10ax · v0.10.78 · 19 grudnia 2026.** [Pionowe styki](docs/S10ax/README.md). 19 par roboczych, 9 zaostrzonych; top4→top50 ID 1→4/18, XY 0→2. Bez promocji; 5/5 nowych testów, pełna regresja zablokowana zależnościami.
+
 **S10aw · v0.10.77 · 18 grudnia 2026.** [Kontekst czteroelementowy](docs/S10aw/README.md). 8109 hipotez, 5026 z kontekstem; color top3 14→10/116, brak przewagi nad permutacją. 606/606; bez promocji.
 
 **S10av · v0.10.76 · 18 grudnia 2026.** [Orientacja i geometria](docs/S10av/README.md). P4 vote pula 6→12/44 przy równym koszcie, color global top3 12→14/116, top1 8→6. 601/601; bez promocji.

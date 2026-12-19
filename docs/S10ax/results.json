@@ -1,0 +1,818 @@
+{
+  "p2": {
+    "pool": 369,
+    "scale": 0.5,
+    "rows": [
+      {
+        "case": 1,
+        "strict": false,
+        "direction": 0,
+        "src": "P2-1-103",
+        "dst": "P2-2-108",
+        "src_turn": 1,
+        "dst_turn": 1,
+        "dx": 9.224603252350958,
+        "dy": 631.759771747649,
+        "descriptor_oriented_rank": 277,
+        "descriptor_id_rank": 217,
+        "baseline": null,
+        "wide": null
+      },
+      {
+        "case": 1,
+        "strict": false,
+        "direction": 1,
+        "src": "P2-2-108",
+        "dst": "P2-1-103",
+        "src_turn": 0,
+        "dst_turn": 0,
+        "dx": 10.22460325235096,
+        "dy": 636.759771747649,
+        "descriptor_oriented_rank": 655,
+        "descriptor_id_rank": 331,
+        "baseline": null,
+        "wide": null
+      },
+      {
+        "case": 2,
+        "strict": false,
+        "direction": 0,
+        "src": "P2-2-019",
+        "dst": "P2-2-098",
+        "src_turn": 1,
+        "dst_turn": 1,
+        "dx": -1.7829643416927892,
+        "dy": 639.4592231583069,
+        "descriptor_oriented_rank": 504,
+        "descriptor_id_rank": 332,
+        "baseline": null,
+        "wide": null
+      },
+      {
+        "case": 2,
+        "strict": false,
+        "direction": 1,
+        "src": "P2-2-098",
+        "dst": "P2-2-019",
+        "src_turn": 0,
+        "dst_turn": 0,
+        "dx": 0.2170356583072106,
+        "dy": 630.4592231583069,
+        "descriptor_oriented_rank": 347,
+        "descriptor_id_rank": 238,
+        "baseline": null,
+        "wide": null
+      },
+      {
+        "case": 3,
+        "strict": false,
+        "direction": 0,
+        "src": "P2-2-034",
+        "dst": "P2-1-076",
+        "src_turn": 1,
+        "dst_turn": 1,
+        "dx": -3.2187499999999925,
+        "dy": 649.428257761438,
+        "descriptor_oriented_rank": 501,
+        "descriptor_id_rank": 327,
+        "baseline": null,
+        "wide": null
+      },
+      {
+        "case": 3,
+        "strict": false,
+        "direction": 1,
+        "src": "P2-1-076",
+        "dst": "P2-2-034",
+        "src_turn": 0,
+        "dst_turn": 0,
+        "dx": -3.218749999999986,
+        "dy": 648.4282577614381,
+        "descriptor_oriented_rank": 647,
+        "descriptor_id_rank": 8,
+        "baseline": null,
+        "wide": null
+      },
+      {
+        "case": 4,
+        "strict": false,
+        "direction": 0,
+        "src": "P2-2-113",
+        "dst": "P2-1-100",
+        "src_turn": 1,
+        "dst_turn": 1,
+        "dx": 14.372183581504721,
+        "dy": 694.2143661833853,
+        "descriptor_oriented_rank": 131,
+        "descriptor_id_rank": 110,
+        "baseline": null,
+        "wide": {
+          "rank": 45,
+          "orientation": true,
+          "dx_error": 18.37218358150472,
+          "dy_error": 44.21436618338532,
+          "dx": -4.0,
+          "dy": 650.0,
+          "score": 0.5363825034175989,
+          "aligned": false
+        }
+      },
+      {
+        "case": 4,
+        "strict": false,
+        "direction": 1,
+        "src": "P2-1-100",
+        "dst": "P2-2-113",
+        "src_turn": 0,
+        "dst_turn": 0,
+        "dx": 19.372183581504714,
+        "dy": 683.2143661833852,
+        "descriptor_oriented_rank": 51,
+        "descriptor_id_rank": 48,
+        "baseline": null,
+        "wide": null
+      },
+      {
+        "case": 5,
+        "strict": false,
+        "direction": 0,
+        "src": "P2-2-143",
+        "dst": "P2-2-034",
+        "src_turn": 1,
+        "dst_turn": 1,
+        "dx": 3.1829447492162695,
+        "dy": 494.2068475705329,
+        "descriptor_oriented_rank": 4,
+        "descriptor_id_rank": 4,
+        "baseline": null,
+        "wide": {
+          "rank": 28,
+          "orientation": true,
+          "dx_error": 7.1829447492162695,
+          "dy_error": 32.20684757053289,
+          "dx": -4.0,
+          "dy": 462.0,
+          "score": 0.6084043841179139,
+          "aligned": false
+        }
+      },
+      {
+        "case": 5,
+        "strict": false,
+        "direction": 1,
+        "src": "P2-2-034",
+        "dst": "P2-2-143",
+        "src_turn": 0,
+        "dst_turn": 0,
+        "dx": 7.182944749216276,
+        "dy": 680.2068475705328,
+        "descriptor_oriented_rank": 4,
+        "descriptor_id_rank": 4,
+        "baseline": null,
+        "wide": {
+          "rank": 11,
+          "orientation": true,
+          "dx_error": 7.182944749216276,
+          "dy_error": 34.20684757053277,
+          "dx": 0.0,
+          "dy": 646.0,
+          "score": 0.6084043841179139,
+          "aligned": false
+        }
+      },
+      {
+        "case": 6,
+        "strict": true,
+        "direction": 0,
+        "src": "P2-3-079",
+        "dst": "P2-2-057",
+        "src_turn": 0,
+        "dst_turn": 1,
+        "dx": -6.772090517241388,
+        "dy": 111.48959149686519,
+        "descriptor_oriented_rank": 293,
+        "descriptor_id_rank": 226,
+        "baseline": null,
+        "wide": null
+      },
+      {
+        "case": 6,
+        "strict": true,
+        "direction": 1,
+        "src": "P2-2-057",
+        "dst": "P2-3-079",
+        "src_turn": 0,
+        "dst_turn": 1,
+        "dx": 1.227909482758605,
+        "dy": 648.4895914968652,
+        "descriptor_oriented_rank": 36,
+        "descriptor_id_rank": 1,
+        "baseline": {
+          "rank": 2,
+          "orientation": false,
+          "dx_error": 4.772090517241395,
+          "dy_error": 15.51040850313484,
+          "dx": 6.0,
+          "dy": 664.0,
+          "score": 0.617106742244431,
+          "aligned": false
+        },
+        "wide": {
+          "rank": 10,
+          "orientation": false,
+          "dx_error": 4.772090517241395,
+          "dy_error": 15.51040850313484,
+          "dx": 6.0,
+          "dy": 664.0,
+          "score": 0.617106742244431,
+          "aligned": false
+        }
+      }
+    ],
+    "summary": {
+      "all": {
+        "n": 12,
+        "base4": {
+          "id": 1,
+          "orientation": 0,
+          "aligned": 0
+        },
+        "wide4": {
+          "id": 0,
+          "orientation": 0,
+          "aligned": 0
+        },
+        "wide12": {
+          "id": 2,
+          "orientation": 1,
+          "aligned": 0
+        },
+        "wide50": {
+          "id": 4,
+          "orientation": 3,
+          "aligned": 0
+        },
+        "descriptor32": 2,
+        "descriptor200": 5
+      },
+      "strict": {
+        "n": 2,
+        "base4": {
+          "id": 1,
+          "orientation": 0,
+          "aligned": 0
+        },
+        "wide4": {
+          "id": 0,
+          "orientation": 0,
+          "aligned": 0
+        },
+        "wide12": {
+          "id": 1,
+          "orientation": 0,
+          "aligned": 0
+        },
+        "wide50": {
+          "id": 1,
+          "orientation": 0,
+          "aligned": 0
+        },
+        "descriptor32": 0,
+        "descriptor200": 1
+      }
+    }
+  },
+  "p3": {
+    "pool": 1105,
+    "scale": 1,
+    "rows": [
+      {
+        "case": 1,
+        "strict": true,
+        "direction": 0,
+        "src": "P3-1-056",
+        "dst": "P3-3-002",
+        "src_turn": 1,
+        "dst_turn": 0,
+        "dx": -5.041129542248356,
+        "dy": 223.71445249793257,
+        "descriptor_oriented_rank": 273,
+        "descriptor_id_rank": 223,
+        "baseline": null,
+        "wide": null
+      },
+      {
+        "case": 1,
+        "strict": true,
+        "direction": 1,
+        "src": "P3-3-002",
+        "dst": "P3-1-056",
+        "src_turn": 1,
+        "dst_turn": 0,
+        "dx": -7.041129542248356,
+        "dy": 220.7144524979326,
+        "descriptor_oriented_rank": 1658,
+        "descriptor_id_rank": 992,
+        "baseline": null,
+        "wide": null
+      },
+      {
+        "case": 2,
+        "strict": true,
+        "direction": 0,
+        "src": "P3-1-362",
+        "dst": "P3-3-007",
+        "src_turn": 1,
+        "dst_turn": 0,
+        "dx": -8.861585198492966,
+        "dy": 228.53335454250566,
+        "descriptor_oriented_rank": 626,
+        "descriptor_id_rank": 493,
+        "baseline": null,
+        "wide": null
+      },
+      {
+        "case": 2,
+        "strict": true,
+        "direction": 1,
+        "src": "P3-3-007",
+        "dst": "P3-1-362",
+        "src_turn": 1,
+        "dst_turn": 0,
+        "dx": -7.861585198492968,
+        "dy": 223.53335454250566,
+        "descriptor_oriented_rank": 858,
+        "descriptor_id_rank": 652,
+        "baseline": null,
+        "wide": null
+      },
+      {
+        "case": 3,
+        "strict": true,
+        "direction": 0,
+        "src": "P3-1-371",
+        "dst": "P3-1-291",
+        "src_turn": 0,
+        "dst_turn": 1,
+        "dx": -10.018023057839226,
+        "dy": 225.2821788198667,
+        "descriptor_oriented_rank": 892,
+        "descriptor_id_rank": 664,
+        "baseline": null,
+        "wide": null
+      },
+      {
+        "case": 3,
+        "strict": true,
+        "direction": 1,
+        "src": "P3-1-291",
+        "dst": "P3-1-371",
+        "src_turn": 0,
+        "dst_turn": 1,
+        "dx": -8.018023057839226,
+        "dy": 214.28217881986666,
+        "descriptor_oriented_rank": 265,
+        "descriptor_id_rank": 214,
+        "baseline": null,
+        "wide": null
+      },
+      {
+        "case": 4,
+        "strict": true,
+        "direction": 0,
+        "src": "P3-3-150",
+        "dst": "P3-1-362",
+        "src_turn": 1,
+        "dst_turn": 1,
+        "dx": -8.557668920562351,
+        "dy": 229.05465291628167,
+        "descriptor_oriented_rank": 1059,
+        "descriptor_id_rank": 680,
+        "baseline": null,
+        "wide": null
+      },
+      {
+        "case": 4,
+        "strict": true,
+        "direction": 1,
+        "src": "P3-1-362",
+        "dst": "P3-3-150",
+        "src_turn": 0,
+        "dst_turn": 0,
+        "dx": -13.55766892056235,
+        "dy": 225.05465291628167,
+        "descriptor_oriented_rank": 912,
+        "descriptor_id_rank": 531,
+        "baseline": null,
+        "wide": null
+      },
+      {
+        "case": 5,
+        "strict": true,
+        "direction": 0,
+        "src": "P3-3-209",
+        "dst": "P3-1-429",
+        "src_turn": 0,
+        "dst_turn": 0,
+        "dx": -10.866722237658573,
+        "dy": 215.68931184588308,
+        "descriptor_oriented_rank": 402,
+        "descriptor_id_rank": 316,
+        "baseline": null,
+        "wide": null
+      },
+      {
+        "case": 5,
+        "strict": true,
+        "direction": 1,
+        "src": "P3-1-429",
+        "dst": "P3-3-209",
+        "src_turn": 1,
+        "dst_turn": 1,
+        "dx": -12.866722237658571,
+        "dy": 205.68931184588308,
+        "descriptor_oriented_rank": 173,
+        "descriptor_id_rank": 148,
+        "baseline": null,
+        "wide": {
+          "rank": 18,
+          "orientation": true,
+          "dx_error": 5.866722237658571,
+          "dy_error": 4.310688154116917,
+          "dx": -7.0,
+          "dy": 210.0,
+          "score": 0.5880444401875138,
+          "aligned": true
+        }
+      },
+      {
+        "case": 6,
+        "strict": false,
+        "direction": 0,
+        "src": "P3-3-219",
+        "dst": "P3-1-137",
+        "src_turn": 0,
+        "dst_turn": 0,
+        "dx": -1.2916300918127586,
+        "dy": 221.29719935470092,
+        "descriptor_oriented_rank": 2070,
+        "descriptor_id_rank": 364,
+        "baseline": null,
+        "wide": null
+      },
+      {
+        "case": 6,
+        "strict": false,
+        "direction": 1,
+        "src": "P3-1-137",
+        "dst": "P3-3-219",
+        "src_turn": 1,
+        "dst_turn": 1,
+        "dx": 0.7083699081872439,
+        "dy": 218.29719935470092,
+        "descriptor_oriented_rank": 592,
+        "descriptor_id_rank": 468,
+        "baseline": null,
+        "wide": null
+      }
+    ],
+    "summary": {
+      "all": {
+        "n": 12,
+        "base4": {
+          "id": 0,
+          "orientation": 0,
+          "aligned": 0
+        },
+        "wide4": {
+          "id": 0,
+          "orientation": 0,
+          "aligned": 0
+        },
+        "wide12": {
+          "id": 0,
+          "orientation": 0,
+          "aligned": 0
+        },
+        "wide50": {
+          "id": 1,
+          "orientation": 1,
+          "aligned": 1
+        },
+        "descriptor32": 0,
+        "descriptor200": 1
+      },
+      "strict": {
+        "n": 10,
+        "base4": {
+          "id": 0,
+          "orientation": 0,
+          "aligned": 0
+        },
+        "wide4": {
+          "id": 0,
+          "orientation": 0,
+          "aligned": 0
+        },
+        "wide12": {
+          "id": 0,
+          "orientation": 0,
+          "aligned": 0
+        },
+        "wide50": {
+          "id": 1,
+          "orientation": 1,
+          "aligned": 1
+        },
+        "descriptor32": 0,
+        "descriptor200": 1
+      }
+    }
+  },
+  "p4": {
+    "pool": 2315,
+    "scale": 1,
+    "rows": [
+      {
+        "case": 1,
+        "strict": false,
+        "direction": 0,
+        "src": "P4-3-302",
+        "dst": "P4-5-333",
+        "src_turn": 0,
+        "dst_turn": 0,
+        "dx": -1.8231051108967125,
+        "dy": 137.73874638379925,
+        "descriptor_oriented_rank": 2949,
+        "descriptor_id_rank": 1662,
+        "baseline": null,
+        "wide": null
+      },
+      {
+        "case": 1,
+        "strict": false,
+        "direction": 1,
+        "src": "P4-5-333",
+        "dst": "P4-3-302",
+        "src_turn": 1,
+        "dst_turn": 1,
+        "dx": -3.8231051108967122,
+        "dy": 146.73874638379925,
+        "descriptor_oriented_rank": 1855,
+        "descriptor_id_rank": 1712,
+        "baseline": null,
+        "wide": null
+      },
+      {
+        "case": 2,
+        "strict": false,
+        "direction": 0,
+        "src": "P4-3-323",
+        "dst": "P4-3-047",
+        "src_turn": 0,
+        "dst_turn": 1,
+        "dx": -2.478495660559244,
+        "dy": 125.13128254580522,
+        "descriptor_oriented_rank": 2521,
+        "descriptor_id_rank": 181,
+        "baseline": null,
+        "wide": null
+      },
+      {
+        "case": 2,
+        "strict": false,
+        "direction": 1,
+        "src": "P4-3-047",
+        "dst": "P4-3-323",
+        "src_turn": 0,
+        "dst_turn": 1,
+        "dx": -4.478495660559247,
+        "dy": 139.13128254580522,
+        "descriptor_oriented_rank": 134,
+        "descriptor_id_rank": 134,
+        "baseline": null,
+        "wide": null
+      },
+      {
+        "case": 3,
+        "strict": true,
+        "direction": 0,
+        "src": "P4-4-011",
+        "dst": "P4-6-062",
+        "src_turn": 1,
+        "dst_turn": 0,
+        "dx": 5.260504993404668,
+        "dy": 140.79777652157532,
+        "descriptor_oriented_rank": 1133,
+        "descriptor_id_rank": 49,
+        "baseline": null,
+        "wide": {
+          "rank": 41,
+          "orientation": false,
+          "dx_error": 4.260504993404668,
+          "dy_error": 8.202223478424685,
+          "dx": 1.0,
+          "dy": 149.0,
+          "score": 0.40840421510852143,
+          "aligned": false
+        }
+      },
+      {
+        "case": 3,
+        "strict": true,
+        "direction": 1,
+        "src": "P4-6-062",
+        "dst": "P4-4-011",
+        "src_turn": 1,
+        "dst_turn": 0,
+        "dx": 0.26050499340466615,
+        "dy": 126.79777652157532,
+        "descriptor_oriented_rank": 1005,
+        "descriptor_id_rank": 996,
+        "baseline": null,
+        "wide": null
+      },
+      {
+        "case": 4,
+        "strict": false,
+        "direction": 0,
+        "src": "P4-4-077",
+        "dst": "P4-4-308",
+        "src_turn": 0,
+        "dst_turn": 0,
+        "dx": 4.4034022988506365,
+        "dy": 146.60735632183923,
+        "descriptor_oriented_rank": 4111,
+        "descriptor_id_rank": 1807,
+        "baseline": null,
+        "wide": null
+      },
+      {
+        "case": 4,
+        "strict": false,
+        "direction": 1,
+        "src": "P4-4-308",
+        "dst": "P4-4-077",
+        "src_turn": 1,
+        "dst_turn": 1,
+        "dx": 2.4034022988506365,
+        "dy": 144.60735632183923,
+        "descriptor_oriented_rank": 2988,
+        "descriptor_id_rank": 2089,
+        "baseline": null,
+        "wide": null
+      },
+      {
+        "case": 5,
+        "strict": false,
+        "direction": 0,
+        "src": "P4-5-018",
+        "dst": "P4-2-140",
+        "src_turn": 0,
+        "dst_turn": 0,
+        "dx": 0.04264604392476321,
+        "dy": 151.07077903625247,
+        "descriptor_oriented_rank": 2669,
+        "descriptor_id_rank": 1062,
+        "baseline": null,
+        "wide": null
+      },
+      {
+        "case": 5,
+        "strict": false,
+        "direction": 1,
+        "src": "P4-2-140",
+        "dst": "P4-5-018",
+        "src_turn": 1,
+        "dst_turn": 1,
+        "dx": 3.042646043924762,
+        "dy": 146.07077903625247,
+        "descriptor_oriented_rank": 132,
+        "descriptor_id_rank": 132,
+        "baseline": null,
+        "wide": null
+      },
+      {
+        "case": 6,
+        "strict": true,
+        "direction": 0,
+        "src": "P4-6-062",
+        "dst": "P4-4-275",
+        "src_turn": 0,
+        "dst_turn": 0,
+        "dx": 0.7075294117650842,
+        "dy": 136.89905882352934,
+        "descriptor_oriented_rank": 1384,
+        "descriptor_id_rank": 1213,
+        "baseline": null,
+        "wide": null
+      },
+      {
+        "case": 6,
+        "strict": true,
+        "direction": 1,
+        "src": "P4-4-275",
+        "dst": "P4-6-062",
+        "src_turn": 1,
+        "dst_turn": 1,
+        "dx": -0.292470588234913,
+        "dy": 153.89905882352934,
+        "descriptor_oriented_rank": 573,
+        "descriptor_id_rank": 573,
+        "baseline": null,
+        "wide": null
+      },
+      {
+        "case": 7,
+        "strict": true,
+        "direction": 0,
+        "src": "P4-6-185",
+        "dst": "P4-5-136",
+        "src_turn": 0,
+        "dst_turn": 0,
+        "dx": -0.7459770114941232,
+        "dy": 146.57062370454145,
+        "descriptor_oriented_rank": 528,
+        "descriptor_id_rank": 61,
+        "baseline": null,
+        "wide": null
+      },
+      {
+        "case": 7,
+        "strict": true,
+        "direction": 1,
+        "src": "P4-5-136",
+        "dst": "P4-6-185",
+        "src_turn": 1,
+        "dst_turn": 1,
+        "dx": -0.7459770114941264,
+        "dy": 136.57062370454145,
+        "descriptor_oriented_rank": 128,
+        "descriptor_id_rank": 128,
+        "baseline": null,
+        "wide": {
+          "rank": 15,
+          "orientation": true,
+          "dx_error": 5.254022988505874,
+          "dy_error": 1.4293762954585532,
+          "dx": -6.0,
+          "dy": 138.0,
+          "score": 0.5026053749024868,
+          "aligned": true
+        }
+      }
+    ],
+    "summary": {
+      "all": {
+        "n": 14,
+        "base4": {
+          "id": 0,
+          "orientation": 0,
+          "aligned": 0
+        },
+        "wide4": {
+          "id": 0,
+          "orientation": 0,
+          "aligned": 0
+        },
+        "wide12": {
+          "id": 0,
+          "orientation": 0,
+          "aligned": 0
+        },
+        "wide50": {
+          "id": 2,
+          "orientation": 1,
+          "aligned": 1
+        },
+        "descriptor32": 0,
+        "descriptor200": 3
+      },
+      "strict": {
+        "n": 6,
+        "base4": {
+          "id": 0,
+          "orientation": 0,
+          "aligned": 0
+        },
+        "wide4": {
+          "id": 0,
+          "orientation": 0,
+          "aligned": 0
+        },
+        "wide12": {
+          "id": 0,
+          "orientation": 0,
+          "aligned": 0
+        },
+        "wide50": {
+          "id": 2,
+          "orientation": 1,
+          "aligned": 1
+        },
+        "descriptor32": 0,
+        "descriptor200": 1
+      }
+    }
+  }
+}
