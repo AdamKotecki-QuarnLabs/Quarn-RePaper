@@ -1,0 +1,5 @@
+{
+ "scope":"exploratory diagnostic after S10bb11 labels exposed; no promotion, no P5",
+ "cumcm":{"input":"S10bb11 refined top3, same fixed seeds for all arms","arms":["single","group","mixed"],"budget_full_objective_evaluations_per_parent":6000,"group_moves":["swap two rows","swap two columns","swap disjoint equal 1..4 x 1..6 rectangles","cyclic shift complete row or column"],"mixed":"50% single,50% group","acceptance":"strict reduction same normalized S07 seam objective","retain":"3 distinct best by geometry, no key","ocr":"English page 4 only, Tesseract eng PSM 6, rank 9 proposed layouts by sum number of alphabetic chars in words of length >=2 times confidence/100; report only aggregate and selected candidate; no LLM"},
+ "pairingnet":{"input":"202 author correspondences (not independent)","split":"sorted by source contour index stable, every fifth block of 10 validation, remaining fit","fits":["proper rigid","proper similarity"],"diagnostic_thresholds":{"heldout_median_px":3,"heldout_p90_px":8,"mask_intersection_over_smaller":0.02},"evaluation":"heldout residual, scale, intersection; no negative samples, no production gating or label promotion"}
+}

@@ -1,0 +1,110 @@
+{
+  "pred_sha256": "77a0db9f3a16dcb794d791d20dded5e4b13ae4a6fd289bedff257bc4a27f7f3d",
+  "metadata_sha256": "5f9fdae0f7984cafbca1ec68d8bfe0949eb3ecaae19d4b85f5855a91de57a722",
+  "results": {
+    "prior": {
+      "layouts": [
+        {
+          "correct_positions": 0,
+          "right": 104,
+          "down": 65,
+          "total": 169,
+          "objective": 33.39742919389978
+        },
+        {
+          "correct_positions": 2,
+          "right": 105,
+          "down": 56,
+          "total": 161,
+          "objective": 34.25351851851852
+        },
+        {
+          "correct_positions": 1,
+          "right": 96,
+          "down": 55,
+          "total": 151,
+          "objective": 34.6134422657952
+        }
+      ],
+      "union": 252
+    },
+    "single": {
+      "layouts": [
+        {
+          "correct_positions": 0,
+          "right": 104,
+          "down": 68,
+          "total": 172,
+          "objective": 32.25876906318082
+        },
+        {
+          "correct_positions": 1,
+          "right": 98,
+          "down": 56,
+          "total": 154,
+          "objective": 33.66383442265795
+        },
+        {
+          "correct_positions": 2,
+          "right": 106,
+          "down": 57,
+          "total": 163,
+          "objective": 33.76802832244009
+        }
+      ],
+      "union": 253
+    },
+    "group": {
+      "layouts": [
+        {
+          "correct_positions": 0,
+          "right": 104,
+          "down": 65,
+          "total": 169,
+          "objective": 33.39742919389978
+        },
+        {
+          "correct_positions": 2,
+          "right": 99,
+          "down": 54,
+          "total": 153,
+          "objective": 34.198605664488014
+        },
+        {
+          "correct_positions": 1,
+          "right": 95,
+          "down": 56,
+          "total": 151,
+          "objective": 34.574880174291934
+        }
+      ],
+      "union": 250
+    },
+    "mixed": {
+      "layouts": [
+        {
+          "correct_positions": 0,
+          "right": 105,
+          "down": 65,
+          "total": 170,
+          "objective": 33.287690631808275
+        },
+        {
+          "correct_positions": 2,
+          "right": 104,
+          "down": 58,
+          "total": 162,
+          "objective": 34.00651416122004
+        },
+        {
+          "correct_positions": 1,
+          "right": 96,
+          "down": 55,
+          "total": 151,
+          "objective": 34.59455337690632
+        }
+      ],
+      "union": 253
+    }
+  }
+}

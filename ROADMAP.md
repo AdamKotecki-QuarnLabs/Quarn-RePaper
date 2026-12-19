@@ -1,4 +1,4 @@
-# Plan badań • v0.10.92
+# Plan badań • v0.10.93
 
 ## Zmiana priorytetów zatwierdzona przez Adama · 19.12.2026
 
@@ -15,7 +15,8 @@
 | S10bb8 | Nowe źródła i wiarygodny klucz krótkich ścinków | Dane z prawdziwego cięcia krzyżowego; przed metodą pomiar pozycji, niezależna weryfikacja etykiet. Jeśli brak nowych danych — jawny blok. |
 | S10bb10 | Rozszerzone pozyskanie danych | Pobrane pomocnicze PairingNet/Dunhuang/CUMCM 3/4; 0 nowych par spełniających S10d. |
 | S10bb11 | Transfer na nowych rozłącznych zbiorach pomocniczych | Oddzielne protokoły, bez przecieku klucza, bez strojenia P2–4/P5. Wyniki osobno dla ręcznego cięcia, degradacji i regularnych kafli. |
-| S10bb12 | Lokalne transformacje i globalne grupy | Test spójnych grup i kontekstu tekstowego, osobno ranking i geometria; nie zmieniać S10d. |
+| S10bb12 | Lokalne transformacje i globalne grupy | Audyt klucza wykonany; ruchy prostokątów i OCR bez przewagi. |
+| S10bb13 | Lokalna estymacja transformacji bez klucza | Predykcja przed porównaniem z referencjami; żadnych zmian bramki S10d. |
 | S10bc | Ślepy transfer P5: zamrożony old vs fused | ≥20 ścisłych par z ≥2 grup, niezależny przegląd; fused Top50 XY ≥30%, przewaga ≥10 p.p., Top12 nie gorsze, pełna regresja. Mały klucz = tylko eksploracja. |
 | S10d | Kontrolowana próba fizyczna | Niezależny klucz, fizyczne cięcie, zamrożone predykcje; 0 błędnych automatycznych akceptacji w pilocie. Szczegóły [GATE](docs/S10v/GATE.md). |
 | S11 | Generator kandydatów na nowych danych | Uzupełnić rzeczywiste etykiety, pomiar pokrycia ID+orientacja+XY przy stałym koszcie; uczenie tylko na rozłącznym materiale rozwojowym. |
@@ -48,7 +49,7 @@ S11–S14 to zatwierdzona kierunkowa kolejność, nie terminy ani obietnica osi�
 | S08e · zamknięty | Które grupy sprawdzać najpierw? | [Wyniki](docs/S08e/README.md). Główna metoda wybrała 0/6 mieszanych grup, wariant bez ważenia nadrukiem 4/6. Wszystkie powtarzały te same dwa obce styki. |
 | S08f · zamknięty | Czy podobieństwo zwiększa ryzyko pomieszania? | [Wyniki](docs/S08f/README.md). Brak obcych styków w 280 pulach DeepRec. Cztery na sztucznych formularzach tego samego wzoru. Znany błąd D2 powrócił 56/56 razy. |
 | S08g · zamknięty | Kiedy zostawić brzeg bez sąsiada? | [Wyniki](docs/S08g/README.md). Usunięto 4 z 6 różnych obcych styków. Lokalna ocena jasności ograniczyła straty na D2. Niewykryta podmiana w tabeli zmieniła liczbę. |
-| S08h · zamknięty | Kiedy obcy ścinek zastępuje brakujący fragment tego samego wzoru? | [Wyniki](docs/S08h/README.md). W próbie głównej 0 podmian. W próbie dodatkowej 13 po usunięciu obu sąsiadów odpowiednika i 0 po usunięciu dwóch odległych ścinków. |
+| S08h · zamkni��ty | Kiedy obcy ścinek zastępuje brakujący fragment tego samego wzoru? | [Wyniki](docs/S08h/README.md). W próbie głównej 0 podmian. W próbie dodatkowej 13 po usunięciu obu sąsiadów odpowiednika i 0 po usunięciu dwóch odległych ścinków. |
 | S08i · zamknięty | Czy ustawienie fizycznych pasków zgadza się z oryginałem? | [Wyniki](docs/S08i/README.md). 120 porównań z wzorcami, 25 stron ze zgodnością wszystkich styków, 7 z rozbieżnością, 88 bez pełnego rozstrzygnięcia. |
 | S08j · zamknięty | Czy szerokości fizycznych pasków wskazują początek strony? | [Wyniki](docs/S08j/README.md). Odrzucono regułę. 0/8 napraw i 9 regresji. Zachowujemy S08i. |
 | S08k · zamknięty | Czy ciągłość wierszy odróżnia brzeg strony od wewnętrznego połączenia? | [Wyniki](docs/S08k/README.md). Naprawa 1/8 bez strat w 104 poprawnych stronach. Na D074 obraz się pogorszył. |
@@ -151,7 +152,8 @@ S11–S14 to zatwierdzona kierunkowa kolejność, nie terminy ani obietnica osi�
 | S10bb9 · kontrola techniczna wykonana | Audyt prywatnego klucza | [Raport](docs/S10bb9/README.md): 8 masek, 128 kontrolowanych modyfikacji, 0 nowych par, 704/704; bez promocji. |
 | S10bb10 · pozyskano materiał pomocniczy | Pięć niezależnych kwerend | [Raport](docs/S10bb10/README.md): 439 rzeczywistych ścinków/fragmentów, 418 konkursowych obrazów, 202 pary plus 776 styków (odrębne klasy). |
 | S10bb11 · wykonany pomocniczo | Transfer bez ponownego strojenia | [Raport](docs/S10bb11/README.md): PairingNet Top5 153/404 wygląd, 6/404 kształt; Dunhuang fuzja 33,85% makro Recall@5; CUMCM top3 pula 252 i 210/388. 710/710; brak promocji. |
-| S10bb12 · kolejny | Weryfikacja lokalnych transformacji i globalne grupy | Oddzielne pary/położenia; hipotezy grup zamiast zamiany pojedynczych ścinków, kontekst tekstowy; bez zmiany S10d. |
+| S10bb12 · wykonany pomocniczo | Weryfikacja lokalnych transformacji i globalne ruchy | [Raport](docs/S10bb12/README.md): 195/202 diagnostyka similarity na rozłącznych indeksach, 1,26 px. Ruchy grup i OCR bez przewagi. 717/717; bez promocji. |
+| S10bb13 · kolejny | Lokalna estymacja bez klucza; komponenty grafu | Odkrywanie transformacji PairingNet bez korespondencji, ocena na zamrożonych pozytywach i kontrola konfliktów; grupy potwierdzonych styków. |
 | S10bc · kolejny | Ślepy transfer P5 | Uruchomić zamrożone old/fused, odsłonić i ocenić klucz po zapisie predykcji. |
 | S10d · następna bramka, oczekuje na skany | Fizyczna próba S10a | [Kryteria i procedura](docs/S10v/GATE.md); niezależny klucz, zamrożone predykcje przed oceną. |
 | S10 · walidacja fizyczna, wcześniej S09 | Czy wyniki utrzymują się na prawdziwych ścinkach krzyżowych z oryginałami i zweryfikowanym kluczem? | Wynik końcowy, czas od przygotowania do weryfikacji, decyzja produktowa. |

@@ -1,0 +1,98 @@
+{
+  "single": [
+    {
+      "cost": 32.25876906318082,
+      "accepted": 10,
+      "noop": 0,
+      "evaluations": 6000,
+      "kinds": {
+        "single": 6000,
+        "group": 0
+      }
+    },
+    {
+      "cost": 33.66383442265795,
+      "accepted": 11,
+      "noop": 0,
+      "evaluations": 6000,
+      "kinds": {
+        "single": 6000,
+        "group": 0
+      }
+    },
+    {
+      "cost": 33.76802832244009,
+      "accepted": 7,
+      "noop": 0,
+      "evaluations": 6000,
+      "kinds": {
+        "single": 6000,
+        "group": 0
+      }
+    }
+  ],
+  "group": [
+    {
+      "cost": 33.39742919389978,
+      "accepted": 0,
+      "noop": 203,
+      "evaluations": 6000,
+      "kinds": {
+        "single": 0,
+        "group": 6000
+      }
+    },
+    {
+      "cost": 34.198605664488014,
+      "accepted": 2,
+      "noop": 187,
+      "evaluations": 6000,
+      "kinds": {
+        "single": 0,
+        "group": 6000
+      }
+    },
+    {
+      "cost": 34.574880174291934,
+      "accepted": 1,
+      "noop": 190,
+      "evaluations": 6000,
+      "kinds": {
+        "single": 0,
+        "group": 6000
+      }
+    }
+  ],
+  "mixed": [
+    {
+      "cost": 33.287690631808275,
+      "accepted": 1,
+      "noop": 101,
+      "evaluations": 6000,
+      "kinds": {
+        "single": 2997,
+        "group": 3003
+      }
+    },
+    {
+      "cost": 34.00651416122004,
+      "accepted": 6,
+      "noop": 89,
+      "evaluations": 6000,
+      "kinds": {
+        "single": 3020,
+        "group": 2980
+      }
+    },
+    {
+      "cost": 34.59455337690632,
+      "accepted": 1,
+      "noop": 105,
+      "evaluations": 6000,
+      "kinds": {
+        "single": 3029,
+        "group": 2971
+      }
+    }
+  ]
+}

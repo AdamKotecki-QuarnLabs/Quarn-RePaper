@@ -1,0 +1,20 @@
+.............................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................../workspace/scratch/487374c68de1/current/search_s10an.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmptpth4sci/pieces.csv' mode='r' encoding='UTF-8'>
+  for r in csv.DictReader((folder/'pieces.csv').open()):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+rank 0 0.0
+elapsed 0.013978332999613485
+/workspace/scratch/487374c68de1/current/matrix_s10ar.py:16: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmptpth4sci/pieces.csv' mode='r' encoding='UTF-8'>
+  for r in csv.DictReader((folder/'pieces.csv').open()):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+resume 0 of 8 workers 1
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/multiprocessing/popen_fork.py:66: DeprecationWarning: This process (pid=8) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  self.pid = os.fork()
+rank 0 0.0
+elapsed 0.030514755999320187
+resume 8 of 8 workers 1
+elapsed 0.006428021999454359
+..............................................................................................................
+----------------------------------------------------------------------
+Ran 717 tests in 13.885s
+
+OK

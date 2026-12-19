@@ -1,0 +1,155 @@
+{
+  "single": [
+    {
+      "cost": 29.377995642701524,
+      "accepted": 19,
+      "noop": 0,
+      "evaluations": 6000,
+      "kinds": {
+        "single": 6000,
+        "group": 0
+      }
+    },
+    {
+      "cost": 29.73289760348584,
+      "accepted": 14,
+      "noop": 0,
+      "evaluations": 6000,
+      "kinds": {
+        "single": 6000,
+        "group": 0
+      }
+    },
+    {
+      "cost": 32.18838779956427,
+      "accepted": 14,
+      "noop": 0,
+      "evaluations": 6000,
+      "kinds": {
+        "single": 6000,
+        "group": 0
+      }
+    }
+  ],
+  "group": [
+    {
+      "cost": 30.099193899782136,
+      "accepted": 2,
+      "noop": 203,
+      "evaluations": 6000,
+      "kinds": {
+        "single": 0,
+        "group": 6000
+      }
+    },
+    {
+      "cost": 30.368572984749456,
+      "accepted": 0,
+      "noop": 187,
+      "evaluations": 6000,
+      "kinds": {
+        "single": 0,
+        "group": 6000
+      }
+    },
+    {
+      "cost": 32.92058823529412,
+      "accepted": 0,
+      "noop": 190,
+      "evaluations": 6000,
+      "kinds": {
+        "single": 0,
+        "group": 6000
+      }
+    }
+  ],
+  "mixed": [
+    {
+      "cost": 29.754640522875818,
+      "accepted": 11,
+      "noop": 101,
+      "evaluations": 6000,
+      "kinds": {
+        "single": 2997,
+        "group": 3003
+      }
+    },
+    {
+      "cost": 29.91309368191721,
+      "accepted": 14,
+      "noop": 89,
+      "evaluations": 6000,
+      "kinds": {
+        "single": 3020,
+        "group": 2980
+      }
+    },
+    {
+      "cost": 32.318779956427015,
+      "accepted": 9,
+      "noop": 105,
+      "evaluations": 6000,
+      "kinds": {
+        "single": 3029,
+        "group": 2971
+      }
+    }
+  ],
+  "ocr": {
+    "single": [
+      {
+        "score": 732.95174186,
+        "chars": 1174,
+        "words": 292
+      },
+      {
+        "score": 743.47697242,
+        "chars": 1141,
+        "words": 291
+      },
+      {
+        "score": 714.1317626200002,
+        "chars": 1152,
+        "words": 290
+      }
+    ],
+    "group": [
+      {
+        "score": 736.7201563399996,
+        "chars": 1093,
+        "words": 316
+      },
+      {
+        "score": 808.7667802800007,
+        "chars": 1213,
+        "words": 305
+      },
+      {
+        "score": 692.4399814399998,
+        "chars": 1183,
+        "words": 277
+      }
+    ],
+    "mixed": [
+      {
+        "score": 763.9975222899997,
+        "chars": 1181,
+        "words": 294
+      },
+      {
+        "score": 725.2673634300003,
+        "chars": 1140,
+        "words": 292
+      },
+      {
+        "score": 685.6294702700003,
+        "chars": 1119,
+        "words": 276
+      }
+    ]
+  },
+  "ocr_selected": [
+    "group",
+    1
+  ]
+}

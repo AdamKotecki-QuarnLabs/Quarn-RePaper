@@ -1,0 +1,5137 @@
+{
+  "source_sha256": "6eace4e695749492dc18eb62667655657b43edb689c506cdcb7878f97c3bbfb2",
+  "strict_disjoint_indices": true,
+  "pairs": 202,
+  "fit_count": 41990,
+  "test_count": 13677,
+  "summary": {
+    "rigid": {
+      "scale": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "train_median": [
+        0.6720572717290583,
+        0.9858529216338658,
+        1.1341898956365823,
+        1.3863824775835747,
+        4.611662270390111
+      ],
+      "test_median": [
+        0.601277493860587,
+        1.1208908437601,
+        1.3484511736362272,
+        1.6652779688223116,
+        5.759346729063899
+      ],
+      "test_p90": [
+        1.3963351339291183,
+        2.0577879293629375,
+        2.4786967846127657,
+        3.086052639151468,
+        8.95193508670256
+      ],
+      "collision": [
+        1.0844222740335087e-05,
+        0.0018174271065887343,
+        0.0030012990697466067,
+        0.004641896603247335,
+        0.04129328675577157
+      ],
+      "valid": 201,
+      "invalid": 1,
+      "passes": 194,
+      "residual_pass": 194,
+      "collision_pass": 199
+    },
+    "similarity": {
+      "scale": [
+        0.9496084156780044,
+        0.9969033916125348,
+        1.0003737055076436,
+        1.0056895162317532,
+        1.0489346132365456
+      ],
+      "train_median": [
+        0.6090009463218495,
+        0.8965568327542363,
+        1.0315911912345406,
+        1.231514127436974,
+        2.52853808613539
+      ],
+      "test_median": [
+        0.6266813184490778,
+        1.0425686964028045,
+        1.2631995157317057,
+        1.5494842953646788,
+        3.564888346507804
+      ],
+      "test_p90": [
+        1.301089272926343,
+        1.8973568070635312,
+        2.314599057453878,
+        3.01690999338679,
+        9.158511597969284
+      ],
+      "collision": [
+        0.00023111677851726285,
+        0.0020403969242191594,
+        0.003066505863154243,
+        0.004722007863491915,
+        0.04497097770406764
+      ],
+      "valid": 201,
+      "invalid": 1,
+      "passes": 195,
+      "residual_pass": 197,
+      "collision_pass": 199
+    }
+  },
+  "rows": [
+    {
+      "pair_ordinal": 0,
+      "fit_count": 227,
+      "test_count": 57,
+      "unique_source_indices": 284,
+      "unique_target_indices": 148,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.0854996158671526,
+        "test_median": 1.047710698421145,
+        "test_p90": 3.086052639151468,
+        "collision": 0.0034100529309840097,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 0.9990720276072094,
+        "train_median": 1.0636599872895178,
+        "test_median": 1.044141918928117,
+        "test_p90": 3.0103297872490393,
+        "collision": 0.0034258768424966965,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 1,
+      "fit_count": 294,
+      "test_count": 80,
+      "unique_source_indices": 374,
+      "unique_target_indices": 197,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.0291030694981733,
+        "test_median": 1.2334229208327572,
+        "test_p90": 2.134982760328803,
+        "collision": 0.00702413929560744,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 0.9957869636623017,
+        "train_median": 0.9134870213458431,
+        "test_median": 1.0425686964028045,
+        "test_p90": 2.0964437203238155,
+        "collision": 0.006435193474978031,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 2,
+      "fit_count": 303,
+      "test_count": 84,
+      "unique_source_indices": 387,
+      "unique_target_indices": 288,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 0.7627274649015907,
+        "test_median": 0.9167337578658334,
+        "test_p90": 1.5192414632179432,
+        "collision": 0.0026443696679242716,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 0.9973340540911216,
+        "train_median": 0.6249707861005991,
+        "test_median": 0.815807042583057,
+        "test_p90": 1.5354588827118711,
+        "collision": 0.0026375718024540295,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 3,
+      "fit_count": 128,
+      "test_count": 33,
+      "unique_source_indices": 161,
+      "unique_target_indices": 99,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.1728252899819682,
+        "test_median": 1.8169649792692444,
+        "test_p90": 3.109584531873043,
+        "collision": 0.0011827321111768185,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 1.005090274357801,
+        "train_median": 1.1013920381943048,
+        "test_median": 1.7607787880687633,
+        "test_p90": 2.710300492597053,
+        "collision": 0.0012566528681253696,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 4,
+      "fit_count": 341,
+      "test_count": 98,
+      "unique_source_indices": 439,
+      "unique_target_indices": 302,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.0246432885589816,
+        "test_median": 1.4981196848383491,
+        "test_p90": 2.9793394249793947,
+        "collision": 0.003100210458151206,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 1.0013145260308973,
+        "train_median": 1.0429765998378433,
+        "test_median": 1.4920470661622192,
+        "test_p90": 2.9920985991989344,
+        "collision": 0.003181155900922778,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 5,
+      "fit_count": 325,
+      "test_count": 96,
+      "unique_source_indices": 421,
+      "unique_target_indices": 269,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.587253512991954,
+        "test_median": 1.7958702699396987,
+        "test_p90": 5.164175784656567,
+        "collision": 0.0036696929593906576,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 0.9989757175379014,
+        "train_median": 1.5791037681187703,
+        "test_median": 1.7615431535706425,
+        "test_p90": 5.236274913188565,
+        "collision": 0.003687030091482267,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 6,
+      "fit_count": 159,
+      "test_count": 50,
+      "unique_source_indices": 209,
+      "unique_target_indices": 106,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.664751189397154,
+        "test_median": 2.956345862030072,
+        "test_p90": 8.3959511392491,
+        "collision": 0.0073788518200884785,
+        "diagnostic_pass": false
+      },
+      "similarity": {
+        "scale": 0.9777874211040236,
+        "train_median": 1.2434011842016393,
+        "test_median": 1.9493526209146457,
+        "test_p90": 9.158511597969284,
+        "collision": 0.005952330409530522,
+        "diagnostic_pass": false
+      }
+    },
+    {
+      "pair_ordinal": 7,
+      "fit_count": 242,
+      "test_count": 65,
+      "unique_source_indices": 307,
+      "unique_target_indices": 173,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.1850604945413439,
+        "test_median": 1.3106379308348048,
+        "test_p90": 2.0028911240881917,
+        "collision": 0.004669334858014103,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 1.0007415944852518,
+        "train_median": 1.1915892736071525,
+        "test_median": 1.3100870454930786,
+        "test_p90": 2.030934097074351,
+        "collision": 0.004574042309891366,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 8,
+      "fit_count": 68,
+      "test_count": 19,
+      "unique_source_indices": 87,
+      "unique_target_indices": 45,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.020620178124413,
+        "test_median": 1.9904403251059148,
+        "test_p90": 2.529219287906288,
+        "collision": 0.00116093785567949,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 0.9802947808649606,
+        "train_median": 0.9095005866913013,
+        "test_median": 1.8930254678398006,
+        "test_p90": 2.7562321322212853,
+        "collision": 0.001206464830412019,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 9,
+      "fit_count": 179,
+      "test_count": 59,
+      "unique_source_indices": 238,
+      "unique_target_indices": 117,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.2912792113872449,
+        "test_median": 1.2413573079973312,
+        "test_p90": 2.0755510824085714,
+        "collision": 0.0021929824561403508,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 0.9927730579224482,
+        "train_median": 1.2686090058694186,
+        "test_median": 1.169618823818235,
+        "test_p90": 2.4046300648108887,
+        "collision": 0.002456800117489274,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 10,
+      "fit_count": 191,
+      "test_count": 55,
+      "unique_source_indices": 246,
+      "unique_target_indices": 151,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 0.8550524470160802,
+        "test_median": 1.0708696724888904,
+        "test_p90": 2.3227735029435297,
+        "collision": 0.002573740205134739,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 0.9995980002728787,
+        "train_median": 0.8671851304863587,
+        "test_median": 1.080003686302528,
+        "test_p90": 2.3509642089404337,
+        "collision": 0.0025503076626758586,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 11,
+      "fit_count": 239,
+      "test_count": 72,
+      "unique_source_indices": 311,
+      "unique_target_indices": 167,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.7006151975338193,
+        "test_median": 1.4160909753770154,
+        "test_p90": 3.2098632386066845,
+        "collision": 0.001443907338815996,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 1.0035634532936712,
+        "train_median": 1.660107857449341,
+        "test_median": 1.293529799437385,
+        "test_p90": 2.8326045059599867,
+        "collision": 0.0014804216482908875,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 12,
+      "fit_count": 101,
+      "test_count": 33,
+      "unique_source_indices": 134,
+      "unique_target_indices": 65,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.0230176242122528,
+        "test_median": 1.475921937217325,
+        "test_p90": 3.2826160695429936,
+        "collision": 0.0014076185180036146,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 0.9999028854126861,
+        "train_median": 1.0228129314177987,
+        "test_median": 1.488163923424943,
+        "test_p90": 3.293007140899355,
+        "collision": 0.001407891958418492,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 13,
+      "fit_count": 289,
+      "test_count": 85,
+      "unique_source_indices": 374,
+      "unique_target_indices": 249,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 0.890904042579678,
+        "test_median": 1.0244762644050842,
+        "test_p90": 1.9766245455606744,
+        "collision": 0.0023554376657824935,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 0.9934916322640216,
+        "train_median": 0.6620226168278929,
+        "test_median": 0.7071006596018595,
+        "test_p90": 1.6691550467182505,
+        "collision": 0.002369584438549956,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 14,
+      "fit_count": 225,
+      "test_count": 69,
+      "unique_source_indices": 294,
+      "unique_target_indices": 178,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.8955565317188015,
+        "test_median": 2.227504126745592,
+        "test_p90": 2.873190202002075,
+        "collision": 0.0010759045837412402,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 1.008024731514397,
+        "train_median": 1.7284877601856912,
+        "test_median": 1.9202078503081548,
+        "test_p90": 3.2888800323883034,
+        "collision": 0.0009729904457646482,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 15,
+      "fit_count": 355,
+      "test_count": 122,
+      "unique_source_indices": 477,
+      "unique_target_indices": 215,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.3355517113658413,
+        "test_median": 1.4946043470034094,
+        "test_p90": 2.8002721750884056,
+        "collision": 0.0022347091285352953,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 1.001131882665317,
+        "train_median": 1.3497089427123423,
+        "test_median": 1.4761069640004223,
+        "test_p90": 2.9402353232313048,
+        "collision": 0.0023209358473212233,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 16,
+      "fit_count": 439,
+      "test_count": 128,
+      "unique_source_indices": 567,
+      "unique_target_indices": 370,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.5103953015772715,
+        "test_median": 2.029058141332219,
+        "test_p90": 3.3624729405620153,
+        "collision": 0.009022250570823743,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 1.0015280009423726,
+        "train_median": 1.4512878128698208,
+        "test_median": 2.048401265673692,
+        "test_p90": 3.3935675552589557,
+        "collision": 0.008847286841967882,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 17,
+      "fit_count": 248,
+      "test_count": 77,
+      "unique_source_indices": 325,
+      "unique_target_indices": 167,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.7213692879100289,
+        "test_median": 2.553260828854442,
+        "test_p90": 3.32618849680872,
+        "collision": 0.006348761758046822,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 1.0138518564704346,
+        "train_median": 1.156168057888306,
+        "test_median": 1.9119627714110092,
+        "test_p90": 3.6023159091916614,
+        "collision": 0.006862264547300609,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 18,
+      "fit_count": 128,
+      "test_count": 33,
+      "unique_source_indices": 161,
+      "unique_target_indices": 99,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 2.890274889008505,
+        "test_median": 2.449720758082019,
+        "test_p90": 3.5279615319775535,
+        "collision": 0.00010843634786380394,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 1.0159750523045683,
+        "train_median": 2.497525602547534,
+        "test_median": 1.264787987866242,
+        "test_p90": 2.9984362727040765,
+        "collision": 0.00023111677851726285,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 19,
+      "fit_count": 161,
+      "test_count": 63,
+      "unique_source_indices": 224,
+      "unique_target_indices": 135,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.7245785504097983,
+        "test_median": 2.093702692921091,
+        "test_p90": 5.315975988442318,
+        "collision": 0.001474328259186908,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 0.9943855954339568,
+        "train_median": 1.5923047608976129,
+        "test_median": 2.229684980652087,
+        "test_p90": 5.475979493118042,
+        "collision": 0.001584212660150993,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 20,
+      "fit_count": 295,
+      "test_count": 85,
+      "unique_source_indices": 380,
+      "unique_target_indices": 237,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.3587439756653552,
+        "test_median": 1.6864610708573196,
+        "test_p90": 3.65776565473895,
+        "collision": 0.00465633573070364,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 1.0032454857380264,
+        "train_median": 1.395088330593826,
+        "test_median": 1.8979202881335937,
+        "test_p90": 3.3234528697853865,
+        "collision": 0.004626677541336102,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 21,
+      "fit_count": 336,
+      "test_count": 102,
+      "unique_source_indices": 438,
+      "unique_target_indices": 270,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.5279174801860838,
+        "test_median": 1.8952535472383787,
+        "test_p90": 3.2550274968852877,
+        "collision": 0.006262266101364815,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 1.00208041951388,
+        "train_median": 1.5168649881207308,
+        "test_median": 1.8063963354377033,
+        "test_p90": 3.236706340513014,
+        "collision": 0.006382118084166055,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 22,
+      "fit_count": 100,
+      "test_count": 36,
+      "unique_source_indices": 136,
+      "unique_target_indices": 88,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.8534183295041537,
+        "test_median": 1.4576275588938028,
+        "test_p90": 2.1175782492913617,
+        "collision": 0.0008399347815346102,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 0.9779183692219253,
+        "train_median": 0.9711935868095083,
+        "test_median": 1.1804668690371196,
+        "test_p90": 2.9604315559163905,
+        "collision": 0.001910439895255192,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 23,
+      "fit_count": 395,
+      "test_count": 106,
+      "unique_source_indices": 501,
+      "unique_target_indices": 309,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.27608290753483,
+        "test_median": 1.2535588544103424,
+        "test_p90": 2.674450286353003,
+        "collision": 0.006540321188050423,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 1.0069234541146088,
+        "train_median": 1.256212299508084,
+        "test_median": 1.1122582267771859,
+        "test_p90": 2.0622656803904897,
+        "collision": 0.008579630419368638,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 24,
+      "fit_count": 275,
+      "test_count": 79,
+      "unique_source_indices": 354,
+      "unique_target_indices": 244,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.1295806730452638,
+        "test_median": 1.2599382154902792,
+        "test_p90": 4.51101712127502,
+        "collision": 0.0025184579288374197,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 0.998672043082834,
+        "train_median": 1.1152947608952355,
+        "test_median": 1.2631995157317057,
+        "test_p90": 4.391691228826358,
+        "collision": 0.002421594162343673,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 25,
+      "fit_count": 62,
+      "test_count": 29,
+      "unique_source_indices": 91,
+      "unique_target_indices": 56,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 0.815276838857462,
+        "test_median": 1.689701754876749,
+        "test_p90": 4.629482838594071,
+        "collision": 0.0013187175471853622,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 1.0207940755244929,
+        "train_median": 0.824612463285521,
+        "test_median": 2.4211159773211826,
+        "test_p90": 3.553508029334169,
+        "collision": 0.001371000488891859,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 26,
+      "fit_count": 321,
+      "test_count": 97,
+      "unique_source_indices": 418,
+      "unique_target_indices": 214,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 2.122393254989595,
+        "test_median": 2.3882890311763547,
+        "test_p90": 3.623674759173981,
+        "collision": 0.0014915204301471266,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 1.010565846532267,
+        "train_median": 1.929554989780685,
+        "test_median": 2.4573198247773305,
+        "test_p90": 3.695964375446045,
+        "collision": 0.002163695792392841,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 27,
+      "fit_count": 175,
+      "test_count": 41,
+      "unique_source_indices": 216,
+      "unique_target_indices": 130,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 3.0151386716399857,
+        "test_median": 3.626185390200254,
+        "test_p90": 5.456214059588838,
+        "collision": 1.0844222740335087e-05,
+        "diagnostic_pass": false
+      },
+      "similarity": {
+        "scale": 1.0162465196148585,
+        "train_median": 2.52853808613539,
+        "test_median": 3.564888346507804,
+        "test_p90": 4.544150381392736,
+        "collision": 0.0002625066414396204,
+        "diagnostic_pass": false
+      }
+    },
+    {
+      "pair_ordinal": 28,
+      "fit_count": 294,
+      "test_count": 66,
+      "unique_source_indices": 360,
+      "unique_target_indices": 199,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.6037310773949616,
+        "test_median": 2.437540979492828,
+        "test_p90": 4.254577380200647,
+        "collision": 0.001745919861193949,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 1.0003314716846483,
+        "train_median": 1.602984650087994,
+        "test_median": 2.4928683412726675,
+        "test_p90": 4.287010720633987,
+        "collision": 0.001756764083934284,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 29,
+      "fit_count": 191,
+      "test_count": 45,
+      "unique_source_indices": 236,
+      "unique_target_indices": 142,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.0053778794047905,
+        "test_median": 1.2778167714273982,
+        "test_p90": 4.630559506808808,
+        "collision": 0.0026478719676025077,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 1.009817551730195,
+        "train_median": 1.1459454452723117,
+        "test_median": 1.5416699051490244,
+        "test_p90": 3.552611384321965,
+        "collision": 0.002914851720175242,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 30,
+      "fit_count": 293,
+      "test_count": 82,
+      "unique_source_indices": 375,
+      "unique_target_indices": 210,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 2.2539213284202453,
+        "test_median": 1.922227231435584,
+        "test_p90": 6.880465069834416,
+        "collision": 0.0010513609283127603,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 1.0241879998997523,
+        "train_median": 1.863355839705548,
+        "test_median": 1.9184955120812726,
+        "test_p90": 3.663508377198758,
+        "collision": 0.00208974209207845,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 31,
+      "fit_count": 414,
+      "test_count": 118,
+      "unique_source_indices": 532,
+      "unique_target_indices": 298,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 2.8855902470354255,
+        "test_median": 2.5470777907936033,
+        "test_p90": 3.709266358608764,
+        "collision": 0.0008579590324562002,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 0.9905078512009653,
+        "train_median": 2.0808288650566094,
+        "test_median": 2.5279247463563532,
+        "test_p90": 3.82885655485972,
+        "collision": 0.0010626992561105207,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 32,
+      "fit_count": 431,
+      "test_count": 126,
+      "unique_source_indices": 557,
+      "unique_target_indices": 307,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.9532145008055541,
+        "test_median": 2.3209459876673217,
+        "test_p90": 3.9252011160108893,
+        "collision": 0.0022242797696965825,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 0.9961095007445527,
+        "train_median": 2.0193389650233673,
+        "test_median": 2.430217745275846,
+        "test_p90": 3.86726727813595,
+        "collision": 0.002298777178251014,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 33,
+      "fit_count": 270,
+      "test_count": 74,
+      "unique_source_indices": 344,
+      "unique_target_indices": 196,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.469426336609236,
+        "test_median": 1.678007024252834,
+        "test_p90": 2.54826733835316,
+        "collision": 0.0019438563189019494,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 1.0054006649022673,
+        "train_median": 1.3064380315259587,
+        "test_median": 1.6123268507810995,
+        "test_p90": 2.851286367621516,
+        "collision": 0.0020403969242191594,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 34,
+      "fit_count": 332,
+      "test_count": 106,
+      "unique_source_indices": 438,
+      "unique_target_indices": 315,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.0483679088711704,
+        "test_median": 1.4814234304455463,
+        "test_p90": 3.1437194718965165,
+        "collision": 0.009039453970367903,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 1.0057991317340944,
+        "train_median": 0.8818103184614703,
+        "test_median": 1.1481106205011216,
+        "test_p90": 2.668949327729444,
+        "collision": 0.008738047000586925,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 35,
+      "fit_count": 293,
+      "test_count": 76,
+      "unique_source_indices": 369,
+      "unique_target_indices": 179,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.5975103239205586,
+        "test_median": 1.5391394528353466,
+        "test_p90": 3.3359324203142604,
+        "collision": 0.0026469119360745795,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 1.0012815604028908,
+        "train_median": 1.6256868221208889,
+        "test_median": 1.5182460927187016,
+        "test_p90": 3.1956757379946175,
+        "collision": 0.0026469119360745795,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 36,
+      "fit_count": 254,
+      "test_count": 76,
+      "unique_source_indices": 330,
+      "unique_target_indices": 237,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 4.611662270390111,
+        "test_median": 5.759346729063899,
+        "test_p90": 8.95193508670256,
+        "collision": 0.04129328675577157,
+        "diagnostic_pass": false
+      },
+      "similarity": {
+        "scale": 0.9496084156780044,
+        "train_median": 1.1212547496071563,
+        "test_median": 1.7416854974149287,
+        "test_p90": 4.566031733409228,
+        "collision": 0.04497097770406764,
+        "diagnostic_pass": false
+      }
+    },
+    {
+      "pair_ordinal": 37,
+      "fit_count": 238,
+      "test_count": 77,
+      "unique_source_indices": 315,
+      "unique_target_indices": 167,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.1118302200416692,
+        "test_median": 1.4540148385314815,
+        "test_p90": 2.381007407794266,
+        "collision": 0.002298598949211909,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 0.9992817517931999,
+        "train_median": 1.1180780847242446,
+        "test_median": 1.4563471391006073,
+        "test_p90": 2.496432415964949,
+        "collision": 0.0022653662734744523,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 38,
+      "fit_count": 197,
+      "test_count": 77,
+      "unique_source_indices": 274,
+      "unique_target_indices": 136,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 4.232064355093133,
+        "test_median": 5.037602077680338,
+        "test_p90": 8.699337644116742,
+        "collision": 0.02191098779977956,
+        "diagnostic_pass": false
+      },
+      "similarity": {
+        "scale": 1.0489346132365456,
+        "train_median": 1.7040074208307892,
+        "test_median": 2.9670725105431655,
+        "test_p90": 5.9882181880740815,
+        "collision": 0.022804150355364677,
+        "diagnostic_pass": false
+      }
+    },
+    {
+      "pair_ordinal": 39,
+      "fit_count": 284,
+      "test_count": 88,
+      "unique_source_indices": 372,
+      "unique_target_indices": 257,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 3.4403490270138084,
+        "test_median": 4.098420114061218,
+        "test_p90": 5.578792939468823,
+        "collision": 0.006351761104804058,
+        "diagnostic_pass": false
+      },
+      "similarity": {
+        "scale": 0.972504493956302,
+        "train_median": 2.1099701932891914,
+        "test_median": 1.9795604397301672,
+        "test_p90": 3.378040156420636,
+        "collision": 0.007630735625907138,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 40,
+      "fit_count": 294,
+      "test_count": 74,
+      "unique_source_indices": 368,
+      "unique_target_indices": 230,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.142001708539302,
+        "test_median": 1.2803863178524804,
+        "test_p90": 2.9627035299781204,
+        "collision": 0.0036343339121806,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 0.9976053360275352,
+        "train_median": 1.0799679373602853,
+        "test_median": 1.4108330697642186,
+        "test_p90": 3.1109959528329214,
+        "collision": 0.003696353262217812,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 41,
+      "fit_count": 385,
+      "test_count": 111,
+      "unique_source_indices": 496,
+      "unique_target_indices": 265,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.4367784415149383,
+        "test_median": 2.0229864538546853,
+        "test_p90": 3.2883951820777426,
+        "collision": 0.00249758520767214,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 0.9986444501919226,
+        "train_median": 1.4510821961538667,
+        "test_median": 1.9411522864891526,
+        "test_p90": 3.170199983875668,
+        "collision": 0.0024837863943700843,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 42,
+      "fit_count": 181,
+      "test_count": 58,
+      "unique_source_indices": 239,
+      "unique_target_indices": 113,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 2.344747520951631,
+        "test_median": 2.309666411291095,
+        "test_p90": 3.217523923274944,
+        "collision": 0.0014977246106876092,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 0.9868115758901609,
+        "train_median": 1.930597438008099,
+        "test_median": 2.2315289070366604,
+        "test_p90": 3.9926205660061607,
+        "collision": 0.0019393613548647248,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 43,
+      "fit_count": 419,
+      "test_count": 130,
+      "unique_source_indices": 549,
+      "unique_target_indices": 355,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.3242541201089502,
+        "test_median": 1.4547438827826453,
+        "test_p90": 2.7140403046736523,
+        "collision": 0.005835797193136483,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 0.9966306454539136,
+        "train_median": 1.2538575481128704,
+        "test_median": 1.4812401116299525,
+        "test_p90": 2.6164916508517537,
+        "collision": 0.005732508747240262,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 44,
+      "fit_count": 218,
+      "test_count": 56,
+      "unique_source_indices": 274,
+      "unique_target_indices": 147,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.831374021206591,
+        "test_median": 1.7221342072391153,
+        "test_p90": 2.9469691847240256,
+        "collision": 0.0017390309478862765,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 1.0056895162317532,
+        "train_median": 1.6916154762189781,
+        "test_median": 1.4278072844666192,
+        "test_p90": 3.31944645506743,
+        "collision": 0.0018191178994336709,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 45,
+      "fit_count": 420,
+      "test_count": 103,
+      "unique_source_indices": 523,
+      "unique_target_indices": 339,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.3648553296951946,
+        "test_median": 0.9584170493322137,
+        "test_p90": 2.5382254872286443,
+        "collision": 0.006892379491389928,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 0.9991997072238851,
+        "train_median": 1.4289537605599132,
+        "test_median": 1.0213801817648158,
+        "test_p90": 2.445705462326333,
+        "collision": 0.006968001209947497,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 46,
+      "fit_count": 38,
+      "test_count": 28,
+      "unique_source_indices": 66,
+      "unique_target_indices": 27,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 0.8568603867032987,
+        "test_median": 1.0070620445891598,
+        "test_p90": 1.9552978361776334,
+        "collision": 0.0011845758744539105,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 1.0068481624324164,
+        "train_median": 0.8567978895782123,
+        "test_median": 1.0636433280376032,
+        "test_p90": 1.682885589382858,
+        "collision": 0.0009254652184381152,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 47,
+      "fit_count": 147,
+      "test_count": 61,
+      "unique_source_indices": 208,
+      "unique_target_indices": 109,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.068344148032238,
+        "test_median": 1.4162178885040262,
+        "test_p90": 2.102120133010072,
+        "collision": 0.003893131403880297,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 0.9916316805933008,
+        "train_median": 0.8965568327542363,
+        "test_median": 1.379462417982366,
+        "test_p90": 1.886419258132254,
+        "collision": 0.004128430554664271,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 48,
+      "fit_count": 182,
+      "test_count": 61,
+      "unique_source_indices": 243,
+      "unique_target_indices": 153,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.9453149911034013,
+        "test_median": 1.6608302427666553,
+        "test_p90": 2.6157308176172878,
+        "collision": 0.0018174271065887343,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 1.007433194839679,
+        "train_median": 1.7945306034026833,
+        "test_median": 1.6089216739501775,
+        "test_p90": 3.2242203701349164,
+        "collision": 0.0014359917879219629,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 49,
+      "fit_count": 206,
+      "test_count": 58,
+      "unique_source_indices": 264,
+      "unique_target_indices": 144,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.1743106640103564,
+        "test_median": 1.4709203490342144,
+        "test_p90": 2.81306946757131,
+        "collision": 0.0023503860285914047,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 0.9968159420762681,
+        "train_median": 1.0871073146810044,
+        "test_median": 1.3311176170177803,
+        "test_p90": 2.96469088324957,
+        "collision": 0.002261130862948693,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 50,
+      "fit_count": 116,
+      "test_count": 39,
+      "unique_source_indices": 155,
+      "unique_target_indices": 75,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.1912999578764645,
+        "test_median": 2.074808588395546,
+        "test_p90": 2.953770610914424,
+        "collision": 0.001277401735504427,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 0.9990682831905372,
+        "train_median": 1.1840261057385961,
+        "test_median": 2.1360964586821845,
+        "test_p90": 3.019291756446146,
+        "collision": 0.001350815628349509,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 51,
+      "fit_count": 437,
+      "test_count": 97,
+      "unique_source_indices": 534,
+      "unique_target_indices": 256,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.070764899437387,
+        "test_median": 1.445200764842734,
+        "test_p90": 2.64844691565391,
+        "collision": 0.005878324392192672,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 0.9995403981802214,
+        "train_median": 1.0767092932106521,
+        "test_median": 1.5077352089401375,
+        "test_p90": 2.574048780221852,
+        "collision": 0.005864056614541719,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 52,
+      "fit_count": 216,
+      "test_count": 65,
+      "unique_source_indices": 281,
+      "unique_target_indices": 119,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.1287036549465337,
+        "test_median": 1.1265819390383829,
+        "test_p90": 2.211288745863634,
+        "collision": 0.0028360126602112123,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 1.0025399104214687,
+        "train_median": 1.0688611715037901,
+        "test_median": 1.024628262989902,
+        "test_p90": 2.0316461261272463,
+        "collision": 0.00294569270784369,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 53,
+      "fit_count": 187,
+      "test_count": 54,
+      "unique_source_indices": 241,
+      "unique_target_indices": 102,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.3786104672447856,
+        "test_median": 1.5529411669303383,
+        "test_p90": 2.7465526292137543,
+        "collision": 0.0018129167275027984,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 0.9806619149697315,
+        "train_median": 1.0130322585525842,
+        "test_median": 0.9184164066571532,
+        "test_p90": 1.8642367668165252,
+        "collision": 0.001910254538375432,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 54,
+      "fit_count": 218,
+      "test_count": 58,
+      "unique_source_indices": 276,
+      "unique_target_indices": 194,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 0.8279038363178117,
+        "test_median": 0.826153213940567,
+        "test_p90": 1.3963351339291183,
+        "collision": 0.004969658924461185,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 1.0019231089646918,
+        "train_median": 0.8596838237963105,
+        "test_median": 0.8514713318314491,
+        "test_p90": 1.3077775455245184,
+        "collision": 0.004967970055413796,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 55,
+      "fit_count": 161,
+      "test_count": 46,
+      "unique_source_indices": 207,
+      "unique_target_indices": 102,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.2102019022359591,
+        "test_median": 1.1280281786939914,
+        "test_p90": 2.0564054683161417,
+        "collision": 0.0017868273426137544,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 1.0002059940419206,
+        "train_median": 1.2129990511204694,
+        "test_median": 1.1459468399713126,
+        "test_p90": 2.067544139286923,
+        "collision": 0.0017660502804903388,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 56,
+      "fit_count": 152,
+      "test_count": 42,
+      "unique_source_indices": 194,
+      "unique_target_indices": 91,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.0003209825261332,
+        "test_median": 0.9553574135771974,
+        "test_p90": 2.0073397024683346,
+        "collision": 0.002223714648160585,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 0.9990144347568717,
+        "train_median": 1.0183038235647186,
+        "test_median": 0.947596382248793,
+        "test_p90": 2.0357648034148674,
+        "collision": 0.0021789418700097008,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 57,
+      "fit_count": 167,
+      "test_count": 55,
+      "unique_source_indices": 222,
+      "unique_target_indices": 110,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.1178845314319026,
+        "test_median": 1.8317059242992177,
+        "test_p90": 3.3574977751476363,
+        "collision": 0.0019860115706761073,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 1.0098737446255133,
+        "train_median": 1.117777384931663,
+        "test_median": 1.5494842953646788,
+        "test_p90": 2.3269959134634277,
+        "collision": 0.0023199057358546703,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 58,
+      "fit_count": 182,
+      "test_count": 67,
+      "unique_source_indices": 249,
+      "unique_target_indices": 132,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.2410177860674905,
+        "test_median": 1.904898534956977,
+        "test_p90": 3.3676030504477663,
+        "collision": 0.004528191644756062,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 0.9984776652837513,
+        "train_median": 1.2470129466937228,
+        "test_median": 1.9880424290688128,
+        "test_p90": 3.514837524049926,
+        "collision": 0.004479217272259323,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 59,
+      "fit_count": 116,
+      "test_count": 36,
+      "unique_source_indices": 152,
+      "unique_target_indices": 80,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.012045666238319,
+        "test_median": 1.4855123078840398,
+        "test_p90": 2.7132285603751454,
+        "collision": 0.0033275409472399895,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 1.0076717412256841,
+        "train_median": 0.9735822951600641,
+        "test_median": 1.693280234070111,
+        "test_p90": 3.01690999338679,
+        "collision": 0.003859656054932939,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 60,
+      "fit_count": 260,
+      "test_count": 84,
+      "unique_source_indices": 344,
+      "unique_target_indices": 178,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.2242436390766611,
+        "test_median": 1.512424691581202,
+        "test_p90": 3.11615344013595,
+        "collision": 0.003507476462986893,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 1.0106490917855544,
+        "train_median": 1.069379340990662,
+        "test_median": 1.0428095590227426,
+        "test_p90": 1.8476720350709623,
+        "collision": 0.004184357885668575,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 61,
+      "fit_count": 178,
+      "test_count": 53,
+      "unique_source_indices": 231,
+      "unique_target_indices": 124,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.3446296841394925,
+        "test_median": 1.5133338545121116,
+        "test_p90": 2.681322522725265,
+        "collision": 0.0026622060971587427,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 0.9844851777722516,
+        "train_median": 0.9748051744021174,
+        "test_median": 0.9184489291485223,
+        "test_p90": 1.5968051149152387,
+        "collision": 0.003281547046890006,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 62,
+      "fit_count": 86,
+      "test_count": 37,
+      "unique_source_indices": 123,
+      "unique_target_indices": 55,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.2410957129936144,
+        "test_median": 1.7638304863291894,
+        "test_p90": 3.5324834191434094,
+        "collision": 0.001131799116752846,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 1.0286182534908936,
+        "train_median": 1.3448944223918702,
+        "test_median": 1.5780221281369873,
+        "test_p90": 2.8290318985050584,
+        "collision": 0.0012871440935620603,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 63,
+      "fit_count": 108,
+      "test_count": 43,
+      "unique_source_indices": 151,
+      "unique_target_indices": 72,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.0354607155918585,
+        "test_median": 1.1017336542001537,
+        "test_p90": 2.3396478434172696,
+        "collision": 0.001890095897497115,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 0.9947957942761338,
+        "train_median": 1.111037837912371,
+        "test_median": 1.1176352099894222,
+        "test_p90": 1.7064187110283695,
+        "collision": 0.001749087780591365,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 64,
+      "fit_count": 289,
+      "test_count": 74,
+      "unique_source_indices": 363,
+      "unique_target_indices": 234,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.4454058991909136,
+        "test_median": 1.1491687727094886,
+        "test_p90": 2.311604578012456,
+        "collision": 0.006267160081174645,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 1.0133659881779602,
+        "train_median": 0.7760216539639289,
+        "test_median": 0.9986574387779334,
+        "test_p90": 1.9392497999746887,
+        "collision": 0.006466117544069078,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 65,
+      "fit_count": 332,
+      "test_count": 99,
+      "unique_source_indices": 431,
+      "unique_target_indices": 237,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 0.9620844889351523,
+        "test_median": 1.030805843403803,
+        "test_p90": 1.711124026879064,
+        "collision": 0.006934162471621755,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 0.9976159655823084,
+        "train_median": 0.9257223550661835,
+        "test_median": 1.0215678557884975,
+        "test_p90": 1.5204487895601537,
+        "collision": 0.007264881452937431,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 66,
+      "fit_count": 111,
+      "test_count": 36,
+      "unique_source_indices": 147,
+      "unique_target_indices": 70,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.157803136188853,
+        "test_median": 1.0645204873950995,
+        "test_p90": 3.094649939733479,
+        "collision": 0.0023196130687987366,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 1.0026006686414624,
+        "train_median": 1.1672822062118984,
+        "test_median": 0.9638394891991,
+        "test_p90": 2.913678173075573,
+        "collision": 0.0023075948821385892,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 67,
+      "fit_count": 197,
+      "test_count": 72,
+      "unique_source_indices": 269,
+      "unique_target_indices": 161,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 0.9975086983603794,
+        "test_median": 1.4601686939732017,
+        "test_p90": 2.57943351369142,
+        "collision": 0.0032825562907113914,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 0.9938112808557176,
+        "train_median": 0.826665382550229,
+        "test_median": 1.1967396363087683,
+        "test_p90": 2.3880902150908256,
+        "collision": 0.003350942880101212,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 68,
+      "fit_count": 223,
+      "test_count": 51,
+      "unique_source_indices": 274,
+      "unique_target_indices": 173,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.649529221242925,
+        "test_median": 1.2752118799730348,
+        "test_p90": 2.2295664734910234,
+        "collision": 0.005062283146578693,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 0.9872104595938741,
+        "train_median": 1.3043067825587549,
+        "test_median": 1.2386091617214194,
+        "test_p90": 2.403542768492696,
+        "collision": 0.005782757901522477,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 69,
+      "fit_count": 78,
+      "test_count": 45,
+      "unique_source_indices": 123,
+      "unique_target_indices": 63,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.0589763484314596,
+        "test_median": 1.6732368265730264,
+        "test_p90": 3.042348944119009,
+        "collision": 0.0007492863939105613,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 1.0028314254868287,
+        "train_median": 0.9714036391810541,
+        "test_median": 1.354216679091809,
+        "test_p90": 2.7017718155474753,
+        "collision": 0.000804193095186214,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 70,
+      "fit_count": 189,
+      "test_count": 50,
+      "unique_source_indices": 239,
+      "unique_target_indices": 138,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.1525333692645645,
+        "test_median": 1.1969297189719108,
+        "test_p90": 2.337022704470364,
+        "collision": 0.0030422411906325234,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 0.9901915301759965,
+        "train_median": 0.9415838384343105,
+        "test_median": 1.2548585862642532,
+        "test_p90": 2.1086298375315007,
+        "collision": 0.0038739330269205517,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 71,
+      "fit_count": 52,
+      "test_count": 14,
+      "unique_source_indices": 66,
+      "unique_target_indices": 50,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 0.8064313967005502,
+        "test_median": 1.9942613940077196,
+        "test_p90": 2.2599261867457607,
+        "collision": 0.002045870571766986,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 1.0100046640170464,
+        "train_median": 0.7154827101074118,
+        "test_median": 1.6511282363773527,
+        "test_p90": 2.3759206773042023,
+        "collision": 0.002081763037938337,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 72,
+      "fit_count": 200,
+      "test_count": 56,
+      "unique_source_indices": 256,
+      "unique_target_indices": 172,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.4334420538128807,
+        "test_median": 1.5471787539905928,
+        "test_p90": 2.3627868776301355,
+        "collision": 0.00516326085375609,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 0.9984551551182346,
+        "train_median": 1.4128783639332712,
+        "test_median": 1.5312050146518414,
+        "test_p90": 2.3490974204621295,
+        "collision": 0.005161013972837728,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 73,
+      "fit_count": 143,
+      "test_count": 46,
+      "unique_source_indices": 189,
+      "unique_target_indices": 116,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.4297819777966405,
+        "test_median": 2.140075046945289,
+        "test_p90": 3.1201545040852694,
+        "collision": 0.003766653059709801,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 0.9893569930515562,
+        "train_median": 1.2411020935034363,
+        "test_median": 2.1555288031109416,
+        "test_p90": 3.424697952778229,
+        "collision": 0.003942909974530939,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 74,
+      "fit_count": 263,
+      "test_count": 77,
+      "unique_source_indices": 340,
+      "unique_target_indices": 207,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.0547678408833612,
+        "test_median": 1.0612720509095632,
+        "test_p90": 2.2399218776182046,
+        "collision": 0.004991279177645007,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 1.0049207245953033,
+        "train_median": 0.9535499171574034,
+        "test_median": 0.9340322570192005,
+        "test_p90": 1.879878174788053,
+        "collision": 0.004824284707017479,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 75,
+      "fit_count": 192,
+      "test_count": 58,
+      "unique_source_indices": 250,
+      "unique_target_indices": 172,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 0.7216109340291057,
+        "test_median": 0.7063668340009231,
+        "test_p90": 1.4414570513040619,
+        "collision": 0.003820600814836103,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 1.0019980717897534,
+        "train_median": 0.7177008590126148,
+        "test_median": 0.6944366714448156,
+        "test_p90": 1.45238885802834,
+        "collision": 0.003938938008215982,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 76,
+      "fit_count": 203,
+      "test_count": 46,
+      "unique_source_indices": 249,
+      "unique_target_indices": 140,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.1451169620052617,
+        "test_median": 1.7933797774249718,
+        "test_p90": 3.0944603723116524,
+        "collision": 0.004641896603247335,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 0.9992167851034532,
+        "train_median": 1.1207113741867798,
+        "test_median": 1.7841600355431018,
+        "test_p90": 3.18640207036691,
+        "collision": 0.00474150811833848,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 77,
+      "fit_count": 321,
+      "test_count": 102,
+      "unique_source_indices": 423,
+      "unique_target_indices": 211,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.1891515667510686,
+        "test_median": 1.4032142884415046,
+        "test_p90": 2.142045168306261,
+        "collision": 0.0049517676186868346,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 0.9997306140200866,
+        "train_median": 1.20241339947528,
+        "test_median": 1.4371199212819263,
+        "test_p90": 2.1233826614647042,
+        "collision": 0.004978826458133211,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 78,
+      "fit_count": 358,
+      "test_count": 94,
+      "unique_source_indices": 452,
+      "unique_target_indices": 233,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.0794008910267188,
+        "test_median": 1.3966687473796582,
+        "test_p90": 2.502902097839426,
+        "collision": 0.004106299806284726,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 1.0057268467353713,
+        "train_median": 0.9067391895622251,
+        "test_median": 1.1136290945324983,
+        "test_p90": 1.6488020695346213,
+        "collision": 0.0037583082972775465,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 79,
+      "fit_count": 38,
+      "test_count": 15,
+      "unique_source_indices": 53,
+      "unique_target_indices": 35,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 0.999342487400237,
+        "test_median": 1.2097791478745525,
+        "test_p90": 2.352126260341396,
+        "collision": 0.0008765813328020719,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 1.014897938703884,
+        "train_median": 0.7505063763578337,
+        "test_median": 0.7454802064392525,
+        "test_p90": 1.7035967824375624,
+        "collision": 0.0012351827871301922,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 80,
+      "fit_count": 269,
+      "test_count": 80,
+      "unique_source_indices": 349,
+      "unique_target_indices": 177,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 0.9701380929738656,
+        "test_median": 0.8677285240041794,
+        "test_p90": 2.0938689888412974,
+        "collision": 0.0027145985075293804,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 1.0045021540231407,
+        "train_median": 0.8782455251051842,
+        "test_median": 0.8339031626074549,
+        "test_p90": 1.7062109693011673,
+        "collision": 0.0027369408820769473,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 81,
+      "fit_count": 454,
+      "test_count": 128,
+      "unique_source_indices": 582,
+      "unique_target_indices": 314,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.025549826423529,
+        "test_median": 1.0943176989984753,
+        "test_p90": 2.0839658707209066,
+        "collision": 0.005593752375987053,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 1.0005899557622366,
+        "train_median": 1.0092955049565049,
+        "test_median": 1.1045485162028574,
+        "test_p90": 2.123702524698702,
+        "collision": 0.005554611527264719,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 82,
+      "fit_count": 63,
+      "test_count": 30,
+      "unique_source_indices": 93,
+      "unique_target_indices": 58,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.4989693354221687,
+        "test_median": 2.07264203897346,
+        "test_p90": 3.4364599710495156,
+        "collision": 0.002760828712618611,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 0.9887437592215895,
+        "train_median": 1.2558149831297025,
+        "test_median": 1.96591976523697,
+        "test_p90": 3.1899086387905347,
+        "collision": 0.003248033779551307,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 83,
+      "fit_count": 264,
+      "test_count": 70,
+      "unique_source_indices": 334,
+      "unique_target_indices": 169,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 2.00802452046024,
+        "test_median": 2.1128468611035025,
+        "test_p90": 3.6447598231833767,
+        "collision": 0.005289655012412129,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 1.018876545248877,
+        "train_median": 0.9990124590202187,
+        "test_median": 0.9827205205657921,
+        "test_p90": 2.0998173551991552,
+        "collision": 0.007029673108600329,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 84,
+      "fit_count": 238,
+      "test_count": 57,
+      "unique_source_indices": 295,
+      "unique_target_indices": 180,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.1341898956365823,
+        "test_median": 1.3484511736362272,
+        "test_p90": 2.248041570643299,
+        "collision": 0.002927230870088884,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 1.0046546245616772,
+        "train_median": 1.1830249401454516,
+        "test_median": 1.4070265934969384,
+        "test_p90": 1.950948658824081,
+        "collision": 0.002927230870088884,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 85,
+      "fit_count": 301,
+      "test_count": 85,
+      "unique_source_indices": 386,
+      "unique_target_indices": 174,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.161351746065063,
+        "test_median": 1.5097293367031055,
+        "test_p90": 2.58453204003726,
+        "collision": 0.0026036990483031064,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 0.9973443581335822,
+        "train_median": 1.158729835902375,
+        "test_median": 1.502089391311924,
+        "test_p90": 2.5986589734703514,
+        "collision": 0.002614921889028551,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 86,
+      "fit_count": 267,
+      "test_count": 66,
+      "unique_source_indices": 333,
+      "unique_target_indices": 197,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 0.9142240137642881,
+        "test_median": 1.042227426884684,
+        "test_p90": 1.8199153051216768,
+        "collision": 0.0051349414855505135,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 0.9992389393272609,
+        "train_median": 0.9233602379846275,
+        "test_median": 1.048387442710812,
+        "test_p90": 1.8058363535017805,
+        "collision": 0.005166686265156452,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 87,
+      "fit_count": 217,
+      "test_count": 68,
+      "unique_source_indices": 285,
+      "unique_target_indices": 122,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 0.9281180101710619,
+        "test_median": 1.0167616059815714,
+        "test_p90": 1.8362696425721567,
+        "collision": 0.0036064007642703606,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 1.0026301536062963,
+        "train_median": 0.9763738559851631,
+        "test_median": 1.113297900822463,
+        "test_p90": 1.9438839956294094,
+        "collision": 0.0038213518032003822,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 88,
+      "fit_count": 226,
+      "test_count": 70,
+      "unique_source_indices": 296,
+      "unique_target_indices": 217,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 0.9655123031185238,
+        "test_median": 0.8870087388146932,
+        "test_p90": 1.561822297541373,
+        "collision": 0.004417518616685599,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 1.0071922398236084,
+        "train_median": 0.8170952110471342,
+        "test_median": 0.7063281708073883,
+        "test_p90": 1.301089272926343,
+        "collision": 0.004727909977883242,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 89,
+      "fit_count": 191,
+      "test_count": 53,
+      "unique_source_indices": 244,
+      "unique_target_indices": 194,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.029188215061404,
+        "test_median": 1.1208908437601,
+        "test_p90": 2.0996385121348564,
+        "collision": 0.004940901234352358,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 1.0000509848155388,
+        "train_median": 1.0274193814832264,
+        "test_median": 1.1209678874228008,
+        "test_p90": 2.1008914688221942,
+        "collision": 0.004957854685813783,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 90,
+      "fit_count": 210,
+      "test_count": 75,
+      "unique_source_indices": 285,
+      "unique_target_indices": 158,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.4831118716533234,
+        "test_median": 1.7491175430863948,
+        "test_p90": 2.93219596251005,
+        "collision": 0.0018212129278099213,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 0.9955593145980793,
+        "train_median": 1.4066475948092871,
+        "test_median": 1.371144627078268,
+        "test_p90": 2.671654980854249,
+        "collision": 0.001835222258023844,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 91,
+      "fit_count": 194,
+      "test_count": 70,
+      "unique_source_indices": 264,
+      "unique_target_indices": 122,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.649149762253042,
+        "test_median": 1.5091657977721744,
+        "test_p90": 2.833711465474995,
+        "collision": 0.0014915049068349835,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 1.0090446089611722,
+        "train_median": 1.3896912116698603,
+        "test_median": 1.3174909904584975,
+        "test_p90": 2.435140932914271,
+        "collision": 0.002016872610207688,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 92,
+      "fit_count": 239,
+      "test_count": 72,
+      "unique_source_indices": 311,
+      "unique_target_indices": 215,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 0.7310924858047909,
+        "test_median": 0.7521815571735633,
+        "test_p90": 1.5650156058134808,
+        "collision": 0.0065635657750799,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 1.0029325360746222,
+        "train_median": 0.6941494353986065,
+        "test_median": 0.7349900871436262,
+        "test_p90": 1.5850047913828125,
+        "collision": 0.006499217091010489,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 93,
+      "fit_count": 213,
+      "test_count": 71,
+      "unique_source_indices": 284,
+      "unique_target_indices": 153,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.764766591011934,
+        "test_median": 2.429125529800179,
+        "test_p90": 4.314543182200678,
+        "collision": 0.0016450098851511447,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 1.0161253873493536,
+        "train_median": 1.0714193401336622,
+        "test_median": 1.9315233673737309,
+        "test_p90": 3.475579069580319,
+        "collision": 0.002280195100855632,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 94,
+      "fit_count": 151,
+      "test_count": 47,
+      "unique_source_indices": 198,
+      "unique_target_indices": 105,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.0636640461223328,
+        "test_median": 1.5080874928375936,
+        "test_p90": 2.660639023959136,
+        "collision": 0.002167630057803468,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 1.010629390911742,
+        "train_median": 0.9277128728700511,
+        "test_median": 1.1593869154674656,
+        "test_p90": 1.7370288361714614,
+        "collision": 0.002483845822439892,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 95,
+      "fit_count": 207,
+      "test_count": 53,
+      "unique_source_indices": 260,
+      "unique_target_indices": 147,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.430899837476228,
+        "test_median": 1.5754355139701235,
+        "test_p90": 3.426799879033079,
+        "collision": 0.0025276017623001175,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 0.9830436898527583,
+        "train_median": 0.926835430630409,
+        "test_median": 1.230268910467523,
+        "test_p90": 1.8288308316528097,
+        "collision": 0.0033057644560133513,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 96,
+      "fit_count": 261,
+      "test_count": 75,
+      "unique_source_indices": 336,
+      "unique_target_indices": 257,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 0.6853656837178727,
+        "test_median": 0.7941950362457812,
+        "test_p90": 2.5826631264526014,
+        "collision": 0.005829193628214764,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 1.0036351956264284,
+        "train_median": 0.6090009463218495,
+        "test_median": 0.6649626760560103,
+        "test_p90": 2.4663450094175308,
+        "collision": 0.005994170806371785,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 97,
+      "fit_count": 239,
+      "test_count": 68,
+      "unique_source_indices": 307,
+      "unique_target_indices": 152,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.2148711625067634,
+        "test_median": 1.3874467376793755,
+        "test_p90": 2.260532901989426,
+        "collision": 0.0035093507701075303,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 0.9935893888047748,
+        "train_median": 1.153817462810367,
+        "test_median": 1.379827903756349,
+        "test_p90": 2.2562546040526836,
+        "collision": 0.003615546817693129,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 98,
+      "fit_count": 148,
+      "test_count": 51,
+      "unique_source_indices": 199,
+      "unique_target_indices": 117,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.5078471738618777,
+        "test_median": 1.2543197983805572,
+        "test_p90": 2.2471920193001407,
+        "collision": 0.0028683385579937304,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 1.0011656352700726,
+        "train_median": 1.4750852559512482,
+        "test_median": 1.2870898357408171,
+        "test_p90": 2.1673774519858298,
+        "collision": 0.002939850881804865,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 99,
+      "fit_count": 89,
+      "test_count": 35,
+      "unique_source_indices": 124,
+      "unique_target_indices": 69,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.3072229260954824,
+        "test_median": 2.229510935603832,
+        "test_p90": 3.223209631722013,
+        "collision": 0.0004112918302486446,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 1.0023730320400004,
+        "train_median": 1.4194433801702777,
+        "test_median": 2.0229377376681015,
+        "test_p90": 3.3296325950988925,
+        "collision": 0.00044656007917821773,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 100,
+      "fit_count": 73,
+      "test_count": 25,
+      "unique_source_indices": 98,
+      "unique_target_indices": 40,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 0.9777944408036341,
+        "test_median": 1.1786475986793794,
+        "test_p90": 1.6891761552142543,
+        "collision": 0.0010344827586206897,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 0.9992619292361063,
+        "train_median": 0.9650050571273127,
+        "test_median": 1.1518383587367282,
+        "test_p90": 1.736253009706114,
+        "collision": 0.0010031347962382445,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 101,
+      "fit_count": 356,
+      "test_count": 105,
+      "unique_source_indices": 461,
+      "unique_target_indices": 279,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.2104745148512825,
+        "test_median": 1.292378269981239,
+        "test_p90": 2.563315692553771,
+        "collision": 0.005429021630138949,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 1.0004211902291646,
+        "train_median": 1.2116908453326114,
+        "test_median": 1.3041669675424605,
+        "test_p90": 2.556183817952577,
+        "collision": 0.005410138679942789,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 102,
+      "fit_count": 197,
+      "test_count": 52,
+      "unique_source_indices": 249,
+      "unique_target_indices": 171,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.3175111257174388,
+        "test_median": 1.3812229662748337,
+        "test_p90": 2.106173166664966,
+        "collision": 0.003953105648020902,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 0.9880151280598888,
+        "train_median": 1.0768448505864274,
+        "test_median": 0.981062972975898,
+        "test_p90": 1.9790649424323206,
+        "collision": 0.0038852411733767667,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 103,
+      "fit_count": 169,
+      "test_count": 45,
+      "unique_source_indices": 214,
+      "unique_target_indices": 111,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.6293226027558227,
+        "test_median": 2.366704889659444,
+        "test_p90": 3.0149593962084293,
+        "collision": 0.0009311118321741461,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 1.0046813055812183,
+        "train_median": 1.542161671879395,
+        "test_median": 2.2815264979825773,
+        "test_p90": 3.099693807279762,
+        "collision": 0.001034267759976228,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 104,
+      "fit_count": 154,
+      "test_count": 48,
+      "unique_source_indices": 202,
+      "unique_target_indices": 141,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 0.8660766323573572,
+        "test_median": 1.0118841433285815,
+        "test_p90": 1.9896576337625744,
+        "collision": 0.003182409952263851,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 0.9979193404335583,
+        "train_median": 0.8691807615817285,
+        "test_median": 1.0894795540744582,
+        "test_p90": 2.1860272806300673,
+        "collision": 0.0032138517766531808,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 105,
+      "fit_count": 300,
+      "test_count": 78,
+      "unique_source_indices": 378,
+      "unique_target_indices": 231,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 0.9858529216338658,
+        "test_median": 1.3055648886879323,
+        "test_p90": 2.899379711641562,
+        "collision": 0.004520468682192969,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 1.0041555657843482,
+        "train_median": 0.9213946627127865,
+        "test_median": 1.3457265524196094,
+        "test_p90": 3.3220205845561885,
+        "collision": 0.0047374511789382324,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 106,
+      "fit_count": 265,
+      "test_count": 72,
+      "unique_source_indices": 337,
+      "unique_target_indices": 179,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.2065369356088271,
+        "test_median": 0.8293632421961019,
+        "test_p90": 1.6996587962904677,
+        "collision": 0.0036644098555175544,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 1.0030762989767241,
+        "train_median": 1.1213458334887274,
+        "test_median": 1.0035896834914968,
+        "test_p90": 1.6105805875297703,
+        "collision": 0.0036593105294759694,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 107,
+      "fit_count": 157,
+      "test_count": 46,
+      "unique_source_indices": 203,
+      "unique_target_indices": 122,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.1479397063185055,
+        "test_median": 1.1949474399726883,
+        "test_p90": 1.932435531759051,
+        "collision": 0.002292618697234916,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 0.9871198973504423,
+        "train_median": 0.9864629030666179,
+        "test_median": 1.191168441139418,
+        "test_p90": 2.819306858081278,
+        "collision": 0.002865773371543645,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 108,
+      "fit_count": 107,
+      "test_count": 37,
+      "unique_source_indices": 144,
+      "unique_target_indices": 77,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 0.7925814920063049,
+        "test_median": 0.9088560187182639,
+        "test_p90": 1.744129257734914,
+        "collision": 0.001670314479898629,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 1.0064919714205687,
+        "train_median": 0.7131246656007432,
+        "test_median": 0.7395820682011888,
+        "test_p90": 1.6746374208854737,
+        "collision": 0.0014975233268056676,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 109,
+      "fit_count": 129,
+      "test_count": 37,
+      "unique_source_indices": 166,
+      "unique_target_indices": 92,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.780046857532151,
+        "test_median": 1.249611097210666,
+        "test_p90": 2.401507560797066,
+        "collision": 0.0018700011265067027,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 1.0079512853341337,
+        "train_median": 1.4912184074865837,
+        "test_median": 1.578183005182953,
+        "test_p90": 2.413688023439627,
+        "collision": 0.0017122901881266193,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 110,
+      "fit_count": 163,
+      "test_count": 53,
+      "unique_source_indices": 216,
+      "unique_target_indices": 104,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.0147626008292898,
+        "test_median": 1.2077161779989682,
+        "test_p90": 2.4576331679466814,
+        "collision": 0.0026994789377864275,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 0.9961499689611213,
+        "train_median": 1.0315911912345406,
+        "test_median": 1.3625921496409958,
+        "test_p90": 2.358037855130754,
+        "collision": 0.0027831837110511228,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 111,
+      "fit_count": 240,
+      "test_count": 76,
+      "unique_source_indices": 316,
+      "unique_target_indices": 165,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.4441008711272032,
+        "test_median": 1.6374508146556783,
+        "test_p90": 3.0791908050402688,
+        "collision": 0.003813073884718636,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 1.0088372200685656,
+        "train_median": 1.2960493218545115,
+        "test_median": 1.2240616555725135,
+        "test_p90": 2.4031270895738377,
+        "collision": 0.004069558675170563,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 112,
+      "fit_count": 260,
+      "test_count": 82,
+      "unique_source_indices": 342,
+      "unique_target_indices": 212,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.3863824775835747,
+        "test_median": 1.9954406497898238,
+        "test_p90": 3.2045313658553876,
+        "collision": 0.003659959404817082,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 0.992802068313062,
+        "train_median": 1.111904199222481,
+        "test_median": 1.5629748840414348,
+        "test_p90": 3.1879881232519405,
+        "collision": 0.004021305985733614,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 113,
+      "fit_count": 65,
+      "test_count": 39,
+      "unique_source_indices": 104,
+      "unique_target_indices": 60,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.3995850319589977,
+        "test_median": 3.223952947763778,
+        "test_p90": 3.81901669168633,
+        "collision": 0.004231132418101257,
+        "diagnostic_pass": false
+      },
+      "similarity": {
+        "scale": 0.9960081729585563,
+        "train_median": 1.3963407712184757,
+        "test_median": 3.117837934427313,
+        "test_p90": 3.739563351348758,
+        "collision": 0.004191894793161304,
+        "diagnostic_pass": false
+      }
+    },
+    {
+      "pair_ordinal": 114,
+      "fit_count": 286,
+      "test_count": 92,
+      "unique_source_indices": 378,
+      "unique_target_indices": 235,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.3893604477882544,
+        "test_median": 1.8515844962743992,
+        "test_p90": 2.9982005139928334,
+        "collision": 0.002799905355311933,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 0.9903154809167651,
+        "train_median": 1.1438908972123965,
+        "test_median": 1.2296747742608731,
+        "test_p90": 2.5746581873389394,
+        "collision": 0.0031022425533033626,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 115,
+      "fit_count": 122,
+      "test_count": 38,
+      "unique_source_indices": 160,
+      "unique_target_indices": 83,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.1807940148755502,
+        "test_median": 1.4924525767319885,
+        "test_p90": 2.8797528583789576,
+        "collision": 0.0020620768570611234,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 1.0083973015453656,
+        "train_median": 1.1007244981622817,
+        "test_median": 1.979102738749475,
+        "test_p90": 3.258904137460109,
+        "collision": 0.0020864856282526885,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 116,
+      "fit_count": 380,
+      "test_count": 107,
+      "unique_source_indices": 487,
+      "unique_target_indices": 314,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.1002645514325544,
+        "test_median": 1.196144350088353,
+        "test_p90": 2.3314269174510036,
+        "collision": 0.005409923977161604,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 1.0072146524013046,
+        "train_median": 0.7966275259187712,
+        "test_median": 0.914844422678794,
+        "test_p90": 1.8873725453143226,
+        "collision": 0.006110060668923646,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 117,
+      "fit_count": 258,
+      "test_count": 64,
+      "unique_source_indices": 322,
+      "unique_target_indices": 250,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 0.6720572717290583,
+        "test_median": 0.601277493860587,
+        "test_p90": 1.4044990286942625,
+        "collision": 0.0051487221040548295,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 1.0010729048081,
+        "train_median": 0.6512768027391507,
+        "test_median": 0.6266813184490778,
+        "test_p90": 1.4060230446419355,
+        "collision": 0.005137691681715199,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 118,
+      "fit_count": 130,
+      "test_count": 40,
+      "unique_source_indices": 170,
+      "unique_target_indices": 104,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.0140760502038306,
+        "test_median": 1.3711129711570438,
+        "test_p90": 3.932358668206378,
+        "collision": 0.0017115397274702125,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 1.014482623748783,
+        "train_median": 0.7572905810543238,
+        "test_median": 1.2281182999160702,
+        "test_p90": 3.1362305909823855,
+        "collision": 0.002030804608989917,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 119,
+      "fit_count": 151,
+      "test_count": 49,
+      "unique_source_indices": 200,
+      "unique_target_indices": 104,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.4745689822737593,
+        "test_median": 2.0348521202171352,
+        "test_p90": 2.9790032295592805,
+        "collision": 0.0012110326434529397,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 1.0064612642270105,
+        "train_median": 1.5303904061174523,
+        "test_median": 2.363905324872914,
+        "test_p90": 2.8893321747831657,
+        "collision": 0.0012492652567937653,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 120,
+      "fit_count": 107,
+      "test_count": 39,
+      "unique_source_indices": 146,
+      "unique_target_indices": 71,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.4486709897188956,
+        "test_median": 1.2663709383604633,
+        "test_p90": 2.245663423037675,
+        "collision": 0.001061354451565498,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 0.9924427267077559,
+        "train_median": 1.3630028109611145,
+        "test_median": 1.2019514162564073,
+        "test_p90": 1.6958815497388007,
+        "collision": 0.0012110326434529397,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 121,
+      "fit_count": 123,
+      "test_count": 38,
+      "unique_source_indices": 161,
+      "unique_target_indices": 89,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.1337769205998265,
+        "test_median": 1.1136715717819166,
+        "test_p90": 2.6211919455307457,
+        "collision": 0.0016192458940550544,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 1.0142473278679518,
+        "train_median": 1.008576499326946,
+        "test_median": 0.7366641267827132,
+        "test_p90": 1.861421412723008,
+        "collision": 0.001864173844416323,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 122,
+      "fit_count": 148,
+      "test_count": 49,
+      "unique_source_indices": 197,
+      "unique_target_indices": 107,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.157396226805286,
+        "test_median": 1.291739914987291,
+        "test_p90": 2.2504021108790324,
+        "collision": 0.004171180931744312,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 1.004535950310235,
+        "train_median": 1.2216221224351445,
+        "test_median": 1.4786457930105004,
+        "test_p90": 2.314599057453878,
+        "collision": 0.003954496208017335,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 123,
+      "fit_count": 346,
+      "test_count": 95,
+      "unique_source_indices": 441,
+      "unique_target_indices": 255,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.4929648037380723,
+        "test_median": 1.5555207741723562,
+        "test_p90": 2.386464729889708,
+        "collision": 0.005402242808386153,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 0.9910845351067311,
+        "train_median": 0.9449698811690648,
+        "test_median": 0.9756640169423062,
+        "test_p90": 1.8013450390353034,
+        "collision": 0.007127994905458713,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 124,
+      "fit_count": 62,
+      "test_count": 19,
+      "unique_source_indices": 81,
+      "unique_target_indices": 42,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.5664734596256111,
+        "test_median": 1.6859107984713289,
+        "test_p90": 2.6556742940656592,
+        "collision": 0.0011203128089097819,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 0.9842187658904809,
+        "train_median": 1.0243763472073062,
+        "test_median": 2.0568554071111285,
+        "test_p90": 3.6012518048029833,
+        "collision": 0.0008844034938702465,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 125,
+      "fit_count": 81,
+      "test_count": 33,
+      "unique_source_indices": 114,
+      "unique_target_indices": 62,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.1364124145646546,
+        "test_median": 1.6652779688223116,
+        "test_p90": 3.6750769607231013,
+        "collision": 0.0012717404932920168,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 0.9996005341554606,
+        "train_median": 1.1368100232628484,
+        "test_median": 1.696286939705536,
+        "test_p90": 3.6375158148837246,
+        "collision": 0.0012906832930509354,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 126,
+      "fit_count": 79,
+      "test_count": 30,
+      "unique_source_indices": 109,
+      "unique_target_indices": 79,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 0.6919293321132352,
+        "test_median": 1.3612017181218614,
+        "test_p90": 3.3914437217115934,
+        "collision": 0.0027405112038546274,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 1.0028481961555162,
+        "train_median": 0.7015274480699096,
+        "test_median": 1.3553123995290464,
+        "test_p90": 3.391274363977238,
+        "collision": 0.002758423041788318,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 127,
+      "fit_count": 88,
+      "test_count": 31,
+      "unique_source_indices": 119,
+      "unique_target_indices": 58,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.0302191362519535,
+        "test_median": 1.2379149407991892,
+        "test_p90": 2.659103153524319,
+        "collision": 0.0015506350762775638,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 0.996954017681431,
+        "train_median": 0.9980947954464039,
+        "test_median": 1.4570540846040687,
+        "test_p90": 2.312759849031168,
+        "collision": 0.0015506350762775638,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 128,
+      "fit_count": 114,
+      "test_count": 38,
+      "unique_source_indices": 152,
+      "unique_target_indices": 81,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.1433644986748766,
+        "test_median": 1.6218361697480643,
+        "test_p90": 2.6067571288138565,
+        "collision": 0.00241522370035644,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 1.0024096627467358,
+        "train_median": 1.1839767943920094,
+        "test_median": 1.5291716067926662,
+        "test_p90": 2.3941217159577026,
+        "collision": 0.0022873214097804883,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 129,
+      "fit_count": 157,
+      "test_count": 57,
+      "unique_source_indices": 214,
+      "unique_target_indices": 112,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 2.4509085553175978,
+        "test_median": 2.004825109128814,
+        "test_p90": 3.130713328177176,
+        "collision": 0.00043065394802006845,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 1.0385255432496066,
+        "train_median": 1.024863395807194,
+        "test_median": 1.8482859123642355,
+        "test_p90": 4.17038658799047,
+        "collision": 0.002655312945028587,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 130,
+      "fit_count": 240,
+      "test_count": 78,
+      "unique_source_indices": 318,
+      "unique_target_indices": 206,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.0507749375698798,
+        "test_median": 1.2344030514328188,
+        "test_p90": 2.5976439189777074,
+        "collision": 0.004405459623175865,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 1.003696401851857,
+        "train_median": 0.9603586690364943,
+        "test_median": 1.3178643027936645,
+        "test_p90": 2.4853148757374592,
+        "collision": 0.004763523353436585,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 131,
+      "fit_count": 170,
+      "test_count": 41,
+      "unique_source_indices": 211,
+      "unique_target_indices": 101,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.1828360418479056,
+        "test_median": 1.5759000765566218,
+        "test_p90": 2.154838312907475,
+        "collision": 0.002931517821385663,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 1.0045523291991691,
+        "train_median": 1.1101704643051846,
+        "test_median": 1.5632456767047231,
+        "test_p90": 2.239951293042352,
+        "collision": 0.002952631599048403,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 132,
+      "fit_count": 265,
+      "test_count": 76,
+      "unique_source_indices": 341,
+      "unique_target_indices": 240,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.177672301436061,
+        "test_median": 1.2315545317677272,
+        "test_p90": 2.9943185484852926,
+        "collision": 0.005542651181417701,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 0.993134676716772,
+        "train_median": 0.9851583920964571,
+        "test_median": 1.1133178096038807,
+        "test_p90": 2.188743445612532,
+        "collision": 0.005494593512214658,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 133,
+      "fit_count": 266,
+      "test_count": 76,
+      "unique_source_indices": 342,
+      "unique_target_indices": 171,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 0.9647839453488567,
+        "test_median": 1.3030433200362481,
+        "test_p90": 2.3181337830805093,
+        "collision": 0.0037087615898799683,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 0.9988508324888886,
+        "train_median": 0.950280436712716,
+        "test_median": 1.2623066867837227,
+        "test_p90": 2.1932050026131407,
+        "collision": 0.0037231366348019837,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 134,
+      "fit_count": 320,
+      "test_count": 101,
+      "unique_source_indices": 421,
+      "unique_target_indices": 215,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.6189007311971677,
+        "test_median": 1.365570384321562,
+        "test_p90": 3.357367988659699,
+        "collision": 0.0019966070729479316,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 0.9919674269854696,
+        "train_median": 1.3346873575137082,
+        "test_median": 1.2467001886263163,
+        "test_p90": 2.6409864093334607,
+        "collision": 0.002962286310844317,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 135,
+      "fit_count": 87,
+      "test_count": 26,
+      "unique_source_indices": 113,
+      "unique_target_indices": 48,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 0.938264988693762,
+        "test_median": 1.5591754938442643,
+        "test_p90": 1.6150895407062045,
+        "collision": 0.0009230621688364622,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 0.9981991638031574,
+        "train_median": 0.8791239850882592,
+        "test_median": 1.3260556616633445,
+        "test_p90": 1.821799567302696,
+        "collision": 0.0009470378095854611,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 136,
+      "fit_count": 234,
+      "test_count": 83,
+      "unique_source_indices": 317,
+      "unique_target_indices": 222,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 0.7454829231726063,
+        "test_median": 1.0012083923649993,
+        "test_p90": 1.7747811479469275,
+        "collision": 0.0032167911937489306,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 0.9973696573938294,
+        "train_median": 0.7380933548353217,
+        "test_median": 0.9691183289695717,
+        "test_p90": 1.9387843765514978,
+        "collision": 0.003296640620544117,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 137,
+      "fit_count": 134,
+      "test_count": 56,
+      "unique_source_indices": 190,
+      "unique_target_indices": 108,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.0042595323408556,
+        "test_median": 1.0165895872607509,
+        "test_p90": 2.2821271564484436,
+        "collision": 0.0017142661226728837,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 1.0022107589249172,
+        "train_median": 0.9491815451482245,
+        "test_median": 1.0359915687807826,
+        "test_p90": 2.3370042318975157,
+        "collision": 0.0016896444104643512,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 138,
+      "fit_count": 218,
+      "test_count": 56,
+      "unique_source_indices": 274,
+      "unique_target_indices": 141,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.016853155530756,
+        "test_median": 1.1251461142968782,
+        "test_p90": 1.7188403554804488,
+        "collision": 0.003018674031374942,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 1.0023960351487038,
+        "train_median": 0.9815053192476798,
+        "test_median": 1.2292761407318242,
+        "test_p90": 1.808513159465026,
+        "collision": 0.0030042601580948475,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 139,
+      "fit_count": 173,
+      "test_count": 53,
+      "unique_source_indices": 226,
+      "unique_target_indices": 121,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.0621491967166108,
+        "test_median": 1.1596138303482442,
+        "test_p90": 1.6786739905333794,
+        "collision": 0.0034200934504407584,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 1.0003737055076436,
+        "train_median": 1.0663215167954718,
+        "test_median": 1.1416382454939318,
+        "test_p90": 1.6792740790789416,
+        "collision": 0.003404036673678126,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 140,
+      "fit_count": 229,
+      "test_count": 76,
+      "unique_source_indices": 305,
+      "unique_target_indices": 193,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.2696840072017546,
+        "test_median": 1.68296094877579,
+        "test_p90": 2.9203956396228383,
+        "collision": 0.0032660252066675703,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 1.0050964778795581,
+        "train_median": 1.2437704979162203,
+        "test_median": 1.7893787658587257,
+        "test_p90": 2.8311937853457163,
+        "collision": 0.0032195726478337033,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 141,
+      "fit_count": 42,
+      "test_count": 25,
+      "unique_source_indices": 67,
+      "unique_target_indices": 29,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.3004256424662604,
+        "test_median": 3.2550890274207065,
+        "test_p90": 3.5409486231936214,
+        "collision": 0.0004574565416285453,
+        "diagnostic_pass": false
+      },
+      "similarity": {
+        "scale": 1.0146325371645608,
+        "train_median": 1.113014723532216,
+        "test_median": 3.103021839343657,
+        "test_p90": 3.854341338441047,
+        "collision": 0.0004259078146196801,
+        "diagnostic_pass": false
+      }
+    },
+    {
+      "pair_ordinal": 142,
+      "fit_count": 323,
+      "test_count": 94,
+      "unique_source_indices": 417,
+      "unique_target_indices": 280,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.0011296612664355,
+        "test_median": 1.1129592722909272,
+        "test_p90": 2.260360726783029,
+        "collision": 0.006451714673312932,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 0.9997229890556163,
+        "train_median": 1.0000591791019005,
+        "test_median": 1.113556820075662,
+        "test_p90": 2.240092397752594,
+        "collision": 0.006404391582799634,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 143,
+      "fit_count": 53,
+      "test_count": 20,
+      "unique_source_indices": 73,
+      "unique_target_indices": 41,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 0.7044881475828885,
+        "test_median": 1.332087805269261,
+        "test_p90": 2.253024411591938,
+        "collision": 0.0006871793656623579,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 0.9905215722674036,
+        "train_median": 0.6759155236449106,
+        "test_median": 1.7622237646268961,
+        "test_p90": 3.3621350856086143,
+        "collision": 0.0007245452111321381,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 144,
+      "fit_count": 202,
+      "test_count": 66,
+      "unique_source_indices": 268,
+      "unique_target_indices": 124,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.0399721438202032,
+        "test_median": 1.151890233279591,
+        "test_p90": 2.011903650112526,
+        "collision": 0.004786179552534693,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 1.0037889929091248,
+        "train_median": 1.0391099377356237,
+        "test_median": 1.017120673153504,
+        "test_p90": 1.9652044486203368,
+        "collision": 0.004722007863491915,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 145,
+      "fit_count": 46,
+      "test_count": 17,
+      "unique_source_indices": 63,
+      "unique_target_indices": 43,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 0.7655086324354118,
+        "test_median": 1.3182978763624793,
+        "test_p90": 2.993530037291476,
+        "collision": 0.003067878264724066,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 1.012693784184443,
+        "train_median": 0.7557513851850111,
+        "test_median": 1.4392155591872915,
+        "test_p90": 3.1854434749018776,
+        "collision": 0.002877707221054666,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 146,
+      "fit_count": 138,
+      "test_count": 48,
+      "unique_source_indices": 186,
+      "unique_target_indices": 76,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.174707669611489,
+        "test_median": 1.3440242177299244,
+        "test_p90": 2.9665289770393453,
+        "collision": 0.0018974794675729256,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 1.0180868701401509,
+        "train_median": 0.9457982691038151,
+        "test_median": 1.475238170000667,
+        "test_p90": 2.4891385411257585,
+        "collision": 0.0025410637332668345,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 147,
+      "fit_count": 232,
+      "test_count": 69,
+      "unique_source_indices": 301,
+      "unique_target_indices": 172,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.0783293210268918,
+        "test_median": 0.8359054564149918,
+        "test_p90": 1.6659719984290924,
+        "collision": 0.0049849643786958366,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 1.0039982815605388,
+        "train_median": 1.0804173058355113,
+        "test_median": 0.738677987958114,
+        "test_p90": 1.5036019459728622,
+        "collision": 0.00502532846273386,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 148,
+      "fit_count": 223,
+      "test_count": 87,
+      "unique_source_indices": 310,
+      "unique_target_indices": 157,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.1096212646960941,
+        "test_median": 1.2167034178613292,
+        "test_p90": 1.9743631332664837,
+        "collision": 0.004696201479511263,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 0.9975390228796757,
+        "train_median": 1.0652737043650962,
+        "test_median": 1.3214636177570809,
+        "test_p90": 2.168314570021339,
+        "collision": 0.0047194015754857665,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 149,
+      "fit_count": 230,
+      "test_count": 74,
+      "unique_source_indices": 304,
+      "unique_target_indices": 177,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.0970390254632179,
+        "test_median": 1.4334112204332612,
+        "test_p90": 2.315782424524416,
+        "collision": 0.0034439674505029796,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 0.9989024442022892,
+        "train_median": 1.0715804730186536,
+        "test_median": 1.4436804841797022,
+        "test_p90": 2.2726856152392365,
+        "collision": 0.003459985903761133,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 150,
+      "fit_count": 184,
+      "test_count": 52,
+      "unique_source_indices": 236,
+      "unique_target_indices": 130,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.1121930192846703,
+        "test_median": 1.3505322701433085,
+        "test_p90": 2.0577879293629375,
+        "collision": 0.003409458307615437,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 0.9992693517525316,
+        "train_median": 1.1398935038949234,
+        "test_median": 1.3473587973409438,
+        "test_p90": 1.9762666890006144,
+        "collision": 0.0034144460028001974,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 151,
+      "fit_count": 239,
+      "test_count": 64,
+      "unique_source_indices": 303,
+      "unique_target_indices": 150,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.2412167488268229,
+        "test_median": 1.2198130403556873,
+        "test_p90": 1.8787120634775385,
+        "collision": 0.0030012990697466067,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 0.9996739374291957,
+        "train_median": 1.231514127436974,
+        "test_median": 1.2318985520951813,
+        "test_p90": 1.8725251364701663,
+        "collision": 0.0030480819850841217,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 152,
+      "fit_count": 189,
+      "test_count": 63,
+      "unique_source_indices": 252,
+      "unique_target_indices": 172,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 0.7700483436399265,
+        "test_median": 0.9735801223613489,
+        "test_p90": 2.0091275177945978,
+        "collision": 0.004247683400389722,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 1.0015786589409157,
+        "train_median": 0.783578623968039,
+        "test_median": 1.001722428441826,
+        "test_p90": 2.00065340382907,
+        "collision": 0.004205627129098734,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 153,
+      "fit_count": 178,
+      "test_count": 40,
+      "unique_source_indices": 218,
+      "unique_target_indices": 101,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.1237133272022186,
+        "test_median": 1.2354598507864367,
+        "test_p90": 2.4786967846127657,
+        "collision": 0.0015080253826054498,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 1.0115429298512821,
+        "train_median": 0.9226541626043545,
+        "test_median": 0.9939788418152675,
+        "test_p90": 1.8298107494061104,
+        "collision": 0.0019991215786537195,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 154,
+      "fit_count": 211,
+      "test_count": 60,
+      "unique_source_indices": 271,
+      "unique_target_indices": 145,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.0493341898019994,
+        "test_median": 1.0748365752592863,
+        "test_p90": 2.091309055772563,
+        "collision": 0.003845427546308218,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 1.0029155331821744,
+        "train_median": 1.0467240590283096,
+        "test_median": 1.0523982404916188,
+        "test_p90": 2.2310566991132834,
+        "collision": 0.0038625946335685223,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 155,
+      "fit_count": 147,
+      "test_count": 64,
+      "unique_source_indices": 211,
+      "unique_target_indices": 115,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.0172299140322287,
+        "test_median": 1.090137426921737,
+        "test_p90": 1.9866952577478882,
+        "collision": 0.00235143223599829,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 0.9959069606737468,
+        "train_median": 0.9338315854609391,
+        "test_median": 0.9914963343085426,
+        "test_p90": 1.7273501852227648,
+        "collision": 0.0024007629822080444,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 156,
+      "fit_count": 170,
+      "test_count": 50,
+      "unique_source_indices": 220,
+      "unique_target_indices": 85,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 0.9894824328648847,
+        "test_median": 1.2091542519303484,
+        "test_p90": 1.968830851605516,
+        "collision": 0.002100336053768603,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 1.0067300673970783,
+        "train_median": 0.9854548348747105,
+        "test_median": 1.2677836720154003,
+        "test_p90": 1.8412765427796116,
+        "collision": 0.002048664126071351,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 157,
+      "fit_count": 173,
+      "test_count": 66,
+      "unique_source_indices": 239,
+      "unique_target_indices": 115,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.1517002198391293,
+        "test_median": 0.9974376460561625,
+        "test_p90": 1.9439888686469593,
+        "collision": 0.0040884984697334295,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 1.0070967508748725,
+        "train_median": 1.1166027692121407,
+        "test_median": 0.9376256454394303,
+        "test_p90": 1.7398248716446223,
+        "collision": 0.004415578347312104,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 158,
+      "fit_count": 157,
+      "test_count": 56,
+      "unique_source_indices": 213,
+      "unique_target_indices": 145,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 0.7299212278626056,
+        "test_median": 1.062108279682744,
+        "test_p90": 2.0893900468842355,
+        "collision": 0.005209478172945883,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 1.0002253577409246,
+        "train_median": 0.7305466286853572,
+        "test_median": 1.0663896710429772,
+        "test_p90": 2.0960377478174634,
+        "collision": 0.005209478172945883,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 159,
+      "fit_count": 219,
+      "test_count": 70,
+      "unique_source_indices": 289,
+      "unique_target_indices": 214,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 0.7483143896709943,
+        "test_median": 0.8433311577758325,
+        "test_p90": 1.8157245566175568,
+        "collision": 0.004964936344493171,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 0.9997480352032109,
+        "train_median": 0.7450812903539505,
+        "test_median": 0.8450473537048031,
+        "test_p90": 1.82074946232719,
+        "collision": 0.005006096383713024,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 160,
+      "fit_count": 207,
+      "test_count": 67,
+      "unique_source_indices": 274,
+      "unique_target_indices": 161,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 0.8086863838905097,
+        "test_median": 1.314876524150012,
+        "test_p90": 1.9977578935940465,
+        "collision": 0.0028657383735448353,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 0.9957145228491032,
+        "train_median": 0.7472563345126862,
+        "test_median": 1.1698330224393803,
+        "test_p90": 2.160429108263869,
+        "collision": 0.0027587190981842396,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 161,
+      "fit_count": 224,
+      "test_count": 59,
+      "unique_source_indices": 283,
+      "unique_target_indices": 189,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 0.8834918668229208,
+        "test_median": 0.9886962282950078,
+        "test_p90": 1.8278234463811596,
+        "collision": 0.004888616234040106,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 0.9964586864509635,
+        "train_median": 0.7900547938569799,
+        "test_median": 0.9584764408709281,
+        "test_p90": 2.2188201077859517,
+        "collision": 0.004926958322150224,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 162,
+      "fit_count": 33,
+      "test_count": 22,
+      "unique_source_indices": 55,
+      "unique_target_indices": 28,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 0.8702422940743897,
+        "test_median": 0.9498484073655651,
+        "test_p90": 2.2771723852884085,
+        "collision": 0.0006961113778204513,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 1.0119222148530778,
+        "train_median": 0.8541004374406979,
+        "test_median": 1.228003635456778,
+        "test_p90": 1.664291283645345,
+        "collision": 0.0007630630524869986,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 163,
+      "fit_count": 153,
+      "test_count": 43,
+      "unique_source_indices": 196,
+      "unique_target_indices": 138,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 0.7110151948127149,
+        "test_median": 0.931966030012236,
+        "test_p90": 1.8416018941489227,
+        "collision": 0.00441518665102126,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 1.0014663362546483,
+        "train_median": 0.6926654012821015,
+        "test_median": 0.9148955501692809,
+        "test_p90": 1.805257786009127,
+        "collision": 0.004461756870366738,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 164,
+      "fit_count": 378,
+      "test_count": 128,
+      "unique_source_indices": 506,
+      "unique_target_indices": 274,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.1635418544604605,
+        "test_median": 1.1795065530552677,
+        "test_p90": 2.4791449914698407,
+        "collision": 0.007609361370427423,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 1.0077310146147405,
+        "train_median": 0.8999088395674955,
+        "test_median": 1.0621054292481036,
+        "test_p90": 1.6321042636932592,
+        "collision": 0.0067741875614780725,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 165,
+      "fit_count": 108,
+      "test_count": 35,
+      "unique_source_indices": 143,
+      "unique_target_indices": 93,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.1329471928008623,
+        "test_median": 1.296300269691761,
+        "test_p90": 2.058317658975696,
+        "collision": 0.0012713855338437302,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 0.9813216987662637,
+        "train_median": 0.6473151579399165,
+        "test_median": 1.828143344218189,
+        "test_p90": 3.6661807547301,
+        "collision": 0.0016583289571874742,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 166,
+      "fit_count": 194,
+      "test_count": 56,
+      "unique_source_indices": 250,
+      "unique_target_indices": 186,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 0.7092741824350599,
+        "test_median": 0.8738552175251139,
+        "test_p90": 1.7205580096233708,
+        "collision": 0.003045972940426436,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 0.9962190787362112,
+        "train_median": 0.6469881822484672,
+        "test_median": 0.8633903863673742,
+        "test_p90": 1.7895597107438463,
+        "collision": 0.0029751363604165193,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 167,
+      "fit_count": 259,
+      "test_count": 64,
+      "unique_source_indices": 323,
+      "unique_target_indices": 198,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 0.946752354880572,
+        "test_median": 0.8675227057211028,
+        "test_p90": 1.4312011509745863,
+        "collision": 0.0046990224661293085,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 0.9972534194834657,
+        "train_median": 0.8478744290335148,
+        "test_median": 0.7865621508428629,
+        "test_p90": 1.643949974773659,
+        "collision": 0.004836220202366661,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 168,
+      "fit_count": 123,
+      "test_count": 60,
+      "unique_source_indices": 183,
+      "unique_target_indices": 110,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 0.7560721607428499,
+        "test_median": 1.2071626961235384,
+        "test_p90": 2.1186121720042195,
+        "collision": 0.0025553078374206824,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 0.9980227593029088,
+        "train_median": 0.8015669465555859,
+        "test_median": 1.2157063091161007,
+        "test_p90": 2.1580976076365266,
+        "collision": 0.0025553078374206824,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 169,
+      "fit_count": 135,
+      "test_count": 52,
+      "unique_source_indices": 187,
+      "unique_target_indices": 75,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 0.9838838816734873,
+        "test_median": 1.2068679356819023,
+        "test_p90": 1.9082904061144677,
+        "collision": 0.0016722164866004566,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 1.0046446754263312,
+        "train_median": 0.9580239573229266,
+        "test_median": 1.0921120053776816,
+        "test_p90": 1.834166316083936,
+        "collision": 0.001715839525381338,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 170,
+      "fit_count": 148,
+      "test_count": 42,
+      "unique_source_indices": 190,
+      "unique_target_indices": 99,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.2863021616604535,
+        "test_median": 1.5772972333412387,
+        "test_p90": 2.3811847161372577,
+        "collision": 0.002699908974497431,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 1.0069165689347603,
+        "train_median": 1.2846246738195974,
+        "test_median": 1.323243741312878,
+        "test_p90": 1.9015814162880322,
+        "collision": 0.0026172942203101747,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 171,
+      "fit_count": 76,
+      "test_count": 33,
+      "unique_source_indices": 109,
+      "unique_target_indices": 58,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 0.7775230222718403,
+        "test_median": 1.0220266724742635,
+        "test_p90": 1.8180281977174666,
+        "collision": 0.0010491074872332876,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 0.9957961608484226,
+        "train_median": 0.7897128522245329,
+        "test_median": 1.1245637658084444,
+        "test_p90": 1.8977597846303098,
+        "collision": 0.0009411111282533903,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 172,
+      "fit_count": 207,
+      "test_count": 65,
+      "unique_source_indices": 272,
+      "unique_target_indices": 151,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 0.9758687505841409,
+        "test_median": 0.9428854153704185,
+        "test_p90": 1.9315134647069687,
+        "collision": 0.0022904327021270386,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 0.9979396593895161,
+        "train_median": 0.9143355639766092,
+        "test_median": 0.9462926626144038,
+        "test_p90": 1.8973568070635312,
+        "collision": 0.002377965162080938,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 173,
+      "fit_count": 148,
+      "test_count": 40,
+      "unique_source_indices": 188,
+      "unique_target_indices": 90,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.17449480551047,
+        "test_median": 0.9426848938409368,
+        "test_p90": 1.7988309121967867,
+        "collision": 0.0012770657401228744,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 0.9998459374845284,
+        "train_median": 1.1734944262909892,
+        "test_median": 0.9378811800979101,
+        "test_p90": 1.7977103651430426,
+        "collision": 0.0012889679695822622,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 174,
+      "fit_count": 42,
+      "test_count": 15,
+      "unique_source_indices": 57,
+      "unique_target_indices": 36,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 0.7714192452040348,
+        "test_median": 2.748101386652046,
+        "test_p90": 3.9798948884382392,
+        "collision": 0.0007592800899887515,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 1.0168964145943777,
+        "train_median": 0.8481073283616747,
+        "test_median": 0.796117763922376,
+        "test_p90": 2.018707956542822,
+        "collision": 0.0007452193475815523,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 175,
+      "fit_count": 65,
+      "test_count": 31,
+      "unique_source_indices": 96,
+      "unique_target_indices": 63,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.1508955989635237,
+        "test_median": 2.1242418290293013,
+        "test_p90": 3.158197224748408,
+        "collision": 0.0024083793424669983,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 1.032040483101349,
+        "train_median": 0.8922058063333029,
+        "test_median": 1.3599337685083384,
+        "test_p90": 3.045695970019379,
+        "collision": 0.0027719082998205074,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 176,
+      "fit_count": 0,
+      "test_count": 960,
+      "unique_source_indices": 960,
+      "unique_target_indices": 1,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "invalid": "insufficient disjoint observations",
+        "diagnostic_pass": false
+      },
+      "similarity": {
+        "invalid": "insufficient disjoint observations",
+        "diagnostic_pass": false
+      }
+    },
+    {
+      "pair_ordinal": 177,
+      "fit_count": 230,
+      "test_count": 79,
+      "unique_source_indices": 309,
+      "unique_target_indices": 165,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.0471357770501353,
+        "test_median": 0.9052167737449047,
+        "test_p90": 2.3760084342689347,
+        "collision": 0.0031871300652602822,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 1.0037744173450358,
+        "train_median": 1.023678156279768,
+        "test_median": 0.7979153888768943,
+        "test_p90": 2.079420306138699,
+        "collision": 0.003231674151405929,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 178,
+      "fit_count": 217,
+      "test_count": 66,
+      "unique_source_indices": 283,
+      "unique_target_indices": 135,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.3174009004010143,
+        "test_median": 1.7613493604969965,
+        "test_p90": 3.2342207920547117,
+        "collision": 0.0020666832350132763,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 0.9931812554077765,
+        "train_median": 1.2001854552322966,
+        "test_median": 1.5319163690495194,
+        "test_p90": 2.7221360402768084,
+        "collision": 0.002519494424847561,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 179,
+      "fit_count": 168,
+      "test_count": 56,
+      "unique_source_indices": 224,
+      "unique_target_indices": 116,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.3961466782797487,
+        "test_median": 1.2855879335236384,
+        "test_p90": 2.6040344185426214,
+        "collision": 0.0032276773331316034,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 0.9913232783555995,
+        "train_median": 1.295951388270407,
+        "test_median": 1.0587665689211274,
+        "test_p90": 1.9972268893043847,
+        "collision": 0.003605920770607963,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 180,
+      "fit_count": 178,
+      "test_count": 68,
+      "unique_source_indices": 246,
+      "unique_target_indices": 157,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 0.7634223486282519,
+        "test_median": 1.0108881893855908,
+        "test_p90": 2.066827382152825,
+        "collision": 0.0037868780273007485,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 0.9979140768717959,
+        "train_median": 0.7912880442419813,
+        "test_median": 0.9879750032452439,
+        "test_p90": 1.9609346638771423,
+        "collision": 0.003751651254953765,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 181,
+      "fit_count": 153,
+      "test_count": 36,
+      "unique_source_indices": 189,
+      "unique_target_indices": 92,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.5207662402314766,
+        "test_median": 1.584559512767205,
+        "test_p90": 2.1447563053558176,
+        "collision": 0.0018149186311480368,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 1.0079105757138944,
+        "train_median": 1.3560227978043404,
+        "test_median": 1.573589772020373,
+        "test_p90": 2.092593958653769,
+        "collision": 0.0020247472461535575,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 182,
+      "fit_count": 48,
+      "test_count": 18,
+      "unique_source_indices": 66,
+      "unique_target_indices": 38,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 0.7415508770998203,
+        "test_median": 1.4085365475753817,
+        "test_p90": 2.4942077879996605,
+        "collision": 0.0007864647401641493,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 0.9646286982957937,
+        "train_median": 0.7494704705814892,
+        "test_median": 1.5184276318466237,
+        "test_p90": 3.409023485525447,
+        "collision": 0.0008671277904373954,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 183,
+      "fit_count": 163,
+      "test_count": 43,
+      "unique_source_indices": 206,
+      "unique_target_indices": 99,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 0.9005772546568958,
+        "test_median": 0.982657249545411,
+        "test_p90": 2.0781059117414467,
+        "collision": 0.0026184972280752,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 0.9936183344292927,
+        "train_median": 0.9141871195873552,
+        "test_median": 1.0654591322474851,
+        "test_p90": 2.307675211131226,
+        "collision": 0.002735123159364654,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 184,
+      "fit_count": 216,
+      "test_count": 70,
+      "unique_source_indices": 286,
+      "unique_target_indices": 152,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 0.8543521979990178,
+        "test_median": 1.2211606503702326,
+        "test_p90": 2.074959701639398,
+        "collision": 0.0026025920765530113,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 0.9969033916125348,
+        "train_median": 0.8290277551903835,
+        "test_median": 1.1835542363087201,
+        "test_p90": 2.083920607420826,
+        "collision": 0.002747180525250401,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 185,
+      "fit_count": 345,
+      "test_count": 93,
+      "unique_source_indices": 438,
+      "unique_target_indices": 233,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.2115192818874903,
+        "test_median": 1.399408485909346,
+        "test_p90": 2.3282906531347445,
+        "collision": 0.005524761472058155,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 1.0063227429402104,
+        "train_median": 0.8967865342664837,
+        "test_median": 0.9994118258866437,
+        "test_p90": 2.216977708849003,
+        "collision": 0.005651976374375284,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 186,
+      "fit_count": 157,
+      "test_count": 50,
+      "unique_source_indices": 207,
+      "unique_target_indices": 122,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.2096381602317692,
+        "test_median": 1.4914488447302143,
+        "test_p90": 2.76879751413853,
+        "collision": 0.0027922740665138938,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 1.007150192180295,
+        "train_median": 1.1668313156484824,
+        "test_median": 1.4076866256845042,
+        "test_p90": 2.595546930252305,
+        "collision": 0.0028287061136540305,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 187,
+      "fit_count": 110,
+      "test_count": 47,
+      "unique_source_indices": 157,
+      "unique_target_indices": 76,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.0215553298370716,
+        "test_median": 1.3251577882282382,
+        "test_p90": 2.0545252826533122,
+        "collision": 0.0036394954714674666,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 1.000277724541686,
+        "train_median": 1.0147759421409606,
+        "test_median": 1.3042169916775712,
+        "test_p90": 2.048933014611193,
+        "collision": 0.0036097077759928244,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 188,
+      "fit_count": 294,
+      "test_count": 89,
+      "unique_source_indices": 383,
+      "unique_target_indices": 225,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.1049512160516406,
+        "test_median": 0.8015796665318075,
+        "test_p90": 1.5840532767764475,
+        "collision": 0.005349028587784894,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 0.995574767946715,
+        "train_median": 1.1131600805853297,
+        "test_median": 0.9377451442362142,
+        "test_p90": 1.9991667378273363,
+        "collision": 0.005384808043221582,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 189,
+      "fit_count": 267,
+      "test_count": 98,
+      "unique_source_indices": 365,
+      "unique_target_indices": 207,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 0.8536364504991006,
+        "test_median": 0.9813038913529784,
+        "test_p90": 1.8563597984894276,
+        "collision": 0.0074125371909305425,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 0.9971369638454689,
+        "train_median": 0.8925365596931193,
+        "test_median": 0.8785082415644312,
+        "test_p90": 1.7738235009551433,
+        "collision": 0.007068218619588875,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 190,
+      "fit_count": 193,
+      "test_count": 51,
+      "unique_source_indices": 244,
+      "unique_target_indices": 140,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 0.8649491722711528,
+        "test_median": 0.9538471541576931,
+        "test_p90": 1.818713963807929,
+        "collision": 0.0041876727923239555,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 0.999302512192573,
+        "train_median": 0.8371934027275285,
+        "test_median": 0.9287469359296067,
+        "test_p90": 1.861534738780848,
+        "collision": 0.004254591299727155,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 191,
+      "fit_count": 190,
+      "test_count": 49,
+      "unique_source_indices": 239,
+      "unique_target_indices": 102,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 0.9467348242427597,
+        "test_median": 0.9118027724468496,
+        "test_p90": 1.7237640108623833,
+        "collision": 0.0035395506309633734,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 1.0014881309305015,
+        "train_median": 0.9802236425657092,
+        "test_median": 0.8919690016095583,
+        "test_p90": 1.6081016399272368,
+        "collision": 0.0035139017133476967,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 192,
+      "fit_count": 172,
+      "test_count": 49,
+      "unique_source_indices": 221,
+      "unique_target_indices": 121,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.2395256323738586,
+        "test_median": 1.5098816400423816,
+        "test_p90": 2.7427115091515186,
+        "collision": 0.0040860302488209465,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 0.9972577381269166,
+        "train_median": 1.240548549279655,
+        "test_median": 1.474546133373771,
+        "test_p90": 2.72716027346018,
+        "collision": 0.004065701740120345,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 193,
+      "fit_count": 232,
+      "test_count": 57,
+      "unique_source_indices": 289,
+      "unique_target_indices": 143,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.0546285354363119,
+        "test_median": 1.1694879521588473,
+        "test_p90": 2.1450883715081037,
+        "collision": 0.004306648998363084,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 1.0012765853121282,
+        "train_median": 1.0209290259833232,
+        "test_median": 1.1979498863923694,
+        "test_p90": 2.128172999554217,
+        "collision": 0.004326136097903188,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 194,
+      "fit_count": 160,
+      "test_count": 51,
+      "unique_source_indices": 211,
+      "unique_target_indices": 136,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 0.8933016602438233,
+        "test_median": 1.3068945988261256,
+        "test_p90": 2.0109173669324942,
+        "collision": 0.003066414498448431,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 0.9999851026884606,
+        "train_median": 0.8933985415258036,
+        "test_median": 1.3060052220792404,
+        "test_p90": 2.0111199840220726,
+        "collision": 0.003066505863154243,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 195,
+      "fit_count": 401,
+      "test_count": 115,
+      "unique_source_indices": 516,
+      "unique_target_indices": 302,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 0.8761657040950785,
+        "test_median": 1.1414318457884594,
+        "test_p90": 1.798006711862281,
+        "collision": 0.005081163112110783,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 1.0001153550184596,
+        "train_median": 0.8721702007909907,
+        "test_median": 1.1436228983360632,
+        "test_p90": 1.8194736398495106,
+        "collision": 0.005107084325136656,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 196,
+      "fit_count": 389,
+      "test_count": 94,
+      "unique_source_indices": 483,
+      "unique_target_indices": 292,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.157901100274809,
+        "test_median": 1.266703215222028,
+        "test_p90": 1.894041891871462,
+        "collision": 0.007181437501264338,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 1.0050654935538945,
+        "train_median": 0.9306227760618176,
+        "test_median": 1.1939133238341049,
+        "test_p90": 1.7928784208240958,
+        "collision": 0.008233366374688973,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 197,
+      "fit_count": 406,
+      "test_count": 122,
+      "unique_source_indices": 528,
+      "unique_target_indices": 360,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 0.9751614752263015,
+        "test_median": 1.3837066312927044,
+        "test_p90": 2.6578140780856314,
+        "collision": 0.010329890036654448,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 0.9973520026641991,
+        "train_median": 0.8739199313277312,
+        "test_median": 1.3537240125224632,
+        "test_p90": 2.6272122850664266,
+        "collision": 0.0094856206249403,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 198,
+      "fit_count": 201,
+      "test_count": 69,
+      "unique_source_indices": 270,
+      "unique_target_indices": 158,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 0.9318669854239711,
+        "test_median": 1.373172291059419,
+        "test_p90": 2.966613346197591,
+        "collision": 0.0032760957975598733,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 1.0041759977886942,
+        "train_median": 0.942859797095753,
+        "test_median": 1.2393099257474687,
+        "test_p90": 2.465407071654698,
+        "collision": 0.003472966671571227,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 199,
+      "fit_count": 276,
+      "test_count": 89,
+      "unique_source_indices": 365,
+      "unique_target_indices": 204,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 0.9921247648364536,
+        "test_median": 1.3545774342002013,
+        "test_p90": 2.056840999467046,
+        "collision": 0.005166475315729047,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 1.0051938183820324,
+        "train_median": 0.8570762224908293,
+        "test_median": 1.2917017910380577,
+        "test_p90": 2.412311967692512,
+        "collision": 0.005951899879933181,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 200,
+      "fit_count": 177,
+      "test_count": 58,
+      "unique_source_indices": 235,
+      "unique_target_indices": 110,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.2068429759695665,
+        "test_median": 1.4234440944849758,
+        "test_p90": 2.177329660155225,
+        "collision": 0.003224423991347115,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 0.9915659079071834,
+        "train_median": 1.0953395802000179,
+        "test_median": 1.619484059787716,
+        "test_p90": 2.3420937797186894,
+        "collision": 0.003300266480119224,
+        "diagnostic_pass": true
+      }
+    },
+    {
+      "pair_ordinal": 201,
+      "fit_count": 392,
+      "test_count": 128,
+      "unique_source_indices": 520,
+      "unique_target_indices": 361,
+      "train_test_source_overlap": 0,
+      "train_test_target_overlap": 0,
+      "rigid": {
+        "scale": 1.0,
+        "train_median": 1.430366524895827,
+        "test_median": 1.5480187703552737,
+        "test_p90": 2.7672643270919024,
+        "collision": 0.005638945702037185,
+        "diagnostic_pass": true
+      },
+      "similarity": {
+        "scale": 1.00793704949254,
+        "train_median": 0.7922630495657284,
+        "test_median": 0.9085257100320021,
+        "test_p90": 1.9776217685945907,
+        "collision": 0.005880110439795294,
+        "diagnostic_pass": true
+      }
+    }
+  ]
+}

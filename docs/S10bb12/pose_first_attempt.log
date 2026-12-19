@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/487374c68de1/current/pose_audit_s10bb12.py", line 52, in <module>
+    a.out.write_text(json.dumps(audit(a.raw),indent=2)+'\n')
+                                ^^^^^^^^^^^^
+  File "/workspace/scratch/487374c68de1/current/pose_audit_s10bb12.py", line 40, in audit
+    T,s=fit(a[train],b[train],sim);r=residual(T,a[test],b[test])
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/487374c68de1/current/pose_audit_s10bb12.py", line 15, in fit
+    if den<=1e-12:raise ValueError('degenerate correspondence set')
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: degenerate correspondence set
