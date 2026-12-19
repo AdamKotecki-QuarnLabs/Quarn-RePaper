@@ -1,0 +1,28 @@
+{
+  "images": 320,
+  "pairs": 202,
+  "unique_unordered_pairs": 202,
+  "unique_folder_names": 202,
+  "shape_WH_matches": 320,
+  "valid_correspondence_index_pairs": 202,
+  "correspondence_points_total": 55667,
+  "correspondence_points_per_pair_min": 53,
+  "correspondence_points_per_pair_max": 960,
+  "all_contours_in_image_xy": 17,
+  "all_contours_in_image_yx": 320,
+  "pixels_min": 58548,
+  "pixels_max": 368380,
+  "heights": [
+    187,
+    784
+  ],
+  "widths": [
+    188,
+    729
+  ],
+  "graph_connected_components": 120,
+  "isolated_fragments": 10,
+  "no_page_id_field": true,
+  "no_originals_field": true,
+  "no_independent_key_review": true
+}

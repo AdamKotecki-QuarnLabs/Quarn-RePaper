@@ -1,0 +1,832 @@
+{
+  "size": 165542245,
+  "crc32": "514c2a90",
+  "sha256": "6eace4e695749492dc18eb62667655657b43edb689c506cdcb7878f97c3bbfb2",
+  "op_counts": {
+    "PROTO": 1,
+    "EMPTY_DICT": 1,
+    "BINPUT": 256,
+    "MARK": 1576,
+    "BINUNICODE": 215,
+    "EMPTY_LIST": 211,
+    "GLOBAL": 3,
+    "BININT1": 4244,
+    "TUPLE1": 2088,
+    "SHORT_BINBYTES": 321,
+    "TUPLE3": 1686,
+    "REDUCE": 1366,
+    "BININT2": 1216,
+    "TUPLE2": 320,
+    "NEWFALSE": 1366,
+    "NEWTRUE": 2,
+    "NONE": 6,
+    "BININT": 4,
+    "TUPLE": 1366,
+    "BUILD": 1366,
+    "BINBYTES": 1044,
+    "BINGET": 5133,
+    "LONG_BINPUT": 8365,
+    "APPENDS": 209,
+    "LONG_BINGET": 319,
+    "SETITEMS": 1,
+    "STOP": 1
+  },
+  "global_op_positions": [
+    [
+      29,
+      "GLOBAL",
+      "numpy.core.multiarray _reconstruct"
+    ],
+    [
+      67,
+      "GLOBAL",
+      "numpy ndarray"
+    ],
+    [
+      111,
+      "GLOBAL",
+      "numpy dtype"
+    ]
+  ],
+  "unicode_strings": {
+    "full_pcd_all": 1,
+    "i8": 1,
+    "<": 1,
+    "img_all": 1,
+    "u1": 1,
+    "|": 1,
+    "extra_img": 1,
+    "shape_all": 1,
+    "GT_pairs": 1,
+    "adj_all": 1,
+    "source_ind": 1,
+    "target_ind": 1,
+    "pair_folder_name": 1,
+    "pair1": 1,
+    "pair2": 1,
+    "pair3": 1,
+    "pair9": 1,
+    "pair4": 1,
+    "pair6": 1,
+    "pair17": 1,
+    "pair45": 1,
+    "pair47": 1,
+    "pair49": 1,
+    "pair51": 1,
+    "pair52": 1,
+    "pair63": 1,
+    "pair89": 1,
+    "pair90": 1,
+    "pair98": 1,
+    "pair100": 1,
+    "pair101": 1,
+    "pair103": 1,
+    "pair105": 1,
+    "pair107": 1,
+    "pair111": 1,
+    "pair114": 1,
+    "pair115": 1,
+    "pair116": 1,
+    "pair118": 1,
+    "pair119": 1,
+    "pair123": 1,
+    "pair124": 1,
+    "pair125": 1,
+    "pair126": 1,
+    "pair127": 1,
+    "pair131": 1,
+    "pair132": 1,
+    "pair133": 1,
+    "pair134": 1,
+    "pair135": 1,
+    "pair137": 1,
+    "pair138": 1,
+    "pair139": 1,
+    "pair140": 1,
+    "pair142": 1,
+    "pair144": 1,
+    "pair145": 1,
+    "pair149": 1,
+    "pair150": 1,
+    "pair152": 1,
+    "pair153": 1,
+    "pair155": 1,
+    "pair158": 1,
+    "pair159": 1,
+    "pair161": 1,
+    "pair162": 1,
+    "pair164": 1,
+    "pair165": 1,
+    "pair166": 1,
+    "pair168": 1,
+    "pair169": 1,
+    "pair179": 1,
+    "pair180": 1,
+    "pair182": 1,
+    "pair184": 1,
+    "pair188": 1,
+    "pair190": 1,
+    "pair191": 1,
+    "pair196": 1,
+    "pair199": 1,
+    "pair201": 1,
+    "pair205": 1,
+    "pair207": 1,
+    "pair212": 1,
+    "pair215": 1,
+    "pair217": 1,
+    "pair218": 1,
+    "pair219": 1,
+    "pair220": 1,
+    "pair224": 1,
+    "pair225": 1,
+    "pair226": 1,
+    "pair227": 1,
+    "pair228": 1,
+    "pair229": 1,
+    "pair236": 1,
+    "pair237": 1,
+    "pair241": 1,
+    "pair245": 1,
+    "pair248": 1,
+    "pair249": 1,
+    "pair251": 1,
+    "pair260": 1,
+    "pair261": 1,
+    "pair269": 1,
+    "pair272": 1,
+    "pair273": 1,
+    "pair275": 1,
+    "pair276": 1,
+    "pair282": 1,
+    "pair288": 1,
+    "pair289": 1,
+    "pair291": 1,
+    "pair294": 1,
+    "pair297": 1,
+    "pair298": 1,
+    "pair305": 1,
+    "pair306": 1,
+    "pair309": 1,
+    "pair310": 1,
+    "pair311": 1,
+    "pair313": 1,
+    "pair324": 1,
+    "pair325": 1,
+    "pair326": 1,
+    "pair327": 1,
+    "pair328": 1,
+    "pair330": 1,
+    "pair331": 1,
+    "pair335": 1,
+    "pair338": 1,
+    "pair341": 1,
+    "pair343": 1,
+    "pair344": 1,
+    "pair345": 1,
+    "pair354": 1,
+    "pair357": 1,
+    "pair358": 1,
+    "pair363": 1,
+    "pair364": 1,
+    "pair368": 1,
+    "pair370": 1,
+    "pair372": 1,
+    "pair375": 1,
+    "pair376": 1,
+    "pair377": 1,
+    "pair379": 1,
+    "pair380": 1,
+    "pair382": 1,
+    "pair385": 1,
+    "pair386": 1,
+    "pair388": 1,
+    "pair390": 1,
+    "pair391": 1,
+    "pair393": 1,
+    "pair394": 1,
+    "pair395": 1,
+    "pair396": 1,
+    "pair397": 1,
+    "pair398": 1,
+    "pair401": 1,
+    "pair408": 1,
+    "pair409": 1,
+    "pair412": 1,
+    "pair413": 1,
+    "pair414": 1,
+    "pair415": 1,
+    "pair427": 1,
+    "pair433": 1,
+    "pair437": 1,
+    "pair441": 1,
+    "pair442": 1,
+    "pair443": 1,
+    "pair447": 1,
+    "pair448": 1,
+    "pair449": 1,
+    "pair451": 1,
+    "pair454": 1,
+    "pair456": 1,
+    "pair461": 1,
+    "pair462": 1,
+    "pair463": 1,
+    "pair465": 1,
+    "pair479": 1,
+    "pair480": 1,
+    "pair482": 1,
+    "pair496": 1,
+    "pair501": 1,
+    "pair502": 1,
+    "pair508": 1,
+    "pair512": 1,
+    "pair513": 1,
+    "pair521": 1,
+    "pair525": 1,
+    "pair527": 1,
+    "pair530": 1,
+    "pair532": 1,
+    "pair538": 1,
+    "pair542": 1,
+    "pair551": 1,
+    "pair556": 1,
+    "pair564": 1,
+    "pair570": 1,
+    "pair571": 1,
+    "pair572": 1,
+    "pair573": 1,
+    "pair575": 1,
+    "pair577": 1,
+    "pair582": 1,
+    "pair587": 1,
+    "pair589": 1,
+    "pair591": 1,
+    "pair592": 1,
+    "pair593": 1,
+    "pair596": 1
+  },
+  "first_ops": [
+    [
+      0,
+      "PROTO",
+      3
+    ],
+    [
+      2,
+      "EMPTY_DICT",
+      null
+    ],
+    [
+      3,
+      "BINPUT",
+      0
+    ],
+    [
+      5,
+      "MARK",
+      null
+    ],
+    [
+      6,
+      "BINUNICODE",
+      "full_pcd_all"
+    ],
+    [
+      23,
+      "BINPUT",
+      1
+    ],
+    [
+      25,
+      "EMPTY_LIST",
+      null
+    ],
+    [
+      26,
+      "BINPUT",
+      2
+    ],
+    [
+      28,
+      "MARK",
+      null
+    ],
+    [
+      29,
+      "GLOBAL",
+      "numpy.core.multiarray _reconstruct"
+    ],
+    [
+      65,
+      "BINPUT",
+      3
+    ],
+    [
+      67,
+      "GLOBAL",
+      "numpy ndarray"
+    ],
+    [
+      82,
+      "BINPUT",
+      4
+    ],
+    [
+      84,
+      "BININT1",
+      0
+    ],
+    [
+      86,
+      "TUPLE1",
+      null
+    ],
+    [
+      87,
+      "BINPUT",
+      5
+    ],
+    [
+      89,
+      "SHORT_BINBYTES",
+      [
+        "bytes",
+        1
+      ]
+    ],
+    [
+      92,
+      "BINPUT",
+      6
+    ],
+    [
+      94,
+      "TUPLE3",
+      null
+    ],
+    [
+      95,
+      "BINPUT",
+      7
+    ],
+    [
+      97,
+      "REDUCE",
+      null
+    ],
+    [
+      98,
+      "BINPUT",
+      8
+    ],
+    [
+      100,
+      "MARK",
+      null
+    ],
+    [
+      101,
+      "BININT1",
+      1
+    ],
+    [
+      103,
+      "BININT2",
+      1475
+    ],
+    [
+      106,
+      "BININT1",
+      2
+    ],
+    [
+      108,
+      "TUPLE2",
+      null
+    ],
+    [
+      109,
+      "BINPUT",
+      9
+    ],
+    [
+      111,
+      "GLOBAL",
+      "numpy dtype"
+    ],
+    [
+      124,
+      "BINPUT",
+      10
+    ],
+    [
+      126,
+      "BINUNICODE",
+      "i8"
+    ],
+    [
+      133,
+      "BINPUT",
+      11
+    ],
+    [
+      135,
+      "NEWFALSE",
+      null
+    ],
+    [
+      136,
+      "NEWTRUE",
+      null
+    ],
+    [
+      137,
+      "TUPLE3",
+      null
+    ],
+    [
+      138,
+      "BINPUT",
+      12
+    ],
+    [
+      140,
+      "REDUCE",
+      null
+    ],
+    [
+      141,
+      "BINPUT",
+      13
+    ],
+    [
+      143,
+      "MARK",
+      null
+    ],
+    [
+      144,
+      "BININT1",
+      3
+    ],
+    [
+      146,
+      "BINUNICODE",
+      "<"
+    ],
+    [
+      152,
+      "BINPUT",
+      14
+    ],
+    [
+      154,
+      "NONE",
+      null
+    ],
+    [
+      155,
+      "NONE",
+      null
+    ],
+    [
+      156,
+      "NONE",
+      null
+    ],
+    [
+      157,
+      "BININT",
+      -1
+    ],
+    [
+      162,
+      "BININT",
+      -1
+    ],
+    [
+      167,
+      "BININT1",
+      0
+    ],
+    [
+      169,
+      "TUPLE",
+      null
+    ],
+    [
+      170,
+      "BINPUT",
+      15
+    ],
+    [
+      172,
+      "BUILD",
+      null
+    ],
+    [
+      173,
+      "NEWFALSE",
+      null
+    ],
+    [
+      174,
+      "BINBYTES",
+      [
+        "bytes",
+        23600
+      ]
+    ],
+    [
+      23779,
+      "BINPUT",
+      16
+    ],
+    [
+      23781,
+      "TUPLE",
+      null
+    ],
+    [
+      23782,
+      "BINPUT",
+      17
+    ],
+    [
+      23784,
+      "BUILD",
+      null
+    ],
+    [
+      23785,
+      "BINGET",
+      3
+    ],
+    [
+      23787,
+      "BINGET",
+      4
+    ],
+    [
+      23789,
+      "BININT1",
+      0
+    ],
+    [
+      23791,
+      "TUPLE1",
+      null
+    ],
+    [
+      23792,
+      "BINPUT",
+      18
+    ],
+    [
+      23794,
+      "BINGET",
+      6
+    ],
+    [
+      23796,
+      "TUPLE3",
+      null
+    ],
+    [
+      23797,
+      "BINPUT",
+      19
+    ],
+    [
+      23799,
+      "REDUCE",
+      null
+    ],
+    [
+      23800,
+      "BINPUT",
+      20
+    ],
+    [
+      23802,
+      "MARK",
+      null
+    ],
+    [
+      23803,
+      "BININT1",
+      1
+    ],
+    [
+      23805,
+      "BININT2",
+      1690
+    ],
+    [
+      23808,
+      "BININT1",
+      2
+    ],
+    [
+      23810,
+      "TUPLE2",
+      null
+    ],
+    [
+      23811,
+      "BINPUT",
+      21
+    ],
+    [
+      23813,
+      "BINGET",
+      13
+    ],
+    [
+      23815,
+      "NEWFALSE",
+      null
+    ],
+    [
+      23816,
+      "BINBYTES",
+      [
+        "bytes",
+        27040
+      ]
+    ],
+    [
+      50861,
+      "BINPUT",
+      22
+    ],
+    [
+      50863,
+      "TUPLE",
+      null
+    ],
+    [
+      50864,
+      "BINPUT",
+      23
+    ],
+    [
+      50866,
+      "BUILD",
+      null
+    ],
+    [
+      50867,
+      "BINGET",
+      3
+    ],
+    [
+      50869,
+      "BINGET",
+      4
+    ],
+    [
+      50871,
+      "BININT1",
+      0
+    ],
+    [
+      50873,
+      "TUPLE1",
+      null
+    ],
+    [
+      50874,
+      "BINPUT",
+      24
+    ],
+    [
+      50876,
+      "BINGET",
+      6
+    ],
+    [
+      50878,
+      "TUPLE3",
+      null
+    ],
+    [
+      50879,
+      "BINPUT",
+      25
+    ],
+    [
+      50881,
+      "REDUCE",
+      null
+    ],
+    [
+      50882,
+      "BINPUT",
+      26
+    ],
+    [
+      50884,
+      "MARK",
+      null
+    ],
+    [
+      50885,
+      "BININT1",
+      1
+    ],
+    [
+      50887,
+      "BININT2",
+      1601
+    ],
+    [
+      50890,
+      "BININT1",
+      2
+    ],
+    [
+      50892,
+      "TUPLE2",
+      null
+    ],
+    [
+      50893,
+      "BINPUT",
+      27
+    ],
+    [
+      50895,
+      "BINGET",
+      13
+    ],
+    [
+      50897,
+      "NEWFALSE",
+      null
+    ],
+    [
+      50898,
+      "BINBYTES",
+      [
+        "bytes",
+        25616
+      ]
+    ],
+    [
+      76519,
+      "BINPUT",
+      28
+    ],
+    [
+      76521,
+      "TUPLE",
+      null
+    ],
+    [
+      76522,
+      "BINPUT",
+      29
+    ],
+    [
+      76524,
+      "BUILD",
+      null
+    ],
+    [
+      76525,
+      "BINGET",
+      3
+    ],
+    [
+      76527,
+      "BINGET",
+      4
+    ],
+    [
+      76529,
+      "BININT1",
+      0
+    ],
+    [
+      76531,
+      "TUPLE1",
+      null
+    ],
+    [
+      76532,
+      "BINPUT",
+      30
+    ],
+    [
+      76534,
+      "BINGET",
+      6
+    ],
+    [
+      76536,
+      "TUPLE3",
+      null
+    ]
+  ]
+}

@@ -1,0 +1,215 @@
+{
+  "full_pcd_all": {
+    "count": 320,
+    "types": {
+      "dict": 320
+    },
+    "first": [
+      {
+        "shape": [
+          1475,
+          2
+        ],
+        "dtype": "i8",
+        "data_bytes": 23600
+      },
+      {
+        "shape": [
+          1690,
+          2
+        ],
+        "dtype": "i8",
+        "data_bytes": 27040
+      },
+      {
+        "shape": [
+          1601,
+          2
+        ],
+        "dtype": "i8",
+        "data_bytes": 25616
+      }
+    ]
+  },
+  "img_all": {
+    "count": 320,
+    "types": {
+      "dict": 320
+    },
+    "first": [
+      {
+        "shape": [
+          588,
+          406,
+          3
+        ],
+        "dtype": "u1",
+        "data_bytes": 716184
+      },
+      {
+        "shape": [
+          613,
+          541,
+          3
+        ],
+        "dtype": "u1",
+        "data_bytes": 994899
+      },
+      {
+        "shape": [
+          721,
+          404,
+          3
+        ],
+        "dtype": "u1",
+        "data_bytes": 873852
+      }
+    ]
+  },
+  "extra_img": {
+    "count": 0,
+    "types": {},
+    "first": []
+  },
+  "shape_all": {
+    "count": 320,
+    "types": {
+      "dict": 320
+    },
+    "first": [
+      {
+        "shape": [
+          3
+        ],
+        "dtype": "i8",
+        "data_bytes": 24
+      },
+      {
+        "shape": [
+          3
+        ],
+        "dtype": "i8",
+        "data_bytes": 24
+      },
+      {
+        "shape": [
+          3
+        ],
+        "dtype": "i8",
+        "data_bytes": 24
+      }
+    ]
+  },
+  "GT_pairs": {
+    "count": 202,
+    "types": {
+      "list": 202
+    },
+    "first": [
+      {
+        "count": 2,
+        "types": {
+          "int": 2
+        },
+        "first": [
+          0,
+          1
+        ]
+      },
+      {
+        "count": 2,
+        "types": {
+          "int": 2
+        },
+        "first": [
+          2,
+          3
+        ]
+      },
+      {
+        "count": 2,
+        "types": {
+          "int": 2
+        },
+        "first": [
+          4,
+          5
+        ]
+      }
+    ]
+  },
+  "adj_all": {
+    "count": 0,
+    "types": {},
+    "first": []
+  },
+  "source_ind": {
+    "count": 202,
+    "types": {
+      "dict": 202
+    },
+    "first": [
+      {
+        "shape": [
+          284
+        ],
+        "dtype": "i8",
+        "data_bytes": 2272
+      },
+      {
+        "shape": [
+          374
+        ],
+        "dtype": "i8",
+        "data_bytes": 2992
+      },
+      {
+        "shape": [
+          387
+        ],
+        "dtype": "i8",
+        "data_bytes": 3096
+      }
+    ]
+  },
+  "target_ind": {
+    "count": 202,
+    "types": {
+      "dict": 202
+    },
+    "first": [
+      {
+        "shape": [
+          284
+        ],
+        "dtype": "i8",
+        "data_bytes": 2272
+      },
+      {
+        "shape": [
+          374
+        ],
+        "dtype": "i8",
+        "data_bytes": 2992
+      },
+      {
+        "shape": [
+          387
+        ],
+        "dtype": "i8",
+        "data_bytes": 3096
+      }
+    ]
+  },
+  "pair_folder_name": {
+    "count": 202,
+    "types": {
+      "str": 202
+    },
+    "first": [
+      "pair1",
+      "pair2",
+      "pair3"
+    ]
+  }
+}
