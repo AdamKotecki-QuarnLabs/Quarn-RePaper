@@ -2,6 +2,8 @@
 
 Projekt badawczy QuarnLabs. Badamy, jak odtwarzać dokumenty z fragmentów papieru i jak wskazać, które części wyniku da się potwierdzić na skanach. Każde połączenie powinno dać się sprawdzić w materiale źródłowym. Brakująca treść pozostaje luką.
 
+**S10bb6 · v0.10.87 · 19 grudnia 2026.** [Nowa próba fizyczna pasków](docs/S10bb6/README.md). 122 paski DocDataset i 119 par klucza. Top3 S02 combined 27→47/119 dla stroke, MRR .236→.383, łańcuch 10→30; 0 pełnych stron, brak promocji na krótkie ścinki. 674/674 testów.
+
 **S10bb5 · v0.10.86 · 19 grudnia 2026.** [Niepewność rejestracji](docs/S10bb5/README.md). 15 archiwalnych par, 360 podstawień; P4 średnia pozycja 13,17→11,17, MRR 0,10984→0,10454, top3 0/6. Bez promocji; 666/666 testów. Następnie nowe etykiety i sygnały komplementarne.
 
 **S10bb4 · v0.10.85 · 19 grudnia 2026.** [Niezależny audyt geometrii](docs/S10bb4/README.md). Dwa świeże agenty: 2/5 P5 i 15/19 P2–P4 wizualnie potwierdzone. Kontrola cyfrowa: 99→165/180 dokładnych położeń, 117→80/1080 błędnych przesunięć dla maska+kolizja, lecz oba potwierdzenia P5 odrzucone przez 2%. 658/658; brak promocji.
