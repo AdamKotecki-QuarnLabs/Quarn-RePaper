@@ -1,0 +1,261 @@
+{
+  "selected": 36,
+  "splits": 180,
+  "rows": 1260,
+  "exact": {
+    "box": {
+      "n": 180,
+      "passed": 108
+    },
+    "old": {
+      "n": 180,
+      "passed": 99
+    },
+    "mask": {
+      "n": 180,
+      "passed": 165
+    },
+    "mask_collision": {
+      "n": 180,
+      "passed": 165
+    }
+  },
+  "shifted": {
+    "box": {
+      "n": 1080,
+      "passed": 333
+    },
+    "old": {
+      "n": 1080,
+      "passed": 117
+    },
+    "mask": {
+      "n": 1080,
+      "passed": 118
+    },
+    "mask_collision": {
+      "n": 1080,
+      "passed": 80
+    }
+  },
+  "by_amplitude": {
+    "0": {
+      "box": {
+        "n": 36,
+        "passed": 36
+      },
+      "old": {
+        "n": 36,
+        "passed": 33
+      },
+      "mask": {
+        "n": 36,
+        "passed": 33
+      },
+      "mask_collision": {
+        "n": 36,
+        "passed": 33
+      }
+    },
+    "10": {
+      "box": {
+        "n": 36,
+        "passed": 36
+      },
+      "old": {
+        "n": 36,
+        "passed": 33
+      },
+      "mask": {
+        "n": 36,
+        "passed": 33
+      },
+      "mask_collision": {
+        "n": 36,
+        "passed": 33
+      }
+    },
+    "20": {
+      "box": {
+        "n": 36,
+        "passed": 36
+      },
+      "old": {
+        "n": 36,
+        "passed": 33
+      },
+      "mask": {
+        "n": 36,
+        "passed": 33
+      },
+      "mask_collision": {
+        "n": 36,
+        "passed": 33
+      }
+    },
+    "30": {
+      "box": {
+        "n": 36,
+        "passed": 0
+      },
+      "old": {
+        "n": 36,
+        "passed": 0
+      },
+      "mask": {
+        "n": 36,
+        "passed": 33
+      },
+      "mask_collision": {
+        "n": 36,
+        "passed": 33
+      }
+    },
+    "40": {
+      "box": {
+        "n": 36,
+        "passed": 0
+      },
+      "old": {
+        "n": 36,
+        "passed": 0
+      },
+      "mask": {
+        "n": 36,
+        "passed": 33
+      },
+      "mask_collision": {
+        "n": 36,
+        "passed": 33
+      }
+    }
+  },
+  "by_shift": {
+    "0,0": {
+      "box": {
+        "n": 180,
+        "passed": 108
+      },
+      "old": {
+        "n": 180,
+        "passed": 99
+      },
+      "mask": {
+        "n": 180,
+        "passed": 165
+      },
+      "mask_collision": {
+        "n": 180,
+        "passed": 165
+      }
+    },
+    "0,-45": {
+      "box": {
+        "n": 180,
+        "passed": 0
+      },
+      "old": {
+        "n": 180,
+        "passed": 0
+      },
+      "mask": {
+        "n": 180,
+        "passed": 0
+      },
+      "mask_collision": {
+        "n": 180,
+        "passed": 0
+      }
+    },
+    "0,-30": {
+      "box": {
+        "n": 180,
+        "passed": 0
+      },
+      "old": {
+        "n": 180,
+        "passed": 0
+      },
+      "mask": {
+        "n": 180,
+        "passed": 0
+      },
+      "mask_collision": {
+        "n": 180,
+        "passed": 0
+      }
+    },
+    "0,30": {
+      "box": {
+        "n": 180,
+        "passed": 118
+      },
+      "old": {
+        "n": 180,
+        "passed": 0
+      },
+      "mask": {
+        "n": 180,
+        "passed": 0
+      },
+      "mask_collision": {
+        "n": 180,
+        "passed": 0
+      }
+    },
+    "0,45": {
+      "box": {
+        "n": 180,
+        "passed": 71
+      },
+      "old": {
+        "n": 180,
+        "passed": 0
+      },
+      "mask": {
+        "n": 180,
+        "passed": 0
+      },
+      "mask_collision": {
+        "n": 180,
+        "passed": 0
+      }
+    },
+    "-20,0": {
+      "box": {
+        "n": 180,
+        "passed": 72
+      },
+      "old": {
+        "n": 180,
+        "passed": 49
+      },
+      "mask": {
+        "n": 180,
+        "passed": 49
+      },
+      "mask_collision": {
+        "n": 180,
+        "passed": 33
+      }
+    },
+    "20,0": {
+      "box": {
+        "n": 180,
+        "passed": 72
+      },
+      "old": {
+        "n": 180,
+        "passed": 68
+      },
+      "mask": {
+        "n": 180,
+        "passed": 69
+      },
+      "mask_collision": {
+        "n": 180,
+        "passed": 47
+      }
+    }
+  }
+}

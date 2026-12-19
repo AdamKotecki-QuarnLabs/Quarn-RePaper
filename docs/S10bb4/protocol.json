@@ -1,0 +1,11 @@
+{
+ "sprint":"S10bb4","date":"2026-12-19",
+ "purpose":"separate controlled audit of bounding-box gate vs true-mask gap, not P5 transfer",
+ "source":"P2/P3/P4 existing physical fragment alpha masks; no predictions or P5 samples",
+ "sampling":"seed 51085, 12 masks per dataset, width>=35 height>=100, at least 75% mask area within actual bounding box; sample without replacement, independent of geometry scores",
+ "synthetic_seams":"split physical masks digitally along deterministic triangular short-edge seam with total peak-to-peak amplitudes 0,10,20,30,40 native px. Crop each half to alpha bounds. Exact relative offset is known.",
+ "negative_controls":"same two halves with relative offset (0,-45),(0,-30),(0,30),(0,45),(-20,0),(20,0) native px; these are wrong placements, not physically different neighbor IDs",
+ "comparison":"same-page not applicable; dy>0, width overlap>=.60; old = bbox abs gap<=20 AND original mask thresholds; mask = same mask thresholds without bbox; mask_collision = mask AND exact binary intersection/min foreground area <=.02; report box alone separately. No fitting.",
+ "interpretation":"synthetic geometry test only; P2–P4 reused sources; physical candidate labels separately from blinded agent on archived panels, do not claim new independent holdout. Shifted positions based on actual physical candidate key as supplementary diagnostic, equal-scale approximation for collision. No promotion or change to P5 frozen key.",
+ "independent_review":"agent on P5 and separate agent on 19 anonymized P2-P4 panels; no map or scores given; freeze CSV before join."
+}

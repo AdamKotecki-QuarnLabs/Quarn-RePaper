@@ -1,0 +1,791 @@
+{
+  "n": 60,
+  "passed": {
+    "box": 6,
+    "old": 0,
+    "mask": 0,
+    "mask_collision_approx": 0
+  },
+  "rows": [
+    {
+      "review": "R01",
+      "dataset": "p2",
+      "shift": -45,
+      "box": false,
+      "old": false,
+      "mask": false,
+      "mask_collision_approx": false,
+      "collision_approx": [
+        0.42105263157894735,
+        0.39251888262798224
+      ]
+    },
+    {
+      "review": "R01",
+      "dataset": "p2",
+      "shift": -30,
+      "box": false,
+      "old": false,
+      "mask": false,
+      "mask_collision_approx": false,
+      "collision_approx": [
+        0.3008032609998801,
+        0.27406785757103463
+      ]
+    },
+    {
+      "review": "R01",
+      "dataset": "p2",
+      "shift": 30,
+      "box": true,
+      "old": false,
+      "mask": false,
+      "mask_collision_approx": false,
+      "collision_approx": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "review": "R01",
+      "dataset": "p2",
+      "shift": 45,
+      "box": false,
+      "old": false,
+      "mask": false,
+      "mask_collision_approx": false,
+      "collision_approx": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "review": "R02",
+      "dataset": "p4",
+      "shift": -45,
+      "box": false,
+      "old": false,
+      "mask": false,
+      "mask_collision_approx": false,
+      "collision_approx": [
+        0.36420277541772866,
+        0.3705749079580855
+      ]
+    },
+    {
+      "review": "R02",
+      "dataset": "p4",
+      "shift": -30,
+      "box": false,
+      "old": false,
+      "mask": false,
+      "mask_collision_approx": false,
+      "collision_approx": [
+        0.24936278674596432,
+        0.2632398753894081
+      ]
+    },
+    {
+      "review": "R02",
+      "dataset": "p4",
+      "shift": 30,
+      "box": true,
+      "old": false,
+      "mask": false,
+      "mask_collision_approx": false,
+      "collision_approx": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "review": "R02",
+      "dataset": "p4",
+      "shift": 45,
+      "box": false,
+      "old": false,
+      "mask": false,
+      "mask_collision_approx": false,
+      "collision_approx": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "review": "R03",
+      "dataset": "p4",
+      "shift": -45,
+      "box": false,
+      "old": false,
+      "mask": false,
+      "mask_collision_approx": false,
+      "collision_approx": [
+        0.2940852061216049,
+        0.3457879498138701
+      ]
+    },
+    {
+      "review": "R03",
+      "dataset": "p4",
+      "shift": -30,
+      "box": false,
+      "old": false,
+      "mask": false,
+      "mask_collision_approx": false,
+      "collision_approx": [
+        0.19412656831655867,
+        0.251757893285537
+      ]
+    },
+    {
+      "review": "R03",
+      "dataset": "p4",
+      "shift": 30,
+      "box": true,
+      "old": false,
+      "mask": false,
+      "mask_collision_approx": false,
+      "collision_approx": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "review": "R03",
+      "dataset": "p4",
+      "shift": 45,
+      "box": false,
+      "old": false,
+      "mask": false,
+      "mask_collision_approx": false,
+      "collision_approx": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "review": "R04",
+      "dataset": "p3",
+      "shift": -45,
+      "box": false,
+      "old": false,
+      "mask": false,
+      "mask_collision_approx": false,
+      "collision_approx": [
+        0.1683471601786854,
+        0.18506700701978301
+      ]
+    },
+    {
+      "review": "R04",
+      "dataset": "p3",
+      "shift": -30,
+      "box": false,
+      "old": false,
+      "mask": false,
+      "mask_collision_approx": false,
+      "collision_approx": [
+        0.12431397574984046,
+        0.12495213784301212
+      ]
+    },
+    {
+      "review": "R04",
+      "dataset": "p3",
+      "shift": 30,
+      "box": false,
+      "old": false,
+      "mask": false,
+      "mask_collision_approx": false,
+      "collision_approx": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "review": "R04",
+      "dataset": "p3",
+      "shift": 45,
+      "box": false,
+      "old": false,
+      "mask": false,
+      "mask_collision_approx": false,
+      "collision_approx": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "review": "R05",
+      "dataset": "p4",
+      "shift": -45,
+      "box": false,
+      "old": false,
+      "mask": false,
+      "mask_collision_approx": false,
+      "collision_approx": [
+        0.3088360237892948,
+        0.21707731520815632
+      ]
+    },
+    {
+      "review": "R05",
+      "dataset": "p4",
+      "shift": -30,
+      "box": false,
+      "old": false,
+      "mask": false,
+      "mask_collision_approx": false,
+      "collision_approx": [
+        0.19427924100821298,
+        0.10606060606060606
+      ]
+    },
+    {
+      "review": "R05",
+      "dataset": "p4",
+      "shift": 30,
+      "box": false,
+      "old": false,
+      "mask": false,
+      "mask_collision_approx": false,
+      "collision_approx": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "review": "R05",
+      "dataset": "p4",
+      "shift": 45,
+      "box": false,
+      "old": false,
+      "mask": false,
+      "mask_collision_approx": false,
+      "collision_approx": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "review": "R06",
+      "dataset": "p3",
+      "shift": -45,
+      "box": false,
+      "old": false,
+      "mask": false,
+      "mask_collision_approx": false,
+      "collision_approx": [
+        0.09872149729800975,
+        0.188216686437327
+      ]
+    },
+    {
+      "review": "R06",
+      "dataset": "p3",
+      "shift": -30,
+      "box": false,
+      "old": false,
+      "mask": false,
+      "mask_collision_approx": false,
+      "collision_approx": [
+        0.05588506656122314,
+        0.1310135758534335
+      ]
+    },
+    {
+      "review": "R06",
+      "dataset": "p3",
+      "shift": 30,
+      "box": false,
+      "old": false,
+      "mask": false,
+      "mask_collision_approx": false,
+      "collision_approx": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "review": "R06",
+      "dataset": "p3",
+      "shift": 45,
+      "box": false,
+      "old": false,
+      "mask": false,
+      "mask_collision_approx": false,
+      "collision_approx": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "review": "R07",
+      "dataset": "p4",
+      "shift": -45,
+      "box": false,
+      "old": false,
+      "mask": false,
+      "mask_collision_approx": false,
+      "collision_approx": [
+        0.23883468462278412,
+        0.23883468462278412
+      ]
+    },
+    {
+      "review": "R07",
+      "dataset": "p4",
+      "shift": -30,
+      "box": false,
+      "old": false,
+      "mask": false,
+      "mask_collision_approx": false,
+      "collision_approx": [
+        0.134396042325134,
+        0.134396042325134
+      ]
+    },
+    {
+      "review": "R07",
+      "dataset": "p4",
+      "shift": 30,
+      "box": true,
+      "old": false,
+      "mask": false,
+      "mask_collision_approx": false,
+      "collision_approx": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "review": "R07",
+      "dataset": "p4",
+      "shift": 45,
+      "box": false,
+      "old": false,
+      "mask": false,
+      "mask_collision_approx": false,
+      "collision_approx": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "review": "R09",
+      "dataset": "p3",
+      "shift": -45,
+      "box": false,
+      "old": false,
+      "mask": false,
+      "mask_collision_approx": false,
+      "collision_approx": [
+        0.14508196721311475,
+        0.1739071038251366
+      ]
+    },
+    {
+      "review": "R09",
+      "dataset": "p3",
+      "shift": -30,
+      "box": false,
+      "old": false,
+      "mask": false,
+      "mask_collision_approx": false,
+      "collision_approx": [
+        0.10450819672131148,
+        0.11748633879781421
+      ]
+    },
+    {
+      "review": "R09",
+      "dataset": "p3",
+      "shift": 30,
+      "box": false,
+      "old": false,
+      "mask": false,
+      "mask_collision_approx": false,
+      "collision_approx": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "review": "R09",
+      "dataset": "p3",
+      "shift": 45,
+      "box": false,
+      "old": false,
+      "mask": false,
+      "mask_collision_approx": false,
+      "collision_approx": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "review": "R10",
+      "dataset": "p2",
+      "shift": -45,
+      "box": false,
+      "old": false,
+      "mask": false,
+      "mask_collision_approx": false,
+      "collision_approx": [
+        0.08675537640565238,
+        0.09321393399445756
+      ]
+    },
+    {
+      "review": "R10",
+      "dataset": "p2",
+      "shift": -30,
+      "box": false,
+      "old": false,
+      "mask": false,
+      "mask_collision_approx": false,
+      "collision_approx": [
+        0.06492911618532854,
+        0.07028834482284772
+      ]
+    },
+    {
+      "review": "R10",
+      "dataset": "p2",
+      "shift": 30,
+      "box": false,
+      "old": false,
+      "mask": false,
+      "mask_collision_approx": false,
+      "collision_approx": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "review": "R10",
+      "dataset": "p2",
+      "shift": 45,
+      "box": false,
+      "old": false,
+      "mask": false,
+      "mask_collision_approx": false,
+      "collision_approx": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "review": "R11",
+      "dataset": "p2",
+      "shift": -45,
+      "box": false,
+      "old": false,
+      "mask": false,
+      "mask_collision_approx": false,
+      "collision_approx": [
+        0.09348355663824603,
+        0.033647990255785624
+      ]
+    },
+    {
+      "review": "R11",
+      "dataset": "p2",
+      "shift": -30,
+      "box": false,
+      "old": false,
+      "mask": false,
+      "mask_collision_approx": false,
+      "collision_approx": [
+        0.0719723333913346,
+        0.012745780407168958
+      ]
+    },
+    {
+      "review": "R11",
+      "dataset": "p2",
+      "shift": 30,
+      "box": false,
+      "old": false,
+      "mask": false,
+      "mask_collision_approx": false,
+      "collision_approx": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "review": "R11",
+      "dataset": "p2",
+      "shift": 45,
+      "box": false,
+      "old": false,
+      "mask": false,
+      "mask_collision_approx": false,
+      "collision_approx": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "review": "R13",
+      "dataset": "p3",
+      "shift": -45,
+      "box": false,
+      "old": false,
+      "mask": false,
+      "mask_collision_approx": false,
+      "collision_approx": [
+        0.17093155174587168,
+        0.14445985125425437
+      ]
+    },
+    {
+      "review": "R13",
+      "dataset": "p3",
+      "shift": -30,
+      "box": false,
+      "old": false,
+      "mask": false,
+      "mask_collision_approx": false,
+      "collision_approx": [
+        0.11887054077902433,
+        0.09063406025463255
+      ]
+    },
+    {
+      "review": "R13",
+      "dataset": "p3",
+      "shift": 30,
+      "box": false,
+      "old": false,
+      "mask": false,
+      "mask_collision_approx": false,
+      "collision_approx": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "review": "R13",
+      "dataset": "p3",
+      "shift": 45,
+      "box": false,
+      "old": false,
+      "mask": false,
+      "mask_collision_approx": false,
+      "collision_approx": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "review": "R14",
+      "dataset": "p4",
+      "shift": -45,
+      "box": false,
+      "old": false,
+      "mask": false,
+      "mask_collision_approx": false,
+      "collision_approx": [
+        0.23773087071240107,
+        0.3411609498680739
+      ]
+    },
+    {
+      "review": "R14",
+      "dataset": "p4",
+      "shift": -30,
+      "box": false,
+      "old": false,
+      "mask": false,
+      "mask_collision_approx": false,
+      "collision_approx": [
+        0.13891820580474934,
+        0.23509234828496042
+      ]
+    },
+    {
+      "review": "R14",
+      "dataset": "p4",
+      "shift": 30,
+      "box": true,
+      "old": false,
+      "mask": false,
+      "mask_collision_approx": false,
+      "collision_approx": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "review": "R14",
+      "dataset": "p4",
+      "shift": 45,
+      "box": false,
+      "old": false,
+      "mask": false,
+      "mask_collision_approx": false,
+      "collision_approx": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "review": "R15",
+      "dataset": "p3",
+      "shift": -45,
+      "box": false,
+      "old": false,
+      "mask": false,
+      "mask_collision_approx": false,
+      "collision_approx": [
+        0.1585287709855184,
+        0.16506471869793668
+      ]
+    },
+    {
+      "review": "R15",
+      "dataset": "p3",
+      "shift": -30,
+      "box": false,
+      "old": false,
+      "mask": false,
+      "mask_collision_approx": false,
+      "collision_approx": [
+        0.10701012431116237,
+        0.09932077406125848
+      ]
+    },
+    {
+      "review": "R15",
+      "dataset": "p3",
+      "shift": 30,
+      "box": false,
+      "old": false,
+      "mask": false,
+      "mask_collision_approx": false,
+      "collision_approx": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "review": "R15",
+      "dataset": "p3",
+      "shift": 45,
+      "box": false,
+      "old": false,
+      "mask": false,
+      "mask_collision_approx": false,
+      "collision_approx": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "review": "R17",
+      "dataset": "p4",
+      "shift": -45,
+      "box": false,
+      "old": false,
+      "mask": false,
+      "mask_collision_approx": false,
+      "collision_approx": [
+        0.2717391304347826,
+        0.2561915244909191
+      ]
+    },
+    {
+      "review": "R17",
+      "dataset": "p4",
+      "shift": -30,
+      "box": false,
+      "old": false,
+      "mask": false,
+      "mask_collision_approx": false,
+      "collision_approx": [
+        0.1755641166758393,
+        0.1623555310952119
+      ]
+    },
+    {
+      "review": "R17",
+      "dataset": "p4",
+      "shift": 30,
+      "box": true,
+      "old": false,
+      "mask": false,
+      "mask_collision_approx": false,
+      "collision_approx": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "review": "R17",
+      "dataset": "p4",
+      "shift": 45,
+      "box": false,
+      "old": false,
+      "mask": false,
+      "mask_collision_approx": false,
+      "collision_approx": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "review": "R18",
+      "dataset": "p3",
+      "shift": -45,
+      "box": false,
+      "old": false,
+      "mask": false,
+      "mask_collision_approx": false,
+      "collision_approx": [
+        0.18198362147406733,
+        0.17483426491615756
+      ]
+    },
+    {
+      "review": "R18",
+      "dataset": "p3",
+      "shift": -30,
+      "box": false,
+      "old": false,
+      "mask": false,
+      "mask_collision_approx": false,
+      "collision_approx": [
+        0.12699857012868843,
+        0.11971922526972573
+      ]
+    },
+    {
+      "review": "R18",
+      "dataset": "p3",
+      "shift": 30,
+      "box": false,
+      "old": false,
+      "mask": false,
+      "mask_collision_approx": false,
+      "collision_approx": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "review": "R18",
+      "dataset": "p3",
+      "shift": 45,
+      "box": false,
+      "old": false,
+      "mask": false,
+      "mask_collision_approx": false,
+      "collision_approx": [
+        0.0,
+        0.0
+      ]
+    }
+  ]
+}

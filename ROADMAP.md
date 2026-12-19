@@ -1,4 +1,4 @@
-# Plan badań • v0.10.84
+# Plan badań • v0.10.85
 
 ## Zmiana priorytetów zatwierdzona przez Adama · 19.12.2026
 
@@ -9,6 +9,7 @@
 |---|---|---|
 | S10bb3 | Referencyjne wyszukiwanie sąsiadów 54 kotwic na P5 | Pełna pula, oba widoki, jawny wynik geometrii i pakiet do ślepego przeglądu; nie wymuszamy liczby par. |
 | S10bb4 | Niezależny audyt kryterium prostokąt/maska | Ślepa kontrola 5 diagnostycznych przypadków i osobny test na odłożonych fizycznych pozytywach/negatywach; bez zmiany istniejącej bramki P5. |
+| S10bb5 | Geometria z niepewnością rejestracji | Kalibracja na materiale rozwojowym; odłożone fizyczne pozytywy i trudne negatywy z odmiennymi ID. Bez twardej zamiany progu na P5. |
 | S10bc | Ślepy transfer P5: zamrożony old vs fused | ≥20 ścisłych par z ≥2 grup, niezależny przegląd; fused Top50 XY ≥30%, przewaga ≥10 p.p., Top12 nie gorsze, pełna regresja. Mały klucz = tylko eksploracja. |
 | S10d | Kontrolowana próba fizyczna | Niezależny klucz, fizyczne cięcie, zamrożone predykcje; 0 błędnych automatycznych akceptacji w pilocie. Szczegóły [GATE](docs/S10v/GATE.md). |
 | S11 | Generator kandydatów na nowych danych | Uzupełnić rzeczywiste etykiety, pomiar pokrycia ID+orientacja+XY przy stałym koszcie; uczenie tylko na rozłącznym materiale rozwojowym. |
@@ -136,7 +137,8 @@ S11–S14 to zatwierdzona kierunkowa kolejność, nie terminy ani obietnica osi�
 | S10bb · pilotaż | Kalibracja P5 niezależnie od predykcji | [Raport](docs/S10bb/README.md): 3/80 zgodne lokalizacje na stronie 1; brak klucza, 641/641 testów. |
 | S10bb2 · wykonany | Kalibracja każdej strony i próba klucza P5 | [Raport](docs/S10bb2/README.md): 54/1240 lokalizacji, mediana skali .3275 na każdej stronie, 0 par; 647/647 testów. |
 | S10bb3 · wykonany | Referencyjne wyszukiwanie sąsiadów | [Raport](docs/S10bb3/README.md): 583 propozycje z 6233, 7 nowych lokalizacji, 0 par wg zamrożonego klucza; 4/5 poza kluczem spełnia progi maski, 654/654 testów. |
-| S10bb4 · następny | Audyt geometrii referencyjnej | Niezależny przegląd 5 diagnostycznych przypadków i kontrola maska vs prostokąt na osobnym materiale. |
+| S10bb4 · wykonany | Audyt geometrii referencyjnej | [Raport](docs/S10bb4/README.md): 2/5 P5 i 15/19 P2–P4 potwierdzone wizualnie przez świeże agenty; cyfrowe 99→165/180, 117→80/1080, ale oba P5 odpadają przy kolizji 2%; 658/658. |
+| S10bb5 · następny | Model niepewności geometrii | Osobny materiał rozwojowy, odłożone fizyczne pozytywy i negatywy; nie zmieniamy dotychczasowej bramki P5. |
 | S10bc · kolejny | Ślepy transfer P5 | Uruchomić zamrożone old/fused, odsłonić i ocenić klucz po zapisie predykcji. |
 | S10d · następna bramka, oczekuje na skany | Fizyczna próba S10a | [Kryteria i procedura](docs/S10v/GATE.md); niezależny klucz, zamrożone predykcje przed oceną. |
 | S10 · walidacja fizyczna, wcześniej S09 | Czy wyniki utrzymują się na prawdziwych ścinkach krzyżowych z oryginałami i zweryfikowanym kluczem? | Wynik końcowy, czas od przygotowania do weryfikacji, decyzja produktowa. |

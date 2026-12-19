@@ -1,0 +1,1223 @@
+{
+  "p5": [
+    {
+      "review_id": "P001",
+      "diag": "D03",
+      "case": {
+        "src": "P5-15-024",
+        "dst": "P5-4-291",
+        "src_turn": 0,
+        "dst_turn": 0,
+        "group": "P5-page1",
+        "references": [
+          {
+            "gap": -30.687022900763566,
+            "overlap": 0.9046359284454504,
+            "dx": 6.435114503816669,
+            "dy": 118.80916030534341
+          },
+          {
+            "gap": -30.037453183520533,
+            "overlap": 0.8397931206380851,
+            "dx": 9.629213483146081,
+            "dy": 116.65917602996272
+          }
+        ],
+        "mask_gap": [
+          {
+            "median": -4.717557251908619,
+            "q10": -8.885496183206357,
+            "q90": 23.948091603053403,
+            "n": 55
+          },
+          {
+            "median": -5.662921348314566,
+            "q10": -12.374531835205978,
+            "q90": 27.05617977528116,
+            "n": 51
+          }
+        ],
+        "review": "uncertain",
+        "diagnostic_only": true,
+        "mask_only_pass": true
+      },
+      "review": "confirmed",
+      "reason": "Wci\u0119cie dolnej kraw\u0119dzi g\u00f3rnego \u015bcinka odpowiada wypuk\u0142o\u015bci g\u00f3rnej kraw\u0119dzi dolnego; czarny obrys odr\u0119cznej p\u0119tli przechodzi przez stref\u0119 styku i zgadza si\u0119 w po\u0142o\u017ceniu z oboma widokami. Nie wida\u0107 istotnej sprzeczno\u015bci na granicy.",
+      "collision": [
+        0.030042918454935622,
+        0.042936882782310004
+      ],
+      "mask_collision": false
+    },
+    {
+      "review_id": "P002",
+      "diag": "D01",
+      "case": {
+        "src": "P5-16-239",
+        "dst": "P5-17-097",
+        "src_turn": 0,
+        "dst_turn": 0,
+        "group": "P5-page1",
+        "references": [
+          {
+            "gap": -24.641221374045955,
+            "overlap": 1.0,
+            "dx": 14.664122137404608,
+            "dy": 142.503816793893
+          },
+          {
+            "gap": -13.121457489878853,
+            "overlap": 0.9445094977881864,
+            "dx": 12.740890688259121,
+            "dy": 144.6194331983806
+          }
+        ],
+        "mask_gap": [
+          {
+            "median": -2.5190839694657874,
+            "q10": -13.374045801526703,
+            "q90": 16.64885496183206,
+            "n": 58
+          },
+          {
+            "median": 8.303643724696446,
+            "q10": -2.1659919028340084,
+            "q90": 23.600809716599436,
+            "n": 59
+          }
+        ],
+        "review": "uncertain",
+        "diagnostic_only": true,
+        "mask_only_pass": true
+      },
+      "review": "uncertain",
+      "reason": "W obu widokach po\u0142o\u017cenie znak\u00f3w i poziomych linii jest zgodne, a kontury s\u0105 cz\u0119\u015bciowo komplementarne. Sam styk wypada jednak na pustym tle, a przy jego ko\u0144cach wida\u0107 nieidealne dopasowanie; brak jednoznacznego ci\u0105g\u0142ego szczeg\u00f3\u0142u przez granic\u0119.",
+      "collision": [
+        0.0371395281095252,
+        0.0025741769407939302
+      ],
+      "mask_collision": false
+    },
+    {
+      "review_id": "P003",
+      "diag": "D02",
+      "case": {
+        "src": "P5-14-009",
+        "dst": "P5-16-075",
+        "src_turn": 1,
+        "dst_turn": 1,
+        "group": "P5-page2",
+        "references": [
+          {
+            "gap": -27.64885496183191,
+            "overlap": 0.9028691760989735,
+            "dx": 9.633587786259545,
+            "dy": 135.35114503816789
+          },
+          {
+            "gap": -27.64885496183191,
+            "overlap": 0.850223743090287,
+            "dx": 12.687022900763361,
+            "dy": 135.35114503816789
+          }
+        ],
+        "mask_gap": [
+          {
+            "median": -4.648854961832172,
+            "q10": -11.448854961832234,
+            "q90": 3.3511450381678416,
+            "n": 53
+          },
+          {
+            "median": -3.148854961832061,
+            "q10": -14.648854961832102,
+            "q90": 5.351145038168105,
+            "n": 50
+          }
+        ],
+        "review": "uncertain",
+        "diagnostic_only": true,
+        "mask_only_pass": false
+      },
+      "review": "confirmed",
+      "reason": "Dolne wci\u0119cie g\u00f3rnego \u015bcinka i g\u00f3rna kraw\u0119d\u017a dolnego tworz\u0105 komplementarny z\u0105bkowany styk. Czarny fragment g\u00f3rnej cz\u0119\u015bci litery M przy granicy uzupe\u0142nia pismo na dolnym \u015bcinku; kszta\u0142t i wysoko\u015b\u0107 tego szczeg\u00f3\u0142u potwierdzaj\u0105 oba widoki referencyjne.",
+      "collision": [
+        0.03385030343897505,
+        0.03681726230613621
+      ],
+      "mask_collision": false
+    },
+    {
+      "review_id": "P004",
+      "diag": "D04",
+      "case": {
+        "src": "P5-11-114",
+        "dst": "P5-18-162",
+        "src_turn": 0,
+        "dst_turn": 1,
+        "group": "P5-page1",
+        "references": [
+          {
+            "gap": -18.48249027237354,
+            "overlap": 0.9479418886198532,
+            "dx": 3.0116731517510646,
+            "dy": 117.81322957198432
+          },
+          {
+            "gap": -23.314606741573034,
+            "overlap": 1.0,
+            "dx": -0.11610486891383724,
+            "dy": 113.08239700374543
+          }
+        ],
+        "mask_gap": [
+          {
+            "median": -0.5603112840467138,
+            "q10": -5.704280155642143,
+            "q90": 10.543190661478569,
+            "n": 55
+          },
+          {
+            "median": -4.108614232209493,
+            "q10": -13.295880149812701,
+            "q90": 12.871161048689277,
+            "n": 58
+          }
+        ],
+        "review": "uncertain",
+        "diagnostic_only": true,
+        "mask_only_pass": true
+      },
+      "review": "uncertain",
+      "reason": "Charakter pisma oraz oba poziome podkre\u015blenia odpowiadaj\u0105 widokom referencyjnym. Wypuk\u0142o\u015b\u0107 dolnego \u015bcinka pasuje og\u00f3lnie do wci\u0119cia g\u00f3rnego, lecz ich ko\u0144ce nie tworz\u0105 idealnie ci\u0105g\u0142ej granicy, a sam styk przebiega g\u0142\u00f3wnie po tle bez rozstrzygaj\u0105cej ci\u0105g\u0142o\u015bci pisma.",
+      "collision": [
+        0.014365288771621226,
+        0.04177660510114336
+      ],
+      "mask_collision": false
+    },
+    {
+      "review_id": "P005",
+      "diag": "D05",
+      "case": {
+        "src": "P5-15-079",
+        "dst": "P5-10-080",
+        "src_turn": 0,
+        "dst_turn": 0,
+        "group": "P5-page3",
+        "references": [
+          {
+            "gap": -18.095419847328188,
+            "overlap": 0.7453935246117397,
+            "dx": 14.767175572519104,
+            "dy": 139.90458015267149
+          },
+          {
+            "gap": -21.148854961832004,
+            "overlap": 0.7980389576204261,
+            "dx": 11.713740458015288,
+            "dy": 136.85114503816766
+          }
+        ],
+        "mask_gap": [
+          {
+            "median": 3.904580152671589,
+            "q10": -5.095419847328383,
+            "q90": 11.904580152671256,
+            "n": 44
+          },
+          {
+            "median": -1.1488549618324915,
+            "q10": -8.1488549618322,
+            "q90": 11.251145038167683,
+            "n": 47
+          }
+        ],
+        "review": "uncertain",
+        "diagnostic_only": true,
+        "mask_only_pass": true
+      },
+      "review": "uncertain",
+      "reason": "Widoki zgodne co do znak\u00f3w i ich odst\u0119p\u00f3w. Przy wci\u0119ciu poni\u017cej g\u00f3rnego podkre\u015blenia dolny \u015bcinek ma podobn\u0105 wypuk\u0142o\u015b\u0107, ale przesuni\u0119cie i nieostro\u015b\u0107 obrysu nie pozwalaj\u0105 wykluczy\u0107 lokalnej szczeliny lub kolizji; na styku brak jednoznacznej kontynuacji kreski.",
+      "collision": [
+        0.008796821793416572,
+        0.017735527809307605
+      ],
+      "mask_collision": true
+    }
+  ],
+  "controls": [
+    {
+      "review_id": "R01",
+      "dataset": "p2",
+      "case": {
+        "src": "P2-3-079",
+        "dst": "P2-2-057",
+        "src_turn": 0,
+        "dst_turn": 1,
+        "references": [
+          {
+            "gap": -17.265625000000007,
+            "overlap": 1.0,
+            "dx": -6.406250000000058,
+            "dy": 109.64062499999999
+          },
+          {
+            "gap": -12.322884012539198,
+            "overlap": 1.0,
+            "dx": -7.137931034482717,
+            "dy": 113.33855799373039
+          }
+        ],
+        "mask_gap": [
+          {
+            "median": -5.390625000000024,
+            "q10": -8.10937500000003,
+            "q90": -0.7968750000000024,
+            "n": 71
+          },
+          {
+            "median": -0.322884012539212,
+            "q10": -3.1191222570533057,
+            "q90": 3.9843260188087575,
+            "n": 70
+          }
+        ],
+        "dx": -6.772090517241388,
+        "dy": 111.48959149686519,
+        "case": 6,
+        "strict": true,
+        "visual_references": 0
+      },
+      "review": "confirmed",
+      "reason": "Czerwony \u0142uk i kolejne znaki oraz niebieskie linie zgadzaj\u0105 si\u0119 w obu odniesieniach; granice \u015bcink\u00f3w s\u0105 bliskie.",
+      "collision_equal_scale_approx": [
+        0.07217360028773528,
+        0.049394557007553054
+      ],
+      "mask_collision_approx": false
+    },
+    {
+      "review_id": "R02",
+      "dataset": "p4",
+      "case": {
+        "src": "P4-4-011",
+        "dst": "P4-6-062",
+        "src_turn": 1,
+        "dst_turn": 0,
+        "references": [
+          {
+            "gap": -10.672131147540968,
+            "overlap": 0.9562334217506665,
+            "dx": 2.7049180327866615,
+            "dy": 140.50819672131155
+          },
+          {
+            "gap": -13.89195402298839,
+            "overlap": 0.9028400597907281,
+            "dx": 7.816091954022675,
+            "dy": 141.08735632183905
+          }
+        ],
+        "mask_gap": [
+          {
+            "median": 2.967213114754195,
+            "q10": -4.593442622950779,
+            "q90": 25.0524590163936,
+            "n": 59
+          },
+          {
+            "median": -0.8413793103448595,
+            "q10": -5.891954022988609,
+            "q90": 9.487356321839103,
+            "n": 56
+          }
+        ],
+        "dx": 5.260504993404668,
+        "dy": 140.79777652157532,
+        "case": 3,
+        "strict": true,
+        "visual_references": 1
+      },
+      "review": "confirmed",
+      "reason": "Wypuk\u0142y brzeg dolnego \u015bcinka pasuje do wkl\u0119s\u0142ego brzegu g\u00f3rnego; czarne kreski i ich odst\u0119py odpowiadaj\u0105 obu odniesieniom.",
+      "collision_equal_scale_approx": [
+        0.040498442367601244,
+        0.03964882469555367
+      ],
+      "mask_collision_approx": false
+    },
+    {
+      "review_id": "R03",
+      "dataset": "p4",
+      "case": {
+        "src": "P4-3-323",
+        "dst": "P4-3-047",
+        "src_turn": 0,
+        "dst_turn": 1,
+        "references": [
+          {
+            "gap": -15.295081967212996,
+            "overlap": 0.9891636565712733,
+            "dx": -0.6393442622948733,
+            "dy": 130.7049180327869
+          },
+          {
+            "gap": -19.228235294117436,
+            "overlap": 0.9933046583346874,
+            "dx": -4.317647058823614,
+            "dy": 119.55764705882355
+          }
+        ],
+        "mask_gap": [
+          {
+            "median": 4.704918032786707,
+            "q10": -7.495081967213156,
+            "q90": 36.704918032786985,
+            "n": 59
+          },
+          {
+            "median": 0.27764705882365137,
+            "q10": -12.238117647058756,
+            "q90": 17.72235294117656,
+            "n": 57
+          }
+        ],
+        "dx": -2.478495660559244,
+        "dy": 125.13128254580522,
+        "case": 2,
+        "strict": false,
+        "visual_references": 1
+      },
+      "review": "confirmed",
+      "reason": "Kontury przy styku s\u0105 komplementarne; czarna pionowa kreska z \u0142ukiem, kropka i dolny zygzak zgadzaj\u0105 si\u0119 w obu widokach.",
+      "collision_equal_scale_approx": [
+        0.01530401213291052,
+        0.06314628429615332
+      ],
+      "mask_collision_approx": false
+    },
+    {
+      "review_id": "R04",
+      "dataset": "p3",
+      "case": {
+        "src": "P3-1-371",
+        "dst": "P3-1-291",
+        "src_turn": 0,
+        "dst_turn": 1,
+        "references": [
+          {
+            "gap": -12.18694362017804,
+            "overlap": 0.7682812499999986,
+            "dx": -14.93768545994063,
+            "dy": 217.6053412462908
+          },
+          {
+            "gap": -9.040983606557448,
+            "overlap": 0.9225409836065602,
+            "dx": -5.098360655737821,
+            "dy": 232.95901639344257
+          }
+        ],
+        "mask_gap": [
+          {
+            "median": -1.3382789317508068,
+            "q10": -5.884272997032654,
+            "q90": 4.3305637982195755,
+            "n": 29
+          },
+          {
+            "median": 0.9590163934427758,
+            "q10": -6.040983606557101,
+            "q90": 14.359016393442545,
+            "n": 37
+          }
+        ],
+        "dx": -10.018023057839226,
+        "dy": 225.2821788198667,
+        "case": 3,
+        "strict": true,
+        "visual_references": 2
+      },
+      "review": "confirmed",
+      "reason": "Roz\u0142o\u017cenie czarnych plam po obu stronach styku i niebieskie linie s\u0105 zgodne z odniesieniami; kraw\u0119dzie dochodz\u0105 do siebie.",
+      "collision_equal_scale_approx": [
+        0.04097000638162093,
+        0.006764518187619656
+      ],
+      "mask_collision_approx": false
+    },
+    {
+      "review_id": "R05",
+      "dataset": "p4",
+      "case": {
+        "src": "P4-6-062",
+        "dst": "P4-4-275",
+        "src_turn": 0,
+        "dst_turn": 0,
+        "references": [
+          {
+            "gap": -17.295999999999914,
+            "overlap": 1.0,
+            "dx": 0.32800000000024737,
+            "dy": 131.18400000000003
+          },
+          {
+            "gap": -9.550588235294311,
+            "overlap": 1.0,
+            "dx": 1.087058823529921,
+            "dy": 142.61411764705866
+          }
+        ],
+        "mask_gap": [
+          {
+            "median": -0.3680000000000291,
+            "q10": -5.507199999999902,
+            "q90": 17.801599999999997,
+            "n": 57
+          },
+          {
+            "median": 7.479999999999937,
+            "q10": 2.0047058823527495,
+            "q90": 26.312941176470435,
+            "n": 56
+          }
+        ],
+        "dx": 0.7075294117650842,
+        "dy": 136.89905882352934,
+        "case": 6,
+        "strict": true,
+        "visual_references": 1
+      },
+      "review": "confirmed",
+      "reason": "Kontury styku s\u0105 dobrze dopasowane; czarny okr\u0105g i opadaj\u0105cy \u0142uk w kolejnych \u015bcinkach s\u0105 zgodne z oboma odniesieniami.",
+      "collision_equal_scale_approx": [
+        0.003964882469555367,
+        0.0
+      ],
+      "mask_collision_approx": true
+    },
+    {
+      "review_id": "R06",
+      "dataset": "p3",
+      "case": {
+        "src": "P3-1-362",
+        "dst": "P3-3-007",
+        "src_turn": 1,
+        "dst_turn": 0,
+        "references": [
+          {
+            "gap": -5.776255707762668,
+            "overlap": 0.6792038690476185,
+            "dx": -13.12480974124817,
+            "dy": 235.3044140030441
+          },
+          {
+            "gap": -13.237704918032396,
+            "overlap": 0.9122351059576185,
+            "dx": -4.598360655737763,
+            "dy": 221.76229508196727
+          }
+        ],
+        "mask_gap": [
+          {
+            "median": 7.223744292237328,
+            "q10": 3.9649923896497783,
+            "q90": 11.254794520547888,
+            "n": 28
+          },
+          {
+            "median": -3.237704918032638,
+            "q10": -5.637704918032728,
+            "q90": 11.162295081967441,
+            "n": 37
+          }
+        ],
+        "dx": -8.861585198492966,
+        "dy": 228.53335454250566,
+        "case": 2,
+        "strict": true,
+        "visual_references": 2
+      },
+      "review": "confirmed",
+      "reason": "Uko\u015bne czarne pasy oraz niebieskie linie maj\u0105 zgodny przebieg; oba odniesienia wspieraj\u0105 po\u0142o\u017cenie styku.",
+      "collision_equal_scale_approx": [
+        0.0,
+        0.01173059180176618
+      ],
+      "mask_collision_approx": true
+    },
+    {
+      "review_id": "R07",
+      "dataset": "p4",
+      "case": {
+        "src": "P4-5-018",
+        "dst": "P4-2-140",
+        "src_turn": 0,
+        "dst_turn": 0,
+        "references": [
+          {
+            "gap": -11.025210084033523,
+            "overlap": 1.0,
+            "dx": 0.07563025210096262,
+            "dy": 150.95798319327758
+          },
+          {
+            "gap": -10.632850241545999,
+            "overlap": 1.0,
+            "dx": 0.009661835748563798,
+            "dy": 151.1835748792274
+          }
+        ],
+        "mask_gap": [
+          {
+            "median": 7.546218487395356,
+            "q10": 3.0756302521014827,
+            "q90": 50.579831932773445,
+            "n": 62
+          },
+          {
+            "median": 7.9082125603862,
+            "q10": 3.376811594203452,
+            "q90": 40.2695652173916,
+            "n": 62
+          }
+        ],
+        "dx": 0.04264604392476321,
+        "dy": 151.07077903625247,
+        "case": 5,
+        "strict": false,
+        "visual_references": 1
+      },
+      "review": "confirmed",
+      "reason": "Wkl\u0119s\u0142a i wypuk\u0142a granica s\u0105 komplementarne, a po\u0142o\u017cenie czarnej p\u0119tli i zakrzywionej kreski zgadza si\u0119 w obu widokach.",
+      "collision_equal_scale_approx": [
+        0.0,
+        0.0
+      ],
+      "mask_collision_approx": false
+    },
+    {
+      "review_id": "R08",
+      "dataset": "p4",
+      "case": {
+        "src": "P4-6-185",
+        "dst": "P4-5-136",
+        "src_turn": 0,
+        "dst_turn": 0,
+        "references": [
+          {
+            "gap": -7.819672131147511,
+            "overlap": 1.0,
+            "dx": 0.0,
+            "dy": 154.18032786885277
+          },
+          {
+            "gap": -18.942528735632205,
+            "overlap": 1.0,
+            "dx": -1.4919540229882464,
+            "dy": 138.9609195402301
+          }
+        ],
+        "mask_gap": [
+          {
+            "median": 6.180327868852802,
+            "q10": 1.1803278688525038,
+            "q90": 24.98032786885286,
+            "n": 59
+          },
+          {
+            "median": -4.816091954022659,
+            "q10": -10.119540229884896,
+            "q90": 9.451034482758695,
+            "n": 58
+          }
+        ],
+        "dx": -0.7459770114941232,
+        "dy": 146.57062370454145,
+        "case": 7,
+        "strict": true,
+        "visual_references": 1
+      },
+      "review": "uncertain",
+      "reason": "Kreski i kropka odpowiadaj\u0105 obu odniesieniom, lecz przy styku w drugim zestawieniu kontury wygl\u0105daj\u0105 na cz\u0119\u015bciowo na\u0142o\u017cone; dok\u0142adnego dopasowania brzegu nie mo\u017cna rozstrzygn\u0105\u0107.",
+      "collision_equal_scale_approx": [
+        0.0007056167090036692,
+        0.06675134067174711
+      ],
+      "mask_collision_approx": false
+    },
+    {
+      "review_id": "R09",
+      "dataset": "p3",
+      "case": {
+        "src": "P3-3-209",
+        "dst": "P3-1-429",
+        "src_turn": 0,
+        "dst_turn": 0,
+        "references": [
+          {
+            "gap": -16.785310734463298,
+            "overlap": 0.6272635086194408,
+            "dx": -14.53672316384185,
+            "dy": 211.2146892655367
+          },
+          {
+            "gap": -7.836065573770401,
+            "overlap": 0.8154686843211456,
+            "dx": -7.196721311475295,
+            "dy": 220.1639344262295
+          }
+        ],
+        "mask_gap": [
+          {
+            "median": -6.7853107344634,
+            "q10": -12.785310734463147,
+            "q90": -4.785310734463261,
+            "n": 24
+          },
+          {
+            "median": 1.1639344262294746,
+            "q10": -2.8360655737702887,
+            "q90": 3.0639344262294865,
+            "n": 32
+          }
+        ],
+        "dx": -10.866722237658573,
+        "dy": 215.68931184588308,
+        "case": 5,
+        "strict": true,
+        "visual_references": 2
+      },
+      "review": "confirmed",
+      "reason": "Uko\u015bna kreska przy granicy, czarna plama i kolejne pasy odpowiadaj\u0105 obu widokom, a kontury pozostaj\u0105 blisko siebie.",
+      "collision_equal_scale_approx": [
+        0.024043715846994537,
+        0.003005464480874317
+      ],
+      "mask_collision_approx": false
+    },
+    {
+      "review_id": "R10",
+      "dataset": "p2",
+      "case": {
+        "src": "P2-2-019",
+        "dst": "P2-2-098",
+        "src_turn": 1,
+        "dst_turn": 1,
+        "references": [
+          {
+            "gap": -7.109375000000195,
+            "overlap": 0.9926881720430107,
+            "dx": 0.531249999999997,
+            "dy": 640.0156249999998
+          },
+          {
+            "gap": -1.8746081504700824,
+            "overlap": 1.0,
+            "dx": -4.097178683385575,
+            "dy": 638.9028213166142
+          }
+        ],
+        "mask_gap": [
+          {
+            "median": 5.796875000000146,
+            "q10": 0.10937499999963407,
+            "q90": 159.11562499999934,
+            "n": 72
+          },
+          {
+            "median": 11.003134796237859,
+            "q10": 5.410658307209672,
+            "q90": 26.742946708463567,
+            "n": 72
+          }
+        ],
+        "dx": -1.7829643416927892,
+        "dy": 639.4592231583069,
+        "case": 2,
+        "strict": false,
+        "visual_references": 0
+      },
+      "review": "confirmed",
+      "reason": "Powtarzalne niebieskie linie oraz uk\u0142ad czerwonych kresek po obu stronach styku pasuj\u0105 do obu odniesie\u0144; brzegi s\u0105 bliskie i podobnie ukszta\u0142towane.",
+      "collision_equal_scale_approx": [
+        0.022375924695966838,
+        0.025147149760666926
+      ],
+      "mask_collision_approx": false
+    },
+    {
+      "review_id": "R11",
+      "dataset": "p2",
+      "case": {
+        "src": "P2-2-034",
+        "dst": "P2-1-076",
+        "src_turn": 1,
+        "dst_turn": 1,
+        "references": [
+          {
+            "gap": -8.046875000000009,
+            "overlap": 0.9824771007566705,
+            "dx": -6.437499999999985,
+            "dy": 628.4218750000001
+          },
+          {
+            "gap": 13.434640522875785,
+            "overlap": 1.0,
+            "dx": 0.0,
+            "dy": 670.4346405228758
+          }
+        ],
+        "mask_gap": [
+          {
+            "median": 0.07812500000015099,
+            "q10": -3.0781249999998206,
+            "q90": 118.34687500000061,
+            "n": 77
+          },
+          {
+            "median": 21.434640522875902,
+            "q10": 18.43464052287588,
+            "q90": 296.434640522876,
+            "n": 81
+          }
+        ],
+        "dx": -3.2187499999999925,
+        "dy": 649.428257761438,
+        "case": 3,
+        "strict": false,
+        "visual_references": 0
+      },
+      "review": "confirmed",
+      "reason": "Czarne znaki i rozstaw niebieskich linii odpowiadaj\u0105 obu widokom; niewielka przerwa przy styku nie zmienia zgodnego po\u0142o\u017cenia znak\u00f3w.",
+      "collision_equal_scale_approx": [
+        0.028732382112406474,
+        0.0
+      ],
+      "mask_collision_approx": false
+    },
+    {
+      "review_id": "R12",
+      "dataset": "p2",
+      "case": {
+        "src": "P2-2-143",
+        "dst": "P2-2-034",
+        "src_turn": 1,
+        "dst_turn": 1,
+        "references": [
+          {
+            "gap": 5.312499999999997,
+            "overlap": 0.9064117881322171,
+            "dx": 8.281249999999906,
+            "dy": 491.03125
+          },
+          {
+            "gap": 7.188087774294601,
+            "overlap": 0.9753489873315585,
+            "dx": -1.9153605015673667,
+            "dy": 497.3824451410658
+          }
+        ],
+        "mask_gap": [
+          {
+            "median": 18.15624999999993,
+            "q10": 9.437499999999932,
+            "q90": 30.406249999999968,
+            "n": 71
+          },
+          {
+            "median": 18.35109717868334,
+            "q10": 15.473354231974898,
+            "q90": 59.608150470219435,
+            "n": 76
+          }
+        ],
+        "dx": 3.1829447492162695,
+        "dy": 494.2068475705329,
+        "case": 5,
+        "strict": false,
+        "visual_references": 0
+      },
+      "review": "uncertain",
+      "reason": "Czerwone i czarne znaki oraz niebieskie linie s\u0105 zgodne w obu widokach, lecz szczelina mi\u0119dzy bardzo w\u0105skimi \u015bcinkami i brak kreski na styku os\u0142abiaj\u0105 dow\u00f3d bezpo\u015bredniego dopasowania.",
+      "collision_equal_scale_approx": [
+        0.0,
+        0.0
+      ],
+      "mask_collision_approx": false
+    },
+    {
+      "review_id": "R13",
+      "dataset": "p3",
+      "case": {
+        "src": "P3-3-150",
+        "dst": "P3-1-362",
+        "src_turn": 1,
+        "dst_turn": 1,
+        "references": [
+          {
+            "gap": -14.448071216617208,
+            "overlap": 0.771477165810232,
+            "dx": -9.369436201780497,
+            "dy": 224.5519287833828
+          },
+          {
+            "gap": -5.442622950819568,
+            "overlap": 0.8110755697720929,
+            "dx": -7.745901639344207,
+            "dy": 233.55737704918056
+          }
+        ],
+        "mask_gap": [
+          {
+            "median": -4.448071216617196,
+            "q10": -6.4480712166173,
+            "q90": 5.35192878338281,
+            "n": 32
+          },
+          {
+            "median": 5.557377049180771,
+            "q10": -1.8426229508192444,
+            "q90": 15.957377049180671,
+            "n": 33
+          }
+        ],
+        "dx": -8.557668920562351,
+        "dy": 229.05465291628167,
+        "case": 4,
+        "strict": true,
+        "visual_references": 2
+      },
+      "review": "confirmed",
+      "reason": "Czarne plamy i pas oraz niebieskie linie s\u0105 zgodne z oboma odniesieniami; kontury na granicy s\u0105 bliskie.",
+      "collision_equal_scale_approx": [
+        0.013235850245808648,
+        0.0013866128828942392
+      ],
+      "mask_collision_approx": true
+    },
+    {
+      "review_id": "R14",
+      "dataset": "p4",
+      "case": {
+        "src": "P4-3-302",
+        "dst": "P4-5-333",
+        "src_turn": 0,
+        "dst_turn": 0,
+        "references": [
+          {
+            "gap": -12.295081967213115,
+            "overlap": 1.0,
+            "dx": 0.819672131147541,
+            "dy": 144.03278688524574
+          },
+          {
+            "gap": -10.192941176470573,
+            "overlap": 0.9960550742574223,
+            "dx": -4.465882352940966,
+            "dy": 131.44470588235274
+          }
+        ],
+        "mask_gap": [
+          {
+            "median": 2.4590163934424365,
+            "q10": -4.157377049180497,
+            "q90": 33.836065573770355,
+            "n": 59
+          },
+          {
+            "median": 4.529411764705776,
+            "q10": -3.5388235294120767,
+            "q90": 65.8202352941175,
+            "n": 60
+          }
+        ],
+        "dx": -1.8231051108967125,
+        "dy": 137.73874638379925,
+        "case": 1,
+        "strict": false,
+        "visual_references": 1
+      },
+      "review": "confirmed",
+      "reason": "Wypuk\u0142o\u015b\u0107 dolnego \u015bcinka odpowiada wci\u0119ciu g\u00f3rnego, a po\u0142o\u017cenie czarnych kresek jest zgodne w obu odniesieniach.",
+      "collision_equal_scale_approx": [
+        0.00039577836411609497,
+        0.02941952506596306
+      ],
+      "mask_collision_approx": false
+    },
+    {
+      "review_id": "R15",
+      "dataset": "p3",
+      "case": {
+        "src": "P3-3-219",
+        "dst": "P3-1-137",
+        "src_turn": 0,
+        "dst_turn": 0,
+        "references": [
+          {
+            "gap": -12.801736613603477,
+            "overlap": 0.8733711779125279,
+            "dx": -5.681620839363223,
+            "dy": 219.78292329956568
+          },
+          {
+            "gap": -4.188524590163899,
+            "overlap": 0.9295827123695976,
+            "dx": 3.098360655737706,
+            "dy": 222.81147540983613
+          }
+        ],
+        "mask_gap": [
+          {
+            "median": -2.555716353111543,
+            "q10": -8.031259044862729,
+            "q90": 133.19999999999982,
+            "n": 39
+          },
+          {
+            "median": 5.811475409836325,
+            "q10": 0.8114754098362128,
+            "q90": 40.81147540983618,
+            "n": 41
+          }
+        ],
+        "dx": -1.2916300918127586,
+        "dy": 221.29719935470092,
+        "case": 6,
+        "strict": false,
+        "visual_references": 2
+      },
+      "review": "confirmed",
+      "reason": "Czarna plama przy styku i uko\u015bne pasy oraz niebieskie linie odpowiadaj\u0105 obu odniesieniom; granice \u015bcink\u00f3w s\u0105 bliskie.",
+      "collision_equal_scale_approx": [
+        0.002691272587466359,
+        0.0008970908624887864
+      ],
+      "mask_collision_approx": false
+    },
+    {
+      "review_id": "R16",
+      "dataset": "p2",
+      "case": {
+        "src": "P2-1-103",
+        "dst": "P2-2-108",
+        "src_turn": 1,
+        "dst_turn": 1,
+        "references": [
+          {
+            "gap": -13.140625000000128,
+            "overlap": 0.8297025555090096,
+            "dx": 12.703124999999815,
+            "dy": 625.2656249999999
+          },
+          {
+            "gap": 6.109717868338775,
+            "overlap": 0.9222052457346585,
+            "dx": 5.7460815047021,
+            "dy": 638.253918495298
+          }
+        ],
+        "mask_gap": [
+          {
+            "median": 9.218750000000053,
+            "q10": -1.009374999999979,
+            "q90": 22.18437499999978,
+            "n": 62
+          },
+          {
+            "median": 25.639498432601442,
+            "q10": 20.354231974921436,
+            "q90": 47.28840125391882,
+            "n": 69
+          }
+        ],
+        "dx": 9.224603252350958,
+        "dy": 631.759771747649,
+        "case": 1,
+        "strict": false,
+        "visual_references": 0
+      },
+      "review": "uncertain",
+      "reason": "Kreski i niebieskie linie s\u0105 w wi\u0119kszo\u015bci zgodne, ale czerwony poziomy pas w lewym odniesieniu nie ma odpowiednika na \u015bcinku; styk wypada w pustym obszarze z widoczn\u0105 szczelin\u0105.",
+      "collision_equal_scale_approx": [
+        0.019002906326849988,
+        0.004694835680751174
+      ],
+      "mask_collision_approx": false
+    },
+    {
+      "review_id": "R17",
+      "dataset": "p4",
+      "case": {
+        "src": "P4-4-077",
+        "dst": "P4-4-308",
+        "src_turn": 0,
+        "dst_turn": 0,
+        "references": [
+          {
+            "gap": -19.223999999999798,
+            "overlap": 1.0,
+            "dx": 4.015999999999986,
+            "dy": 145.64000000000016
+          },
+          {
+            "gap": -17.49655172413791,
+            "overlap": 1.0,
+            "dx": 4.790804597701287,
+            "dy": 147.57471264367828
+          }
+        ],
+        "mask_gap": [
+          {
+            "median": -1.88799999999992,
+            "q10": -6.783999999999832,
+            "q90": 58.3039999999999,
+            "n": 56
+          },
+          {
+            "median": -0.1678160919539749,
+            "q10": -6.258850574712565,
+            "q90": 73.53149425287371,
+            "n": 57
+          }
+        ],
+        "dx": 4.4034022988506365,
+        "dy": 146.60735632183923,
+        "case": 4,
+        "strict": false,
+        "visual_references": 1
+      },
+      "review": "confirmed",
+      "reason": "Zarys styku jest bliski dopasowaniu, a g\u00f3rny okr\u0105g i dolna przecinaj\u0105ca si\u0119 kreska odpowiadaj\u0105 obu odniesieniom.",
+      "collision_equal_scale_approx": [
+        0.008668134287286737,
+        0.005365987892129885
+      ],
+      "mask_collision_approx": false
+    },
+    {
+      "review_id": "R18",
+      "dataset": "p3",
+      "case": {
+        "src": "P3-1-056",
+        "dst": "P3-3-002",
+        "src_turn": 1,
+        "dst_turn": 0,
+        "references": [
+          {
+            "gap": -9.43175074183972,
+            "overlap": 0.8701389973449958,
+            "dx": -4.934718100890155,
+            "dy": 222.56824925816017
+          },
+          {
+            "gap": -7.139344262294926,
+            "overlap": 0.8645383951682484,
+            "dx": -5.147540983606558,
+            "dy": 224.86065573770497
+          }
+        ],
+        "mask_gap": [
+          {
+            "median": -4.431750741839881,
+            "q10": -6.431750741839816,
+            "q90": 0.9682492581602158,
+            "n": 33
+          },
+          {
+            "median": -1.139344262294931,
+            "q10": -4.139344262295045,
+            "q90": 6.060655737705066,
+            "n": 33
+          }
+        ],
+        "dx": -5.041129542248356,
+        "dy": 223.71445249793257,
+        "case": 1,
+        "strict": true,
+        "visual_references": 2
+      },
+      "review": "confirmed",
+      "reason": "Czarna uko\u015bna kreska przechodzi w obszar styku i na drugi \u015bcinek; pasy i niebieskie linie odpowiadaj\u0105 obu odniesieniom.",
+      "collision_equal_scale_approx": [
+        0.015078642922137007,
+        0.00792928636422722
+      ],
+      "mask_collision_approx": true
+    },
+    {
+      "review_id": "R19",
+      "dataset": "p2",
+      "case": {
+        "src": "P2-2-113",
+        "dst": "P2-1-100",
+        "src_turn": 1,
+        "dst_turn": 1,
+        "references": [
+          {
+            "gap": 0.5781250000000959,
+            "overlap": 0.7989898989898989,
+            "dx": 15.546875000000016,
+            "dy": 682.2343749999997
+          },
+          {
+            "gap": 18.25705329153591,
+            "overlap": 0.8451797385620917,
+            "dx": 13.197492163009429,
+            "dy": 706.194357366771
+          }
+        ],
+        "mask_gap": [
+          {
+            "median": 11.421874999999915,
+            "q10": 2.612499999999596,
+            "q90": 32.44687499999944,
+            "n": 62
+          },
+          {
+            "median": 29.094043887147173,
+            "q10": 21.479623824451227,
+            "q90": 48.908463949843245,
+            "n": 64
+          }
+        ],
+        "dx": 14.372183581504721,
+        "dy": 694.2143661833853,
+        "case": 4,
+        "strict": false,
+        "visual_references": 0
+      },
+      "review": "uncertain",
+      "reason": "Rozstaw niebieskich linii i czerwone kreski s\u0105 zgodne, ale mi\u0119dzy w\u0105skimi \u015bcinkami pozostaje szczelina bez cechy graficznej przechodz\u0105cej przez styk.",
+      "collision_equal_scale_approx": [
+        0.0,
+        0.0
+      ],
+      "mask_collision_approx": false
+    }
+  ],
+  "review_sha256": [
+    "3bfd3e8830a9e9fad1e05398fcaba7f1cddf7c2eb25efb8683e9655b025db579",
+    "e4756c802b31e9b3c2323edaf7796fd4371d2138b4526fe064eb08c3e36225b5"
+  ],
+  "p5_counts": {
+    "confirmed": 2,
+    "uncertain": 3
+  },
+  "control_counts": {
+    "confirmed": 15,
+    "uncertain": 4
+  },
+  "p5_mask_by_review": {
+    "confirmed": 1,
+    "uncertain": 3,
+    "rejected": 0
+  },
+  "controls_strict_by_review": {
+    "confirmed": 8,
+    "uncertain": 1,
+    "rejected": 0
+  }
+}
