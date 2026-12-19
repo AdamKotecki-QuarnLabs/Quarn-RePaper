@@ -1,0 +1,128 @@
+[
+  {
+    "name": "figshare_api",
+    "url": "https://api.figshare.com/v2/articles/1136126",
+    "error": "HTTP Error 403: Forbidden",
+    "status": 403,
+    "final_url": "https://api.figshare.com/v2/articles/1136126",
+    "seconds": 6.45
+  },
+  {
+    "name": "figshare_page",
+    "url": "https://figshare.com/articles/dataset/Assessing_Cross_Cut_Shredded_Document_Assembly/1136126",
+    "error": "HTTP Error 403: Forbidden",
+    "status": 403,
+    "final_url": "https://figshare.com/articles/dataset/Assessing_Cross_Cut_Shredded_Document_Assembly/1136126",
+    "seconds": 5.65
+  },
+  {
+    "name": "datacite",
+    "url": "https://api.datacite.org/dois/10.6084/m9.figshare.1136126",
+    "status": 200,
+    "final_url": "https://api.datacite.org/dois/10.6084/m9.figshare.1136126",
+    "content_type": "application/json; charset=utf-8",
+    "reported_size": null,
+    "read_bytes": 7707,
+    "truncated": false,
+    "sha256": "ad9a0825419feda0ebf4370dae07887106f2b8c84cbf38d0e110b8f8e72c45f8",
+    "magic": "7b2264617461223a7b226964",
+    "seconds": 10.88
+  },
+  {
+    "name": "figshare_zip",
+    "url": "https://figshare.com/ndownloader/articles/1136126/versions/1",
+    "error": "HTTP Error 403: Forbidden",
+    "status": 403,
+    "final_url": "https://figshare.com/ndownloader/articles/1136126/versions/1",
+    "seconds": 5.65
+  },
+  {
+    "name": "ccsd_old",
+    "url": "http://www.recod.ic.unicamp.br/~psaboia/CCSD_dataset.zip",
+    "error": "HTTP Error 404: Not Found",
+    "status": 404,
+    "final_url": "https://recod.ai/~psaboia/CCSD_dataset.zip",
+    "seconds": 10.88
+  },
+  {
+    "name": "ccsd_https",
+    "url": "https://www.recod.ic.unicamp.br/~psaboia/CCSD_dataset.zip",
+    "error": "HTTP Error 404: Not Found",
+    "status": 404,
+    "final_url": "https://recod.ai/~psaboia/CCSD_dataset.zip",
+    "seconds": 11.28
+  },
+  {
+    "name": "ccsd_archive_availability",
+    "url": "https://archive.org/wayback/available?url=www.recod.ic.unicamp.br/~psaboia/CCSD_dataset.zip",
+    "status": 200,
+    "final_url": "https://archive.org/wayback/available?url=www.recod.ic.unicamp.br/~psaboia/CCSD_dataset.zip",
+    "content_type": "application/json",
+    "reported_size": "86",
+    "read_bytes": 86,
+    "truncated": false,
+    "sha256": "bfc5b103ed05a2f58d74f1f7b7d6b241f67776255f5f59b520f5485f5b44b18b",
+    "magic": "7b2275726c223a2022777777",
+    "seconds": 7.07
+  },
+  {
+    "name": "ccsd_cdx",
+    "url": "https://web.archive.org/cdx/search/cdx?url=www.recod.ic.unicamp.br%2F~psaboia%2FCCSD_dataset.zip&output=json&filter=statuscode:200",
+    "error": "HTTP Error 503: Service Unavailable",
+    "status": 503,
+    "final_url": "https://web.archive.org/cdx/search/cdx?url=www.recod.ic.unicamp.br%2F~psaboia%2FCCSD_dataset.zip&output=json&filter=statuscode:200",
+    "seconds": 10.29
+  },
+  {
+    "name": "lsu_fragments",
+    "url": "https://www.ece.lsu.edu/xinli/FragmentImageRepository/index.html",
+    "status": 200,
+    "final_url": "https://www.ece.lsu.edu/xinli/FragmentImageRepository/index.html",
+    "content_type": "text/html; charset=UTF-8",
+    "reported_size": "14407",
+    "read_bytes": 14407,
+    "truncated": false,
+    "sha256": "65e4c73832988cf313a8545214896d7a2aaf404d7ccae327c4c6f8e83e33bc84",
+    "magic": "3c21444f4354595045206874",
+    "seconds": 2.63
+  },
+  {
+    "name": "augsburg",
+    "url": "https://www.uni-augsburg.de/de/fakultaet/fai/informatik/prof/mmc/research/research_projects/assemble_shredded_documents/",
+    "status": 200,
+    "final_url": "https://www.uni-augsburg.de/de/fakultaet/fai/informatik/prof/mmc/research/research_projects/assemble_shredded_documents/",
+    "content_type": "text/html; charset=utf-8",
+    "reported_size": "115684",
+    "read_bytes": 115684,
+    "truncated": false,
+    "sha256": "98e8ba36581dc28302c05d46e17df2a6bd5a41976c941ee05f1783336dbbf24b",
+    "magic": "0a0a0a0a0a0a0a0a3c21444f",
+    "seconds": 5.01
+  },
+  {
+    "name": "ccsd_author_paper",
+    "url": "https://www.ic.unicamp.br/~siome/papers/Saboia-CIARP-2014.pdf",
+    "status": 200,
+    "final_url": "https://www.ic.unicamp.br/~siome/papers/Saboia-CIARP-2014.pdf",
+    "content_type": "application/pdf",
+    "reported_size": "1239322",
+    "read_bytes": 1239322,
+    "truncated": false,
+    "sha256": "27a2d2f8359f9c5c6a803d416af89d646e2d4476fc6b2951fa6ccd827f7cb529",
+    "magic": "255044462d312e360d25e2e3",
+    "seconds": 4.33
+  },
+  {
+    "name": "tuwien",
+    "url": "https://cvl.tuwien.ac.at/project/dir-document-information-retrieval/",
+    "status": 200,
+    "final_url": "https://cvl.tuwien.ac.at/project/dir-document-information-retrieval/",
+    "content_type": "text/html; charset=UTF-8",
+    "reported_size": null,
+    "read_bytes": 41824,
+    "truncated": false,
+    "sha256": "e2096510e3ca7b6364c789e5ccbb0b175e647a9b6c77247a738a9c526a367452",
+    "magic": "3c21444f4354595045206874",
+    "seconds": 2.76
+  }
+]

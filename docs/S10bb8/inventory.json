@@ -1,0 +1,157 @@
+{
+  "lsu_previews": [
+    {
+      "file": "Cartoon_Fox.jpg",
+      "url": "https://www.ece.lsu.edu/xinli/FragmentImageRepository/Snapshots/Cartoon_Fox.jpg",
+      "size": [
+        533,
+        453
+      ],
+      "bytes": 88935,
+      "sha256": "68a653b96a4d276a68ee7a0e180096f14623c54367c44f511a794550300ba05e",
+      "author_declared_fragments": 16,
+      "category": "hand_torn_illustration_preview",
+      "accepted_crosscut_pairs": 0
+    },
+    {
+      "file": "Cartoon_Minions.jpg",
+      "url": "https://www.ece.lsu.edu/xinli/FragmentImageRepository/Snapshots/Cartoon_Minions.jpg",
+      "size": [
+        523,
+        418
+      ],
+      "bytes": 72832,
+      "sha256": "cdcc29f5b6145c656f7108ef41a8bf333c1f00a1a17f188f23b44b07c8400168",
+      "author_declared_fragments": 17,
+      "category": "hand_torn_illustration_preview",
+      "accepted_crosscut_pairs": 0
+    },
+    {
+      "file": "Animal_Tiger_2.jpg",
+      "url": "https://www.ece.lsu.edu/xinli/FragmentImageRepository/Snapshots/Animal_Tiger_2.jpg",
+      "size": [
+        500,
+        439
+      ],
+      "bytes": 82561,
+      "sha256": "4e63ec767677c342d26c70f9c8412cd219c03f1eca03f077f06d34832919f157",
+      "author_declared_fragments": 23,
+      "category": "hand_torn_illustration_preview",
+      "accepted_crosscut_pairs": 0
+    },
+    {
+      "file": "Animal_Dog_4.jpg",
+      "url": "https://www.ece.lsu.edu/xinli/FragmentImageRepository/Snapshots/Animal_Dog_4.jpg",
+      "size": [
+        529,
+        441
+      ],
+      "bytes": 78268,
+      "sha256": "cb924b35df2ca95a9513e9bafeac0920eea472e417bd25f7963353f030ea9eab",
+      "author_declared_fragments": 28,
+      "category": "hand_torn_illustration_preview",
+      "accepted_crosscut_pairs": 0
+    },
+    {
+      "file": "Animal_Tiger_1.jpg",
+      "url": "https://www.ece.lsu.edu/xinli/FragmentImageRepository/Snapshots/Animal_Tiger_1.jpg",
+      "size": [
+        400,
+        300
+      ],
+      "bytes": 57152,
+      "sha256": "d88f273c3faeb3785ef7e0678552446f09d4f5f558bc1345f508d71980008a0d",
+      "author_declared_fragments": 70,
+      "category": "hand_torn_illustration_preview",
+      "accepted_crosscut_pairs": 0
+    }
+  ],
+  "lsu_declared_total": 154,
+  "ccsd_illustration": {
+    "paper_sha256": "27a2d2f8359f9c5c6a803d416af89d646e2d4476fc6b2951fa6ccd827f7cb529",
+    "pdf_page": 3,
+    "mask_size": [
+      351,
+      244
+    ],
+    "segmentation": "4-connected threshold >127, area >20",
+    "components": [
+      {
+        "area": 4187,
+        "box": [
+          4,
+          3,
+          165,
+          45
+        ]
+      },
+      {
+        "area": 4204,
+        "box": [
+          167,
+          32,
+          174,
+          31
+        ]
+      },
+      {
+        "area": 3852,
+        "box": [
+          5,
+          73,
+          161,
+          33
+        ]
+      },
+      {
+        "area": 2886,
+        "box": [
+          188,
+          86,
+          130,
+          38
+        ]
+      },
+      {
+        "area": 3769,
+        "box": [
+          9,
+          131,
+          164,
+          40
+        ]
+      },
+      {
+        "area": 3892,
+        "box": [
+          186,
+          138,
+          163,
+          45
+        ]
+      },
+      {
+        "area": 3987,
+        "box": [
+          27,
+          196,
+          164,
+          35
+        ]
+      },
+      {
+        "area": 1831,
+        "box": [
+          210,
+          202,
+          103,
+          38
+        ]
+      }
+    ],
+    "original_of_these_fragments": "not provided in figure at usable full-page scale",
+    "accepted_pairs": 0
+  },
+  "new_admissible_documents": 0,
+  "new_admissible_pairs": 0
+}
