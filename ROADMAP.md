@@ -115,7 +115,8 @@
 | S10ay · pilot | Nowy generator krótkich krawędzi | [Raport](docs/S10ay/README.md): XY top50 2→8/18, 2→10/38; utrata P4, bez promocji. Referencje odzyskane. |
 | S10az · pilot | Retencja i łączenie generatorów | [Raport](docs/S10az/README.md): fused 8/18, balanced 5/18 XY, brak poprawy. Bez promocji. |
 | S10ba · przygotowanie | Zamrożenie protokołu transferu P5 | [Raport](docs/S10ba/README.md): 6233 nieoznaczone regiony, 3 strony referencyjne, protokół i model zamrożone; brak klucza i predykcji. |
-| S10bb · następny | Klucz P5 niezależnie od predykcji | Kalibracja i rejestracja, anonimowy przegląd, zapieczętowanie klucza. |
+| S10bb · pilotaż | Kalibracja P5 niezależnie od predykcji | [Raport](docs/S10bb/README.md): 3/80 zgodne lokalizacje na stronie 1; brak klucza, 641/641 testów. |
+| S10bb2 · następny | Kalibracja każdej strony i klucz P5 | Większa próba, pełna rozdzielczość, kontrola alternatywnych skal; budowa klucza i anonimowy przegląd. |
 | S10bc · kolejny | Ślepy transfer P5 | Uruchomić zamrożone old/fused, odsłonić i ocenić klucz po zapisie predykcji. |
 | S10d · następna bramka, oczekuje na skany | Fizyczna próba S10a | [Kryteria i procedura](docs/S10v/GATE.md); niezależny klucz, zamrożone predykcje przed oceną. |
 | S10 · walidacja fizyczna, wcześniej S09 | Czy wyniki utrzymują się na prawdziwych ścinkach krzyżowych z oryginałami i zweryfikowanym kluczem? | Wynik końcowy, czas od przygotowania do weryfikacji, decyzja produktowa. |

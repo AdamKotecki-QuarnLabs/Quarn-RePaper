@@ -2,6 +2,8 @@
 
 Projekt badawczy QuarnLabs. Badamy, jak odtwarzać dokumenty z fragmentów papieru i jak wskazać, które części wyniku da się potwierdzić na skanach. Każde połączenie powinno dać się sprawdzić w materiale źródłowym. Brakująca treść pozostaje luką.
 
+**S10bb · v0.10.82 · 19 grudnia 2026.** [Pilotaż kalibracji P5](docs/S10bb/README.md). 3/80 zgodne lokalizacje, tylko strona 1; klucz i predykcje wstrzymane. PyTorch CPU działa, pełna regresja 641/641.
+
 **S10ba · v0.10.81 · 19 grudnia 2026.** [Przygotowanie transferu P5](docs/S10ba/README.md). 6237 regionów, 6233 w puli, 3 strony referencyjne i zamrożony protokół; brak predykcji i klucza P5. 8/8 nowych testów.
 
 **S10az · v0.10.80 · 19 grudnia 2026.** [Retencja w stałym budżecie](docs/S10az/README.md). Fused 8/18 XY, balanced 5/18; brak poprawy, bez promocji. 7/7 nowych testów; OpenCV odzyskane, pełną regresję blokuje torch.
