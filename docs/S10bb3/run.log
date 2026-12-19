@@ -1,0 +1,20 @@
+bucket 0 88 5.5
+bucket 10 88 6.6
+bucket 20 88 7.7
+bucket 30 88 8.8
+bucket 40 88 10.3
+bucket 50 88 11.6
+bucket 60 88 14.4
+bucket 70 88 15.9
+bucket 80 88 17.0
+proposals 583 seconds 17.742060765999668
+global 50 493 2 3.9
+global 100 493 2 6.5
+global 150 493 2 8.5
+global 200 493 5 11.7
+global 250 493 5 14.9
+global 300 493 5 17.8
+global 350 493 6 21.2
+global 400 493 6 23.4
+global 450 493 7 27.0
+global 493 493 7 29.8

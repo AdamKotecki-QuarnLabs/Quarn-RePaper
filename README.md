@@ -2,6 +2,8 @@
 
 Projekt badawczy QuarnLabs. Badamy, jak odtwarzać dokumenty z fragmentów papieru i jak wskazać, które części wyniku da się potwierdzić na skanach. Każde połączenie powinno dać się sprawdzić w materiale źródłowym. Brakująca treść pozostaje luką.
 
+**S10bb3 · v0.10.84 · 19 grudnia 2026.** [Poszukiwanie referencyjne](docs/S10bb3/README.md). 6233 regiony, 583 propozycje, 7 nowych lokalizacji (61 łącznie), 0 par zamrożonego klucza; 4/5 diagnostycznych przypadków spełnia progi maski mimo odrzucenia przez prostokąt. 654/654 testów. Priorytety zatwierdzone; [roadmapa](ROADMAP.md).
+
 **S10bb2 · v0.10.83 · 19 grudnia 2026.** [Dwustopniowa kalibracja P5](docs/S10bb2/README.md). 1240 regionów, 54 zgodne lokalizacje na 3 stronach, 0 par; 647/647 testów. Następnie ukierunkowane wyszukiwanie sąsiadów.
 
 **S10bb · v0.10.82 · 19 grudnia 2026.** [Pilotaż kalibracji P5](docs/S10bb/README.md). 3/80 zgodne lokalizacje, tylko strona 1; klucz i predykcje wstrzymane. PyTorch CPU działa, pełna regresja 641/641.

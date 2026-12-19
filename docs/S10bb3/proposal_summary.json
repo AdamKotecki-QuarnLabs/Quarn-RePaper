@@ -1,0 +1,16 @@
+{
+  "pool": 6233,
+  "buckets": 88,
+  "roots": 108,
+  "scales": [
+    0.3025,
+    0.3275,
+    0.3525
+  ],
+  "top": 8,
+  "seconds": 17.742060765999668,
+  "unscorable": 27,
+  "records": 324,
+  "candidate_occurrences": 2484,
+  "candidate_unique": 583
+}
