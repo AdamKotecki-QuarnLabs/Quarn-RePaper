@@ -1,0 +1,11 @@
+{
+  "sprint":"S10az", "date":"2026-12-19", "key_sha256":"9eb18dad7f55b517211762d9b272c287c0ace9ddc5d37553f91b7d1434ef82ae",
+  "datasets":["p2","p3","p4"],"scales":[0.5,1,1],"p5":"untouched",
+  "budget":200, "output_cap":50, "primary":"balanced",
+  "lanes":{"old":[200,0,0],"fused":[0,200,0],"balanced":[100,100,0],"old_heavy":[150,50,0],"fused_heavy":[50,150,0],"three_lane":[50,100,50]},
+  "merge":"unique orientation IDs from each reserved prefix, then round-robin fill unused budget by next entries of active lanes, fixed order old/fused/paper; do not deduplicate opposite orientations in generation",
+  "local_ranker":"exact frozen S10aw scoring and dedup by physical ID, tie by oriented ID and displacement",
+  "baseline":"recompute old list from images and verify metrics against S10ax; verify frozen fused reranking against prior S10ay",
+  "metrics":"orientation & physical ID coverage, ID/ID+orientation/ID+orientation+XY at top1/3/4/12/50; corrected and lost relative to both controls, also union diagnostic (not a budget-matched method)",
+  "tolerance_xy_native":[10,15],"promotion":"none: reused development key, unblinded partial reference, independent testing pending"
+}

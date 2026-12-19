@@ -1,0 +1,23 @@
+test_alignment_and_orientation (test_s10az.TestMerge.test_alignment_and_orientation) ... ok
+test_empty_active_lane_backfill (test_s10az.TestMerge.test_empty_active_lane_backfill) ... ok
+test_fixed_200 (test_s10az.TestMerge.test_fixed_200) ... ok
+test_invalid_budget (test_s10az.TestMerge.test_invalid_budget) ... ok
+test_no_inactive_lane_leak (test_s10az.TestMerge.test_no_inactive_lane_leak) ... ok
+test_opposite_orientations_not_collapsed (test_s10az.TestMerge.test_opposite_orientations_not_collapsed) ... ok
+test_reserved_prefix_and_refill (test_s10az.TestMerge.test_reserved_prefix_and_refill) ... ok
+test_exact_shape (test_s10ay.TestShortEdges.test_exact_shape) ... ok
+test_exclusion (test_s10ay.TestShortEdges.test_exclusion) ... ok
+test_frozen_rerank_same_shortlist (test_s10ay.TestShortEdges.test_frozen_rerank_same_shortlist) ... ok
+test_missing_color (test_s10ay.TestShortEdges.test_missing_color) ... ok
+test_shift (test_s10ay.TestShortEdges.test_shift) ... ok
+test_unique (test_s10ay.TestShortEdges.test_unique) ... ok
+test_frozen_profile (test_s10ax.TestVerticalAudit.test_frozen_profile) ... ok
+test_mask_gap (test_s10ax.TestVerticalAudit.test_mask_gap) ... ok
+test_metrics_requires_orientation_and_alignment (test_s10ax.TestVerticalAudit.test_metrics_requires_orientation_and_alignment) ... ok
+test_reverse_twice (test_s10ax.TestVerticalAudit.test_reverse_twice) ... ok
+test_strict (test_s10ax.TestVerticalAudit.test_strict) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.036s
+
+OK

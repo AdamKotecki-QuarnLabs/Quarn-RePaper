@@ -1,0 +1,2342 @@
+{
+  "p2": {
+    "pool": 369,
+    "roots": 12,
+    "rows": [
+      {
+        "case": 1,
+        "direction": 0,
+        "strict": false,
+        "src": "P2-1-103",
+        "dst": "P2-2-108",
+        "modes": {
+          "old": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          },
+          "fused": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          },
+          "balanced": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          },
+          "old_heavy": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          },
+          "fused_heavy": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          },
+          "three_lane": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          }
+        }
+      },
+      {
+        "case": 1,
+        "direction": 1,
+        "strict": false,
+        "src": "P2-2-108",
+        "dst": "P2-1-103",
+        "modes": {
+          "old": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          },
+          "fused": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          },
+          "balanced": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          },
+          "old_heavy": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          },
+          "fused_heavy": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          },
+          "three_lane": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          }
+        }
+      },
+      {
+        "case": 2,
+        "direction": 0,
+        "strict": false,
+        "src": "P2-2-019",
+        "dst": "P2-2-098",
+        "modes": {
+          "old": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          },
+          "fused": {
+            "budget_used": 200,
+            "orientation_in_pool": true,
+            "id_in_pool": true,
+            "match": {
+              "rank": 8,
+              "orientation": true,
+              "aligned": false,
+              "dx_error": 6.217035658307211,
+              "dy_error": 16.54077684169306,
+              "dx": -8.0,
+              "dy": 656.0,
+              "score": 0.6251477215497568
+            }
+          },
+          "balanced": {
+            "budget_used": 200,
+            "orientation_in_pool": true,
+            "id_in_pool": true,
+            "match": {
+              "rank": 10,
+              "orientation": true,
+              "aligned": false,
+              "dx_error": 6.217035658307211,
+              "dy_error": 16.54077684169306,
+              "dx": -8.0,
+              "dy": 656.0,
+              "score": 0.6251477215497568
+            }
+          },
+          "old_heavy": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          },
+          "fused_heavy": {
+            "budget_used": 200,
+            "orientation_in_pool": true,
+            "id_in_pool": true,
+            "match": {
+              "rank": 10,
+              "orientation": true,
+              "aligned": false,
+              "dx_error": 6.217035658307211,
+              "dy_error": 16.54077684169306,
+              "dx": -8.0,
+              "dy": 656.0,
+              "score": 0.6251477215497568
+            }
+          },
+          "three_lane": {
+            "budget_used": 200,
+            "orientation_in_pool": true,
+            "id_in_pool": true,
+            "match": {
+              "rank": 10,
+              "orientation": true,
+              "aligned": false,
+              "dx_error": 6.217035658307211,
+              "dy_error": 16.54077684169306,
+              "dx": -8.0,
+              "dy": 656.0,
+              "score": 0.6251477215497568
+            }
+          }
+        }
+      },
+      {
+        "case": 2,
+        "direction": 1,
+        "strict": false,
+        "src": "P2-2-098",
+        "dst": "P2-2-019",
+        "modes": {
+          "old": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          },
+          "fused": {
+            "budget_used": 200,
+            "orientation_in_pool": true,
+            "id_in_pool": true,
+            "match": {
+              "rank": 22,
+              "orientation": true,
+              "aligned": false,
+              "dx_error": 8.21703565830721,
+              "dy_error": 17.54077684169306,
+              "dx": -8.0,
+              "dy": 648.0,
+              "score": 0.6251477205651382
+            }
+          },
+          "balanced": {
+            "budget_used": 200,
+            "orientation_in_pool": true,
+            "id_in_pool": true,
+            "match": {
+              "rank": 23,
+              "orientation": true,
+              "aligned": false,
+              "dx_error": 8.21703565830721,
+              "dy_error": 17.54077684169306,
+              "dx": -8.0,
+              "dy": 648.0,
+              "score": 0.6251477205651382
+            }
+          },
+          "old_heavy": {
+            "budget_used": 200,
+            "orientation_in_pool": true,
+            "id_in_pool": true,
+            "match": {
+              "rank": 21,
+              "orientation": true,
+              "aligned": false,
+              "dx_error": 8.21703565830721,
+              "dy_error": 17.54077684169306,
+              "dx": -8.0,
+              "dy": 648.0,
+              "score": 0.6251477205651382
+            }
+          },
+          "fused_heavy": {
+            "budget_used": 200,
+            "orientation_in_pool": true,
+            "id_in_pool": true,
+            "match": {
+              "rank": 22,
+              "orientation": true,
+              "aligned": false,
+              "dx_error": 8.21703565830721,
+              "dy_error": 17.54077684169306,
+              "dx": -8.0,
+              "dy": 648.0,
+              "score": 0.6251477205651382
+            }
+          },
+          "three_lane": {
+            "budget_used": 200,
+            "orientation_in_pool": true,
+            "id_in_pool": true,
+            "match": {
+              "rank": 20,
+              "orientation": true,
+              "aligned": false,
+              "dx_error": 8.21703565830721,
+              "dy_error": 17.54077684169306,
+              "dx": -8.0,
+              "dy": 648.0,
+              "score": 0.6251477205651382
+            }
+          }
+        }
+      },
+      {
+        "case": 3,
+        "direction": 0,
+        "strict": false,
+        "src": "P2-2-034",
+        "dst": "P2-1-076",
+        "modes": {
+          "old": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          },
+          "fused": {
+            "budget_used": 200,
+            "orientation_in_pool": true,
+            "id_in_pool": true,
+            "match": {
+              "rank": 18,
+              "orientation": true,
+              "aligned": true,
+              "dx_error": 2.7812500000000075,
+              "dy_error": 1.4282577614379761,
+              "dx": -6.0,
+              "dy": 648.0,
+              "score": 0.4388787953193429
+            }
+          },
+          "balanced": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          },
+          "old_heavy": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          },
+          "fused_heavy": {
+            "budget_used": 200,
+            "orientation_in_pool": true,
+            "id_in_pool": true,
+            "match": {
+              "rank": 22,
+              "orientation": true,
+              "aligned": true,
+              "dx_error": 2.7812500000000075,
+              "dy_error": 1.4282577614379761,
+              "dx": -6.0,
+              "dy": 648.0,
+              "score": 0.4388787953193429
+            }
+          },
+          "three_lane": {
+            "budget_used": 200,
+            "orientation_in_pool": true,
+            "id_in_pool": true,
+            "match": {
+              "rank": 23,
+              "orientation": true,
+              "aligned": true,
+              "dx_error": 2.7812500000000075,
+              "dy_error": 1.4282577614379761,
+              "dx": -6.0,
+              "dy": 648.0,
+              "score": 0.4388787953193429
+            }
+          }
+        }
+      },
+      {
+        "case": 3,
+        "direction": 1,
+        "strict": false,
+        "src": "P2-1-076",
+        "dst": "P2-2-034",
+        "modes": {
+          "old": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": true,
+            "match": null
+          },
+          "fused": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": true,
+            "match": null
+          },
+          "balanced": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": true,
+            "match": null
+          },
+          "old_heavy": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": true,
+            "match": null
+          },
+          "fused_heavy": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": true,
+            "match": null
+          },
+          "three_lane": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": true,
+            "match": null
+          }
+        }
+      },
+      {
+        "case": 4,
+        "direction": 0,
+        "strict": false,
+        "src": "P2-2-113",
+        "dst": "P2-1-100",
+        "modes": {
+          "old": {
+            "budget_used": 200,
+            "orientation_in_pool": true,
+            "id_in_pool": true,
+            "match": {
+              "rank": 45,
+              "orientation": true,
+              "aligned": false,
+              "dx_error": 18.37218358150472,
+              "dy_error": 44.21436618338532,
+              "dx": -4.0,
+              "dy": 650.0,
+              "score": 0.5363825034175989
+            }
+          },
+          "fused": {
+            "budget_used": 200,
+            "orientation_in_pool": true,
+            "id_in_pool": true,
+            "match": null
+          },
+          "balanced": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          },
+          "old_heavy": {
+            "budget_used": 200,
+            "orientation_in_pool": true,
+            "id_in_pool": true,
+            "match": null
+          },
+          "fused_heavy": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          },
+          "three_lane": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          }
+        }
+      },
+      {
+        "case": 4,
+        "direction": 1,
+        "strict": false,
+        "src": "P2-1-100",
+        "dst": "P2-2-113",
+        "modes": {
+          "old": {
+            "budget_used": 200,
+            "orientation_in_pool": true,
+            "id_in_pool": true,
+            "match": null
+          },
+          "fused": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          },
+          "balanced": {
+            "budget_used": 200,
+            "orientation_in_pool": true,
+            "id_in_pool": true,
+            "match": null
+          },
+          "old_heavy": {
+            "budget_used": 200,
+            "orientation_in_pool": true,
+            "id_in_pool": true,
+            "match": null
+          },
+          "fused_heavy": {
+            "budget_used": 200,
+            "orientation_in_pool": true,
+            "id_in_pool": true,
+            "match": null
+          },
+          "three_lane": {
+            "budget_used": 200,
+            "orientation_in_pool": true,
+            "id_in_pool": true,
+            "match": null
+          }
+        }
+      },
+      {
+        "case": 5,
+        "direction": 0,
+        "strict": false,
+        "src": "P2-2-143",
+        "dst": "P2-2-034",
+        "modes": {
+          "old": {
+            "budget_used": 200,
+            "orientation_in_pool": true,
+            "id_in_pool": true,
+            "match": {
+              "rank": 28,
+              "orientation": true,
+              "aligned": false,
+              "dx_error": 7.1829447492162695,
+              "dy_error": 32.20684757053289,
+              "dx": -4.0,
+              "dy": 462.0,
+              "score": 0.6084043841179139
+            }
+          },
+          "fused": {
+            "budget_used": 200,
+            "orientation_in_pool": true,
+            "id_in_pool": true,
+            "match": {
+              "rank": 49,
+              "orientation": true,
+              "aligned": false,
+              "dx_error": 7.1829447492162695,
+              "dy_error": 32.20684757053289,
+              "dx": -4.0,
+              "dy": 462.0,
+              "score": 0.6084043841179139
+            }
+          },
+          "balanced": {
+            "budget_used": 200,
+            "orientation_in_pool": true,
+            "id_in_pool": true,
+            "match": {
+              "rank": 48,
+              "orientation": true,
+              "aligned": false,
+              "dx_error": 7.1829447492162695,
+              "dy_error": 32.20684757053289,
+              "dx": -4.0,
+              "dy": 462.0,
+              "score": 0.6084043841179139
+            }
+          },
+          "old_heavy": {
+            "budget_used": 200,
+            "orientation_in_pool": true,
+            "id_in_pool": true,
+            "match": {
+              "rank": 44,
+              "orientation": true,
+              "aligned": false,
+              "dx_error": 7.1829447492162695,
+              "dy_error": 32.20684757053289,
+              "dx": -4.0,
+              "dy": 462.0,
+              "score": 0.6084043841179139
+            }
+          },
+          "fused_heavy": {
+            "budget_used": 200,
+            "orientation_in_pool": true,
+            "id_in_pool": true,
+            "match": {
+              "rank": 49,
+              "orientation": true,
+              "aligned": false,
+              "dx_error": 7.1829447492162695,
+              "dy_error": 32.20684757053289,
+              "dx": -4.0,
+              "dy": 462.0,
+              "score": 0.6084043841179139
+            }
+          },
+          "three_lane": {
+            "budget_used": 200,
+            "orientation_in_pool": true,
+            "id_in_pool": true,
+            "match": {
+              "rank": 48,
+              "orientation": true,
+              "aligned": false,
+              "dx_error": 7.1829447492162695,
+              "dy_error": 32.20684757053289,
+              "dx": -4.0,
+              "dy": 462.0,
+              "score": 0.6084043841179139
+            }
+          }
+        }
+      },
+      {
+        "case": 5,
+        "direction": 1,
+        "strict": false,
+        "src": "P2-2-034",
+        "dst": "P2-2-143",
+        "modes": {
+          "old": {
+            "budget_used": 200,
+            "orientation_in_pool": true,
+            "id_in_pool": true,
+            "match": {
+              "rank": 11,
+              "orientation": true,
+              "aligned": false,
+              "dx_error": 7.182944749216276,
+              "dy_error": 34.20684757053277,
+              "dx": 0.0,
+              "dy": 646.0,
+              "score": 0.6084043841179139
+            }
+          },
+          "fused": {
+            "budget_used": 200,
+            "orientation_in_pool": true,
+            "id_in_pool": true,
+            "match": {
+              "rank": 23,
+              "orientation": true,
+              "aligned": false,
+              "dx_error": 7.182944749216276,
+              "dy_error": 34.20684757053277,
+              "dx": 0.0,
+              "dy": 646.0,
+              "score": 0.6084043841179139
+            }
+          },
+          "balanced": {
+            "budget_used": 200,
+            "orientation_in_pool": true,
+            "id_in_pool": true,
+            "match": {
+              "rank": 23,
+              "orientation": true,
+              "aligned": false,
+              "dx_error": 7.182944749216276,
+              "dy_error": 34.20684757053277,
+              "dx": 0.0,
+              "dy": 646.0,
+              "score": 0.6084043841179139
+            }
+          },
+          "old_heavy": {
+            "budget_used": 200,
+            "orientation_in_pool": true,
+            "id_in_pool": true,
+            "match": {
+              "rank": 19,
+              "orientation": true,
+              "aligned": false,
+              "dx_error": 7.182944749216276,
+              "dy_error": 34.20684757053277,
+              "dx": 0.0,
+              "dy": 646.0,
+              "score": 0.6084043841179139
+            }
+          },
+          "fused_heavy": {
+            "budget_used": 200,
+            "orientation_in_pool": true,
+            "id_in_pool": true,
+            "match": {
+              "rank": 24,
+              "orientation": true,
+              "aligned": false,
+              "dx_error": 7.182944749216276,
+              "dy_error": 34.20684757053277,
+              "dx": 0.0,
+              "dy": 646.0,
+              "score": 0.6084043841179139
+            }
+          },
+          "three_lane": {
+            "budget_used": 200,
+            "orientation_in_pool": true,
+            "id_in_pool": true,
+            "match": {
+              "rank": 22,
+              "orientation": true,
+              "aligned": false,
+              "dx_error": 7.182944749216276,
+              "dy_error": 34.20684757053277,
+              "dx": 0.0,
+              "dy": 646.0,
+              "score": 0.6084043841179139
+            }
+          }
+        }
+      },
+      {
+        "case": 6,
+        "direction": 0,
+        "strict": true,
+        "src": "P2-3-079",
+        "dst": "P2-2-057",
+        "modes": {
+          "old": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          },
+          "fused": {
+            "budget_used": 200,
+            "orientation_in_pool": true,
+            "id_in_pool": true,
+            "match": {
+              "rank": 14,
+              "orientation": true,
+              "aligned": true,
+              "dx_error": 1.2279094827586121,
+              "dy_error": 8.510408503134812,
+              "dx": -8.0,
+              "dy": 120.0,
+              "score": 0.5977101306611186
+            }
+          },
+          "balanced": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          },
+          "old_heavy": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          },
+          "fused_heavy": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          },
+          "three_lane": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          }
+        }
+      },
+      {
+        "case": 6,
+        "direction": 1,
+        "strict": true,
+        "src": "P2-2-057",
+        "dst": "P2-3-079",
+        "modes": {
+          "old": {
+            "budget_used": 200,
+            "orientation_in_pool": true,
+            "id_in_pool": true,
+            "match": {
+              "rank": 10,
+              "orientation": false,
+              "aligned": false,
+              "dx_error": 4.772090517241395,
+              "dy_error": 15.51040850313484,
+              "dx": 6.0,
+              "dy": 664.0,
+              "score": 0.617106742244431
+            }
+          },
+          "fused": {
+            "budget_used": 200,
+            "orientation_in_pool": true,
+            "id_in_pool": true,
+            "match": {
+              "rank": 8,
+              "orientation": false,
+              "aligned": false,
+              "dx_error": 4.772090517241395,
+              "dy_error": 15.51040850313484,
+              "dx": 6.0,
+              "dy": 664.0,
+              "score": 0.617106742244431
+            }
+          },
+          "balanced": {
+            "budget_used": 200,
+            "orientation_in_pool": true,
+            "id_in_pool": true,
+            "match": {
+              "rank": 10,
+              "orientation": false,
+              "aligned": false,
+              "dx_error": 4.772090517241395,
+              "dy_error": 15.51040850313484,
+              "dx": 6.0,
+              "dy": 664.0,
+              "score": 0.617106742244431
+            }
+          },
+          "old_heavy": {
+            "budget_used": 200,
+            "orientation_in_pool": true,
+            "id_in_pool": true,
+            "match": {
+              "rank": 10,
+              "orientation": false,
+              "aligned": false,
+              "dx_error": 4.772090517241395,
+              "dy_error": 15.51040850313484,
+              "dx": 6.0,
+              "dy": 664.0,
+              "score": 0.617106742244431
+            }
+          },
+          "fused_heavy": {
+            "budget_used": 200,
+            "orientation_in_pool": true,
+            "id_in_pool": true,
+            "match": {
+              "rank": 9,
+              "orientation": false,
+              "aligned": false,
+              "dx_error": 4.772090517241395,
+              "dy_error": 15.51040850313484,
+              "dx": 6.0,
+              "dy": 664.0,
+              "score": 0.617106742244431
+            }
+          },
+          "three_lane": {
+            "budget_used": 200,
+            "orientation_in_pool": true,
+            "id_in_pool": true,
+            "match": {
+              "rank": 9,
+              "orientation": false,
+              "aligned": false,
+              "dx_error": 4.772090517241395,
+              "dy_error": 15.51040850313484,
+              "dx": 6.0,
+              "dy": 664.0,
+              "score": 0.617106742244431
+            }
+          }
+        }
+      }
+    ]
+  },
+  "p3": {
+    "pool": 1105,
+    "roots": 12,
+    "rows": [
+      {
+        "case": 1,
+        "direction": 0,
+        "strict": true,
+        "src": "P3-1-056",
+        "dst": "P3-3-002",
+        "modes": {
+          "old": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          },
+          "fused": {
+            "budget_used": 200,
+            "orientation_in_pool": true,
+            "id_in_pool": true,
+            "match": {
+              "rank": 30,
+              "orientation": true,
+              "aligned": true,
+              "dx_error": 2.041129542248356,
+              "dy_error": 3.2855475020674305,
+              "dx": -3.0,
+              "dy": 227.0,
+              "score": 0.4065795764327049
+            }
+          },
+          "balanced": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          },
+          "old_heavy": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          },
+          "fused_heavy": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          },
+          "three_lane": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          }
+        }
+      },
+      {
+        "case": 1,
+        "direction": 1,
+        "strict": true,
+        "src": "P3-3-002",
+        "dst": "P3-1-056",
+        "modes": {
+          "old": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          },
+          "fused": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          },
+          "balanced": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          },
+          "old_heavy": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          },
+          "fused_heavy": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          },
+          "three_lane": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          }
+        }
+      },
+      {
+        "case": 2,
+        "direction": 0,
+        "strict": true,
+        "src": "P3-1-362",
+        "dst": "P3-3-007",
+        "modes": {
+          "old": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          },
+          "fused": {
+            "budget_used": 200,
+            "orientation_in_pool": true,
+            "id_in_pool": true,
+            "match": {
+              "rank": 1,
+              "orientation": true,
+              "aligned": true,
+              "dx_error": 2.861585198492966,
+              "dy_error": 3.5333545425056627,
+              "dx": -6.0,
+              "dy": 225.0,
+              "score": 0.5485261107014417
+            }
+          },
+          "balanced": {
+            "budget_used": 200,
+            "orientation_in_pool": true,
+            "id_in_pool": true,
+            "match": {
+              "rank": 2,
+              "orientation": true,
+              "aligned": true,
+              "dx_error": 2.861585198492966,
+              "dy_error": 3.5333545425056627,
+              "dx": -6.0,
+              "dy": 225.0,
+              "score": 0.5485261107014417
+            }
+          },
+          "old_heavy": {
+            "budget_used": 200,
+            "orientation_in_pool": true,
+            "id_in_pool": true,
+            "match": {
+              "rank": 3,
+              "orientation": true,
+              "aligned": true,
+              "dx_error": 2.861585198492966,
+              "dy_error": 3.5333545425056627,
+              "dx": -6.0,
+              "dy": 225.0,
+              "score": 0.5485261107014417
+            }
+          },
+          "fused_heavy": {
+            "budget_used": 200,
+            "orientation_in_pool": true,
+            "id_in_pool": true,
+            "match": {
+              "rank": 1,
+              "orientation": true,
+              "aligned": true,
+              "dx_error": 2.861585198492966,
+              "dy_error": 3.5333545425056627,
+              "dx": -6.0,
+              "dy": 225.0,
+              "score": 0.5485261107014417
+            }
+          },
+          "three_lane": {
+            "budget_used": 200,
+            "orientation_in_pool": true,
+            "id_in_pool": true,
+            "match": {
+              "rank": 1,
+              "orientation": true,
+              "aligned": true,
+              "dx_error": 2.861585198492966,
+              "dy_error": 3.5333545425056627,
+              "dx": -6.0,
+              "dy": 225.0,
+              "score": 0.5485261107014417
+            }
+          }
+        }
+      },
+      {
+        "case": 2,
+        "direction": 1,
+        "strict": true,
+        "src": "P3-3-007",
+        "dst": "P3-1-362",
+        "modes": {
+          "old": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          },
+          "fused": {
+            "budget_used": 200,
+            "orientation_in_pool": true,
+            "id_in_pool": true,
+            "match": {
+              "rank": 8,
+              "orientation": true,
+              "aligned": true,
+              "dx_error": 1.8615851984929677,
+              "dy_error": 3.5333545425056627,
+              "dx": -6.0,
+              "dy": 220.0,
+              "score": 0.5613932044071216
+            }
+          },
+          "balanced": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": true,
+            "match": {
+              "rank": 9,
+              "orientation": false,
+              "aligned": false,
+              "dx_error": 1.8615851984929677,
+              "dy_error": 3.5333545425056627,
+              "dx": -6.0,
+              "dy": 220.0,
+              "score": 0.5456161296339267
+            }
+          },
+          "old_heavy": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          },
+          "fused_heavy": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": true,
+            "match": {
+              "rank": 11,
+              "orientation": false,
+              "aligned": false,
+              "dx_error": 1.8615851984929677,
+              "dy_error": 3.5333545425056627,
+              "dx": -6.0,
+              "dy": 220.0,
+              "score": 0.5456161296339267
+            }
+          },
+          "three_lane": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": true,
+            "match": {
+              "rank": 16,
+              "orientation": false,
+              "aligned": false,
+              "dx_error": 1.8615851984929677,
+              "dy_error": 3.5333545425056627,
+              "dx": -6.0,
+              "dy": 220.0,
+              "score": 0.5456161296339267
+            }
+          }
+        }
+      },
+      {
+        "case": 3,
+        "direction": 0,
+        "strict": true,
+        "src": "P3-1-371",
+        "dst": "P3-1-291",
+        "modes": {
+          "old": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          },
+          "fused": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          },
+          "balanced": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          },
+          "old_heavy": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          },
+          "fused_heavy": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          },
+          "three_lane": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          }
+        }
+      },
+      {
+        "case": 3,
+        "direction": 1,
+        "strict": true,
+        "src": "P3-1-291",
+        "dst": "P3-1-371",
+        "modes": {
+          "old": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          },
+          "fused": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          },
+          "balanced": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          },
+          "old_heavy": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          },
+          "fused_heavy": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          },
+          "three_lane": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          }
+        }
+      },
+      {
+        "case": 4,
+        "direction": 0,
+        "strict": true,
+        "src": "P3-3-150",
+        "dst": "P3-1-362",
+        "modes": {
+          "old": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          },
+          "fused": {
+            "budget_used": 200,
+            "orientation_in_pool": true,
+            "id_in_pool": true,
+            "match": {
+              "rank": 17,
+              "orientation": true,
+              "aligned": true,
+              "dx_error": 4.557668920562351,
+              "dy_error": 1.0546529162816682,
+              "dx": -4.0,
+              "dy": 228.0,
+              "score": 0.3657780448208341
+            }
+          },
+          "balanced": {
+            "budget_used": 200,
+            "orientation_in_pool": true,
+            "id_in_pool": true,
+            "match": {
+              "rank": 34,
+              "orientation": true,
+              "aligned": true,
+              "dx_error": 4.557668920562351,
+              "dy_error": 1.0546529162816682,
+              "dx": -4.0,
+              "dy": 228.0,
+              "score": 0.3657780448208341
+            }
+          },
+          "old_heavy": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          },
+          "fused_heavy": {
+            "budget_used": 200,
+            "orientation_in_pool": true,
+            "id_in_pool": true,
+            "match": {
+              "rank": 27,
+              "orientation": true,
+              "aligned": true,
+              "dx_error": 4.557668920562351,
+              "dy_error": 1.0546529162816682,
+              "dx": -4.0,
+              "dy": 228.0,
+              "score": 0.3657780448208341
+            }
+          },
+          "three_lane": {
+            "budget_used": 200,
+            "orientation_in_pool": true,
+            "id_in_pool": true,
+            "match": {
+              "rank": 31,
+              "orientation": true,
+              "aligned": true,
+              "dx_error": 4.557668920562351,
+              "dy_error": 1.0546529162816682,
+              "dx": -4.0,
+              "dy": 228.0,
+              "score": 0.3657780448208341
+            }
+          }
+        }
+      },
+      {
+        "case": 4,
+        "direction": 1,
+        "strict": true,
+        "src": "P3-1-362",
+        "dst": "P3-3-150",
+        "modes": {
+          "old": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          },
+          "fused": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": true,
+            "match": null
+          },
+          "balanced": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": true,
+            "match": null
+          },
+          "old_heavy": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": true,
+            "match": null
+          },
+          "fused_heavy": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": true,
+            "match": null
+          },
+          "three_lane": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": true,
+            "match": null
+          }
+        }
+      },
+      {
+        "case": 5,
+        "direction": 0,
+        "strict": true,
+        "src": "P3-3-209",
+        "dst": "P3-1-429",
+        "modes": {
+          "old": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          },
+          "fused": {
+            "budget_used": 200,
+            "orientation_in_pool": true,
+            "id_in_pool": true,
+            "match": {
+              "rank": 11,
+              "orientation": true,
+              "aligned": true,
+              "dx_error": 5.866722237658573,
+              "dy_error": 4.310688154116917,
+              "dx": -5.0,
+              "dy": 220.0,
+              "score": 0.5880444187670946
+            }
+          },
+          "balanced": {
+            "budget_used": 200,
+            "orientation_in_pool": true,
+            "id_in_pool": true,
+            "match": {
+              "rank": 11,
+              "orientation": true,
+              "aligned": true,
+              "dx_error": 5.866722237658573,
+              "dy_error": 4.310688154116917,
+              "dx": -5.0,
+              "dy": 220.0,
+              "score": 0.5880444187670946
+            }
+          },
+          "old_heavy": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          },
+          "fused_heavy": {
+            "budget_used": 200,
+            "orientation_in_pool": true,
+            "id_in_pool": true,
+            "match": {
+              "rank": 13,
+              "orientation": true,
+              "aligned": true,
+              "dx_error": 5.866722237658573,
+              "dy_error": 4.310688154116917,
+              "dx": -5.0,
+              "dy": 220.0,
+              "score": 0.5880444187670946
+            }
+          },
+          "three_lane": {
+            "budget_used": 200,
+            "orientation_in_pool": true,
+            "id_in_pool": true,
+            "match": {
+              "rank": 10,
+              "orientation": true,
+              "aligned": true,
+              "dx_error": 5.866722237658573,
+              "dy_error": 4.310688154116917,
+              "dx": -5.0,
+              "dy": 220.0,
+              "score": 0.5880444187670946
+            }
+          }
+        }
+      },
+      {
+        "case": 5,
+        "direction": 1,
+        "strict": true,
+        "src": "P3-1-429",
+        "dst": "P3-3-209",
+        "modes": {
+          "old": {
+            "budget_used": 200,
+            "orientation_in_pool": true,
+            "id_in_pool": true,
+            "match": {
+              "rank": 18,
+              "orientation": true,
+              "aligned": true,
+              "dx_error": 5.866722237658571,
+              "dy_error": 4.310688154116917,
+              "dx": -7.0,
+              "dy": 210.0,
+              "score": 0.5880444401875138
+            }
+          },
+          "fused": {
+            "budget_used": 200,
+            "orientation_in_pool": true,
+            "id_in_pool": true,
+            "match": {
+              "rank": 38,
+              "orientation": true,
+              "aligned": true,
+              "dx_error": 5.866722237658571,
+              "dy_error": 4.310688154116917,
+              "dx": -7.0,
+              "dy": 210.0,
+              "score": 0.5880444401875138
+            }
+          },
+          "balanced": {
+            "budget_used": 200,
+            "orientation_in_pool": true,
+            "id_in_pool": true,
+            "match": {
+              "rank": 33,
+              "orientation": true,
+              "aligned": true,
+              "dx_error": 5.866722237658571,
+              "dy_error": 4.310688154116917,
+              "dx": -7.0,
+              "dy": 210.0,
+              "score": 0.5880444401875138
+            }
+          },
+          "old_heavy": {
+            "budget_used": 200,
+            "orientation_in_pool": true,
+            "id_in_pool": true,
+            "match": {
+              "rank": 31,
+              "orientation": true,
+              "aligned": true,
+              "dx_error": 5.866722237658571,
+              "dy_error": 4.310688154116917,
+              "dx": -7.0,
+              "dy": 210.0,
+              "score": 0.5880444401875138
+            }
+          },
+          "fused_heavy": {
+            "budget_used": 200,
+            "orientation_in_pool": true,
+            "id_in_pool": true,
+            "match": {
+              "rank": 36,
+              "orientation": true,
+              "aligned": true,
+              "dx_error": 5.866722237658571,
+              "dy_error": 4.310688154116917,
+              "dx": -7.0,
+              "dy": 210.0,
+              "score": 0.5880444401875138
+            }
+          },
+          "three_lane": {
+            "budget_used": 200,
+            "orientation_in_pool": true,
+            "id_in_pool": true,
+            "match": {
+              "rank": 34,
+              "orientation": true,
+              "aligned": true,
+              "dx_error": 5.866722237658571,
+              "dy_error": 4.310688154116917,
+              "dx": -7.0,
+              "dy": 210.0,
+              "score": 0.5880444401875138
+            }
+          }
+        }
+      },
+      {
+        "case": 6,
+        "direction": 0,
+        "strict": false,
+        "src": "P3-3-219",
+        "dst": "P3-1-137",
+        "modes": {
+          "old": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          },
+          "fused": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          },
+          "balanced": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          },
+          "old_heavy": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          },
+          "fused_heavy": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          },
+          "three_lane": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          }
+        }
+      },
+      {
+        "case": 6,
+        "direction": 1,
+        "strict": false,
+        "src": "P3-1-137",
+        "dst": "P3-3-219",
+        "modes": {
+          "old": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          },
+          "fused": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          },
+          "balanced": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          },
+          "old_heavy": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          },
+          "fused_heavy": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          },
+          "three_lane": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          }
+        }
+      }
+    ]
+  },
+  "p4": {
+    "pool": 2315,
+    "roots": 14,
+    "rows": [
+      {
+        "case": 1,
+        "direction": 0,
+        "strict": false,
+        "src": "P4-3-302",
+        "dst": "P4-5-333",
+        "modes": {
+          "old": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          },
+          "fused": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          },
+          "balanced": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          },
+          "old_heavy": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          },
+          "fused_heavy": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          },
+          "three_lane": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          }
+        }
+      },
+      {
+        "case": 1,
+        "direction": 1,
+        "strict": false,
+        "src": "P4-5-333",
+        "dst": "P4-3-302",
+        "modes": {
+          "old": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          },
+          "fused": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          },
+          "balanced": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          },
+          "old_heavy": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          },
+          "fused_heavy": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          },
+          "three_lane": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          }
+        }
+      },
+      {
+        "case": 2,
+        "direction": 0,
+        "strict": false,
+        "src": "P4-3-323",
+        "dst": "P4-3-047",
+        "modes": {
+          "old": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": true,
+            "match": null
+          },
+          "fused": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          },
+          "balanced": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          },
+          "old_heavy": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          },
+          "fused_heavy": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          },
+          "three_lane": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          }
+        }
+      },
+      {
+        "case": 2,
+        "direction": 1,
+        "strict": false,
+        "src": "P4-3-047",
+        "dst": "P4-3-323",
+        "modes": {
+          "old": {
+            "budget_used": 200,
+            "orientation_in_pool": true,
+            "id_in_pool": true,
+            "match": null
+          },
+          "fused": {
+            "budget_used": 200,
+            "orientation_in_pool": true,
+            "id_in_pool": true,
+            "match": null
+          },
+          "balanced": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          },
+          "old_heavy": {
+            "budget_used": 200,
+            "orientation_in_pool": true,
+            "id_in_pool": true,
+            "match": null
+          },
+          "fused_heavy": {
+            "budget_used": 200,
+            "orientation_in_pool": true,
+            "id_in_pool": true,
+            "match": null
+          },
+          "three_lane": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": true,
+            "match": null
+          }
+        }
+      },
+      {
+        "case": 3,
+        "direction": 0,
+        "strict": true,
+        "src": "P4-4-011",
+        "dst": "P4-6-062",
+        "modes": {
+          "old": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": true,
+            "match": {
+              "rank": 41,
+              "orientation": false,
+              "aligned": false,
+              "dx_error": 4.260504993404668,
+              "dy_error": 8.202223478424685,
+              "dx": 1.0,
+              "dy": 149.0,
+              "score": 0.40840421510852143
+            }
+          },
+          "fused": {
+            "budget_used": 200,
+            "orientation_in_pool": true,
+            "id_in_pool": true,
+            "match": {
+              "rank": 41,
+              "orientation": true,
+              "aligned": true,
+              "dx_error": 5.739495006595332,
+              "dy_error": 5.202223478424685,
+              "dx": 11.0,
+              "dy": 146.0,
+              "score": 0.4366541090543227
+            }
+          },
+          "balanced": {
+            "budget_used": 200,
+            "orientation_in_pool": true,
+            "id_in_pool": true,
+            "match": {
+              "rank": 43,
+              "orientation": true,
+              "aligned": true,
+              "dx_error": 5.739495006595332,
+              "dy_error": 5.202223478424685,
+              "dx": 11.0,
+              "dy": 146.0,
+              "score": 0.4366541090543227
+            }
+          },
+          "old_heavy": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": true,
+            "match": null
+          },
+          "fused_heavy": {
+            "budget_used": 200,
+            "orientation_in_pool": true,
+            "id_in_pool": true,
+            "match": {
+              "rank": 45,
+              "orientation": true,
+              "aligned": true,
+              "dx_error": 5.739495006595332,
+              "dy_error": 5.202223478424685,
+              "dx": 11.0,
+              "dy": 146.0,
+              "score": 0.4366541090543227
+            }
+          },
+          "three_lane": {
+            "budget_used": 200,
+            "orientation_in_pool": true,
+            "id_in_pool": true,
+            "match": {
+              "rank": 40,
+              "orientation": true,
+              "aligned": true,
+              "dx_error": 5.739495006595332,
+              "dy_error": 5.202223478424685,
+              "dx": 11.0,
+              "dy": 146.0,
+              "score": 0.4366541090543227
+            }
+          }
+        }
+      },
+      {
+        "case": 3,
+        "direction": 1,
+        "strict": true,
+        "src": "P4-6-062",
+        "dst": "P4-4-011",
+        "modes": {
+          "old": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          },
+          "fused": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          },
+          "balanced": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          },
+          "old_heavy": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          },
+          "fused_heavy": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          },
+          "three_lane": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          }
+        }
+      },
+      {
+        "case": 4,
+        "direction": 0,
+        "strict": false,
+        "src": "P4-4-077",
+        "dst": "P4-4-308",
+        "modes": {
+          "old": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          },
+          "fused": {
+            "budget_used": 200,
+            "orientation_in_pool": true,
+            "id_in_pool": true,
+            "match": {
+              "rank": 31,
+              "orientation": true,
+              "aligned": true,
+              "dx_error": 7.4034022988506365,
+              "dy_error": 3.6073563218392337,
+              "dx": -3.0,
+              "dy": 143.0,
+              "score": 0.5039153956021907
+            }
+          },
+          "balanced": {
+            "budget_used": 200,
+            "orientation_in_pool": true,
+            "id_in_pool": true,
+            "match": {
+              "rank": 23,
+              "orientation": true,
+              "aligned": true,
+              "dx_error": 7.4034022988506365,
+              "dy_error": 3.6073563218392337,
+              "dx": -3.0,
+              "dy": 143.0,
+              "score": 0.5039153956021907
+            }
+          },
+          "old_heavy": {
+            "budget_used": 200,
+            "orientation_in_pool": true,
+            "id_in_pool": true,
+            "match": {
+              "rank": 17,
+              "orientation": true,
+              "aligned": true,
+              "dx_error": 7.4034022988506365,
+              "dy_error": 3.6073563218392337,
+              "dx": -3.0,
+              "dy": 143.0,
+              "score": 0.5039153956021907
+            }
+          },
+          "fused_heavy": {
+            "budget_used": 200,
+            "orientation_in_pool": true,
+            "id_in_pool": true,
+            "match": {
+              "rank": 27,
+              "orientation": true,
+              "aligned": true,
+              "dx_error": 7.4034022988506365,
+              "dy_error": 3.6073563218392337,
+              "dx": -3.0,
+              "dy": 143.0,
+              "score": 0.5039153956021907
+            }
+          },
+          "three_lane": {
+            "budget_used": 200,
+            "orientation_in_pool": true,
+            "id_in_pool": true,
+            "match": {
+              "rank": 25,
+              "orientation": true,
+              "aligned": true,
+              "dx_error": 7.4034022988506365,
+              "dy_error": 3.6073563218392337,
+              "dx": -3.0,
+              "dy": 143.0,
+              "score": 0.5039153956021907
+            }
+          }
+        }
+      },
+      {
+        "case": 4,
+        "direction": 1,
+        "strict": false,
+        "src": "P4-4-308",
+        "dst": "P4-4-077",
+        "modes": {
+          "old": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          },
+          "fused": {
+            "budget_used": 200,
+            "orientation_in_pool": true,
+            "id_in_pool": true,
+            "match": null
+          },
+          "balanced": {
+            "budget_used": 200,
+            "orientation_in_pool": true,
+            "id_in_pool": true,
+            "match": null
+          },
+          "old_heavy": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          },
+          "fused_heavy": {
+            "budget_used": 200,
+            "orientation_in_pool": true,
+            "id_in_pool": true,
+            "match": null
+          },
+          "three_lane": {
+            "budget_used": 200,
+            "orientation_in_pool": true,
+            "id_in_pool": true,
+            "match": null
+          }
+        }
+      },
+      {
+        "case": 5,
+        "direction": 0,
+        "strict": false,
+        "src": "P4-5-018",
+        "dst": "P4-2-140",
+        "modes": {
+          "old": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          },
+          "fused": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          },
+          "balanced": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          },
+          "old_heavy": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          },
+          "fused_heavy": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          },
+          "three_lane": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          }
+        }
+      },
+      {
+        "case": 5,
+        "direction": 1,
+        "strict": false,
+        "src": "P4-2-140",
+        "dst": "P4-5-018",
+        "modes": {
+          "old": {
+            "budget_used": 200,
+            "orientation_in_pool": true,
+            "id_in_pool": true,
+            "match": null
+          },
+          "fused": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          },
+          "balanced": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          },
+          "old_heavy": {
+            "budget_used": 200,
+            "orientation_in_pool": true,
+            "id_in_pool": true,
+            "match": null
+          },
+          "fused_heavy": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          },
+          "three_lane": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          }
+        }
+      },
+      {
+        "case": 6,
+        "direction": 0,
+        "strict": true,
+        "src": "P4-6-062",
+        "dst": "P4-4-275",
+        "modes": {
+          "old": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          },
+          "fused": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          },
+          "balanced": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          },
+          "old_heavy": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          },
+          "fused_heavy": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          },
+          "three_lane": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          }
+        }
+      },
+      {
+        "case": 6,
+        "direction": 1,
+        "strict": true,
+        "src": "P4-4-275",
+        "dst": "P4-6-062",
+        "modes": {
+          "old": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          },
+          "fused": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          },
+          "balanced": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          },
+          "old_heavy": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          },
+          "fused_heavy": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          },
+          "three_lane": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          }
+        }
+      },
+      {
+        "case": 7,
+        "direction": 0,
+        "strict": true,
+        "src": "P4-6-185",
+        "dst": "P4-5-136",
+        "modes": {
+          "old": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": true,
+            "match": null
+          },
+          "fused": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          },
+          "balanced": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": true,
+            "match": null
+          },
+          "old_heavy": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": true,
+            "match": null
+          },
+          "fused_heavy": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": true,
+            "match": null
+          },
+          "three_lane": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          }
+        }
+      },
+      {
+        "case": 7,
+        "direction": 1,
+        "strict": true,
+        "src": "P4-5-136",
+        "dst": "P4-6-185",
+        "modes": {
+          "old": {
+            "budget_used": 200,
+            "orientation_in_pool": true,
+            "id_in_pool": true,
+            "match": {
+              "rank": 15,
+              "orientation": true,
+              "aligned": true,
+              "dx_error": 5.254022988505874,
+              "dy_error": 1.4293762954585532,
+              "dx": -6.0,
+              "dy": 138.0,
+              "score": 0.5026053749024868
+            }
+          },
+          "fused": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          },
+          "balanced": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          },
+          "old_heavy": {
+            "budget_used": 200,
+            "orientation_in_pool": true,
+            "id_in_pool": true,
+            "match": {
+              "rank": 21,
+              "orientation": true,
+              "aligned": true,
+              "dx_error": 5.254022988505874,
+              "dy_error": 1.4293762954585532,
+              "dx": -6.0,
+              "dy": 138.0,
+              "score": 0.5026053749024868
+            }
+          },
+          "fused_heavy": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          },
+          "three_lane": {
+            "budget_used": 200,
+            "orientation_in_pool": false,
+            "id_in_pool": false,
+            "match": null
+          }
+        }
+      }
+    ]
+  }
+}

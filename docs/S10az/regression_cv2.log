@@ -1,0 +1,330 @@
+...........E.....E.............................E..........................E.............................................................................................................................................................................................................................EE........................................E.........................................................................................................................................................................................EEEEEEEE..................EE.........
+======================================================================
+ERROR: test_bands_s10t (unittest.loader._FailedTest.test_bands_s10t)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_bands_s10t
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+  File "/workspace/scratch/487374c68de1/current/test_bands_s10t.py", line 5, in <module>
+    from bands_s10t import cues,band_score
+  File "/workspace/scratch/487374c68de1/current/bands_s10t.py", line 6, in <module>
+    from signed_s10q import duplicate
+  File "/workspace/scratch/487374c68de1/current/signed_s10q.py", line 5, in <module>
+    import torch
+ModuleNotFoundError: No module named 'torch'
+
+
+======================================================================
+ERROR: test_coupled_s10r (unittest.loader._FailedTest.test_coupled_s10r)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_coupled_s10r
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+  File "/workspace/scratch/487374c68de1/current/test_coupled_s10r.py", line 4, in <module>
+    from coupled_s10r import pair_candidates
+  File "/workspace/scratch/487374c68de1/current/coupled_s10r.py", line 5, in <module>
+    from signed_s10q import duplicate
+  File "/workspace/scratch/487374c68de1/current/signed_s10q.py", line 5, in <module>
+    import torch
+ModuleNotFoundError: No module named 'torch'
+
+
+======================================================================
+ERROR: test_membership_s10p (unittest.loader._FailedTest.test_membership_s10p)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_membership_s10p
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+  File "/workspace/scratch/487374c68de1/current/test_membership_s10p.py", line 3, in <module>
+    import torch
+ModuleNotFoundError: No module named 'torch'
+
+
+======================================================================
+ERROR: test_replicate_s10v (unittest.loader._FailedTest.test_replicate_s10v)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_replicate_s10v
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+  File "/workspace/scratch/487374c68de1/current/test_replicate_s10v.py", line 4, in <module>
+    from local_control_s10v import run
+  File "/workspace/scratch/487374c68de1/current/local_control_s10v.py", line 5, in <module>
+    from semantic_s10u import expand,select,decode,entry
+  File "/workspace/scratch/487374c68de1/current/semantic_s10u.py", line 7, in <module>
+    from bands_s10t import band_score
+  File "/workspace/scratch/487374c68de1/current/bands_s10t.py", line 6, in <module>
+    from signed_s10q import duplicate
+  File "/workspace/scratch/487374c68de1/current/signed_s10q.py", line 5, in <module>
+    import torch
+ModuleNotFoundError: No module named 'torch'
+
+
+======================================================================
+ERROR: test_s09a (unittest.loader._FailedTest.test_s09a)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_s09a
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+  File "/workspace/scratch/487374c68de1/current/test_s09a.py", line 6, in <module>
+    from cnn_s09a import inputs,models,net,torch
+  File "/workspace/scratch/487374c68de1/current/cnn_s09a.py", line 6, in <module>
+    import torch
+ModuleNotFoundError: No module named 'torch'
+
+
+======================================================================
+ERROR: test_s09b (unittest.loader._FailedTest.test_s09b)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_s09b
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+  File "/workspace/scratch/487374c68de1/current/test_s09b.py", line 4, in <module>
+    from model_s09b import OUT,features,select,disturb,net,SEEDS,MODES,torch
+  File "/workspace/scratch/487374c68de1/current/model_s09b.py", line 4, in <module>
+    from cnn_s09a import inputs,torch,nn
+  File "/workspace/scratch/487374c68de1/current/cnn_s09a.py", line 6, in <module>
+    import torch
+ModuleNotFoundError: No module named 'torch'
+
+
+======================================================================
+ERROR: test_s09d (unittest.loader._FailedTest.test_s09d)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_s09d
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+  File "/workspace/scratch/487374c68de1/current/test_s09d.py", line 6, in <module>
+    from rank_s09d import networks,window,features,align
+  File "/workspace/scratch/487374c68de1/current/rank_s09d.py", line 5, in <module>
+    import torch
+ModuleNotFoundError: No module named 'torch'
+
+
+======================================================================
+ERROR: test_s10ap (unittest.loader._FailedTest.test_s10ap)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_s10ap
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+  File "/workspace/scratch/487374c68de1/current/test_s10ap.py", line 1, in <module>
+    import unittest,numpy as np,torch
+ModuleNotFoundError: No module named 'torch'
+
+
+======================================================================
+ERROR: test_s10aq (unittest.loader._FailedTest.test_s10aq)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_s10aq
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+  File "/workspace/scratch/487374c68de1/current/test_s10aq.py", line 2, in <module>
+    from learn_s10aq import logit,relative_logit,damage,retrieval
+  File "/workspace/scratch/487374c68de1/current/learn_s10aq.py", line 4, in <module>
+    import cv2,numpy as np,torch
+ModuleNotFoundError: No module named 'torch'
+
+
+======================================================================
+ERROR: test_s10ar (unittest.loader._FailedTest.test_s10ar)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_s10ar
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+  File "/workspace/scratch/487374c68de1/current/test_s10ar.py", line 6, in <module>
+    import search_s10ar,matrix_s10ar
+  File "/workspace/scratch/487374c68de1/current/search_s10ar.py", line 5, in <module>
+    from learn_s10aq import rerank
+  File "/workspace/scratch/487374c68de1/current/learn_s10aq.py", line 4, in <module>
+    import cv2,numpy as np,torch
+ModuleNotFoundError: No module named 'torch'
+
+
+======================================================================
+ERROR: test_s10as (unittest.loader._FailedTest.test_s10as)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_s10as
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+  File "/workspace/scratch/487374c68de1/current/test_s10as.py", line 4, in <module>
+    from generator_s10as import projection,scores_for,peak
+  File "/workspace/scratch/487374c68de1/current/generator_s10as.py", line 10, in <module>
+    from learn_s10ap import load_images
+  File "/workspace/scratch/487374c68de1/current/learn_s10ap.py", line 4, in <module>
+    import cv2,numpy as np,torch
+ModuleNotFoundError: No module named 'torch'
+
+
+======================================================================
+ERROR: test_s10at (unittest.loader._FailedTest.test_s10at)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_s10at
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+  File "/workspace/scratch/487374c68de1/current/test_s10at.py", line 2, in <module>
+    from generator_s10as import projection
+  File "/workspace/scratch/487374c68de1/current/generator_s10as.py", line 10, in <module>
+    from learn_s10ap import load_images
+  File "/workspace/scratch/487374c68de1/current/learn_s10ap.py", line 4, in <module>
+    import cv2,numpy as np,torch
+ModuleNotFoundError: No module named 'torch'
+
+
+======================================================================
+ERROR: test_s10au (unittest.loader._FailedTest.test_s10au)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_s10au
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+  File "/workspace/scratch/487374c68de1/current/test_s10au.py", line 3, in <module>
+    from router_s10au import allocate,profile_features
+  File "/workspace/scratch/487374c68de1/current/router_s10au.py", line 8, in <module>
+    from generator_s10as import projection,SETTINGS
+  File "/workspace/scratch/487374c68de1/current/generator_s10as.py", line 10, in <module>
+    from learn_s10ap import load_images
+  File "/workspace/scratch/487374c68de1/current/learn_s10ap.py", line 4, in <module>
+    import cv2,numpy as np,torch
+ModuleNotFoundError: No module named 'torch'
+
+
+======================================================================
+ERROR: test_s10av (unittest.loader._FailedTest.test_s10av)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_s10av
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+  File "/workspace/scratch/487374c68de1/current/test_s10av.py", line 3, in <module>
+    from geometry_s10av import hypotheses,local
+  File "/workspace/scratch/487374c68de1/current/geometry_s10av.py", line 8, in <module>
+    from router_s10au import load_lanes,allocate
+  File "/workspace/scratch/487374c68de1/current/router_s10au.py", line 8, in <module>
+    from generator_s10as import projection,SETTINGS
+  File "/workspace/scratch/487374c68de1/current/generator_s10as.py", line 10, in <module>
+    from learn_s10ap import load_images
+  File "/workspace/scratch/487374c68de1/current/learn_s10ap.py", line 4, in <module>
+    import cv2,numpy as np,torch
+ModuleNotFoundError: No module named 'torch'
+
+
+======================================================================
+ERROR: test_s10aw (unittest.loader._FailedTest.test_s10aw)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_s10aw
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+  File "/workspace/scratch/487374c68de1/current/test_s10aw.py", line 3, in <module>
+    from context_s10aw import geometry,offset,collision,desc
+  File "/workspace/scratch/487374c68de1/current/context_s10aw.py", line 9, in <module>
+    from geometry_s10av import profile,local
+  File "/workspace/scratch/487374c68de1/current/geometry_s10av.py", line 8, in <module>
+    from router_s10au import load_lanes,allocate
+  File "/workspace/scratch/487374c68de1/current/router_s10au.py", line 8, in <module>
+    from generator_s10as import projection,SETTINGS
+  File "/workspace/scratch/487374c68de1/current/generator_s10as.py", line 10, in <module>
+    from learn_s10ap import load_images
+  File "/workspace/scratch/487374c68de1/current/learn_s10ap.py", line 4, in <module>
+    import cv2,numpy as np,torch
+ModuleNotFoundError: No module named 'torch'
+
+
+======================================================================
+ERROR: test_semantic_s10u (unittest.loader._FailedTest.test_semantic_s10u)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_semantic_s10u
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+  File "/workspace/scratch/487374c68de1/current/test_semantic_s10u.py", line 4, in <module>
+    from semantic_s10u import proposals,expand,select,score,choose
+  File "/workspace/scratch/487374c68de1/current/semantic_s10u.py", line 7, in <module>
+    from bands_s10t import band_score
+  File "/workspace/scratch/487374c68de1/current/bands_s10t.py", line 6, in <module>
+    from signed_s10q import duplicate
+  File "/workspace/scratch/487374c68de1/current/signed_s10q.py", line 5, in <module>
+    import torch
+ModuleNotFoundError: No module named 'torch'
+
+
+======================================================================
+ERROR: test_signed_s10q (unittest.loader._FailedTest.test_signed_s10q)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_signed_s10q
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+  File "/workspace/scratch/487374c68de1/current/test_signed_s10q.py", line 4, in <module>
+    from signed_s10q import duplicate,signed_optimize
+  File "/workspace/scratch/487374c68de1/current/signed_s10q.py", line 5, in <module>
+    import torch
+ModuleNotFoundError: No module named 'torch'
+
+
+----------------------------------------------------------------------
+Ran 561 tests in 7.616s
+
+FAILED (errors=17)

@@ -1,0 +1,2330 @@
+{
+  "p2": {
+    "strict": {
+      "modes": {
+        "old": {
+          "n": 2,
+          "budget_min": 200,
+          "budget_max": 200,
+          "id_in_pool": 1,
+          "orientation_in_pool": 1,
+          "top1": {
+            "id": 0,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top3": {
+            "id": 0,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top4": {
+            "id": 0,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top12": {
+            "id": 1,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top50": {
+            "id": 1,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "vs_old": {
+            "retained": 0,
+            "lost": 0,
+            "gained": 0
+          },
+          "vs_fused": {
+            "retained": 0,
+            "lost": 1,
+            "gained": 0
+          },
+          "vs_union": {
+            "retained": 0,
+            "lost": 1,
+            "gained": 0
+          }
+        },
+        "fused": {
+          "n": 2,
+          "budget_min": 200,
+          "budget_max": 200,
+          "id_in_pool": 2,
+          "orientation_in_pool": 2,
+          "top1": {
+            "id": 0,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top3": {
+            "id": 0,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top4": {
+            "id": 0,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top12": {
+            "id": 1,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top50": {
+            "id": 2,
+            "orientation": 1,
+            "aligned": 1
+          },
+          "vs_old": {
+            "retained": 0,
+            "lost": 0,
+            "gained": 1
+          },
+          "vs_fused": {
+            "retained": 1,
+            "lost": 0,
+            "gained": 0
+          },
+          "vs_union": {
+            "retained": 1,
+            "lost": 0,
+            "gained": 0
+          }
+        },
+        "balanced": {
+          "n": 2,
+          "budget_min": 200,
+          "budget_max": 200,
+          "id_in_pool": 1,
+          "orientation_in_pool": 1,
+          "top1": {
+            "id": 0,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top3": {
+            "id": 0,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top4": {
+            "id": 0,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top12": {
+            "id": 1,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top50": {
+            "id": 1,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "vs_old": {
+            "retained": 0,
+            "lost": 0,
+            "gained": 0
+          },
+          "vs_fused": {
+            "retained": 0,
+            "lost": 1,
+            "gained": 0
+          },
+          "vs_union": {
+            "retained": 0,
+            "lost": 1,
+            "gained": 0
+          }
+        },
+        "old_heavy": {
+          "n": 2,
+          "budget_min": 200,
+          "budget_max": 200,
+          "id_in_pool": 1,
+          "orientation_in_pool": 1,
+          "top1": {
+            "id": 0,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top3": {
+            "id": 0,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top4": {
+            "id": 0,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top12": {
+            "id": 1,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top50": {
+            "id": 1,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "vs_old": {
+            "retained": 0,
+            "lost": 0,
+            "gained": 0
+          },
+          "vs_fused": {
+            "retained": 0,
+            "lost": 1,
+            "gained": 0
+          },
+          "vs_union": {
+            "retained": 0,
+            "lost": 1,
+            "gained": 0
+          }
+        },
+        "fused_heavy": {
+          "n": 2,
+          "budget_min": 200,
+          "budget_max": 200,
+          "id_in_pool": 1,
+          "orientation_in_pool": 1,
+          "top1": {
+            "id": 0,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top3": {
+            "id": 0,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top4": {
+            "id": 0,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top12": {
+            "id": 1,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top50": {
+            "id": 1,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "vs_old": {
+            "retained": 0,
+            "lost": 0,
+            "gained": 0
+          },
+          "vs_fused": {
+            "retained": 0,
+            "lost": 1,
+            "gained": 0
+          },
+          "vs_union": {
+            "retained": 0,
+            "lost": 1,
+            "gained": 0
+          }
+        },
+        "three_lane": {
+          "n": 2,
+          "budget_min": 200,
+          "budget_max": 200,
+          "id_in_pool": 1,
+          "orientation_in_pool": 1,
+          "top1": {
+            "id": 0,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top3": {
+            "id": 0,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top4": {
+            "id": 0,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top12": {
+            "id": 1,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top50": {
+            "id": 1,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "vs_old": {
+            "retained": 0,
+            "lost": 0,
+            "gained": 0
+          },
+          "vs_fused": {
+            "retained": 0,
+            "lost": 1,
+            "gained": 0
+          },
+          "vs_union": {
+            "retained": 0,
+            "lost": 1,
+            "gained": 0
+          }
+        }
+      },
+      "union_diagnostic": {
+        "orientation_in_pool": 2,
+        "aligned": 1
+      }
+    },
+    "all": {
+      "modes": {
+        "old": {
+          "n": 12,
+          "budget_min": 200,
+          "budget_max": 200,
+          "id_in_pool": 6,
+          "orientation_in_pool": 5,
+          "top1": {
+            "id": 0,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top3": {
+            "id": 0,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top4": {
+            "id": 0,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top12": {
+            "id": 2,
+            "orientation": 1,
+            "aligned": 0
+          },
+          "top50": {
+            "id": 4,
+            "orientation": 3,
+            "aligned": 0
+          },
+          "vs_old": {
+            "retained": 0,
+            "lost": 0,
+            "gained": 0
+          },
+          "vs_fused": {
+            "retained": 0,
+            "lost": 2,
+            "gained": 0
+          },
+          "vs_union": {
+            "retained": 0,
+            "lost": 2,
+            "gained": 0
+          }
+        },
+        "fused": {
+          "n": 12,
+          "budget_min": 200,
+          "budget_max": 200,
+          "id_in_pool": 9,
+          "orientation_in_pool": 8,
+          "top1": {
+            "id": 0,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top3": {
+            "id": 0,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top4": {
+            "id": 0,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top12": {
+            "id": 2,
+            "orientation": 1,
+            "aligned": 0
+          },
+          "top50": {
+            "id": 7,
+            "orientation": 6,
+            "aligned": 2
+          },
+          "vs_old": {
+            "retained": 0,
+            "lost": 0,
+            "gained": 2
+          },
+          "vs_fused": {
+            "retained": 2,
+            "lost": 0,
+            "gained": 0
+          },
+          "vs_union": {
+            "retained": 2,
+            "lost": 0,
+            "gained": 0
+          }
+        },
+        "balanced": {
+          "n": 12,
+          "budget_min": 200,
+          "budget_max": 200,
+          "id_in_pool": 7,
+          "orientation_in_pool": 6,
+          "top1": {
+            "id": 0,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top3": {
+            "id": 0,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top4": {
+            "id": 0,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top12": {
+            "id": 2,
+            "orientation": 1,
+            "aligned": 0
+          },
+          "top50": {
+            "id": 5,
+            "orientation": 4,
+            "aligned": 0
+          },
+          "vs_old": {
+            "retained": 0,
+            "lost": 0,
+            "gained": 0
+          },
+          "vs_fused": {
+            "retained": 0,
+            "lost": 2,
+            "gained": 0
+          },
+          "vs_union": {
+            "retained": 0,
+            "lost": 2,
+            "gained": 0
+          }
+        },
+        "old_heavy": {
+          "n": 12,
+          "budget_min": 200,
+          "budget_max": 200,
+          "id_in_pool": 7,
+          "orientation_in_pool": 6,
+          "top1": {
+            "id": 0,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top3": {
+            "id": 0,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top4": {
+            "id": 0,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top12": {
+            "id": 1,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top50": {
+            "id": 4,
+            "orientation": 3,
+            "aligned": 0
+          },
+          "vs_old": {
+            "retained": 0,
+            "lost": 0,
+            "gained": 0
+          },
+          "vs_fused": {
+            "retained": 0,
+            "lost": 2,
+            "gained": 0
+          },
+          "vs_union": {
+            "retained": 0,
+            "lost": 2,
+            "gained": 0
+          }
+        },
+        "fused_heavy": {
+          "n": 12,
+          "budget_min": 200,
+          "budget_max": 200,
+          "id_in_pool": 8,
+          "orientation_in_pool": 7,
+          "top1": {
+            "id": 0,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top3": {
+            "id": 0,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top4": {
+            "id": 0,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top12": {
+            "id": 2,
+            "orientation": 1,
+            "aligned": 0
+          },
+          "top50": {
+            "id": 6,
+            "orientation": 5,
+            "aligned": 1
+          },
+          "vs_old": {
+            "retained": 0,
+            "lost": 0,
+            "gained": 1
+          },
+          "vs_fused": {
+            "retained": 1,
+            "lost": 1,
+            "gained": 0
+          },
+          "vs_union": {
+            "retained": 1,
+            "lost": 1,
+            "gained": 0
+          }
+        },
+        "three_lane": {
+          "n": 12,
+          "budget_min": 200,
+          "budget_max": 200,
+          "id_in_pool": 8,
+          "orientation_in_pool": 7,
+          "top1": {
+            "id": 0,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top3": {
+            "id": 0,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top4": {
+            "id": 0,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top12": {
+            "id": 2,
+            "orientation": 1,
+            "aligned": 0
+          },
+          "top50": {
+            "id": 6,
+            "orientation": 5,
+            "aligned": 1
+          },
+          "vs_old": {
+            "retained": 0,
+            "lost": 0,
+            "gained": 1
+          },
+          "vs_fused": {
+            "retained": 1,
+            "lost": 1,
+            "gained": 0
+          },
+          "vs_union": {
+            "retained": 1,
+            "lost": 1,
+            "gained": 0
+          }
+        }
+      },
+      "union_diagnostic": {
+        "orientation_in_pool": 9,
+        "aligned": 2
+      }
+    }
+  },
+  "p3": {
+    "strict": {
+      "modes": {
+        "old": {
+          "n": 10,
+          "budget_min": 200,
+          "budget_max": 200,
+          "id_in_pool": 1,
+          "orientation_in_pool": 1,
+          "top1": {
+            "id": 0,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top3": {
+            "id": 0,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top4": {
+            "id": 0,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top12": {
+            "id": 0,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top50": {
+            "id": 1,
+            "orientation": 1,
+            "aligned": 1
+          },
+          "vs_old": {
+            "retained": 1,
+            "lost": 0,
+            "gained": 0
+          },
+          "vs_fused": {
+            "retained": 1,
+            "lost": 5,
+            "gained": 0
+          },
+          "vs_union": {
+            "retained": 1,
+            "lost": 5,
+            "gained": 0
+          }
+        },
+        "fused": {
+          "n": 10,
+          "budget_min": 200,
+          "budget_max": 200,
+          "id_in_pool": 7,
+          "orientation_in_pool": 6,
+          "top1": {
+            "id": 1,
+            "orientation": 1,
+            "aligned": 1
+          },
+          "top3": {
+            "id": 1,
+            "orientation": 1,
+            "aligned": 1
+          },
+          "top4": {
+            "id": 1,
+            "orientation": 1,
+            "aligned": 1
+          },
+          "top12": {
+            "id": 3,
+            "orientation": 3,
+            "aligned": 3
+          },
+          "top50": {
+            "id": 6,
+            "orientation": 6,
+            "aligned": 6
+          },
+          "vs_old": {
+            "retained": 1,
+            "lost": 0,
+            "gained": 5
+          },
+          "vs_fused": {
+            "retained": 6,
+            "lost": 0,
+            "gained": 0
+          },
+          "vs_union": {
+            "retained": 6,
+            "lost": 0,
+            "gained": 0
+          }
+        },
+        "balanced": {
+          "n": 10,
+          "budget_min": 200,
+          "budget_max": 200,
+          "id_in_pool": 6,
+          "orientation_in_pool": 4,
+          "top1": {
+            "id": 0,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top3": {
+            "id": 1,
+            "orientation": 1,
+            "aligned": 1
+          },
+          "top4": {
+            "id": 1,
+            "orientation": 1,
+            "aligned": 1
+          },
+          "top12": {
+            "id": 3,
+            "orientation": 2,
+            "aligned": 2
+          },
+          "top50": {
+            "id": 5,
+            "orientation": 4,
+            "aligned": 4
+          },
+          "vs_old": {
+            "retained": 1,
+            "lost": 0,
+            "gained": 3
+          },
+          "vs_fused": {
+            "retained": 4,
+            "lost": 2,
+            "gained": 0
+          },
+          "vs_union": {
+            "retained": 4,
+            "lost": 2,
+            "gained": 0
+          }
+        },
+        "old_heavy": {
+          "n": 10,
+          "budget_min": 200,
+          "budget_max": 200,
+          "id_in_pool": 3,
+          "orientation_in_pool": 2,
+          "top1": {
+            "id": 0,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top3": {
+            "id": 1,
+            "orientation": 1,
+            "aligned": 1
+          },
+          "top4": {
+            "id": 1,
+            "orientation": 1,
+            "aligned": 1
+          },
+          "top12": {
+            "id": 1,
+            "orientation": 1,
+            "aligned": 1
+          },
+          "top50": {
+            "id": 2,
+            "orientation": 2,
+            "aligned": 2
+          },
+          "vs_old": {
+            "retained": 1,
+            "lost": 0,
+            "gained": 1
+          },
+          "vs_fused": {
+            "retained": 2,
+            "lost": 4,
+            "gained": 0
+          },
+          "vs_union": {
+            "retained": 2,
+            "lost": 4,
+            "gained": 0
+          }
+        },
+        "fused_heavy": {
+          "n": 10,
+          "budget_min": 200,
+          "budget_max": 200,
+          "id_in_pool": 6,
+          "orientation_in_pool": 4,
+          "top1": {
+            "id": 1,
+            "orientation": 1,
+            "aligned": 1
+          },
+          "top3": {
+            "id": 1,
+            "orientation": 1,
+            "aligned": 1
+          },
+          "top4": {
+            "id": 1,
+            "orientation": 1,
+            "aligned": 1
+          },
+          "top12": {
+            "id": 2,
+            "orientation": 1,
+            "aligned": 1
+          },
+          "top50": {
+            "id": 5,
+            "orientation": 4,
+            "aligned": 4
+          },
+          "vs_old": {
+            "retained": 1,
+            "lost": 0,
+            "gained": 3
+          },
+          "vs_fused": {
+            "retained": 4,
+            "lost": 2,
+            "gained": 0
+          },
+          "vs_union": {
+            "retained": 4,
+            "lost": 2,
+            "gained": 0
+          }
+        },
+        "three_lane": {
+          "n": 10,
+          "budget_min": 200,
+          "budget_max": 200,
+          "id_in_pool": 6,
+          "orientation_in_pool": 4,
+          "top1": {
+            "id": 1,
+            "orientation": 1,
+            "aligned": 1
+          },
+          "top3": {
+            "id": 1,
+            "orientation": 1,
+            "aligned": 1
+          },
+          "top4": {
+            "id": 1,
+            "orientation": 1,
+            "aligned": 1
+          },
+          "top12": {
+            "id": 2,
+            "orientation": 2,
+            "aligned": 2
+          },
+          "top50": {
+            "id": 5,
+            "orientation": 4,
+            "aligned": 4
+          },
+          "vs_old": {
+            "retained": 1,
+            "lost": 0,
+            "gained": 3
+          },
+          "vs_fused": {
+            "retained": 4,
+            "lost": 2,
+            "gained": 0
+          },
+          "vs_union": {
+            "retained": 4,
+            "lost": 2,
+            "gained": 0
+          }
+        }
+      },
+      "union_diagnostic": {
+        "orientation_in_pool": 6,
+        "aligned": 6
+      }
+    },
+    "all": {
+      "modes": {
+        "old": {
+          "n": 12,
+          "budget_min": 200,
+          "budget_max": 200,
+          "id_in_pool": 1,
+          "orientation_in_pool": 1,
+          "top1": {
+            "id": 0,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top3": {
+            "id": 0,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top4": {
+            "id": 0,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top12": {
+            "id": 0,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top50": {
+            "id": 1,
+            "orientation": 1,
+            "aligned": 1
+          },
+          "vs_old": {
+            "retained": 1,
+            "lost": 0,
+            "gained": 0
+          },
+          "vs_fused": {
+            "retained": 1,
+            "lost": 5,
+            "gained": 0
+          },
+          "vs_union": {
+            "retained": 1,
+            "lost": 5,
+            "gained": 0
+          }
+        },
+        "fused": {
+          "n": 12,
+          "budget_min": 200,
+          "budget_max": 200,
+          "id_in_pool": 7,
+          "orientation_in_pool": 6,
+          "top1": {
+            "id": 1,
+            "orientation": 1,
+            "aligned": 1
+          },
+          "top3": {
+            "id": 1,
+            "orientation": 1,
+            "aligned": 1
+          },
+          "top4": {
+            "id": 1,
+            "orientation": 1,
+            "aligned": 1
+          },
+          "top12": {
+            "id": 3,
+            "orientation": 3,
+            "aligned": 3
+          },
+          "top50": {
+            "id": 6,
+            "orientation": 6,
+            "aligned": 6
+          },
+          "vs_old": {
+            "retained": 1,
+            "lost": 0,
+            "gained": 5
+          },
+          "vs_fused": {
+            "retained": 6,
+            "lost": 0,
+            "gained": 0
+          },
+          "vs_union": {
+            "retained": 6,
+            "lost": 0,
+            "gained": 0
+          }
+        },
+        "balanced": {
+          "n": 12,
+          "budget_min": 200,
+          "budget_max": 200,
+          "id_in_pool": 6,
+          "orientation_in_pool": 4,
+          "top1": {
+            "id": 0,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top3": {
+            "id": 1,
+            "orientation": 1,
+            "aligned": 1
+          },
+          "top4": {
+            "id": 1,
+            "orientation": 1,
+            "aligned": 1
+          },
+          "top12": {
+            "id": 3,
+            "orientation": 2,
+            "aligned": 2
+          },
+          "top50": {
+            "id": 5,
+            "orientation": 4,
+            "aligned": 4
+          },
+          "vs_old": {
+            "retained": 1,
+            "lost": 0,
+            "gained": 3
+          },
+          "vs_fused": {
+            "retained": 4,
+            "lost": 2,
+            "gained": 0
+          },
+          "vs_union": {
+            "retained": 4,
+            "lost": 2,
+            "gained": 0
+          }
+        },
+        "old_heavy": {
+          "n": 12,
+          "budget_min": 200,
+          "budget_max": 200,
+          "id_in_pool": 3,
+          "orientation_in_pool": 2,
+          "top1": {
+            "id": 0,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top3": {
+            "id": 1,
+            "orientation": 1,
+            "aligned": 1
+          },
+          "top4": {
+            "id": 1,
+            "orientation": 1,
+            "aligned": 1
+          },
+          "top12": {
+            "id": 1,
+            "orientation": 1,
+            "aligned": 1
+          },
+          "top50": {
+            "id": 2,
+            "orientation": 2,
+            "aligned": 2
+          },
+          "vs_old": {
+            "retained": 1,
+            "lost": 0,
+            "gained": 1
+          },
+          "vs_fused": {
+            "retained": 2,
+            "lost": 4,
+            "gained": 0
+          },
+          "vs_union": {
+            "retained": 2,
+            "lost": 4,
+            "gained": 0
+          }
+        },
+        "fused_heavy": {
+          "n": 12,
+          "budget_min": 200,
+          "budget_max": 200,
+          "id_in_pool": 6,
+          "orientation_in_pool": 4,
+          "top1": {
+            "id": 1,
+            "orientation": 1,
+            "aligned": 1
+          },
+          "top3": {
+            "id": 1,
+            "orientation": 1,
+            "aligned": 1
+          },
+          "top4": {
+            "id": 1,
+            "orientation": 1,
+            "aligned": 1
+          },
+          "top12": {
+            "id": 2,
+            "orientation": 1,
+            "aligned": 1
+          },
+          "top50": {
+            "id": 5,
+            "orientation": 4,
+            "aligned": 4
+          },
+          "vs_old": {
+            "retained": 1,
+            "lost": 0,
+            "gained": 3
+          },
+          "vs_fused": {
+            "retained": 4,
+            "lost": 2,
+            "gained": 0
+          },
+          "vs_union": {
+            "retained": 4,
+            "lost": 2,
+            "gained": 0
+          }
+        },
+        "three_lane": {
+          "n": 12,
+          "budget_min": 200,
+          "budget_max": 200,
+          "id_in_pool": 6,
+          "orientation_in_pool": 4,
+          "top1": {
+            "id": 1,
+            "orientation": 1,
+            "aligned": 1
+          },
+          "top3": {
+            "id": 1,
+            "orientation": 1,
+            "aligned": 1
+          },
+          "top4": {
+            "id": 1,
+            "orientation": 1,
+            "aligned": 1
+          },
+          "top12": {
+            "id": 2,
+            "orientation": 2,
+            "aligned": 2
+          },
+          "top50": {
+            "id": 5,
+            "orientation": 4,
+            "aligned": 4
+          },
+          "vs_old": {
+            "retained": 1,
+            "lost": 0,
+            "gained": 3
+          },
+          "vs_fused": {
+            "retained": 4,
+            "lost": 2,
+            "gained": 0
+          },
+          "vs_union": {
+            "retained": 4,
+            "lost": 2,
+            "gained": 0
+          }
+        }
+      },
+      "union_diagnostic": {
+        "orientation_in_pool": 6,
+        "aligned": 6
+      }
+    }
+  },
+  "p4": {
+    "strict": {
+      "modes": {
+        "old": {
+          "n": 6,
+          "budget_min": 200,
+          "budget_max": 200,
+          "id_in_pool": 3,
+          "orientation_in_pool": 1,
+          "top1": {
+            "id": 0,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top3": {
+            "id": 0,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top4": {
+            "id": 0,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top12": {
+            "id": 0,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top50": {
+            "id": 2,
+            "orientation": 1,
+            "aligned": 1
+          },
+          "vs_old": {
+            "retained": 1,
+            "lost": 0,
+            "gained": 0
+          },
+          "vs_fused": {
+            "retained": 0,
+            "lost": 1,
+            "gained": 1
+          },
+          "vs_union": {
+            "retained": 1,
+            "lost": 1,
+            "gained": 0
+          }
+        },
+        "fused": {
+          "n": 6,
+          "budget_min": 200,
+          "budget_max": 200,
+          "id_in_pool": 1,
+          "orientation_in_pool": 1,
+          "top1": {
+            "id": 0,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top3": {
+            "id": 0,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top4": {
+            "id": 0,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top12": {
+            "id": 0,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top50": {
+            "id": 1,
+            "orientation": 1,
+            "aligned": 1
+          },
+          "vs_old": {
+            "retained": 0,
+            "lost": 1,
+            "gained": 1
+          },
+          "vs_fused": {
+            "retained": 1,
+            "lost": 0,
+            "gained": 0
+          },
+          "vs_union": {
+            "retained": 1,
+            "lost": 1,
+            "gained": 0
+          }
+        },
+        "balanced": {
+          "n": 6,
+          "budget_min": 200,
+          "budget_max": 200,
+          "id_in_pool": 2,
+          "orientation_in_pool": 1,
+          "top1": {
+            "id": 0,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top3": {
+            "id": 0,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top4": {
+            "id": 0,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top12": {
+            "id": 0,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top50": {
+            "id": 1,
+            "orientation": 1,
+            "aligned": 1
+          },
+          "vs_old": {
+            "retained": 0,
+            "lost": 1,
+            "gained": 1
+          },
+          "vs_fused": {
+            "retained": 1,
+            "lost": 0,
+            "gained": 0
+          },
+          "vs_union": {
+            "retained": 1,
+            "lost": 1,
+            "gained": 0
+          }
+        },
+        "old_heavy": {
+          "n": 6,
+          "budget_min": 200,
+          "budget_max": 200,
+          "id_in_pool": 3,
+          "orientation_in_pool": 1,
+          "top1": {
+            "id": 0,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top3": {
+            "id": 0,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top4": {
+            "id": 0,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top12": {
+            "id": 0,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top50": {
+            "id": 1,
+            "orientation": 1,
+            "aligned": 1
+          },
+          "vs_old": {
+            "retained": 1,
+            "lost": 0,
+            "gained": 0
+          },
+          "vs_fused": {
+            "retained": 0,
+            "lost": 1,
+            "gained": 1
+          },
+          "vs_union": {
+            "retained": 1,
+            "lost": 1,
+            "gained": 0
+          }
+        },
+        "fused_heavy": {
+          "n": 6,
+          "budget_min": 200,
+          "budget_max": 200,
+          "id_in_pool": 2,
+          "orientation_in_pool": 1,
+          "top1": {
+            "id": 0,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top3": {
+            "id": 0,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top4": {
+            "id": 0,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top12": {
+            "id": 0,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top50": {
+            "id": 1,
+            "orientation": 1,
+            "aligned": 1
+          },
+          "vs_old": {
+            "retained": 0,
+            "lost": 1,
+            "gained": 1
+          },
+          "vs_fused": {
+            "retained": 1,
+            "lost": 0,
+            "gained": 0
+          },
+          "vs_union": {
+            "retained": 1,
+            "lost": 1,
+            "gained": 0
+          }
+        },
+        "three_lane": {
+          "n": 6,
+          "budget_min": 200,
+          "budget_max": 200,
+          "id_in_pool": 1,
+          "orientation_in_pool": 1,
+          "top1": {
+            "id": 0,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top3": {
+            "id": 0,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top4": {
+            "id": 0,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top12": {
+            "id": 0,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top50": {
+            "id": 1,
+            "orientation": 1,
+            "aligned": 1
+          },
+          "vs_old": {
+            "retained": 0,
+            "lost": 1,
+            "gained": 1
+          },
+          "vs_fused": {
+            "retained": 1,
+            "lost": 0,
+            "gained": 0
+          },
+          "vs_union": {
+            "retained": 1,
+            "lost": 1,
+            "gained": 0
+          }
+        }
+      },
+      "union_diagnostic": {
+        "orientation_in_pool": 2,
+        "aligned": 2
+      }
+    },
+    "all": {
+      "modes": {
+        "old": {
+          "n": 14,
+          "budget_min": 200,
+          "budget_max": 200,
+          "id_in_pool": 6,
+          "orientation_in_pool": 3,
+          "top1": {
+            "id": 0,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top3": {
+            "id": 0,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top4": {
+            "id": 0,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top12": {
+            "id": 0,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top50": {
+            "id": 2,
+            "orientation": 1,
+            "aligned": 1
+          },
+          "vs_old": {
+            "retained": 1,
+            "lost": 0,
+            "gained": 0
+          },
+          "vs_fused": {
+            "retained": 0,
+            "lost": 2,
+            "gained": 1
+          },
+          "vs_union": {
+            "retained": 1,
+            "lost": 2,
+            "gained": 0
+          }
+        },
+        "fused": {
+          "n": 14,
+          "budget_min": 200,
+          "budget_max": 200,
+          "id_in_pool": 4,
+          "orientation_in_pool": 4,
+          "top1": {
+            "id": 0,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top3": {
+            "id": 0,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top4": {
+            "id": 0,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top12": {
+            "id": 0,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top50": {
+            "id": 2,
+            "orientation": 2,
+            "aligned": 2
+          },
+          "vs_old": {
+            "retained": 0,
+            "lost": 1,
+            "gained": 2
+          },
+          "vs_fused": {
+            "retained": 2,
+            "lost": 0,
+            "gained": 0
+          },
+          "vs_union": {
+            "retained": 2,
+            "lost": 1,
+            "gained": 0
+          }
+        },
+        "balanced": {
+          "n": 14,
+          "budget_min": 200,
+          "budget_max": 200,
+          "id_in_pool": 4,
+          "orientation_in_pool": 3,
+          "top1": {
+            "id": 0,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top3": {
+            "id": 0,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top4": {
+            "id": 0,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top12": {
+            "id": 0,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top50": {
+            "id": 2,
+            "orientation": 2,
+            "aligned": 2
+          },
+          "vs_old": {
+            "retained": 0,
+            "lost": 1,
+            "gained": 2
+          },
+          "vs_fused": {
+            "retained": 2,
+            "lost": 0,
+            "gained": 0
+          },
+          "vs_union": {
+            "retained": 2,
+            "lost": 1,
+            "gained": 0
+          }
+        },
+        "old_heavy": {
+          "n": 14,
+          "budget_min": 200,
+          "budget_max": 200,
+          "id_in_pool": 6,
+          "orientation_in_pool": 4,
+          "top1": {
+            "id": 0,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top3": {
+            "id": 0,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top4": {
+            "id": 0,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top12": {
+            "id": 0,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top50": {
+            "id": 2,
+            "orientation": 2,
+            "aligned": 2
+          },
+          "vs_old": {
+            "retained": 1,
+            "lost": 0,
+            "gained": 1
+          },
+          "vs_fused": {
+            "retained": 1,
+            "lost": 1,
+            "gained": 1
+          },
+          "vs_union": {
+            "retained": 2,
+            "lost": 1,
+            "gained": 0
+          }
+        },
+        "fused_heavy": {
+          "n": 14,
+          "budget_min": 200,
+          "budget_max": 200,
+          "id_in_pool": 5,
+          "orientation_in_pool": 4,
+          "top1": {
+            "id": 0,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top3": {
+            "id": 0,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top4": {
+            "id": 0,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top12": {
+            "id": 0,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top50": {
+            "id": 2,
+            "orientation": 2,
+            "aligned": 2
+          },
+          "vs_old": {
+            "retained": 0,
+            "lost": 1,
+            "gained": 2
+          },
+          "vs_fused": {
+            "retained": 2,
+            "lost": 0,
+            "gained": 0
+          },
+          "vs_union": {
+            "retained": 2,
+            "lost": 1,
+            "gained": 0
+          }
+        },
+        "three_lane": {
+          "n": 14,
+          "budget_min": 200,
+          "budget_max": 200,
+          "id_in_pool": 4,
+          "orientation_in_pool": 3,
+          "top1": {
+            "id": 0,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top3": {
+            "id": 0,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top4": {
+            "id": 0,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top12": {
+            "id": 0,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top50": {
+            "id": 2,
+            "orientation": 2,
+            "aligned": 2
+          },
+          "vs_old": {
+            "retained": 0,
+            "lost": 1,
+            "gained": 2
+          },
+          "vs_fused": {
+            "retained": 2,
+            "lost": 0,
+            "gained": 0
+          },
+          "vs_union": {
+            "retained": 2,
+            "lost": 1,
+            "gained": 0
+          }
+        }
+      },
+      "union_diagnostic": {
+        "orientation_in_pool": 6,
+        "aligned": 3
+      }
+    }
+  },
+  "total": {
+    "strict": {
+      "modes": {
+        "old": {
+          "n": 18,
+          "budget_min": 200,
+          "budget_max": 200,
+          "id_in_pool": 5,
+          "orientation_in_pool": 3,
+          "top1": {
+            "id": 0,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top3": {
+            "id": 0,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top4": {
+            "id": 0,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top12": {
+            "id": 1,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top50": {
+            "id": 4,
+            "orientation": 2,
+            "aligned": 2
+          },
+          "vs_old": {
+            "retained": 2,
+            "lost": 0,
+            "gained": 0
+          },
+          "vs_fused": {
+            "retained": 1,
+            "lost": 7,
+            "gained": 1
+          },
+          "vs_union": {
+            "retained": 2,
+            "lost": 7,
+            "gained": 0
+          }
+        },
+        "fused": {
+          "n": 18,
+          "budget_min": 200,
+          "budget_max": 200,
+          "id_in_pool": 10,
+          "orientation_in_pool": 9,
+          "top1": {
+            "id": 1,
+            "orientation": 1,
+            "aligned": 1
+          },
+          "top3": {
+            "id": 1,
+            "orientation": 1,
+            "aligned": 1
+          },
+          "top4": {
+            "id": 1,
+            "orientation": 1,
+            "aligned": 1
+          },
+          "top12": {
+            "id": 4,
+            "orientation": 3,
+            "aligned": 3
+          },
+          "top50": {
+            "id": 9,
+            "orientation": 8,
+            "aligned": 8
+          },
+          "vs_old": {
+            "retained": 1,
+            "lost": 1,
+            "gained": 7
+          },
+          "vs_fused": {
+            "retained": 8,
+            "lost": 0,
+            "gained": 0
+          },
+          "vs_union": {
+            "retained": 8,
+            "lost": 1,
+            "gained": 0
+          }
+        },
+        "balanced": {
+          "n": 18,
+          "budget_min": 200,
+          "budget_max": 200,
+          "id_in_pool": 9,
+          "orientation_in_pool": 6,
+          "top1": {
+            "id": 0,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top3": {
+            "id": 1,
+            "orientation": 1,
+            "aligned": 1
+          },
+          "top4": {
+            "id": 1,
+            "orientation": 1,
+            "aligned": 1
+          },
+          "top12": {
+            "id": 4,
+            "orientation": 2,
+            "aligned": 2
+          },
+          "top50": {
+            "id": 7,
+            "orientation": 5,
+            "aligned": 5
+          },
+          "vs_old": {
+            "retained": 1,
+            "lost": 1,
+            "gained": 4
+          },
+          "vs_fused": {
+            "retained": 5,
+            "lost": 3,
+            "gained": 0
+          },
+          "vs_union": {
+            "retained": 5,
+            "lost": 4,
+            "gained": 0
+          }
+        },
+        "old_heavy": {
+          "n": 18,
+          "budget_min": 200,
+          "budget_max": 200,
+          "id_in_pool": 7,
+          "orientation_in_pool": 4,
+          "top1": {
+            "id": 0,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top3": {
+            "id": 1,
+            "orientation": 1,
+            "aligned": 1
+          },
+          "top4": {
+            "id": 1,
+            "orientation": 1,
+            "aligned": 1
+          },
+          "top12": {
+            "id": 2,
+            "orientation": 1,
+            "aligned": 1
+          },
+          "top50": {
+            "id": 4,
+            "orientation": 3,
+            "aligned": 3
+          },
+          "vs_old": {
+            "retained": 2,
+            "lost": 0,
+            "gained": 1
+          },
+          "vs_fused": {
+            "retained": 2,
+            "lost": 6,
+            "gained": 1
+          },
+          "vs_union": {
+            "retained": 3,
+            "lost": 6,
+            "gained": 0
+          }
+        },
+        "fused_heavy": {
+          "n": 18,
+          "budget_min": 200,
+          "budget_max": 200,
+          "id_in_pool": 9,
+          "orientation_in_pool": 6,
+          "top1": {
+            "id": 1,
+            "orientation": 1,
+            "aligned": 1
+          },
+          "top3": {
+            "id": 1,
+            "orientation": 1,
+            "aligned": 1
+          },
+          "top4": {
+            "id": 1,
+            "orientation": 1,
+            "aligned": 1
+          },
+          "top12": {
+            "id": 3,
+            "orientation": 1,
+            "aligned": 1
+          },
+          "top50": {
+            "id": 7,
+            "orientation": 5,
+            "aligned": 5
+          },
+          "vs_old": {
+            "retained": 1,
+            "lost": 1,
+            "gained": 4
+          },
+          "vs_fused": {
+            "retained": 5,
+            "lost": 3,
+            "gained": 0
+          },
+          "vs_union": {
+            "retained": 5,
+            "lost": 4,
+            "gained": 0
+          }
+        },
+        "three_lane": {
+          "n": 18,
+          "budget_min": 200,
+          "budget_max": 200,
+          "id_in_pool": 8,
+          "orientation_in_pool": 6,
+          "top1": {
+            "id": 1,
+            "orientation": 1,
+            "aligned": 1
+          },
+          "top3": {
+            "id": 1,
+            "orientation": 1,
+            "aligned": 1
+          },
+          "top4": {
+            "id": 1,
+            "orientation": 1,
+            "aligned": 1
+          },
+          "top12": {
+            "id": 3,
+            "orientation": 2,
+            "aligned": 2
+          },
+          "top50": {
+            "id": 7,
+            "orientation": 5,
+            "aligned": 5
+          },
+          "vs_old": {
+            "retained": 1,
+            "lost": 1,
+            "gained": 4
+          },
+          "vs_fused": {
+            "retained": 5,
+            "lost": 3,
+            "gained": 0
+          },
+          "vs_union": {
+            "retained": 5,
+            "lost": 4,
+            "gained": 0
+          }
+        }
+      },
+      "union_diagnostic": {
+        "orientation_in_pool": 10,
+        "aligned": 9
+      }
+    },
+    "all": {
+      "modes": {
+        "old": {
+          "n": 38,
+          "budget_min": 200,
+          "budget_max": 200,
+          "id_in_pool": 13,
+          "orientation_in_pool": 9,
+          "top1": {
+            "id": 0,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top3": {
+            "id": 0,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top4": {
+            "id": 0,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top12": {
+            "id": 2,
+            "orientation": 1,
+            "aligned": 0
+          },
+          "top50": {
+            "id": 7,
+            "orientation": 5,
+            "aligned": 2
+          },
+          "vs_old": {
+            "retained": 2,
+            "lost": 0,
+            "gained": 0
+          },
+          "vs_fused": {
+            "retained": 1,
+            "lost": 9,
+            "gained": 1
+          },
+          "vs_union": {
+            "retained": 2,
+            "lost": 9,
+            "gained": 0
+          }
+        },
+        "fused": {
+          "n": 38,
+          "budget_min": 200,
+          "budget_max": 200,
+          "id_in_pool": 20,
+          "orientation_in_pool": 18,
+          "top1": {
+            "id": 1,
+            "orientation": 1,
+            "aligned": 1
+          },
+          "top3": {
+            "id": 1,
+            "orientation": 1,
+            "aligned": 1
+          },
+          "top4": {
+            "id": 1,
+            "orientation": 1,
+            "aligned": 1
+          },
+          "top12": {
+            "id": 5,
+            "orientation": 4,
+            "aligned": 3
+          },
+          "top50": {
+            "id": 15,
+            "orientation": 14,
+            "aligned": 10
+          },
+          "vs_old": {
+            "retained": 1,
+            "lost": 1,
+            "gained": 9
+          },
+          "vs_fused": {
+            "retained": 10,
+            "lost": 0,
+            "gained": 0
+          },
+          "vs_union": {
+            "retained": 10,
+            "lost": 1,
+            "gained": 0
+          }
+        },
+        "balanced": {
+          "n": 38,
+          "budget_min": 200,
+          "budget_max": 200,
+          "id_in_pool": 17,
+          "orientation_in_pool": 13,
+          "top1": {
+            "id": 0,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top3": {
+            "id": 1,
+            "orientation": 1,
+            "aligned": 1
+          },
+          "top4": {
+            "id": 1,
+            "orientation": 1,
+            "aligned": 1
+          },
+          "top12": {
+            "id": 5,
+            "orientation": 3,
+            "aligned": 2
+          },
+          "top50": {
+            "id": 12,
+            "orientation": 10,
+            "aligned": 6
+          },
+          "vs_old": {
+            "retained": 1,
+            "lost": 1,
+            "gained": 5
+          },
+          "vs_fused": {
+            "retained": 6,
+            "lost": 4,
+            "gained": 0
+          },
+          "vs_union": {
+            "retained": 6,
+            "lost": 5,
+            "gained": 0
+          }
+        },
+        "old_heavy": {
+          "n": 38,
+          "budget_min": 200,
+          "budget_max": 200,
+          "id_in_pool": 16,
+          "orientation_in_pool": 12,
+          "top1": {
+            "id": 0,
+            "orientation": 0,
+            "aligned": 0
+          },
+          "top3": {
+            "id": 1,
+            "orientation": 1,
+            "aligned": 1
+          },
+          "top4": {
+            "id": 1,
+            "orientation": 1,
+            "aligned": 1
+          },
+          "top12": {
+            "id": 2,
+            "orientation": 1,
+            "aligned": 1
+          },
+          "top50": {
+            "id": 8,
+            "orientation": 7,
+            "aligned": 4
+          },
+          "vs_old": {
+            "retained": 2,
+            "lost": 0,
+            "gained": 2
+          },
+          "vs_fused": {
+            "retained": 3,
+            "lost": 7,
+            "gained": 1
+          },
+          "vs_union": {
+            "retained": 4,
+            "lost": 7,
+            "gained": 0
+          }
+        },
+        "fused_heavy": {
+          "n": 38,
+          "budget_min": 200,
+          "budget_max": 200,
+          "id_in_pool": 19,
+          "orientation_in_pool": 15,
+          "top1": {
+            "id": 1,
+            "orientation": 1,
+            "aligned": 1
+          },
+          "top3": {
+            "id": 1,
+            "orientation": 1,
+            "aligned": 1
+          },
+          "top4": {
+            "id": 1,
+            "orientation": 1,
+            "aligned": 1
+          },
+          "top12": {
+            "id": 4,
+            "orientation": 2,
+            "aligned": 1
+          },
+          "top50": {
+            "id": 13,
+            "orientation": 11,
+            "aligned": 7
+          },
+          "vs_old": {
+            "retained": 1,
+            "lost": 1,
+            "gained": 6
+          },
+          "vs_fused": {
+            "retained": 7,
+            "lost": 3,
+            "gained": 0
+          },
+          "vs_union": {
+            "retained": 7,
+            "lost": 4,
+            "gained": 0
+          }
+        },
+        "three_lane": {
+          "n": 38,
+          "budget_min": 200,
+          "budget_max": 200,
+          "id_in_pool": 18,
+          "orientation_in_pool": 14,
+          "top1": {
+            "id": 1,
+            "orientation": 1,
+            "aligned": 1
+          },
+          "top3": {
+            "id": 1,
+            "orientation": 1,
+            "aligned": 1
+          },
+          "top4": {
+            "id": 1,
+            "orientation": 1,
+            "aligned": 1
+          },
+          "top12": {
+            "id": 4,
+            "orientation": 3,
+            "aligned": 2
+          },
+          "top50": {
+            "id": 13,
+            "orientation": 11,
+            "aligned": 7
+          },
+          "vs_old": {
+            "retained": 1,
+            "lost": 1,
+            "gained": 6
+          },
+          "vs_fused": {
+            "retained": 7,
+            "lost": 3,
+            "gained": 0
+          },
+          "vs_union": {
+            "retained": 7,
+            "lost": 4,
+            "gained": 0
+          }
+        }
+      },
+      "union_diagnostic": {
+        "orientation_in_pool": 21,
+        "aligned": 11
+      }
+    }
+  }
+}

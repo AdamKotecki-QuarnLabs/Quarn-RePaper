@@ -2,6 +2,8 @@
 
 Projekt badawczy QuarnLabs. Badamy, jak odtwarzać dokumenty z fragmentów papieru i jak wskazać, które części wyniku da się potwierdzić na skanach. Każde połączenie powinno dać się sprawdzić w materiale źródłowym. Brakująca treść pozostaje luką.
 
+**S10az · v0.10.80 · 19 grudnia 2026.** [Retencja w stałym budżecie](docs/S10az/README.md). Fused 8/18 XY, balanced 5/18; brak poprawy, bez promocji. 7/7 nowych testów; OpenCV odzyskane, pełną regresję blokuje torch.
+
 **S10ay · v0.10.79 · 19 grudnia 2026.** [Generator krótkich krawędzi](docs/S10ay/README.md). Top50 XY 2→8/18 (cały klucz 2→10/38), 1 utrata P4. Odzyskano referencje; bez promocji, 6/6 nowych testów.
 
 **S10ax · v0.10.78 · 19 grudnia 2026.** [Pionowe styki](docs/S10ax/README.md). 19 par roboczych, 9 zaostrzonych; top4→top50 ID 1→4/18, XY 0→2. Bez promocji; 5/5 nowych testów, pełna regresja zablokowana zależnościami.

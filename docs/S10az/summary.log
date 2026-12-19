@@ -1,0 +1,17 @@
+strict union {'orientation_in_pool': 10, 'aligned': 9}
+old 18 3 [[0, 0, 0], [0, 0, 0], [0, 0, 0], [1, 0, 0], [4, 2, 2]] vsUnion {'retained': 2, 'lost': 7, 'gained': 0}
+fused 18 9 [[1, 1, 1], [1, 1, 1], [1, 1, 1], [4, 3, 3], [9, 8, 8]] vsUnion {'retained': 8, 'lost': 1, 'gained': 0}
+balanced 18 6 [[0, 0, 0], [1, 1, 1], [1, 1, 1], [4, 2, 2], [7, 5, 5]] vsUnion {'retained': 5, 'lost': 4, 'gained': 0}
+old_heavy 18 4 [[0, 0, 0], [1, 1, 1], [1, 1, 1], [2, 1, 1], [4, 3, 3]] vsUnion {'retained': 3, 'lost': 6, 'gained': 0}
+fused_heavy 18 6 [[1, 1, 1], [1, 1, 1], [1, 1, 1], [3, 1, 1], [7, 5, 5]] vsUnion {'retained': 5, 'lost': 4, 'gained': 0}
+three_lane 18 6 [[1, 1, 1], [1, 1, 1], [1, 1, 1], [3, 2, 2], [7, 5, 5]] vsUnion {'retained': 5, 'lost': 4, 'gained': 0}
+all union {'orientation_in_pool': 21, 'aligned': 11}
+old 38 9 [[0, 0, 0], [0, 0, 0], [0, 0, 0], [2, 1, 0], [7, 5, 2]] vsUnion {'retained': 2, 'lost': 9, 'gained': 0}
+fused 38 18 [[1, 1, 1], [1, 1, 1], [1, 1, 1], [5, 4, 3], [15, 14, 10]] vsUnion {'retained': 10, 'lost': 1, 'gained': 0}
+balanced 38 13 [[0, 0, 0], [1, 1, 1], [1, 1, 1], [5, 3, 2], [12, 10, 6]] vsUnion {'retained': 6, 'lost': 5, 'gained': 0}
+old_heavy 38 12 [[0, 0, 0], [1, 1, 1], [1, 1, 1], [2, 1, 1], [8, 7, 4]] vsUnion {'retained': 4, 'lost': 7, 'gained': 0}
+fused_heavy 38 15 [[1, 1, 1], [1, 1, 1], [1, 1, 1], [4, 2, 1], [13, 11, 7]] vsUnion {'retained': 7, 'lost': 4, 'gained': 0}
+three_lane 38 14 [[1, 1, 1], [1, 1, 1], [1, 1, 1], [4, 3, 2], [13, 11, 7]] vsUnion {'retained': 7, 'lost': 4, 'gained': 0}
+p2 [('old', 0), ('fused', 1), ('balanced', 0), ('old_heavy', 0), ('fused_heavy', 0), ('three_lane', 0)]
+p3 [('old', 1), ('fused', 6), ('balanced', 4), ('old_heavy', 2), ('fused_heavy', 4), ('three_lane', 4)]
+p4 [('old', 1), ('fused', 1), ('balanced', 1), ('old_heavy', 1), ('fused_heavy', 1), ('three_lane', 1)]
