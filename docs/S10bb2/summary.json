@@ -1,0 +1,68 @@
+{
+  "sample": {
+    "new_high_ink": {
+      "n": 1160,
+      "agreement": 51,
+      "registered": 50
+    },
+    "repeat": {
+      "n": 80,
+      "agreement": 4,
+      "registered": 4
+    }
+  },
+  "rows": 1240,
+  "agreement": 55,
+  "registered": 54,
+  "excluded_group": 1,
+  "groups": {
+    "P5-page1": 34,
+    "P5-page2": 5,
+    "P5-page3": 15
+  },
+  "candidate_pairs": 0,
+  "strict": 0,
+  "strict_groups": [],
+  "confirmed": 0,
+  "scale_by_page": {
+    "1": {
+      "n": 34,
+      "original_median": 0.3275,
+      "reconstructed_median": 0.3275,
+      "original_range": [
+        0.3025,
+        0.34
+      ],
+      "reconstructed_range": [
+        0.3025,
+        0.34
+      ]
+    },
+    "2": {
+      "n": 5,
+      "original_median": 0.3275,
+      "reconstructed_median": 0.3275,
+      "original_range": [
+        0.3025,
+        0.3275
+      ],
+      "reconstructed_range": [
+        0.3275,
+        0.3275
+      ]
+    },
+    "3": {
+      "n": 15,
+      "original_median": 0.3275,
+      "reconstructed_median": 0.3275,
+      "original_range": [
+        0.24,
+        0.44
+      ],
+      "reconstructed_range": [
+        0.2775,
+        0.44
+      ]
+    }
+  }
+}
