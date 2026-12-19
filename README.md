@@ -2,6 +2,8 @@
 
 Projekt badawczy QuarnLabs. Badamy, jak odtwarzać dokumenty z fragmentów papieru i jak wskazać, które części wyniku da się potwierdzić na skanach. Każde połączenie powinno dać się sprawdzić w materiale źródłowym. Brakująca treść pozostaje luką.
 
+**S10bb7 · v0.10.88 · 19 grudnia 2026.** [Transfer na krótkie krawędzie](docs/S10bb7/README.md). Top3 stary→nowy nadruk 54→48/357 przy 64 px, 66→106 przy 512 px. Fizyczne P4 Top3 ID+XY 0/6 każda metoda; bez promocji. 682/682; blok nowych fizycznych referencji.
+
 **S10bb6 · v0.10.87 · 19 grudnia 2026.** [Nowa próba fizyczna pasków](docs/S10bb6/README.md). 122 paski DocDataset i 119 par klucza. Top3 S02 combined 27→47/119 dla stroke, MRR .236→.383, łańcuch 10→30; 0 pełnych stron, brak promocji na krótkie ścinki. 674/674 testów.
 
 **S10bb5 · v0.10.86 · 19 grudnia 2026.** [Niepewność rejestracji](docs/S10bb5/README.md). 15 archiwalnych par, 360 podstawień; P4 średnia pozycja 13,17→11,17, MRR 0,10984→0,10454, top3 0/6. Bez promocji; 666/666 testów. Następnie nowe etykiety i sygnały komplementarne.
