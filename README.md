@@ -2,6 +2,8 @@
 
 Projekt badawczy QuarnLabs. Badamy, jak odtwarzać dokumenty z fragmentów papieru i jak wskazać, które części wyniku da się potwierdzić na skanach. Każde połączenie powinno dać się sprawdzić w materiale źródłowym. Brakująca treść pozostaje luką.
 
+**S10bb9 · v0.10.90 · 19 grudnia 2026.** [Audyt klucza położeń](docs/S10bb9/README.md). 8 masek z ilustracji CCSD, 128 kontrolowanych modyfikacji z MAE > 0 wobec 8 dokładnych wklejeń; nie jest to walidacja transferu. 0 nowych dopuszczonych par, 704/704. P5 zamrożone; oczekujemy na nowe fizyczne dane.
+
 **S10bb8 · v0.10.89 · 19 grudnia 2026.** [Pozyskanie danych i bramka przyjęcia](docs/S10bb8/README.md). 12 prób URL, 5 plansz LSU (154 deklarowane fragmenty ręcznie podarte), 8 regionów CCSD w ilustracji. 0 dopuszczonych nowych par; 693/693. Gotowe prośby do autorów. Blok walidacji.
 
 **S10bb7 · v0.10.88 · 19 grudnia 2026.** [Transfer na krótkie krawędzie](docs/S10bb7/README.md). Top3 stary→nowy nadruk 54→48/357 przy 64 px, 66→106 przy 512 px. Fizyczne P4 Top3 ID+XY 0/6 każda metoda; bez promocji. 682/682; blok nowych fizycznych referencji.

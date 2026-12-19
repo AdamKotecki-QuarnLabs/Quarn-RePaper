@@ -1,0 +1,14 @@
+{
+  "role": "private key diagnostic only",
+  "reference": "CCSD paper figure 1(a), embedded mask and RGB montage, not independent page",
+  "mask_threshold": 127,
+  "min_component_area_exclusive": 20,
+  "connectivity": 4,
+  "interior_erosion_px": 1,
+  "contact_distance_reference_px": 2,
+  "min_contact_support_each_side_px": 5,
+  "translations_px": [[-12,0],[-6,0],[6,0],[12,0],[0,-12],[0,-6],[0,6],[0,12]],
+  "rotation_deg": 180,
+  "wrong_id": "all ordered substitutions at target crop origin, without resizing",
+  "decision": "report continuous metrics; no promotion, no graph edits, no P5 use"
+}

@@ -1,0 +1,3201 @@
+{
+  "protocol_sha256": "62a23dae824675e36888da9b43b8cf98b87034d6d5147684b0251080647fc3c3",
+  "input_sha256": {
+    "fig-000.png": "85237457d625740297b6415ce8f13843e9cd6ee5559d436f49739e998a5638f2",
+    "fig-001.png": "ed2fac1b82f2527dc83043a33cce8ec8c9881a50d61889a6b3826c1fe50fe754"
+  },
+  "pieces": 8,
+  "summary": {
+    "exact": {
+      "count": 8,
+      "mae_available": 8,
+      "mae_positive": 0,
+      "mae_quantiles": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ncc_available": 8,
+      "ncc_median": 1.0,
+      "partial_coverage": 0
+    },
+    "shift": {
+      "count": 64,
+      "mae_available": 64,
+      "mae_positive": 64,
+      "mae_quantiles": [
+        0.02690023555953684,
+        0.08663729544961267,
+        0.16078510627338685,
+        0.1868742768697944,
+        0.24165128455171295
+      ],
+      "ncc_available": 64,
+      "ncc_median": 0.12134560431061256,
+      "partial_coverage": 9
+    },
+    "rotation": {
+      "count": 8,
+      "mae_available": 8,
+      "mae_positive": 8,
+      "mae_quantiles": [
+        0.06156581056029478,
+        0.09915764431787924,
+        0.1635923548592143,
+        0.20364362200089917,
+        0.23971143752538138
+      ],
+      "ncc_available": 8,
+      "ncc_median": -0.0734222202102473,
+      "partial_coverage": 0
+    },
+    "wrong_id": {
+      "count": 56,
+      "mae_available": 56,
+      "mae_positive": 56,
+      "mae_quantiles": [
+        0.03665566724848918,
+        0.14253045772588133,
+        0.16924898774623037,
+        0.19316740846808061,
+        0.22780710440067523
+      ],
+      "ncc_available": 56,
+      "ncc_median": -0.019493911967987554,
+      "partial_coverage": 8
+    }
+  },
+  "rows": [
+    {
+      "kind": "exact",
+      "target": 1,
+      "source": 1,
+      "transform": [
+        [
+          1,
+          0,
+          4
+        ],
+        [
+          0,
+          1,
+          3
+        ]
+      ],
+      "samples": 3743,
+      "inside_fraction": 1.0,
+      "mae": 0.0,
+      "texture_std": 0.017436380693968873,
+      "reference_texture_std": 0.017436380693968873,
+      "ncc": 1.0
+    },
+    {
+      "kind": "shift",
+      "target": 1,
+      "source": 1,
+      "transform": [
+        [
+          1,
+          0,
+          -8
+        ],
+        [
+          0,
+          1,
+          3
+        ]
+      ],
+      "samples": 3688,
+      "inside_fraction": 0.9853059043547956,
+      "mae": 0.041640437809252404,
+      "texture_std": 0.017118724116596363,
+      "reference_texture_std": 0.06412995853715622,
+      "ncc": 0.10337143830948435
+    },
+    {
+      "kind": "shift",
+      "target": 1,
+      "source": 1,
+      "transform": [
+        [
+          1,
+          0,
+          -2
+        ],
+        [
+          0,
+          1,
+          3
+        ]
+      ],
+      "samples": 3743,
+      "inside_fraction": 1.0,
+      "mae": 0.027546321761405604,
+      "texture_std": 0.017436380693968873,
+      "reference_texture_std": 0.04652731724624859,
+      "ncc": 0.14512570680554204
+    },
+    {
+      "kind": "shift",
+      "target": 1,
+      "source": 1,
+      "transform": [
+        [
+          1,
+          0,
+          10
+        ],
+        [
+          0,
+          1,
+          3
+        ]
+      ],
+      "samples": 3743,
+      "inside_fraction": 1.0,
+      "mae": 0.02690023555953684,
+      "texture_std": 0.017436380693968873,
+      "reference_texture_std": 0.044834672867234006,
+      "ncc": 0.12906211296822953
+    },
+    {
+      "kind": "shift",
+      "target": 1,
+      "source": 1,
+      "transform": [
+        [
+          1,
+          0,
+          16
+        ],
+        [
+          0,
+          1,
+          3
+        ]
+      ],
+      "samples": 3743,
+      "inside_fraction": 1.0,
+      "mae": 0.04254110941731755,
+      "texture_std": 0.017436380693968873,
+      "reference_texture_std": 0.0641772591830146,
+      "ncc": 0.09246844202748172
+    },
+    {
+      "kind": "shift",
+      "target": 1,
+      "source": 1,
+      "transform": [
+        [
+          1,
+          0,
+          4
+        ],
+        [
+          0,
+          1,
+          -9
+        ]
+      ],
+      "samples": 3480,
+      "inside_fraction": 0.9297355062783863,
+      "mae": 0.12712230486064155,
+      "texture_std": 0.017365377124597754,
+      "reference_texture_std": 0.10422061462056695,
+      "ncc": 0.141917774337413
+    },
+    {
+      "kind": "shift",
+      "target": 1,
+      "source": 1,
+      "transform": [
+        [
+          1,
+          0,
+          4
+        ],
+        [
+          0,
+          1,
+          -3
+        ]
+      ],
+      "samples": 3731,
+      "inside_fraction": 0.9967940154955918,
+      "mae": 0.07406344651681811,
+      "texture_std": 0.017218062452005387,
+      "reference_texture_std": 0.08946091421653965,
+      "ncc": 0.05624969330921646
+    },
+    {
+      "kind": "shift",
+      "target": 1,
+      "source": 1,
+      "transform": [
+        [
+          1,
+          0,
+          4
+        ],
+        [
+          0,
+          1,
+          9
+        ]
+      ],
+      "samples": 3743,
+      "inside_fraction": 1.0,
+      "mae": 0.07452726571080831,
+      "texture_std": 0.017436380693968873,
+      "reference_texture_std": 0.09122757104275771,
+      "ncc": 0.0006237684544602453
+    },
+    {
+      "kind": "shift",
+      "target": 1,
+      "source": 1,
+      "transform": [
+        [
+          1,
+          0,
+          4
+        ],
+        [
+          0,
+          1,
+          15
+        ]
+      ],
+      "samples": 3743,
+      "inside_fraction": 1.0,
+      "mae": 0.13906708644807997,
+      "texture_std": 0.017436380693968873,
+      "reference_texture_std": 0.10756703448404609,
+      "ncc": -0.06932293614071021
+    },
+    {
+      "kind": "rotation",
+      "target": 1,
+      "source": 1,
+      "transform": [
+        [
+          -1,
+          0,
+          168
+        ],
+        [
+          0,
+          -1,
+          47
+        ]
+      ],
+      "samples": 3743,
+      "inside_fraction": 1.0,
+      "mae": 0.06511990137581437,
+      "texture_std": 0.017436380693968873,
+      "reference_texture_std": 0.08631711313803907,
+      "ncc": 0.14672132269334645
+    },
+    {
+      "kind": "wrong_id",
+      "target": 1,
+      "source": 2,
+      "transform": [
+        [
+          1,
+          0,
+          4
+        ],
+        [
+          0,
+          1,
+          3
+        ]
+      ],
+      "samples": 3746,
+      "inside_fraction": 1.0,
+      "mae": 0.14949104753131007,
+      "texture_std": 0.213271634356442,
+      "reference_texture_std": 0.08986377152645227,
+      "ncc": 0.06653148842694671
+    },
+    {
+      "kind": "wrong_id",
+      "target": 1,
+      "source": 3,
+      "transform": [
+        [
+          1,
+          0,
+          4
+        ],
+        [
+          0,
+          1,
+          3
+        ]
+      ],
+      "samples": 3412,
+      "inside_fraction": 1.0,
+      "mae": 0.15541495222551702,
+      "texture_std": 0.22288269206759295,
+      "reference_texture_std": 0.07168902347276944,
+      "ncc": -0.00846938378803189
+    },
+    {
+      "kind": "wrong_id",
+      "target": 1,
+      "source": 4,
+      "transform": [
+        [
+          1,
+          0,
+          4
+        ],
+        [
+          0,
+          1,
+          3
+        ]
+      ],
+      "samples": 2541,
+      "inside_fraction": 1.0,
+      "mae": 0.08306235258106916,
+      "texture_std": 0.1396635450570334,
+      "reference_texture_std": 0.06970460558343383,
+      "ncc": -0.010551549750888877
+    },
+    {
+      "kind": "wrong_id",
+      "target": 1,
+      "source": 5,
+      "transform": [
+        [
+          1,
+          0,
+          4
+        ],
+        [
+          0,
+          1,
+          3
+        ]
+      ],
+      "samples": 3328,
+      "inside_fraction": 1.0,
+      "mae": 0.10288500816993465,
+      "texture_std": 0.19183594721315442,
+      "reference_texture_std": 0.05481684243081735,
+      "ncc": 0.07338753792528262
+    },
+    {
+      "kind": "wrong_id",
+      "target": 1,
+      "source": 6,
+      "transform": [
+        [
+          1,
+          0,
+          4
+        ],
+        [
+          0,
+          1,
+          3
+        ]
+      ],
+      "samples": 3434,
+      "inside_fraction": 1.0,
+      "mae": 0.0568444733746731,
+      "texture_std": 0.07138975956753045,
+      "reference_texture_std": 0.06856368748293536,
+      "ncc": -0.03359911082848828
+    },
+    {
+      "kind": "wrong_id",
+      "target": 1,
+      "source": 7,
+      "transform": [
+        [
+          1,
+          0,
+          4
+        ],
+        [
+          0,
+          1,
+          3
+        ]
+      ],
+      "samples": 3552,
+      "inside_fraction": 1.0,
+      "mae": 0.13582369133839722,
+      "texture_std": 0.216192044361272,
+      "reference_texture_std": 0.06863748881107477,
+      "ncc": 0.0010100435030614753
+    },
+    {
+      "kind": "wrong_id",
+      "target": 1,
+      "source": 8,
+      "transform": [
+        [
+          1,
+          0,
+          4
+        ],
+        [
+          0,
+          1,
+          3
+        ]
+      ],
+      "samples": 1539,
+      "inside_fraction": 1.0,
+      "mae": 0.03665566724848918,
+      "texture_std": 0.013046035061802897,
+      "reference_texture_std": 0.05668235774183109,
+      "ncc": -0.06021115855688335
+    },
+    {
+      "kind": "exact",
+      "target": 2,
+      "source": 2,
+      "transform": [
+        [
+          1,
+          0,
+          167
+        ],
+        [
+          0,
+          1,
+          32
+        ]
+      ],
+      "samples": 3746,
+      "inside_fraction": 1.0,
+      "mae": 0.0,
+      "texture_std": 0.213271634356442,
+      "reference_texture_std": 0.213271634356442,
+      "ncc": 1.0
+    },
+    {
+      "kind": "shift",
+      "target": 2,
+      "source": 2,
+      "transform": [
+        [
+          1,
+          0,
+          155
+        ],
+        [
+          0,
+          1,
+          32
+        ]
+      ],
+      "samples": 3746,
+      "inside_fraction": 1.0,
+      "mae": 0.21951432290303557,
+      "texture_std": 0.213271634356442,
+      "reference_texture_std": 0.203060659788052,
+      "ncc": -0.14805904950601112
+    },
+    {
+      "kind": "shift",
+      "target": 2,
+      "source": 2,
+      "transform": [
+        [
+          1,
+          0,
+          161
+        ],
+        [
+          0,
+          1,
+          32
+        ]
+      ],
+      "samples": 3746,
+      "inside_fraction": 1.0,
+      "mae": 0.17760260181666546,
+      "texture_std": 0.213271634356442,
+      "reference_texture_std": 0.20692598859666061,
+      "ncc": 0.11652459238014237
+    },
+    {
+      "kind": "shift",
+      "target": 2,
+      "source": 2,
+      "transform": [
+        [
+          1,
+          0,
+          173
+        ],
+        [
+          0,
+          1,
+          32
+        ]
+      ],
+      "samples": 3746,
+      "inside_fraction": 1.0,
+      "mae": 0.17627587073270312,
+      "texture_std": 0.213271634356442,
+      "reference_texture_std": 0.21115232240269055,
+      "ncc": 0.12563130041714227
+    },
+    {
+      "kind": "shift",
+      "target": 2,
+      "source": 2,
+      "transform": [
+        [
+          1,
+          0,
+          179
+        ],
+        [
+          0,
+          1,
+          32
+        ]
+      ],
+      "samples": 3746,
+      "inside_fraction": 1.0,
+      "mae": 0.21772801663822672,
+      "texture_std": 0.213271634356442,
+      "reference_texture_std": 0.2084767566374499,
+      "ncc": -0.12703865526153255
+    },
+    {
+      "kind": "shift",
+      "target": 2,
+      "source": 2,
+      "transform": [
+        [
+          1,
+          0,
+          167
+        ],
+        [
+          0,
+          1,
+          20
+        ]
+      ],
+      "samples": 3746,
+      "inside_fraction": 1.0,
+      "mae": 0.20254249412881364,
+      "texture_std": 0.213271634356442,
+      "reference_texture_std": 0.15506394764819023,
+      "ncc": 0.21623136825327932
+    },
+    {
+      "kind": "shift",
+      "target": 2,
+      "source": 2,
+      "transform": [
+        [
+          1,
+          0,
+          167
+        ],
+        [
+          0,
+          1,
+          26
+        ]
+      ],
+      "samples": 3746,
+      "inside_fraction": 1.0,
+      "mae": 0.1663808716225412,
+      "texture_std": 0.213271634356442,
+      "reference_texture_std": 0.18946424694479974,
+      "ncc": 0.33746198995467874
+    },
+    {
+      "kind": "shift",
+      "target": 2,
+      "source": 2,
+      "transform": [
+        [
+          1,
+          0,
+          167
+        ],
+        [
+          0,
+          1,
+          38
+        ]
+      ],
+      "samples": 3746,
+      "inside_fraction": 1.0,
+      "mae": 0.16640634541768298,
+      "texture_std": 0.213271634356442,
+      "reference_texture_std": 0.1909665860700437,
+      "ncc": 0.3420128253059808
+    },
+    {
+      "kind": "shift",
+      "target": 2,
+      "source": 2,
+      "transform": [
+        [
+          1,
+          0,
+          167
+        ],
+        [
+          0,
+          1,
+          44
+        ]
+      ],
+      "samples": 3746,
+      "inside_fraction": 1.0,
+      "mae": 0.2026475299142615,
+      "texture_std": 0.213271634356442,
+      "reference_texture_std": 0.15779986986994912,
+      "ncc": 0.22178541840758212
+    },
+    {
+      "kind": "rotation",
+      "target": 2,
+      "source": 2,
+      "transform": [
+        [
+          -1,
+          0,
+          340
+        ],
+        [
+          0,
+          -1,
+          62
+        ]
+      ],
+      "samples": 3746,
+      "inside_fraction": 1.0,
+      "mae": 0.21998541363511054,
+      "texture_std": 0.213271634356442,
+      "reference_texture_std": 0.20141897380744914,
+      "ncc": -0.17740221860476277
+    },
+    {
+      "kind": "wrong_id",
+      "target": 2,
+      "source": 1,
+      "transform": [
+        [
+          1,
+          0,
+          167
+        ],
+        [
+          0,
+          1,
+          32
+        ]
+      ],
+      "samples": 3743,
+      "inside_fraction": 1.0,
+      "mae": 0.15450645125803458,
+      "texture_std": 0.017436380693968873,
+      "reference_texture_std": 0.18689608751245723,
+      "ncc": -0.003197448979964407
+    },
+    {
+      "kind": "wrong_id",
+      "target": 2,
+      "source": 3,
+      "transform": [
+        [
+          1,
+          0,
+          167
+        ],
+        [
+          0,
+          1,
+          32
+        ]
+      ],
+      "samples": 3412,
+      "inside_fraction": 1.0,
+      "mae": 0.22126634944716453,
+      "texture_std": 0.22288269206759295,
+      "reference_texture_std": 0.20333675226425688,
+      "ncc": -0.11911701838967155
+    },
+    {
+      "kind": "wrong_id",
+      "target": 2,
+      "source": 4,
+      "transform": [
+        [
+          1,
+          0,
+          167
+        ],
+        [
+          0,
+          1,
+          32
+        ]
+      ],
+      "samples": 2541,
+      "inside_fraction": 1.0,
+      "mae": 0.1859444971744437,
+      "texture_std": 0.1396635450570334,
+      "reference_texture_std": 0.21468467694390497,
+      "ncc": -0.02259210583040919
+    },
+    {
+      "kind": "wrong_id",
+      "target": 2,
+      "source": 5,
+      "transform": [
+        [
+          1,
+          0,
+          167
+        ],
+        [
+          0,
+          1,
+          32
+        ]
+      ],
+      "samples": 3328,
+      "inside_fraction": 1.0,
+      "mae": 0.16992167860734037,
+      "texture_std": 0.19183594721315442,
+      "reference_texture_std": 0.20049861940477381,
+      "ncc": 0.20155770962519134
+    },
+    {
+      "kind": "wrong_id",
+      "target": 2,
+      "source": 6,
+      "transform": [
+        [
+          1,
+          0,
+          167
+        ],
+        [
+          0,
+          1,
+          32
+        ]
+      ],
+      "samples": 3434,
+      "inside_fraction": 1.0,
+      "mae": 0.1911854161194666,
+      "texture_std": 0.07138975956753045,
+      "reference_texture_std": 0.17460295859413624,
+      "ncc": -0.05101077919375879
+    },
+    {
+      "kind": "wrong_id",
+      "target": 2,
+      "source": 7,
+      "transform": [
+        [
+          1,
+          0,
+          167
+        ],
+        [
+          0,
+          1,
+          32
+        ]
+      ],
+      "samples": 3552,
+      "inside_fraction": 1.0,
+      "mae": 0.20694223635400105,
+      "texture_std": 0.216192044361272,
+      "reference_texture_std": 0.2037051432144198,
+      "ncc": -0.050601165580064354
+    },
+    {
+      "kind": "wrong_id",
+      "target": 2,
+      "source": 8,
+      "transform": [
+        [
+          1,
+          0,
+          167
+        ],
+        [
+          0,
+          1,
+          32
+        ]
+      ],
+      "samples": 1539,
+      "inside_fraction": 1.0,
+      "mae": 0.1945376634517788,
+      "texture_std": 0.013046035061802897,
+      "reference_texture_std": 0.20159626222702098,
+      "ncc": -0.03715306235202761
+    },
+    {
+      "kind": "exact",
+      "target": 3,
+      "source": 3,
+      "transform": [
+        [
+          1,
+          0,
+          5
+        ],
+        [
+          0,
+          1,
+          73
+        ]
+      ],
+      "samples": 3412,
+      "inside_fraction": 1.0,
+      "mae": 0.0,
+      "texture_std": 0.22288269206759295,
+      "reference_texture_std": 0.22288269206759295,
+      "ncc": 1.0
+    },
+    {
+      "kind": "shift",
+      "target": 3,
+      "source": 3,
+      "transform": [
+        [
+          1,
+          0,
+          -7
+        ],
+        [
+          0,
+          1,
+          73
+        ]
+      ],
+      "samples": 3378,
+      "inside_fraction": 0.9900351699882767,
+      "mae": 0.24165128455171295,
+      "texture_std": 0.22360753159746657,
+      "reference_texture_std": 0.21670867575397953,
+      "ncc": -0.176007884824334
+    },
+    {
+      "kind": "shift",
+      "target": 3,
+      "source": 3,
+      "transform": [
+        [
+          1,
+          0,
+          -1
+        ],
+        [
+          0,
+          1,
+          73
+        ]
+      ],
+      "samples": 3412,
+      "inside_fraction": 1.0,
+      "mae": 0.20022603805101563,
+      "texture_std": 0.22288269206759295,
+      "reference_texture_std": 0.21809961554025142,
+      "ncc": 0.08172911707938854
+    },
+    {
+      "kind": "shift",
+      "target": 3,
+      "source": 3,
+      "transform": [
+        [
+          1,
+          0,
+          11
+        ],
+        [
+          0,
+          1,
+          73
+        ]
+      ],
+      "samples": 3412,
+      "inside_fraction": 1.0,
+      "mae": 0.19978315671716126,
+      "texture_std": 0.22288269206759295,
+      "reference_texture_std": 0.22021408256139105,
+      "ncc": 0.08927109313362114
+    },
+    {
+      "kind": "shift",
+      "target": 3,
+      "source": 3,
+      "transform": [
+        [
+          1,
+          0,
+          17
+        ],
+        [
+          0,
+          1,
+          73
+        ]
+      ],
+      "samples": 3412,
+      "inside_fraction": 1.0,
+      "mae": 0.2398685148150702,
+      "texture_std": 0.22288269206759295,
+      "reference_texture_std": 0.2127569629393559,
+      "ncc": -0.17592614700758302
+    },
+    {
+      "kind": "shift",
+      "target": 3,
+      "source": 3,
+      "transform": [
+        [
+          1,
+          0,
+          5
+        ],
+        [
+          0,
+          1,
+          61
+        ]
+      ],
+      "samples": 3412,
+      "inside_fraction": 1.0,
+      "mae": 0.21731413159245724,
+      "texture_std": 0.22288269206759295,
+      "reference_texture_std": 0.15883919440609912,
+      "ncc": 0.15217220218552044
+    },
+    {
+      "kind": "shift",
+      "target": 3,
+      "source": 3,
+      "transform": [
+        [
+          1,
+          0,
+          5
+        ],
+        [
+          0,
+          1,
+          67
+        ]
+      ],
+      "samples": 3412,
+      "inside_fraction": 1.0,
+      "mae": 0.17865128075458395,
+      "texture_std": 0.22288269206759295,
+      "reference_texture_std": 0.19594186799574506,
+      "ncc": 0.31590370940147056
+    },
+    {
+      "kind": "shift",
+      "target": 3,
+      "source": 3,
+      "transform": [
+        [
+          1,
+          0,
+          5
+        ],
+        [
+          0,
+          1,
+          79
+        ]
+      ],
+      "samples": 3412,
+      "inside_fraction": 1.0,
+      "mae": 0.18257131692067213,
+      "texture_std": 0.22288269206759295,
+      "reference_texture_std": 0.20094045477608033,
+      "ncc": 0.2990665152585656
+    },
+    {
+      "kind": "shift",
+      "target": 3,
+      "source": 3,
+      "transform": [
+        [
+          1,
+          0,
+          5
+        ],
+        [
+          0,
+          1,
+          85
+        ]
+      ],
+      "samples": 3412,
+      "inside_fraction": 1.0,
+      "mae": 0.21560083978882683,
+      "texture_std": 0.22288269206759295,
+      "reference_texture_std": 0.16404736705624426,
+      "ncc": 0.1672323801079992
+    },
+    {
+      "kind": "rotation",
+      "target": 3,
+      "source": 3,
+      "transform": [
+        [
+          -1,
+          0,
+          165
+        ],
+        [
+          0,
+          -1,
+          105
+        ]
+      ],
+      "samples": 3412,
+      "inside_fraction": 1.0,
+      "mae": 0.23971143752538138,
+      "texture_std": 0.22288269206759295,
+      "reference_texture_std": 0.21438347546053732,
+      "ncc": -0.18883480525648522
+    },
+    {
+      "kind": "wrong_id",
+      "target": 3,
+      "source": 1,
+      "transform": [
+        [
+          1,
+          0,
+          5
+        ],
+        [
+          0,
+          1,
+          73
+        ]
+      ],
+      "samples": 3743,
+      "inside_fraction": 1.0,
+      "mae": 0.16329881137600644,
+      "texture_std": 0.017436380693968873,
+      "reference_texture_std": 0.20433079351877484,
+      "ncc": 0.033377919930376344
+    },
+    {
+      "kind": "wrong_id",
+      "target": 3,
+      "source": 2,
+      "transform": [
+        [
+          1,
+          0,
+          5
+        ],
+        [
+          0,
+          1,
+          73
+        ]
+      ],
+      "samples": 3746,
+      "inside_fraction": 1.0,
+      "mae": 0.2218914118414762,
+      "texture_std": 0.213271634356442,
+      "reference_texture_std": 0.20851821076154364,
+      "ncc": -0.091918246166377
+    },
+    {
+      "kind": "wrong_id",
+      "target": 3,
+      "source": 4,
+      "transform": [
+        [
+          1,
+          0,
+          5
+        ],
+        [
+          0,
+          1,
+          73
+        ]
+      ],
+      "samples": 2541,
+      "inside_fraction": 1.0,
+      "mae": 0.18202961625421518,
+      "texture_std": 0.1396635450570334,
+      "reference_texture_std": 0.21952131580787068,
+      "ncc": -0.05904401738592977
+    },
+    {
+      "kind": "wrong_id",
+      "target": 3,
+      "source": 5,
+      "transform": [
+        [
+          1,
+          0,
+          5
+        ],
+        [
+          0,
+          1,
+          73
+        ]
+      ],
+      "samples": 3328,
+      "inside_fraction": 1.0,
+      "mae": 0.194150641025641,
+      "texture_std": 0.19183594721315442,
+      "reference_texture_std": 0.2158853633064206,
+      "ncc": 0.02728714484485134
+    },
+    {
+      "kind": "wrong_id",
+      "target": 3,
+      "source": 6,
+      "transform": [
+        [
+          1,
+          0,
+          5
+        ],
+        [
+          0,
+          1,
+          73
+        ]
+      ],
+      "samples": 3434,
+      "inside_fraction": 1.0,
+      "mae": 0.18933159751961356,
+      "texture_std": 0.07138975956753045,
+      "reference_texture_std": 0.18996978737577463,
+      "ncc": -0.06315253954150005
+    },
+    {
+      "kind": "wrong_id",
+      "target": 3,
+      "source": 7,
+      "transform": [
+        [
+          1,
+          0,
+          5
+        ],
+        [
+          0,
+          1,
+          73
+        ]
+      ],
+      "samples": 3552,
+      "inside_fraction": 1.0,
+      "mae": 0.20254408820585287,
+      "texture_std": 0.216192044361272,
+      "reference_texture_std": 0.21263686994107678,
+      "ncc": 0.014049721295150579
+    },
+    {
+      "kind": "wrong_id",
+      "target": 3,
+      "source": 8,
+      "transform": [
+        [
+          1,
+          0,
+          5
+        ],
+        [
+          0,
+          1,
+          73
+        ]
+      ],
+      "samples": 1539,
+      "inside_fraction": 1.0,
+      "mae": 0.15319853737466396,
+      "texture_std": 0.013046035061802897,
+      "reference_texture_std": 0.20357564332805775,
+      "ncc": -0.008277510540159025
+    },
+    {
+      "kind": "exact",
+      "target": 4,
+      "source": 4,
+      "transform": [
+        [
+          1,
+          0,
+          188
+        ],
+        [
+          0,
+          1,
+          86
+        ]
+      ],
+      "samples": 2541,
+      "inside_fraction": 1.0,
+      "mae": 0.0,
+      "texture_std": 0.1396635450570334,
+      "reference_texture_std": 0.1396635450570334,
+      "ncc": 1.0000000000000002
+    },
+    {
+      "kind": "shift",
+      "target": 4,
+      "source": 4,
+      "transform": [
+        [
+          1,
+          0,
+          176
+        ],
+        [
+          0,
+          1,
+          86
+        ]
+      ],
+      "samples": 2541,
+      "inside_fraction": 1.0,
+      "mae": 0.10626458113089128,
+      "texture_std": 0.1396635450570334,
+      "reference_texture_std": 0.12154402697441788,
+      "ncc": -0.09562058200991828
+    },
+    {
+      "kind": "shift",
+      "target": 4,
+      "source": 4,
+      "transform": [
+        [
+          1,
+          0,
+          182
+        ],
+        [
+          0,
+          1,
+          86
+        ]
+      ],
+      "samples": 2541,
+      "inside_fraction": 1.0,
+      "mae": 0.08165227523516293,
+      "texture_std": 0.1396635450570334,
+      "reference_texture_std": 0.12382583036413317,
+      "ncc": 0.1251585243006539
+    },
+    {
+      "kind": "shift",
+      "target": 4,
+      "source": 4,
+      "transform": [
+        [
+          1,
+          0,
+          194
+        ],
+        [
+          0,
+          1,
+          86
+        ]
+      ],
+      "samples": 2541,
+      "inside_fraction": 1.0,
+      "mae": 0.08237660537125778,
+      "texture_std": 0.1396635450570334,
+      "reference_texture_std": 0.1505385816606094,
+      "ncc": 0.22351569223400397
+    },
+    {
+      "kind": "shift",
+      "target": 4,
+      "source": 4,
+      "transform": [
+        [
+          1,
+          0,
+          200
+        ],
+        [
+          0,
+          1,
+          86
+        ]
+      ],
+      "samples": 2541,
+      "inside_fraction": 1.0,
+      "mae": 0.10705836053429636,
+      "texture_std": 0.1396635450570334,
+      "reference_texture_std": 0.15736665108230036,
+      "ncc": 0.0852622098261879
+    },
+    {
+      "kind": "shift",
+      "target": 4,
+      "source": 4,
+      "transform": [
+        [
+          1,
+          0,
+          188
+        ],
+        [
+          0,
+          1,
+          74
+        ]
+      ],
+      "samples": 2541,
+      "inside_fraction": 1.0,
+      "mae": 0.18075895188194654,
+      "texture_std": 0.1396635450570334,
+      "reference_texture_std": 0.12874744592022103,
+      "ncc": 0.15072950713257824
+    },
+    {
+      "kind": "shift",
+      "target": 4,
+      "source": 4,
+      "transform": [
+        [
+          1,
+          0,
+          188
+        ],
+        [
+          0,
+          1,
+          80
+        ]
+      ],
+      "samples": 2541,
+      "inside_fraction": 1.0,
+      "mae": 0.11747317843574528,
+      "texture_std": 0.1396635450570334,
+      "reference_texture_std": 0.13945759671350086,
+      "ncc": 0.28762597292846565
+    },
+    {
+      "kind": "shift",
+      "target": 4,
+      "source": 4,
+      "transform": [
+        [
+          1,
+          0,
+          188
+        ],
+        [
+          0,
+          1,
+          92
+        ]
+      ],
+      "samples": 2541,
+      "inside_fraction": 1.0,
+      "mae": 0.11571585475328791,
+      "texture_std": 0.1396635450570334,
+      "reference_texture_std": 0.15364664297846184,
+      "ncc": 0.3492414490267361
+    },
+    {
+      "kind": "shift",
+      "target": 4,
+      "source": 4,
+      "transform": [
+        [
+          1,
+          0,
+          188
+        ],
+        [
+          0,
+          1,
+          98
+        ]
+      ],
+      "samples": 2541,
+      "inside_fraction": 1.0,
+      "mae": 0.17784105377688267,
+      "texture_std": 0.1396635450570334,
+      "reference_texture_std": 0.13495852244063217,
+      "ncc": 0.1977264146745614
+    },
+    {
+      "kind": "rotation",
+      "target": 4,
+      "source": 4,
+      "transform": [
+        [
+          -1,
+          0,
+          317
+        ],
+        [
+          0,
+          -1,
+          123
+        ]
+      ],
+      "samples": 2541,
+      "inside_fraction": 1.0,
+      "mae": 0.11050355863190087,
+      "texture_std": 0.1396635450570334,
+      "reference_texture_std": 0.1516878628185844,
+      "ncc": -0.09249947274303735
+    },
+    {
+      "kind": "wrong_id",
+      "target": 4,
+      "source": 1,
+      "transform": [
+        [
+          1,
+          0,
+          188
+        ],
+        [
+          0,
+          1,
+          86
+        ]
+      ],
+      "samples": 3743,
+      "inside_fraction": 1.0,
+      "mae": 0.14095784898695432,
+      "texture_std": 0.017436380693968873,
+      "reference_texture_std": 0.14770000351308588,
+      "ncc": -0.03113392618847315
+    },
+    {
+      "kind": "wrong_id",
+      "target": 4,
+      "source": 2,
+      "transform": [
+        [
+          1,
+          0,
+          188
+        ],
+        [
+          0,
+          1,
+          86
+        ]
+      ],
+      "samples": 3652,
+      "inside_fraction": 0.9749065670048052,
+      "mae": 0.2102237828318622,
+      "texture_std": 0.21122644116829495,
+      "reference_texture_std": 0.14807794916856773,
+      "ncc": -0.09423101797777178
+    },
+    {
+      "kind": "wrong_id",
+      "target": 4,
+      "source": 3,
+      "transform": [
+        [
+          1,
+          0,
+          188
+        ],
+        [
+          0,
+          1,
+          86
+        ]
+      ],
+      "samples": 3412,
+      "inside_fraction": 1.0,
+      "mae": 0.2006413350803393,
+      "texture_std": 0.22288269206759295,
+      "reference_texture_std": 0.15376109597531357,
+      "ncc": -0.04281660306863051
+    },
+    {
+      "kind": "wrong_id",
+      "target": 4,
+      "source": 5,
+      "transform": [
+        [
+          1,
+          0,
+          188
+        ],
+        [
+          0,
+          1,
+          86
+        ]
+      ],
+      "samples": 3328,
+      "inside_fraction": 1.0,
+      "mae": 0.1924502733785822,
+      "texture_std": 0.19183594721315442,
+      "reference_texture_std": 0.15312991636504744,
+      "ncc": -0.17258980373873528
+    },
+    {
+      "kind": "wrong_id",
+      "target": 4,
+      "source": 6,
+      "transform": [
+        [
+          1,
+          0,
+          188
+        ],
+        [
+          0,
+          1,
+          86
+        ]
+      ],
+      "samples": 3434,
+      "inside_fraction": 1.0,
+      "mae": 0.17336591790666955,
+      "texture_std": 0.07138975956753045,
+      "reference_texture_std": 0.14372987340506868,
+      "ncc": -0.11387901560000091
+    },
+    {
+      "kind": "wrong_id",
+      "target": 4,
+      "source": 7,
+      "transform": [
+        [
+          1,
+          0,
+          188
+        ],
+        [
+          0,
+          1,
+          86
+        ]
+      ],
+      "samples": 3552,
+      "inside_fraction": 1.0,
+      "mae": 0.18682469233939822,
+      "texture_std": 0.216192044361272,
+      "reference_texture_std": 0.15262490828252118,
+      "ncc": 0.008634490577780948
+    },
+    {
+      "kind": "wrong_id",
+      "target": 4,
+      "source": 8,
+      "transform": [
+        [
+          1,
+          0,
+          188
+        ],
+        [
+          0,
+          1,
+          86
+        ]
+      ],
+      "samples": 1539,
+      "inside_fraction": 1.0,
+      "mae": 0.0789308055905923,
+      "texture_std": 0.013046035061802897,
+      "reference_texture_std": 0.14447666872538903,
+      "ncc": -0.10869058557446074
+    },
+    {
+      "kind": "exact",
+      "target": 5,
+      "source": 5,
+      "transform": [
+        [
+          1,
+          0,
+          9
+        ],
+        [
+          0,
+          1,
+          131
+        ]
+      ],
+      "samples": 3328,
+      "inside_fraction": 1.0,
+      "mae": 0.0,
+      "texture_std": 0.19183594721315442,
+      "reference_texture_std": 0.19183594721315442,
+      "ncc": 0.9999999999999998
+    },
+    {
+      "kind": "shift",
+      "target": 5,
+      "source": 5,
+      "transform": [
+        [
+          1,
+          0,
+          -3
+        ],
+        [
+          0,
+          1,
+          131
+        ]
+      ],
+      "samples": 3327,
+      "inside_fraction": 0.9996995192307693,
+      "mae": 0.18200581104097785,
+      "texture_std": 0.1918574190424269,
+      "reference_texture_std": 0.19248089394112794,
+      "ncc": -0.12702059688394024
+    },
+    {
+      "kind": "shift",
+      "target": 5,
+      "source": 5,
+      "transform": [
+        [
+          1,
+          0,
+          3
+        ],
+        [
+          0,
+          1,
+          131
+        ]
+      ],
+      "samples": 3328,
+      "inside_fraction": 1.0,
+      "mae": 0.14305005656108596,
+      "texture_std": 0.19183594721315442,
+      "reference_texture_std": 0.19284719035081552,
+      "ncc": 0.1412423425496516
+    },
+    {
+      "kind": "shift",
+      "target": 5,
+      "source": 5,
+      "transform": [
+        [
+          1,
+          0,
+          15
+        ],
+        [
+          0,
+          1,
+          131
+        ]
+      ],
+      "samples": 3328,
+      "inside_fraction": 1.0,
+      "mae": 0.14277824912016088,
+      "texture_std": 0.19183594721315442,
+      "reference_texture_std": 0.19154546678499892,
+      "ncc": 0.1407241122174432
+    },
+    {
+      "kind": "shift",
+      "target": 5,
+      "source": 5,
+      "transform": [
+        [
+          1,
+          0,
+          21
+        ],
+        [
+          0,
+          1,
+          131
+        ]
+      ],
+      "samples": 3328,
+      "inside_fraction": 1.0,
+      "mae": 0.18122093388637506,
+      "texture_std": 0.19183594721315442,
+      "reference_texture_std": 0.1875597575089198,
+      "ncc": -0.1407028463697403
+    },
+    {
+      "kind": "shift",
+      "target": 5,
+      "source": 5,
+      "transform": [
+        [
+          1,
+          0,
+          9
+        ],
+        [
+          0,
+          1,
+          119
+        ]
+      ],
+      "samples": 3328,
+      "inside_fraction": 1.0,
+      "mae": 0.20819389454499748,
+      "texture_std": 0.19183594721315442,
+      "reference_texture_std": 0.15398887025436997,
+      "ncc": 0.12001519141482438
+    },
+    {
+      "kind": "shift",
+      "target": 5,
+      "source": 5,
+      "transform": [
+        [
+          1,
+          0,
+          9
+        ],
+        [
+          0,
+          1,
+          125
+        ]
+      ],
+      "samples": 3328,
+      "inside_fraction": 1.0,
+      "mae": 0.15920178167420815,
+      "texture_std": 0.19183594721315442,
+      "reference_texture_std": 0.18028349862925386,
+      "ncc": 0.24489270950021166
+    },
+    {
+      "kind": "shift",
+      "target": 5,
+      "source": 5,
+      "transform": [
+        [
+          1,
+          0,
+          9
+        ],
+        [
+          0,
+          1,
+          137
+        ]
+      ],
+      "samples": 3328,
+      "inside_fraction": 1.0,
+      "mae": 0.1612796160130719,
+      "texture_std": 0.19183594721315442,
+      "reference_texture_std": 0.17701135620886518,
+      "ncc": 0.21008559516213576
+    },
+    {
+      "kind": "shift",
+      "target": 5,
+      "source": 5,
+      "transform": [
+        [
+          1,
+          0,
+          9
+        ],
+        [
+          0,
+          1,
+          143
+        ]
+      ],
+      "samples": 3328,
+      "inside_fraction": 1.0,
+      "mae": 0.20773276458019105,
+      "texture_std": 0.19183594721315442,
+      "reference_texture_std": 0.14901549562156827,
+      "ncc": 0.08306256833193339
+    },
+    {
+      "kind": "rotation",
+      "target": 5,
+      "source": 5,
+      "transform": [
+        [
+          -1,
+          0,
+          172
+        ],
+        [
+          0,
+          -1,
+          170
+        ]
+      ],
+      "samples": 3328,
+      "inside_fraction": 1.0,
+      "mae": 0.15271100427350426,
+      "texture_std": 0.19183594721315442,
+      "reference_texture_std": 0.1848837490203124,
+      "ncc": 0.0912200924765403
+    },
+    {
+      "kind": "wrong_id",
+      "target": 5,
+      "source": 1,
+      "transform": [
+        [
+          1,
+          0,
+          9
+        ],
+        [
+          0,
+          1,
+          131
+        ]
+      ],
+      "samples": 3743,
+      "inside_fraction": 1.0,
+      "mae": 0.11428706133802707,
+      "texture_std": 0.017436380693968873,
+      "reference_texture_std": 0.17974012468012568,
+      "ncc": 0.04996699669959577
+    },
+    {
+      "kind": "wrong_id",
+      "target": 5,
+      "source": 2,
+      "transform": [
+        [
+          1,
+          0,
+          9
+        ],
+        [
+          0,
+          1,
+          131
+        ]
+      ],
+      "samples": 3746,
+      "inside_fraction": 1.0,
+      "mae": 0.1762392303424306,
+      "texture_std": 0.213271634356442,
+      "reference_texture_std": 0.17795811133206552,
+      "ncc": 0.1805637163626964
+    },
+    {
+      "kind": "wrong_id",
+      "target": 5,
+      "source": 3,
+      "transform": [
+        [
+          1,
+          0,
+          9
+        ],
+        [
+          0,
+          1,
+          131
+        ]
+      ],
+      "samples": 3412,
+      "inside_fraction": 1.0,
+      "mae": 0.19375253813913215,
+      "texture_std": 0.22288269206759295,
+      "reference_texture_std": 0.18826452927910792,
+      "ncc": 0.02481987807072474
+    },
+    {
+      "kind": "wrong_id",
+      "target": 5,
+      "source": 4,
+      "transform": [
+        [
+          1,
+          0,
+          9
+        ],
+        [
+          0,
+          1,
+          131
+        ]
+      ],
+      "samples": 2541,
+      "inside_fraction": 1.0,
+      "mae": 0.16346196880956237,
+      "texture_std": 0.1396635450570334,
+      "reference_texture_std": 0.20840365623602555,
+      "ncc": -0.0778781332454698
+    },
+    {
+      "kind": "wrong_id",
+      "target": 5,
+      "source": 6,
+      "transform": [
+        [
+          1,
+          0,
+          9
+        ],
+        [
+          0,
+          1,
+          131
+        ]
+      ],
+      "samples": 3434,
+      "inside_fraction": 1.0,
+      "mae": 0.1436066097959277,
+      "texture_std": 0.07138975956753045,
+      "reference_texture_std": 0.17992190811477896,
+      "ncc": -0.04222089608474133
+    },
+    {
+      "kind": "wrong_id",
+      "target": 5,
+      "source": 7,
+      "transform": [
+        [
+          1,
+          0,
+          9
+        ],
+        [
+          0,
+          1,
+          131
+        ]
+      ],
+      "samples": 3552,
+      "inside_fraction": 1.0,
+      "mae": 0.1810645204027557,
+      "texture_std": 0.216192044361272,
+      "reference_texture_std": 0.18581470406616474,
+      "ncc": -0.0075025857152441955
+    },
+    {
+      "kind": "wrong_id",
+      "target": 5,
+      "source": 8,
+      "transform": [
+        [
+          1,
+          0,
+          9
+        ],
+        [
+          0,
+          1,
+          131
+        ]
+      ],
+      "samples": 1539,
+      "inside_fraction": 1.0,
+      "mae": 0.12849189058339386,
+      "texture_std": 0.013046035061802897,
+      "reference_texture_std": 0.20970887225700555,
+      "ncc": -0.07537369446753667
+    },
+    {
+      "kind": "exact",
+      "target": 6,
+      "source": 6,
+      "transform": [
+        [
+          1,
+          0,
+          186
+        ],
+        [
+          0,
+          1,
+          138
+        ]
+      ],
+      "samples": 3434,
+      "inside_fraction": 1.0,
+      "mae": 0.0,
+      "texture_std": 0.07138975956753045,
+      "reference_texture_std": 0.07138975956753045,
+      "ncc": 0.9999999999999998
+    },
+    {
+      "kind": "shift",
+      "target": 6,
+      "source": 6,
+      "transform": [
+        [
+          1,
+          0,
+          174
+        ],
+        [
+          0,
+          1,
+          138
+        ]
+      ],
+      "samples": 3434,
+      "inside_fraction": 1.0,
+      "mae": 0.0634325716308655,
+      "texture_std": 0.07138975956753045,
+      "reference_texture_std": 0.10227159362585672,
+      "ncc": 0.0896265354447323
+    },
+    {
+      "kind": "shift",
+      "target": 6,
+      "source": 6,
+      "transform": [
+        [
+          1,
+          0,
+          180
+        ],
+        [
+          0,
+          1,
+          138
+        ]
+      ],
+      "samples": 3434,
+      "inside_fraction": 1.0,
+      "mae": 0.04561155077445461,
+      "texture_std": 0.07138975956753045,
+      "reference_texture_std": 0.09099407077526528,
+      "ncc": 0.18109835570453287
+    },
+    {
+      "kind": "shift",
+      "target": 6,
+      "source": 6,
+      "transform": [
+        [
+          1,
+          0,
+          192
+        ],
+        [
+          0,
+          1,
+          138
+        ]
+      ],
+      "samples": 3430,
+      "inside_fraction": 0.9988351776354106,
+      "mae": 0.0407904114026563,
+      "texture_std": 0.07142717092679605,
+      "reference_texture_std": 0.07485363497467129,
+      "ncc": 0.13663659663386918
+    },
+    {
+      "kind": "shift",
+      "target": 6,
+      "source": 6,
+      "transform": [
+        [
+          1,
+          0,
+          198
+        ],
+        [
+          0,
+          1,
+          138
+        ]
+      ],
+      "samples": 3386,
+      "inside_fraction": 0.9860221316249272,
+      "mae": 0.05576132402163465,
+      "texture_std": 0.07185441311169917,
+      "reference_texture_std": 0.0839900264558872,
+      "ncc": -0.012729906242609184
+    },
+    {
+      "kind": "shift",
+      "target": 6,
+      "source": 6,
+      "transform": [
+        [
+          1,
+          0,
+          186
+        ],
+        [
+          0,
+          1,
+          126
+        ]
+      ],
+      "samples": 3434,
+      "inside_fraction": 1.0,
+      "mae": 0.1602905965337018,
+      "texture_std": 0.07138975956753045,
+      "reference_texture_std": 0.12439526374279736,
+      "ncc": 0.12267601720640074
+    },
+    {
+      "kind": "shift",
+      "target": 6,
+      "source": 6,
+      "transform": [
+        [
+          1,
+          0,
+          186
+        ],
+        [
+          0,
+          1,
+          132
+        ]
+      ],
+      "samples": 3434,
+      "inside_fraction": 1.0,
+      "mae": 0.09147129245796552,
+      "texture_std": 0.07138975956753045,
+      "reference_texture_std": 0.11752644466403246,
+      "ncc": 0.19129303074599519
+    },
+    {
+      "kind": "shift",
+      "target": 6,
+      "source": 6,
+      "transform": [
+        [
+          1,
+          0,
+          186
+        ],
+        [
+          0,
+          1,
+          144
+        ]
+      ],
+      "samples": 3434,
+      "inside_fraction": 1.0,
+      "mae": 0.08805752547573097,
+      "texture_std": 0.07138975956753045,
+      "reference_texture_std": 0.09157127069537291,
+      "ncc": -0.08020164678281927
+    },
+    {
+      "kind": "shift",
+      "target": 6,
+      "source": 6,
+      "transform": [
+        [
+          1,
+          0,
+          186
+        ],
+        [
+          0,
+          1,
+          150
+        ]
+      ],
+      "samples": 3434,
+      "inside_fraction": 1.0,
+      "mae": 0.1559628627222584,
+      "texture_std": 0.07138975956753045,
+      "reference_texture_std": 0.10751705387787311,
+      "ncc": -0.1345494714856985
+    },
+    {
+      "kind": "rotation",
+      "target": 6,
+      "source": 6,
+      "transform": [
+        [
+          -1,
+          0,
+          348
+        ],
+        [
+          0,
+          -1,
+          182
+        ]
+      ],
+      "samples": 3434,
+      "inside_fraction": 1.0,
+      "mae": 0.06156581056029478,
+      "texture_std": 0.07138975956753045,
+      "reference_texture_std": 0.0966724846198102,
+      "ncc": -0.025154183485439414
+    },
+    {
+      "kind": "wrong_id",
+      "target": 6,
+      "source": 1,
+      "transform": [
+        [
+          1,
+          0,
+          186
+        ],
+        [
+          0,
+          1,
+          138
+        ]
+      ],
+      "samples": 3743,
+      "inside_fraction": 1.0,
+      "mae": 0.07099963504860489,
+      "texture_std": 0.017436380693968873,
+      "reference_texture_std": 0.10665018482197015,
+      "ncc": 0.1719252206772727
+    },
+    {
+      "kind": "wrong_id",
+      "target": 6,
+      "source": 2,
+      "transform": [
+        [
+          1,
+          0,
+          186
+        ],
+        [
+          0,
+          1,
+          138
+        ]
+      ],
+      "samples": 3691,
+      "inside_fraction": 0.9853176721836626,
+      "mae": 0.1866260095657517,
+      "texture_std": 0.21194861186452388,
+      "reference_texture_std": 0.12302344526967397,
+      "ncc": 0.010973952643619465
+    },
+    {
+      "kind": "wrong_id",
+      "target": 6,
+      "source": 3,
+      "transform": [
+        [
+          1,
+          0,
+          186
+        ],
+        [
+          0,
+          1,
+          138
+        ]
+      ],
+      "samples": 3412,
+      "inside_fraction": 1.0,
+      "mae": 0.1862802565340321,
+      "texture_std": 0.22288269206759295,
+      "reference_texture_std": 0.12070076705395986,
+      "ncc": -0.024207405935918105
+    },
+    {
+      "kind": "wrong_id",
+      "target": 6,
+      "source": 4,
+      "transform": [
+        [
+          1,
+          0,
+          186
+        ],
+        [
+          0,
+          1,
+          138
+        ]
+      ],
+      "samples": 2541,
+      "inside_fraction": 1.0,
+      "mae": 0.13993358592289074,
+      "texture_std": 0.1396635450570334,
+      "reference_texture_std": 0.12749427267894767,
+      "ncc": -0.08190976885114272
+    },
+    {
+      "kind": "wrong_id",
+      "target": 6,
+      "source": 5,
+      "transform": [
+        [
+          1,
+          0,
+          186
+        ],
+        [
+          0,
+          1,
+          138
+        ]
+      ],
+      "samples": 3328,
+      "inside_fraction": 1.0,
+      "mae": 0.13990934514831574,
+      "texture_std": 0.19183594721315442,
+      "reference_texture_std": 0.1121601370669088,
+      "ncc": -0.02231104790095808
+    },
+    {
+      "kind": "wrong_id",
+      "target": 6,
+      "source": 7,
+      "transform": [
+        [
+          1,
+          0,
+          186
+        ],
+        [
+          0,
+          1,
+          138
+        ]
+      ],
+      "samples": 3552,
+      "inside_fraction": 1.0,
+      "mae": 0.1685762968851204,
+      "texture_std": 0.216192044361272,
+      "reference_texture_std": 0.1189011929180406,
+      "ncc": 0.0017719145009636882
+    },
+    {
+      "kind": "wrong_id",
+      "target": 6,
+      "source": 8,
+      "transform": [
+        [
+          1,
+          0,
+          186
+        ],
+        [
+          0,
+          1,
+          138
+        ]
+      ],
+      "samples": 1539,
+      "inside_fraction": 1.0,
+      "mae": 0.05888978073360599,
+      "texture_std": 0.013046035061802897,
+      "reference_texture_std": 0.09784740513537654,
+      "ncc": -0.039116611555436734
+    },
+    {
+      "kind": "exact",
+      "target": 7,
+      "source": 7,
+      "transform": [
+        [
+          1,
+          0,
+          27
+        ],
+        [
+          0,
+          1,
+          196
+        ]
+      ],
+      "samples": 3552,
+      "inside_fraction": 1.0,
+      "mae": 0.0,
+      "texture_std": 0.216192044361272,
+      "reference_texture_std": 0.216192044361272,
+      "ncc": 1.0
+    },
+    {
+      "kind": "shift",
+      "target": 7,
+      "source": 7,
+      "transform": [
+        [
+          1,
+          0,
+          15
+        ],
+        [
+          0,
+          1,
+          196
+        ]
+      ],
+      "samples": 3552,
+      "inside_fraction": 1.0,
+      "mae": 0.21903925984808337,
+      "texture_std": 0.216192044361272,
+      "reference_texture_std": 0.21442853926247865,
+      "ncc": -0.1566223300849758
+    },
+    {
+      "kind": "shift",
+      "target": 7,
+      "source": 7,
+      "transform": [
+        [
+          1,
+          0,
+          21
+        ],
+        [
+          0,
+          1,
+          196
+        ]
+      ],
+      "samples": 3552,
+      "inside_fraction": 1.0,
+      "mae": 0.1740251280692457,
+      "texture_std": 0.216192044361272,
+      "reference_texture_std": 0.21546495377756666,
+      "ncc": 0.12778308376899475
+    },
+    {
+      "kind": "shift",
+      "target": 7,
+      "source": 7,
+      "transform": [
+        [
+          1,
+          0,
+          33
+        ],
+        [
+          0,
+          1,
+          196
+        ]
+      ],
+      "samples": 3552,
+      "inside_fraction": 1.0,
+      "mae": 0.17273633928045692,
+      "texture_std": 0.216192044361272,
+      "reference_texture_std": 0.2088708478952461,
+      "ncc": 0.11377284698472104
+    },
+    {
+      "kind": "shift",
+      "target": 7,
+      "source": 7,
+      "transform": [
+        [
+          1,
+          0,
+          39
+        ],
+        [
+          0,
+          1,
+          196
+        ]
+      ],
+      "samples": 3552,
+      "inside_fraction": 1.0,
+      "mae": 0.2165268209385856,
+      "texture_std": 0.216192044361272,
+      "reference_texture_std": 0.19937403596275435,
+      "ncc": -0.2017378089644795
+    },
+    {
+      "kind": "shift",
+      "target": 7,
+      "source": 7,
+      "transform": [
+        [
+          1,
+          0,
+          27
+        ],
+        [
+          0,
+          1,
+          184
+        ]
+      ],
+      "samples": 3552,
+      "inside_fraction": 1.0,
+      "mae": 0.20250103044220694,
+      "texture_std": 0.216192044361272,
+      "reference_texture_std": 0.16053090862951963,
+      "ncc": 0.20765621615689145
+    },
+    {
+      "kind": "shift",
+      "target": 7,
+      "source": 7,
+      "transform": [
+        [
+          1,
+          0,
+          27
+        ],
+        [
+          0,
+          1,
+          190
+        ]
+      ],
+      "samples": 3552,
+      "inside_fraction": 1.0,
+      "mae": 0.1630553347465112,
+      "texture_std": 0.216192044361272,
+      "reference_texture_std": 0.1943105620781156,
+      "ncc": 0.33550594216350355
+    },
+    {
+      "kind": "shift",
+      "target": 7,
+      "source": 7,
+      "transform": [
+        [
+          1,
+          0,
+          27
+        ],
+        [
+          0,
+          1,
+          202
+        ]
+      ],
+      "samples": 3552,
+      "inside_fraction": 1.0,
+      "mae": 0.16490829064358473,
+      "texture_std": 0.216192044361272,
+      "reference_texture_std": 0.19143704092314337,
+      "ncc": 0.3207898065883762
+    },
+    {
+      "kind": "shift",
+      "target": 7,
+      "source": 7,
+      "transform": [
+        [
+          1,
+          0,
+          27
+        ],
+        [
+          0,
+          1,
+          208
+        ]
+      ],
+      "samples": 3552,
+      "inside_fraction": 1.0,
+      "mae": 0.20433668963080726,
+      "texture_std": 0.216192044361272,
+      "reference_texture_std": 0.16444169269440786,
+      "ncc": 0.2070355385209565
+    },
+    {
+      "kind": "rotation",
+      "target": 7,
+      "source": 7,
+      "transform": [
+        [
+          -1,
+          0,
+          190
+        ],
+        [
+          0,
+          -1,
+          230
+        ]
+      ],
+      "samples": 3552,
+      "inside_fraction": 1.0,
+      "mae": 0.1981963581228287,
+      "texture_std": 0.216192044361272,
+      "reference_texture_std": 0.21023709244936517,
+      "ncc": -0.054344967677457265
+    },
+    {
+      "kind": "wrong_id",
+      "target": 7,
+      "source": 1,
+      "transform": [
+        [
+          1,
+          0,
+          27
+        ],
+        [
+          0,
+          1,
+          196
+        ]
+      ],
+      "samples": 3743,
+      "inside_fraction": 1.0,
+      "mae": 0.143054660638857,
+      "texture_std": 0.017436380693968873,
+      "reference_texture_std": 0.2023424615630989,
+      "ncc": -0.016676776035017025
+    },
+    {
+      "kind": "wrong_id",
+      "target": 7,
+      "source": 2,
+      "transform": [
+        [
+          1,
+          0,
+          27
+        ],
+        [
+          0,
+          1,
+          196
+        ]
+      ],
+      "samples": 3746,
+      "inside_fraction": 1.0,
+      "mae": 0.20671042576133497,
+      "texture_std": 0.213271634356442,
+      "reference_texture_std": 0.20279940875322633,
+      "ncc": -0.038331027224417315
+    },
+    {
+      "kind": "wrong_id",
+      "target": 7,
+      "source": 3,
+      "transform": [
+        [
+          1,
+          0,
+          27
+        ],
+        [
+          0,
+          1,
+          196
+        ]
+      ],
+      "samples": 3412,
+      "inside_fraction": 1.0,
+      "mae": 0.20368710203893986,
+      "texture_std": 0.22288269206759295,
+      "reference_texture_std": 0.21485437198112842,
+      "ncc": 0.017927413474498468
+    },
+    {
+      "kind": "wrong_id",
+      "target": 7,
+      "source": 4,
+      "transform": [
+        [
+          1,
+          0,
+          27
+        ],
+        [
+          0,
+          1,
+          196
+        ]
+      ],
+      "samples": 2541,
+      "inside_fraction": 1.0,
+      "mae": 0.15543003243538,
+      "texture_std": 0.1396635450570334,
+      "reference_texture_std": 0.20861667973221532,
+      "ncc": -0.01565608466451681
+    },
+    {
+      "kind": "wrong_id",
+      "target": 7,
+      "source": 5,
+      "transform": [
+        [
+          1,
+          0,
+          27
+        ],
+        [
+          0,
+          1,
+          196
+        ]
+      ],
+      "samples": 3328,
+      "inside_fraction": 1.0,
+      "mae": 0.17920712355455004,
+      "texture_std": 0.19183594721315442,
+      "reference_texture_std": 0.20763269174870852,
+      "ncc": -0.026273902499574394
+    },
+    {
+      "kind": "wrong_id",
+      "target": 7,
+      "source": 6,
+      "transform": [
+        [
+          1,
+          0,
+          27
+        ],
+        [
+          0,
+          1,
+          196
+        ]
+      ],
+      "samples": 3434,
+      "inside_fraction": 1.0,
+      "mae": 0.16827724294920843,
+      "texture_std": 0.07138975956753045,
+      "reference_texture_std": 0.19268260899974723,
+      "ncc": -0.042359483990437034
+    },
+    {
+      "kind": "wrong_id",
+      "target": 7,
+      "source": 8,
+      "transform": [
+        [
+          1,
+          0,
+          27
+        ],
+        [
+          0,
+          1,
+          196
+        ]
+      ],
+      "samples": 1539,
+      "inside_fraction": 1.0,
+      "mae": 0.1361473157597455,
+      "texture_std": 0.013046035061802897,
+      "reference_texture_std": 0.19899489617246147,
+      "ncc": 0.0002393057927382093
+    },
+    {
+      "kind": "exact",
+      "target": 8,
+      "source": 8,
+      "transform": [
+        [
+          1,
+          0,
+          210
+        ],
+        [
+          0,
+          1,
+          202
+        ]
+      ],
+      "samples": 1539,
+      "inside_fraction": 1.0,
+      "mae": 0.0,
+      "texture_std": 0.013046035061802897,
+      "reference_texture_std": 0.013046035061802897,
+      "ncc": 1.0
+    },
+    {
+      "kind": "shift",
+      "target": 8,
+      "source": 8,
+      "transform": [
+        [
+          1,
+          0,
+          198
+        ],
+        [
+          0,
+          1,
+          202
+        ]
+      ],
+      "samples": 1539,
+      "inside_fraction": 1.0,
+      "mae": 0.07165844895463058,
+      "texture_std": 0.013046035061802897,
+      "reference_texture_std": 0.09355373261760555,
+      "ncc": 0.09538478620005911
+    },
+    {
+      "kind": "shift",
+      "target": 8,
+      "source": 8,
+      "transform": [
+        [
+          1,
+          0,
+          204
+        ],
+        [
+          0,
+          1,
+          202
+        ]
+      ],
+      "samples": 1539,
+      "inside_fraction": 1.0,
+      "mae": 0.03638641508151886,
+      "texture_std": 0.013046035061802897,
+      "reference_texture_std": 0.05992424667066189,
+      "ncc": -0.006714712345772567
+    },
+    {
+      "kind": "shift",
+      "target": 8,
+      "source": 8,
+      "transform": [
+        [
+          1,
+          0,
+          216
+        ],
+        [
+          0,
+          1,
+          202
+        ]
+      ],
+      "samples": 1539,
+      "inside_fraction": 1.0,
+      "mae": 0.041217665320405834,
+      "texture_std": 0.013046035061802897,
+      "reference_texture_std": 0.06493942058241088,
+      "ncc": -0.04040921321720388
+    },
+    {
+      "kind": "shift",
+      "target": 8,
+      "source": 8,
+      "transform": [
+        [
+          1,
+          0,
+          222
+        ],
+        [
+          0,
+          1,
+          202
+        ]
+      ],
+      "samples": 1539,
+      "inside_fraction": 1.0,
+      "mae": 0.07231246841383293,
+      "texture_std": 0.013046035061802897,
+      "reference_texture_std": 0.08947145475984293,
+      "ncc": -0.09018760264665023
+    },
+    {
+      "kind": "shift",
+      "target": 8,
+      "source": 8,
+      "transform": [
+        [
+          1,
+          0,
+          210
+        ],
+        [
+          0,
+          1,
+          190
+        ]
+      ],
+      "samples": 1539,
+      "inside_fraction": 1.0,
+      "mae": 0.1803259055409038,
+      "texture_std": 0.013046035061802897,
+      "reference_texture_std": 0.10870668180280675,
+      "ncc": 0.17077691452652097
+    },
+    {
+      "kind": "shift",
+      "target": 8,
+      "source": 8,
+      "transform": [
+        [
+          1,
+          0,
+          210
+        ],
+        [
+          0,
+          1,
+          196
+        ]
+      ],
+      "samples": 1539,
+      "inside_fraction": 1.0,
+      "mae": 0.10119294848110352,
+      "texture_std": 0.013046035061802897,
+      "reference_texture_std": 0.10649879337109106,
+      "ncc": 0.09834616278307602
+    },
+    {
+      "kind": "shift",
+      "target": 8,
+      "source": 8,
+      "transform": [
+        [
+          1,
+          0,
+          210
+        ],
+        [
+          0,
+          1,
+          208
+        ]
+      ],
+      "samples": 1525,
+      "inside_fraction": 0.99090318388564,
+      "mae": 0.09890410371798992,
+      "texture_std": 0.013049740967653645,
+      "reference_texture_std": 0.1026734882200089,
+      "ncc": -0.1513503366419629
+    },
+    {
+      "kind": "shift",
+      "target": 8,
+      "source": 8,
+      "transform": [
+        [
+          1,
+          0,
+          210
+        ],
+        [
+          0,
+          1,
+          214
+        ]
+      ],
+      "samples": 1278,
+      "inside_fraction": 0.8304093567251462,
+      "mae": 0.1590096862949666,
+      "texture_std": 0.012278862291376789,
+      "reference_texture_std": 0.11014413535348747,
+      "ncc": -0.040288682091514184
+    },
+    {
+      "kind": "rotation",
+      "target": 8,
+      "source": 8,
+      "transform": [
+        [
+          -1,
+          0,
+          312
+        ],
+        [
+          0,
+          -1,
+          239
+        ]
+      ],
+      "samples": 1539,
+      "inside_fraction": 1.0,
+      "mae": 0.17447370544492433,
+      "texture_std": 0.013046035061802897,
+      "reference_texture_std": 0.10743429419745355,
+      "ncc": -0.1385638197299384
+    },
+    {
+      "kind": "wrong_id",
+      "target": 8,
+      "source": 1,
+      "transform": [
+        [
+          1,
+          0,
+          210
+        ],
+        [
+          0,
+          1,
+          202
+        ]
+      ],
+      "samples": 3331,
+      "inside_fraction": 0.8899278653486508,
+      "mae": 0.15080713362098566,
+      "texture_std": 0.017251867335727523,
+      "reference_texture_std": 0.10913451285151086,
+      "ncc": 0.10136742026234404
+    },
+    {
+      "kind": "wrong_id",
+      "target": 8,
+      "source": 2,
+      "transform": [
+        [
+          1,
+          0,
+          210
+        ],
+        [
+          0,
+          1,
+          202
+        ]
+      ],
+      "samples": 3109,
+      "inside_fraction": 0.8299519487453284,
+      "mae": 0.22780710440067523,
+      "texture_std": 0.2157437750155209,
+      "reference_texture_std": 0.10407541303230163,
+      "ncc": -0.11060902721635327
+    },
+    {
+      "kind": "wrong_id",
+      "target": 8,
+      "source": 3,
+      "transform": [
+        [
+          1,
+          0,
+          210
+        ],
+        [
+          0,
+          1,
+          202
+        ]
+      ],
+      "samples": 3089,
+      "inside_fraction": 0.9053341148886284,
+      "mae": 0.20494184508809457,
+      "texture_std": 0.22497983699015614,
+      "reference_texture_std": 0.10844851639452142,
+      "ncc": 0.0479395869864748
+    },
+    {
+      "kind": "wrong_id",
+      "target": 8,
+      "source": 4,
+      "transform": [
+        [
+          1,
+          0,
+          210
+        ],
+        [
+          0,
+          1,
+          202
+        ]
+      ],
+      "samples": 2541,
+      "inside_fraction": 1.0,
+      "mae": 0.15430752650003987,
+      "texture_std": 0.1396635450570334,
+      "reference_texture_std": 0.10833791516420736,
+      "ncc": 0.016513282561483288
+    },
+    {
+      "kind": "wrong_id",
+      "target": 8,
+      "source": 5,
+      "transform": [
+        [
+          1,
+          0,
+          210
+        ],
+        [
+          0,
+          1,
+          202
+        ]
+      ],
+      "samples": 2959,
+      "inside_fraction": 0.8891225961538461,
+      "mae": 0.19297236524439676,
+      "texture_std": 0.20133890903805005,
+      "reference_texture_std": 0.10957171188556342,
+      "ncc": -0.08259989536855843
+    },
+    {
+      "kind": "wrong_id",
+      "target": 8,
+      "source": 6,
+      "transform": [
+        [
+          1,
+          0,
+          210
+        ],
+        [
+          0,
+          1,
+          202
+        ]
+      ],
+      "samples": 3110,
+      "inside_fraction": 0.9056493884682586,
+      "mae": 0.16022024672677218,
+      "texture_std": 0.07482844554631289,
+      "reference_texture_std": 0.10893254505904018,
+      "ncc": 0.04602871927460935
+    },
+    {
+      "kind": "wrong_id",
+      "target": 8,
+      "source": 7,
+      "transform": [
+        [
+          1,
+          0,
+          210
+        ],
+        [
+          0,
+          1,
+          202
+        ]
+      ],
+      "samples": 3221,
+      "inside_fraction": 0.9068130630630631,
+      "mae": 0.19962216905804026,
+      "texture_std": 0.22353289433587759,
+      "reference_texture_std": 0.10929744821213999,
+      "ncc": 0.06700022580311991
+    }
+  ],
+  "accepted_new_pairs": 0
+}
