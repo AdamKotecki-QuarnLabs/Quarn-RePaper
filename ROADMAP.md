@@ -1,4 +1,4 @@
-# Plan badań • v0.10.91
+# Plan badań • v0.10.92
 
 ## Zmiana priorytetów zatwierdzona przez Adama · 19.12.2026
 
@@ -15,6 +15,7 @@
 | S10bb8 | Nowe źródła i wiarygodny klucz krótkich ścinków | Dane z prawdziwego cięcia krzyżowego; przed metodą pomiar pozycji, niezależna weryfikacja etykiet. Jeśli brak nowych danych — jawny blok. |
 | S10bb10 | Rozszerzone pozyskanie danych | Pobrane pomocnicze PairingNet/Dunhuang/CUMCM 3/4; 0 nowych par spełniających S10d. |
 | S10bb11 | Transfer na nowych rozłącznych zbiorach pomocniczych | Oddzielne protokoły, bez przecieku klucza, bez strojenia P2–4/P5. Wyniki osobno dla ręcznego cięcia, degradacji i regularnych kafli. |
+| S10bb12 | Lokalne transformacje i globalne grupy | Test spójnych grup i kontekstu tekstowego, osobno ranking i geometria; nie zmieniać S10d. |
 | S10bc | Ślepy transfer P5: zamrożony old vs fused | ≥20 ścisłych par z ≥2 grup, niezależny przegląd; fused Top50 XY ≥30%, przewaga ≥10 p.p., Top12 nie gorsze, pełna regresja. Mały klucz = tylko eksploracja. |
 | S10d | Kontrolowana próba fizyczna | Niezależny klucz, fizyczne cięcie, zamrożone predykcje; 0 błędnych automatycznych akceptacji w pilocie. Szczegóły [GATE](docs/S10v/GATE.md). |
 | S11 | Generator kandydatów na nowych danych | Uzupełnić rzeczywiste etykiety, pomiar pokrycia ID+orientacja+XY przy stałym koszcie; uczenie tylko na rozłącznym materiale rozwojowym. |
@@ -149,7 +150,8 @@ S11–S14 to zatwierdzona kierunkowa kolejność, nie terminy ani obietnica osi�
 | S10bb8 · wykonany, blok danych | Nowe źródła i bramka przyjęcia | [Raport](docs/S10bb8/README.md): 12 prób URL, 5 pozyskanych plansz LSU, 8 regionów CCSD w ilustracji, 0 dopuszczonych par; 693/693. |
 | S10bb9 · kontrola techniczna wykonana | Audyt prywatnego klucza | [Raport](docs/S10bb9/README.md): 8 masek, 128 kontrolowanych modyfikacji, 0 nowych par, 704/704; bez promocji. |
 | S10bb10 · pozyskano materiał pomocniczy | Pięć niezależnych kwerend | [Raport](docs/S10bb10/README.md): 439 rzeczywistych ścinków/fragmentów, 418 konkursowych obrazów, 202 pary plus 776 styków (odrębne klasy). |
-| S10bb11 · kolejny | Transfer bez ponownego strojenia | PairingNet, Dunhuang, CUMCM 3/4; oddzielne klucze i metryki, S10d bez zmian. |
+| S10bb11 · wykonany pomocniczo | Transfer bez ponownego strojenia | [Raport](docs/S10bb11/README.md): PairingNet Top5 153/404 wygląd, 6/404 kształt; Dunhuang fuzja 33,85% makro Recall@5; CUMCM top3 pula 252 i 210/388. 710/710; brak promocji. |
+| S10bb12 · kolejny | Weryfikacja lokalnych transformacji i globalne grupy | Oddzielne pary/położenia; hipotezy grup zamiast zamiany pojedynczych ścinków, kontekst tekstowy; bez zmiany S10d. |
 | S10bc · kolejny | Ślepy transfer P5 | Uruchomić zamrożone old/fused, odsłonić i ocenić klucz po zapisie predykcji. |
 | S10d · następna bramka, oczekuje na skany | Fizyczna próba S10a | [Kryteria i procedura](docs/S10v/GATE.md); niezależny klucz, zamrożone predykcje przed oceną. |
 | S10 · walidacja fizyczna, wcześniej S09 | Czy wyniki utrzymują się na prawdziwych ścinkach krzyżowych z oryginałami i zweryfikowanym kluczem? | Wynik końcowy, czas od przygotowania do weryfikacji, decyzja produktowa. |

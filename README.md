@@ -2,6 +2,8 @@
 
 Projekt badawczy QuarnLabs. Badamy, jak odtwarzać dokumenty z fragmentów papieru i jak wskazać, które części wyniku da się potwierdzić na skanach. Każde połączenie powinno dać się sprawdzić w materiale źródłowym. Brakująca treść pozostaje luką.
 
+**S10bb11 · v0.10.92 · 19 grudnia 2026.** [Transfer pomocniczy](docs/S10bb11/README.md). PairingNet Top5 wygląd 153/404 vs geometria 6/404; Dunhuang fuzja makro Recall@5 33,85%; CUMCM pula top3 252/388 i 210/388 po udoskonaleniu, bez pełnego układu. 710/710; P5 zamrożone, brak promocji.
+
 **S10bb10 · v0.10.91 · 19 grudnia 2026.** [Poszukiwanie pięcioma agentami](docs/S10bb10/README.md). Pobrano PairingNet (320 fizycznych obrazów, 202 pary), Dunhuang (119 rzeczywistych ścinków, 45 grup), CUMCM 3/4 (418 rastrów, 776 styków z kluczy uczestników). Nowe materiały pomocnicze; bramka maszynowych cięć krzyżowych bez zmian.
 
 **S10bb9 · v0.10.90 · 19 grudnia 2026.** [Audyt klucza położeń](docs/S10bb9/README.md). 8 masek z ilustracji CCSD, 128 kontrolowanych modyfikacji z MAE > 0 wobec 8 dokładnych wklejeń; nie jest to walidacja transferu. 0 nowych dopuszczonych par, 704/704. P5 zamrożone; oczekujemy na nowe fizyczne dane.

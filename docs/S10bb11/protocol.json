@@ -1,0 +1,8 @@
+{
+  "scope": "exploratory auxiliary transfer, not S10d and not production-model evaluation",
+  "seed": 2026121911,
+  "pairingnet": {"pool":320,"arc_centers":32,"arc_length_px":96,"arc_samples":13,"comparisons":["shape","appearance","rank_sum"],"evaluation":"404 directed annotated positives; expected fractional tie hits; unlabeled unknown; no page-level split or false-positive estimates"},
+  "dunhuang":{"pool":119,"comparisons":["appearance","texture","rank_sum"],"evaluation":"known same-group retrieval only; macro query mean and annotated-pair coverage, group membership not edge adjacency; references excluded; noncommercial research only"},
+  "cumcm":{"pool_each":209,"shape":[11,19],"edge_cost":"existing S07 L1 normalized by edge length","starts":12,"refine_top":3,"swaps_per_layout":6000,"evaluation":"per page top1/3/5 edge hits with ties; candidate layout edge correctness and exact place count; geometry-only incumbent: no semantic rater yet"},
+  "separation":"prepare anonymous images/contours and private permuted keys; prediction reads input only; hashes committed before evaluation; no selection on key; no P2-P5 use or tuning"
+}
