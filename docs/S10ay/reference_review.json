@@ -1,0 +1,12 @@
+{
+  "scope":"9 strict physical pairs, 18 directed queries",
+  "key_unchanged":true,
+  "reviewer":"same agent as experiment; not blinded; not independent",
+  "source_recovery":{"P2_official_png":"verified previous SHA256","P2_duke_jpg":"verified previous SHA256","P4_winning_pdf":"verified previous SHA256; extracted only page 5 P4 images, did not inspect P5"},
+  "review":{
+    "p2":{"6":"two views consistent with placement; red stroke and blue ruling visible, low resolution"},
+    "p3":{"1":"both reference views consistent","2":"both reference views consistent, local variation","3":"both reference views consistent","4":"both reference views consistent","5":"both reference views consistent"},
+    "p4":{"3":"both reference views consistent, reconstructed low resolution","6":"both reference views consistent, reconstructed low resolution","7":"both reference views consistent, reconstructed low resolution"}
+  },
+  "decision":"none of the 9 strict pairs contradicted by this visual inspection; no independent ground truth claim; other 10 pairs remain provisional"
+}

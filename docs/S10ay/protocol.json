@@ -1,0 +1,11 @@
+{
+  "sprint":"S10ay", "key_sha256":"9eb18dad7f55b517211762d9b272c287c0ace9ddc5d37553f91b7d1434ef82ae",
+  "datasets":["p2","p3","p4"],"scales":[0.5,1,1],"p5":"untouched",
+  "orientation_budgets":[32,200],"physical_output_caps":[4,12,50],
+  "shifts":"integer centered offsets -24..24; width ratio 0.55..1.8; shared valid support >= max(8, 0.60 min(n,m))",
+  "shape":"mean absolute residual after translation, gradient agreement, fraction supporting same vertical shift, coverage, width penalty",
+  "paper":"RGB paper substrate proximity from interior non-ink pixels, edge ink agreement, coverage, width penalty",
+  "fused":"0.70 shape + 0.30 paper; no tuning on references",
+  "comparison":"S10ax descriptor and S10aw frozen reranker; independent native score ranking and same frozen reranker for ablation",
+  "tolerance_xy_native":[10,15],"promotion":"none; partial key, no independent re-verification or full regression; P5 reserved"
+}

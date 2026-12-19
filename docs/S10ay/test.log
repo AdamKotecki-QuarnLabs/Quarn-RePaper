@@ -1,0 +1,16 @@
+test_exact_shape (test_s10ay.TestShortEdges.test_exact_shape) ... ok
+test_exclusion (test_s10ay.TestShortEdges.test_exclusion) ... ok
+test_frozen_rerank_same_shortlist (test_s10ay.TestShortEdges.test_frozen_rerank_same_shortlist) ... ok
+test_missing_color (test_s10ay.TestShortEdges.test_missing_color) ... ok
+test_shift (test_s10ay.TestShortEdges.test_shift) ... ok
+test_unique (test_s10ay.TestShortEdges.test_unique) ... ok
+test_frozen_profile (test_s10ax.TestVerticalAudit.test_frozen_profile) ... ok
+test_mask_gap (test_s10ax.TestVerticalAudit.test_mask_gap) ... ok
+test_metrics_requires_orientation_and_alignment (test_s10ax.TestVerticalAudit.test_metrics_requires_orientation_and_alignment) ... ok
+test_reverse_twice (test_s10ax.TestVerticalAudit.test_reverse_twice) ... ok
+test_strict (test_s10ax.TestVerticalAudit.test_strict) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.029s
+
+OK

@@ -1,0 +1,2129 @@
+{
+  "p2": {
+    "pool": 369,
+    "roots": 12,
+    "rows": [
+      {
+        "case": 1,
+        "direction": 0,
+        "strict": false,
+        "src": "P2-1-103",
+        "dst": "P2-2-108",
+        "modes": {
+          "shape": {
+            "oriented_rank": null,
+            "candidate_count": 720,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": null,
+              "frozen": null
+            }
+          },
+          "paper": {
+            "oriented_rank": null,
+            "candidate_count": 720,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": null,
+              "frozen": null
+            }
+          },
+          "fused": {
+            "oriented_rank": null,
+            "candidate_count": 720,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": null,
+              "frozen": null
+            }
+          }
+        }
+      },
+      {
+        "case": 1,
+        "direction": 1,
+        "strict": false,
+        "src": "P2-2-108",
+        "dst": "P2-1-103",
+        "modes": {
+          "shape": {
+            "oriented_rank": null,
+            "candidate_count": 720,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": null,
+              "frozen": null
+            }
+          },
+          "paper": {
+            "oriented_rank": null,
+            "candidate_count": 720,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": null,
+              "frozen": null
+            }
+          },
+          "fused": {
+            "oriented_rank": null,
+            "candidate_count": 720,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": null,
+              "frozen": null
+            }
+          }
+        }
+      },
+      {
+        "case": 2,
+        "direction": 0,
+        "strict": false,
+        "src": "P2-2-019",
+        "dst": "P2-2-098",
+        "modes": {
+          "shape": {
+            "oriented_rank": 50,
+            "candidate_count": 720,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": {
+                "rank": 50,
+                "orientation": true,
+                "aligned": false,
+                "dx_error": 8.21703565830721,
+                "dy_error": 17.637551035241472,
+                "score": 0.5626459121704102
+              },
+              "frozen": {
+                "rank": 8,
+                "orientation": true,
+                "aligned": false,
+                "dx_error": 6.217035658307211,
+                "dy_error": 16.54077684169306,
+                "score": 0.6251477215497568
+              }
+            }
+          },
+          "paper": {
+            "oriented_rank": null,
+            "candidate_count": 720,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": null,
+              "frozen": null
+            }
+          },
+          "fused": {
+            "oriented_rank": 83,
+            "candidate_count": 720,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": null,
+              "frozen": {
+                "rank": 8,
+                "orientation": true,
+                "aligned": false,
+                "dx_error": 6.217035658307211,
+                "dy_error": 16.54077684169306,
+                "score": 0.6251477215497568
+              }
+            }
+          }
+        }
+      },
+      {
+        "case": 2,
+        "direction": 1,
+        "strict": false,
+        "src": "P2-2-098",
+        "dst": "P2-2-019",
+        "modes": {
+          "shape": {
+            "oriented_rank": 5,
+            "candidate_count": 718,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": {
+                "rank": 5,
+                "orientation": true,
+                "aligned": false,
+                "dx_error": 10.21703565830721,
+                "dy_error": 18.637551035241472,
+                "score": 0.5626459121704102
+              },
+              "frozen": {
+                "rank": 22,
+                "orientation": true,
+                "aligned": false,
+                "dx_error": 8.21703565830721,
+                "dy_error": 17.54077684169306,
+                "score": 0.6251477205651382
+              }
+            }
+          },
+          "paper": {
+            "oriented_rank": null,
+            "candidate_count": 718,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": null,
+              "frozen": null
+            }
+          },
+          "fused": {
+            "oriented_rank": 35,
+            "candidate_count": 718,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": {
+                "rank": 32,
+                "orientation": true,
+                "aligned": false,
+                "dx_error": 10.21703565830721,
+                "dy_error": 18.637551035241472,
+                "score": 0.5691002607345581
+              },
+              "frozen": {
+                "rank": 22,
+                "orientation": true,
+                "aligned": false,
+                "dx_error": 8.21703565830721,
+                "dy_error": 17.54077684169306,
+                "score": 0.6251477205651382
+              }
+            }
+          }
+        }
+      },
+      {
+        "case": 3,
+        "direction": 0,
+        "strict": false,
+        "src": "P2-2-034",
+        "dst": "P2-1-076",
+        "modes": {
+          "shape": {
+            "oriented_rank": null,
+            "candidate_count": 720,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": null,
+              "frozen": null
+            }
+          },
+          "paper": {
+            "oriented_rank": 34,
+            "candidate_count": 720,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": {
+                "rank": 34,
+                "orientation": true,
+                "aligned": true,
+                "dx_error": 0.7812500000000075,
+                "dy_error": 7.256829190009398,
+                "score": 0.7993863821029663
+              },
+              "frozen": {
+                "rank": 7,
+                "orientation": true,
+                "aligned": true,
+                "dx_error": 2.7812500000000075,
+                "dy_error": 1.4282577614379761,
+                "score": 0.4388787953193429
+              }
+            }
+          },
+          "fused": {
+            "oriented_rank": 126,
+            "candidate_count": 720,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": null,
+              "frozen": {
+                "rank": 18,
+                "orientation": true,
+                "aligned": true,
+                "dx_error": 2.7812500000000075,
+                "dy_error": 1.4282577614379761,
+                "score": 0.4388787953193429
+              }
+            }
+          }
+        }
+      },
+      {
+        "case": 3,
+        "direction": 1,
+        "strict": false,
+        "src": "P2-1-076",
+        "dst": "P2-2-034",
+        "modes": {
+          "shape": {
+            "oriented_rank": null,
+            "candidate_count": 720,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": {
+                "rank": 33,
+                "orientation": false,
+                "aligned": false,
+                "dx_error": 8.781250000000014,
+                "dy_error": 1.3842422385619102,
+                "score": 0.536783754825592
+              },
+              "frozen": null
+            }
+          },
+          "paper": {
+            "oriented_rank": 65,
+            "candidate_count": 720,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": null,
+              "frozen": {
+                "rank": 32,
+                "orientation": false,
+                "aligned": false,
+                "dx_error": 8.781250000000014,
+                "dy_error": 1.5717422385619102,
+                "score": 0.5717646356731545
+              }
+            }
+          },
+          "fused": {
+            "oriented_rank": null,
+            "candidate_count": 720,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": {
+                "rank": 13,
+                "orientation": false,
+                "aligned": false,
+                "dx_error": 8.781250000000014,
+                "dy_error": 1.3842422385619102,
+                "score": 0.595018744468689
+              },
+              "frozen": null
+            }
+          }
+        }
+      },
+      {
+        "case": 4,
+        "direction": 0,
+        "strict": false,
+        "src": "P2-2-113",
+        "dst": "P2-1-100",
+        "modes": {
+          "shape": {
+            "oriented_rank": 125,
+            "candidate_count": 720,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": null,
+              "frozen": null
+            }
+          },
+          "paper": {
+            "oriented_rank": null,
+            "candidate_count": 720,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": null,
+              "frozen": null
+            }
+          },
+          "fused": {
+            "oriented_rank": 178,
+            "candidate_count": 720,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": null,
+              "frozen": null
+            }
+          }
+        }
+      },
+      {
+        "case": 4,
+        "direction": 1,
+        "strict": false,
+        "src": "P2-1-100",
+        "dst": "P2-2-113",
+        "modes": {
+          "shape": {
+            "oriented_rank": 89,
+            "candidate_count": 720,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": null,
+              "frozen": null
+            }
+          },
+          "paper": {
+            "oriented_rank": null,
+            "candidate_count": 720,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": null,
+              "frozen": null
+            }
+          },
+          "fused": {
+            "oriented_rank": null,
+            "candidate_count": 720,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": null,
+              "frozen": null
+            }
+          }
+        }
+      },
+      {
+        "case": 5,
+        "direction": 0,
+        "strict": false,
+        "src": "P2-2-143",
+        "dst": "P2-2-034",
+        "modes": {
+          "shape": {
+            "oriented_rank": 59,
+            "candidate_count": 718,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": null,
+              "frozen": {
+                "rank": 49,
+                "orientation": true,
+                "aligned": false,
+                "dx_error": 7.1829447492162695,
+                "dy_error": 32.20684757053289,
+                "score": 0.6084043841179139
+              }
+            }
+          },
+          "paper": {
+            "oriented_rank": null,
+            "candidate_count": 718,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": null,
+              "frozen": null
+            }
+          },
+          "fused": {
+            "oriented_rank": 90,
+            "candidate_count": 718,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": null,
+              "frozen": {
+                "rank": 49,
+                "orientation": true,
+                "aligned": false,
+                "dx_error": 7.1829447492162695,
+                "dy_error": 32.20684757053289,
+                "score": 0.6084043841179139
+              }
+            }
+          }
+        }
+      },
+      {
+        "case": 5,
+        "direction": 1,
+        "strict": false,
+        "src": "P2-2-034",
+        "dst": "P2-2-143",
+        "modes": {
+          "shape": {
+            "oriented_rank": 12,
+            "candidate_count": 720,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": {
+                "rank": 12,
+                "orientation": true,
+                "aligned": false,
+                "dx_error": 9.182944749216276,
+                "dy_error": 34.9715534528857,
+                "score": 0.5891894698143005
+              },
+              "frozen": {
+                "rank": 22,
+                "orientation": true,
+                "aligned": false,
+                "dx_error": 7.182944749216276,
+                "dy_error": 34.20684757053277,
+                "score": 0.6084043841179139
+              }
+            }
+          },
+          "paper": {
+            "oriented_rank": null,
+            "candidate_count": 720,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": null,
+              "frozen": null
+            }
+          },
+          "fused": {
+            "oriented_rank": 147,
+            "candidate_count": 720,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": null,
+              "frozen": {
+                "rank": 23,
+                "orientation": true,
+                "aligned": false,
+                "dx_error": 7.182944749216276,
+                "dy_error": 34.20684757053277,
+                "score": 0.6084043841179139
+              }
+            }
+          }
+        }
+      },
+      {
+        "case": 6,
+        "direction": 0,
+        "strict": true,
+        "src": "P2-3-079",
+        "dst": "P2-2-057",
+        "modes": {
+          "shape": {
+            "oriented_rank": null,
+            "candidate_count": 718,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": null,
+              "frozen": null
+            }
+          },
+          "paper": {
+            "oriented_rank": 101,
+            "candidate_count": 718,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": null,
+              "frozen": {
+                "rank": 9,
+                "orientation": true,
+                "aligned": true,
+                "dx_error": 1.2279094827586121,
+                "dy_error": 8.510408503134812,
+                "score": 0.5977101306611186
+              }
+            }
+          },
+          "fused": {
+            "oriented_rank": 197,
+            "candidate_count": 718,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": null,
+              "frozen": {
+                "rank": 14,
+                "orientation": true,
+                "aligned": true,
+                "dx_error": 1.2279094827586121,
+                "dy_error": 8.510408503134812,
+                "score": 0.5977101306611186
+              }
+            }
+          }
+        }
+      },
+      {
+        "case": 6,
+        "direction": 1,
+        "strict": true,
+        "src": "P2-2-057",
+        "dst": "P2-3-079",
+        "modes": {
+          "shape": {
+            "oriented_rank": 19,
+            "candidate_count": 720,
+            "32": {
+              "native": null,
+              "frozen": {
+                "rank": 2,
+                "orientation": false,
+                "aligned": false,
+                "dx_error": 4.772090517241395,
+                "dy_error": 15.51040850313484,
+                "score": 0.617106742244431
+              }
+            },
+            "200": {
+              "native": {
+                "rank": 9,
+                "orientation": false,
+                "aligned": false,
+                "dx_error": 4.772090517241395,
+                "dy_error": 14.92217320901716,
+                "score": 0.5149621367454529
+              },
+              "frozen": {
+                "rank": 6,
+                "orientation": false,
+                "aligned": false,
+                "dx_error": 4.772090517241395,
+                "dy_error": 15.51040850313484,
+                "score": 0.617106742244431
+              }
+            }
+          },
+          "paper": {
+            "oriented_rank": null,
+            "candidate_count": 720,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": null,
+              "frozen": null
+            }
+          },
+          "fused": {
+            "oriented_rank": 31,
+            "candidate_count": 720,
+            "32": {
+              "native": null,
+              "frozen": {
+                "rank": 3,
+                "orientation": false,
+                "aligned": false,
+                "dx_error": 4.772090517241395,
+                "dy_error": 15.51040850313484,
+                "score": 0.617106742244431
+              }
+            },
+            "200": {
+              "native": {
+                "rank": 11,
+                "orientation": false,
+                "aligned": false,
+                "dx_error": 4.772090517241395,
+                "dy_error": 14.92217320901716,
+                "score": 0.5447670817375183
+              },
+              "frozen": {
+                "rank": 8,
+                "orientation": false,
+                "aligned": false,
+                "dx_error": 4.772090517241395,
+                "dy_error": 15.51040850313484,
+                "score": 0.617106742244431
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "p3": {
+    "pool": 1105,
+    "roots": 12,
+    "rows": [
+      {
+        "case": 1,
+        "direction": 0,
+        "strict": true,
+        "src": "P3-1-056",
+        "dst": "P3-3-002",
+        "modes": {
+          "shape": {
+            "oriented_rank": null,
+            "candidate_count": 2146,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": null,
+              "frozen": null
+            }
+          },
+          "paper": {
+            "oriented_rank": 130,
+            "candidate_count": 2146,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": null,
+              "frozen": {
+                "rank": 42,
+                "orientation": true,
+                "aligned": true,
+                "dx_error": 2.041129542248356,
+                "dy_error": 3.2855475020674305,
+                "score": 0.4065795764327049
+              }
+            }
+          },
+          "fused": {
+            "oriented_rank": 200,
+            "candidate_count": 2146,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": null,
+              "frozen": {
+                "rank": 30,
+                "orientation": true,
+                "aligned": true,
+                "dx_error": 2.041129542248356,
+                "dy_error": 3.2855475020674305,
+                "score": 0.4065795764327049
+              }
+            }
+          }
+        }
+      },
+      {
+        "case": 1,
+        "direction": 1,
+        "strict": true,
+        "src": "P3-3-002",
+        "dst": "P3-1-056",
+        "modes": {
+          "shape": {
+            "oriented_rank": null,
+            "candidate_count": 2144,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": null,
+              "frozen": null
+            }
+          },
+          "paper": {
+            "oriented_rank": 93,
+            "candidate_count": 2144,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": null,
+              "frozen": null
+            }
+          },
+          "fused": {
+            "oriented_rank": null,
+            "candidate_count": 2144,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": null,
+              "frozen": null
+            }
+          }
+        }
+      },
+      {
+        "case": 2,
+        "direction": 0,
+        "strict": true,
+        "src": "P3-1-362",
+        "dst": "P3-3-007",
+        "modes": {
+          "shape": {
+            "oriented_rank": 6,
+            "candidate_count": 2146,
+            "32": {
+              "native": null,
+              "frozen": {
+                "rank": 1,
+                "orientation": true,
+                "aligned": true,
+                "dx_error": 2.861585198492966,
+                "dy_error": 3.5333545425056627,
+                "score": 0.5485261107014417
+              }
+            },
+            "200": {
+              "native": {
+                "rank": 6,
+                "orientation": true,
+                "aligned": true,
+                "dx_error": 0.1384148015070341,
+                "dy_error": 5.140497399648524,
+                "score": 0.565091609954834
+              },
+              "frozen": {
+                "rank": 1,
+                "orientation": true,
+                "aligned": true,
+                "dx_error": 2.861585198492966,
+                "dy_error": 3.5333545425056627,
+                "score": 0.5485261107014417
+              }
+            }
+          },
+          "paper": {
+            "oriented_rank": 73,
+            "candidate_count": 2146,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": null,
+              "frozen": {
+                "rank": 1,
+                "orientation": true,
+                "aligned": true,
+                "dx_error": 2.861585198492966,
+                "dy_error": 3.5333545425056627,
+                "score": 0.5485261107014417
+              }
+            }
+          },
+          "fused": {
+            "oriented_rank": 1,
+            "candidate_count": 2146,
+            "32": {
+              "native": {
+                "rank": 1,
+                "orientation": true,
+                "aligned": true,
+                "dx_error": 0.1384148015070341,
+                "dy_error": 5.140497399648524,
+                "score": 0.5914536714553833
+              },
+              "frozen": {
+                "rank": 1,
+                "orientation": true,
+                "aligned": true,
+                "dx_error": 2.861585198492966,
+                "dy_error": 3.5333545425056627,
+                "score": 0.5485261107014417
+              }
+            },
+            "200": {
+              "native": {
+                "rank": 1,
+                "orientation": true,
+                "aligned": true,
+                "dx_error": 0.1384148015070341,
+                "dy_error": 5.140497399648524,
+                "score": 0.5914536714553833
+              },
+              "frozen": {
+                "rank": 1,
+                "orientation": true,
+                "aligned": true,
+                "dx_error": 2.861585198492966,
+                "dy_error": 3.5333545425056627,
+                "score": 0.5485261107014417
+              }
+            }
+          }
+        }
+      },
+      {
+        "case": 2,
+        "direction": 1,
+        "strict": true,
+        "src": "P3-3-007",
+        "dst": "P3-1-362",
+        "modes": {
+          "shape": {
+            "oriented_rank": null,
+            "candidate_count": 2146,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": null,
+              "frozen": {
+                "rank": 4,
+                "orientation": false,
+                "aligned": false,
+                "dx_error": 1.8615851984929677,
+                "dy_error": 3.5333545425056627,
+                "score": 0.5456161296339267
+              }
+            }
+          },
+          "paper": {
+            "oriented_rank": null,
+            "candidate_count": 2146,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": {
+                "rank": 44,
+                "orientation": false,
+                "aligned": false,
+                "dx_error": 7.861585198492968,
+                "dy_error": 8.263084272235403,
+                "score": 0.8163365721702576
+              },
+              "frozen": {
+                "rank": 23,
+                "orientation": false,
+                "aligned": false,
+                "dx_error": 1.8615851984929677,
+                "dy_error": 3.5333545425056627,
+                "score": 0.5456161296339267
+              }
+            }
+          },
+          "fused": {
+            "oriented_rank": 174,
+            "candidate_count": 2146,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": null,
+              "frozen": {
+                "rank": 8,
+                "orientation": true,
+                "aligned": true,
+                "dx_error": 1.8615851984929677,
+                "dy_error": 3.5333545425056627,
+                "score": 0.5613932044071216
+              }
+            }
+          }
+        }
+      },
+      {
+        "case": 3,
+        "direction": 0,
+        "strict": true,
+        "src": "P3-1-371",
+        "dst": "P3-1-291",
+        "modes": {
+          "shape": {
+            "oriented_rank": null,
+            "candidate_count": 2144,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": null,
+              "frozen": null
+            }
+          },
+          "paper": {
+            "oriented_rank": null,
+            "candidate_count": 2144,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": null,
+              "frozen": null
+            }
+          },
+          "fused": {
+            "oriented_rank": null,
+            "candidate_count": 2144,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": null,
+              "frozen": null
+            }
+          }
+        }
+      },
+      {
+        "case": 3,
+        "direction": 1,
+        "strict": true,
+        "src": "P3-1-291",
+        "dst": "P3-1-371",
+        "modes": {
+          "shape": {
+            "oriented_rank": null,
+            "candidate_count": 2146,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": null,
+              "frozen": null
+            }
+          },
+          "paper": {
+            "oriented_rank": 176,
+            "candidate_count": 2146,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": null,
+              "frozen": null
+            }
+          },
+          "fused": {
+            "oriented_rank": null,
+            "candidate_count": 2146,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": null,
+              "frozen": null
+            }
+          }
+        }
+      },
+      {
+        "case": 4,
+        "direction": 0,
+        "strict": true,
+        "src": "P3-3-150",
+        "dst": "P3-1-362",
+        "modes": {
+          "shape": {
+            "oriented_rank": 39,
+            "candidate_count": 2146,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": {
+                "rank": 39,
+                "orientation": true,
+                "aligned": true,
+                "dx_error": 4.442331079437649,
+                "dy_error": 1.5931144547432154,
+                "score": 0.48672086000442505
+              },
+              "frozen": {
+                "rank": 13,
+                "orientation": true,
+                "aligned": true,
+                "dx_error": 4.557668920562351,
+                "dy_error": 1.0546529162816682,
+                "score": 0.3657780448208341
+              }
+            }
+          },
+          "paper": {
+            "oriented_rank": null,
+            "candidate_count": 2146,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": null,
+              "frozen": null
+            }
+          },
+          "fused": {
+            "oriented_rank": 60,
+            "candidate_count": 2146,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": null,
+              "frozen": {
+                "rank": 17,
+                "orientation": true,
+                "aligned": true,
+                "dx_error": 4.557668920562351,
+                "dy_error": 1.0546529162816682,
+                "score": 0.3657780448208341
+              }
+            }
+          }
+        }
+      },
+      {
+        "case": 4,
+        "direction": 1,
+        "strict": true,
+        "src": "P3-1-362",
+        "dst": "P3-3-150",
+        "modes": {
+          "shape": {
+            "oriented_rank": null,
+            "candidate_count": 2146,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": {
+                "rank": 37,
+                "orientation": false,
+                "aligned": false,
+                "dx_error": 0.4423310794376505,
+                "dy_error": 5.596319582948325,
+                "score": 0.620067298412323
+              },
+              "frozen": null
+            }
+          },
+          "paper": {
+            "oriented_rank": null,
+            "candidate_count": 2146,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": null,
+              "frozen": null
+            }
+          },
+          "fused": {
+            "oriented_rank": null,
+            "candidate_count": 2146,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": {
+                "rank": 44,
+                "orientation": false,
+                "aligned": false,
+                "dx_error": 0.4423310794376505,
+                "dy_error": 5.596319582948325,
+                "score": 0.5973548889160156
+              },
+              "frozen": null
+            }
+          }
+        }
+      },
+      {
+        "case": 5,
+        "direction": 0,
+        "strict": true,
+        "src": "P3-3-209",
+        "dst": "P3-1-429",
+        "modes": {
+          "shape": {
+            "oriented_rank": null,
+            "candidate_count": 2144,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": null,
+              "frozen": null
+            }
+          },
+          "paper": {
+            "oriented_rank": 105,
+            "candidate_count": 2144,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": null,
+              "frozen": {
+                "rank": 9,
+                "orientation": true,
+                "aligned": true,
+                "dx_error": 5.866722237658573,
+                "dy_error": 4.310688154116917,
+                "score": 0.5880444187670946
+              }
+            }
+          },
+          "fused": {
+            "oriented_rank": 63,
+            "candidate_count": 2144,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": null,
+              "frozen": {
+                "rank": 11,
+                "orientation": true,
+                "aligned": true,
+                "dx_error": 5.866722237658573,
+                "dy_error": 4.310688154116917,
+                "score": 0.5880444187670946
+              }
+            }
+          }
+        }
+      },
+      {
+        "case": 5,
+        "direction": 1,
+        "strict": true,
+        "src": "P3-1-429",
+        "dst": "P3-3-209",
+        "modes": {
+          "shape": {
+            "oriented_rank": null,
+            "candidate_count": 2146,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": null,
+              "frozen": null
+            }
+          },
+          "paper": {
+            "oriented_rank": 25,
+            "candidate_count": 2146,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": {
+                "rank": 23,
+                "orientation": true,
+                "aligned": false,
+                "dx_error": 10.866722237658571,
+                "dy_error": 1.3647422081709806,
+                "score": 0.668197512626648
+              },
+              "frozen": {
+                "rank": 27,
+                "orientation": true,
+                "aligned": true,
+                "dx_error": 5.866722237658571,
+                "dy_error": 4.310688154116917,
+                "score": 0.5880444401875138
+              }
+            }
+          },
+          "fused": {
+            "oriented_rank": 21,
+            "candidate_count": 2146,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": {
+                "rank": 20,
+                "orientation": true,
+                "aligned": true,
+                "dx_error": 4.866722237658571,
+                "dy_error": 4.310688154116917,
+                "score": 0.5381330251693726
+              },
+              "frozen": {
+                "rank": 38,
+                "orientation": true,
+                "aligned": true,
+                "dx_error": 5.866722237658571,
+                "dy_error": 4.310688154116917,
+                "score": 0.5880444401875138
+              }
+            }
+          }
+        }
+      },
+      {
+        "case": 6,
+        "direction": 0,
+        "strict": false,
+        "src": "P3-3-219",
+        "dst": "P3-1-137",
+        "modes": {
+          "shape": {
+            "oriented_rank": null,
+            "candidate_count": 2146,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": null,
+              "frozen": null
+            }
+          },
+          "paper": {
+            "oriented_rank": 142,
+            "candidate_count": 2146,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": null,
+              "frozen": null
+            }
+          },
+          "fused": {
+            "oriented_rank": null,
+            "candidate_count": 2146,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": null,
+              "frozen": null
+            }
+          }
+        }
+      },
+      {
+        "case": 6,
+        "direction": 1,
+        "strict": false,
+        "src": "P3-1-137",
+        "dst": "P3-3-219",
+        "modes": {
+          "shape": {
+            "oriented_rank": null,
+            "candidate_count": 2142,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": null,
+              "frozen": null
+            }
+          },
+          "paper": {
+            "oriented_rank": 108,
+            "candidate_count": 2142,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": null,
+              "frozen": null
+            }
+          },
+          "fused": {
+            "oriented_rank": null,
+            "candidate_count": 2142,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": null,
+              "frozen": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "p4": {
+    "pool": 2315,
+    "roots": 14,
+    "rows": [
+      {
+        "case": 1,
+        "direction": 0,
+        "strict": false,
+        "src": "P4-3-302",
+        "dst": "P4-5-333",
+        "modes": {
+          "shape": {
+            "oriented_rank": null,
+            "candidate_count": 4570,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": null,
+              "frozen": null
+            }
+          },
+          "paper": {
+            "oriented_rank": null,
+            "candidate_count": 4570,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": null,
+              "frozen": null
+            }
+          },
+          "fused": {
+            "oriented_rank": null,
+            "candidate_count": 4570,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": null,
+              "frozen": null
+            }
+          }
+        }
+      },
+      {
+        "case": 1,
+        "direction": 1,
+        "strict": false,
+        "src": "P4-5-333",
+        "dst": "P4-3-302",
+        "modes": {
+          "shape": {
+            "oriented_rank": null,
+            "candidate_count": 4570,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": null,
+              "frozen": null
+            }
+          },
+          "paper": {
+            "oriented_rank": null,
+            "candidate_count": 4570,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": null,
+              "frozen": null
+            }
+          },
+          "fused": {
+            "oriented_rank": null,
+            "candidate_count": 4570,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": null,
+              "frozen": null
+            }
+          }
+        }
+      },
+      {
+        "case": 2,
+        "direction": 0,
+        "strict": false,
+        "src": "P4-3-323",
+        "dst": "P4-3-047",
+        "modes": {
+          "shape": {
+            "oriented_rank": null,
+            "candidate_count": 4570,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": null,
+              "frozen": null
+            }
+          },
+          "paper": {
+            "oriented_rank": 145,
+            "candidate_count": 4570,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": null,
+              "frozen": null
+            }
+          },
+          "fused": {
+            "oriented_rank": null,
+            "candidate_count": 4570,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": null,
+              "frozen": null
+            }
+          }
+        }
+      },
+      {
+        "case": 2,
+        "direction": 1,
+        "strict": false,
+        "src": "P4-3-047",
+        "dst": "P4-3-323",
+        "modes": {
+          "shape": {
+            "oriented_rank": null,
+            "candidate_count": 4572,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": null,
+              "frozen": null
+            }
+          },
+          "paper": {
+            "oriented_rank": null,
+            "candidate_count": 4572,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": {
+                "rank": 43,
+                "orientation": false,
+                "aligned": false,
+                "dx_error": 3.478495660559247,
+                "dy_error": 1.035384120861437,
+                "score": 0.8425132036209106
+              },
+              "frozen": null
+            }
+          },
+          "fused": {
+            "oriented_rank": 133,
+            "candidate_count": 4572,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": null,
+              "frozen": null
+            }
+          }
+        }
+      },
+      {
+        "case": 3,
+        "direction": 0,
+        "strict": true,
+        "src": "P4-4-011",
+        "dst": "P4-6-062",
+        "modes": {
+          "shape": {
+            "oriented_rank": null,
+            "candidate_count": 4570,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": null,
+              "frozen": null
+            }
+          },
+          "paper": {
+            "oriented_rank": null,
+            "candidate_count": 4570,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": null,
+              "frozen": null
+            }
+          },
+          "fused": {
+            "oriented_rank": 94,
+            "candidate_count": 4570,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": null,
+              "frozen": {
+                "rank": 41,
+                "orientation": true,
+                "aligned": true,
+                "dx_error": 5.739495006595332,
+                "dy_error": 5.202223478424685,
+                "score": 0.4366541090543227
+              }
+            }
+          }
+        }
+      },
+      {
+        "case": 3,
+        "direction": 1,
+        "strict": true,
+        "src": "P4-6-062",
+        "dst": "P4-4-011",
+        "modes": {
+          "shape": {
+            "oriented_rank": null,
+            "candidate_count": 4570,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": null,
+              "frozen": null
+            }
+          },
+          "paper": {
+            "oriented_rank": null,
+            "candidate_count": 4570,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": null,
+              "frozen": null
+            }
+          },
+          "fused": {
+            "oriented_rank": null,
+            "candidate_count": 4570,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": null,
+              "frozen": null
+            }
+          }
+        }
+      },
+      {
+        "case": 4,
+        "direction": 0,
+        "strict": false,
+        "src": "P4-4-077",
+        "dst": "P4-4-308",
+        "modes": {
+          "shape": {
+            "oriented_rank": 95,
+            "candidate_count": 4570,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": {
+                "rank": 47,
+                "orientation": false,
+                "aligned": false,
+                "dx_error": 21.403402298850636,
+                "dy_error": 16.228977943460848,
+                "score": 0.6009562015533447
+              },
+              "frozen": {
+                "rank": 31,
+                "orientation": true,
+                "aligned": true,
+                "dx_error": 7.4034022988506365,
+                "dy_error": 3.6073563218392337,
+                "score": 0.5039153956021907
+              }
+            }
+          },
+          "paper": {
+            "oriented_rank": null,
+            "candidate_count": 4570,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": null,
+              "frozen": null
+            }
+          },
+          "fused": {
+            "oriented_rank": 50,
+            "candidate_count": 4570,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": {
+                "rank": 14,
+                "orientation": false,
+                "aligned": false,
+                "dx_error": 21.403402298850636,
+                "dy_error": 16.228977943460848,
+                "score": 0.6021037697792053
+              },
+              "frozen": {
+                "rank": 31,
+                "orientation": true,
+                "aligned": true,
+                "dx_error": 7.4034022988506365,
+                "dy_error": 3.6073563218392337,
+                "score": 0.5039153956021907
+              }
+            }
+          }
+        }
+      },
+      {
+        "case": 4,
+        "direction": 1,
+        "strict": false,
+        "src": "P4-4-308",
+        "dst": "P4-4-077",
+        "modes": {
+          "shape": {
+            "oriented_rank": 59,
+            "candidate_count": 4570,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": null,
+              "frozen": null
+            }
+          },
+          "paper": {
+            "oriented_rank": null,
+            "candidate_count": 4570,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": null,
+              "frozen": null
+            }
+          },
+          "fused": {
+            "oriented_rank": 55,
+            "candidate_count": 4570,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": null,
+              "frozen": null
+            }
+          }
+        }
+      },
+      {
+        "case": 5,
+        "direction": 0,
+        "strict": false,
+        "src": "P4-5-018",
+        "dst": "P4-2-140",
+        "modes": {
+          "shape": {
+            "oriented_rank": null,
+            "candidate_count": 4570,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": null,
+              "frozen": null
+            }
+          },
+          "paper": {
+            "oriented_rank": null,
+            "candidate_count": 4570,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": null,
+              "frozen": null
+            }
+          },
+          "fused": {
+            "oriented_rank": null,
+            "candidate_count": 4570,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": null,
+              "frozen": null
+            }
+          }
+        }
+      },
+      {
+        "case": 5,
+        "direction": 1,
+        "strict": false,
+        "src": "P4-2-140",
+        "dst": "P4-5-018",
+        "modes": {
+          "shape": {
+            "oriented_rank": null,
+            "candidate_count": 4570,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": null,
+              "frozen": null
+            }
+          },
+          "paper": {
+            "oriented_rank": null,
+            "candidate_count": 4570,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": null,
+              "frozen": null
+            }
+          },
+          "fused": {
+            "oriented_rank": null,
+            "candidate_count": 4570,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": null,
+              "frozen": null
+            }
+          }
+        }
+      },
+      {
+        "case": 6,
+        "direction": 0,
+        "strict": true,
+        "src": "P4-6-062",
+        "dst": "P4-4-275",
+        "modes": {
+          "shape": {
+            "oriented_rank": null,
+            "candidate_count": 4570,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": null,
+              "frozen": null
+            }
+          },
+          "paper": {
+            "oriented_rank": null,
+            "candidate_count": 4570,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": null,
+              "frozen": null
+            }
+          },
+          "fused": {
+            "oriented_rank": null,
+            "candidate_count": 4570,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": null,
+              "frozen": null
+            }
+          }
+        }
+      },
+      {
+        "case": 6,
+        "direction": 1,
+        "strict": true,
+        "src": "P4-4-275",
+        "dst": "P4-6-062",
+        "modes": {
+          "shape": {
+            "oriented_rank": null,
+            "candidate_count": 4570,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": null,
+              "frozen": null
+            }
+          },
+          "paper": {
+            "oriented_rank": null,
+            "candidate_count": 4570,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": null,
+              "frozen": null
+            }
+          },
+          "fused": {
+            "oriented_rank": null,
+            "candidate_count": 4570,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": null,
+              "frozen": null
+            }
+          }
+        }
+      },
+      {
+        "case": 7,
+        "direction": 0,
+        "strict": true,
+        "src": "P4-6-185",
+        "dst": "P4-5-136",
+        "modes": {
+          "shape": {
+            "oriented_rank": null,
+            "candidate_count": 4570,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": null,
+              "frozen": null
+            }
+          },
+          "paper": {
+            "oriented_rank": null,
+            "candidate_count": 4570,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": null,
+              "frozen": null
+            }
+          },
+          "fused": {
+            "oriented_rank": null,
+            "candidate_count": 4570,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": null,
+              "frozen": null
+            }
+          }
+        }
+      },
+      {
+        "case": 7,
+        "direction": 1,
+        "strict": true,
+        "src": "P4-5-136",
+        "dst": "P4-6-185",
+        "modes": {
+          "shape": {
+            "oriented_rank": null,
+            "candidate_count": 4570,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": null,
+              "frozen": null
+            }
+          },
+          "paper": {
+            "oriented_rank": null,
+            "candidate_count": 4570,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": null,
+              "frozen": null
+            }
+          },
+          "fused": {
+            "oriented_rank": null,
+            "candidate_count": 4570,
+            "32": {
+              "native": null,
+              "frozen": null
+            },
+            "200": {
+              "native": null,
+              "frozen": null
+            }
+          }
+        }
+      }
+    ]
+  }
+}

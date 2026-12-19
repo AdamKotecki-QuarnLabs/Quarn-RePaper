@@ -112,7 +112,8 @@
 | S10av · zakończony pilot | Rozdział budżetu orientacji i przesunięć | [Raport](docs/S10av/README.md): P4 vote 6→12/44 w puli, color global top3 12→14, top1 8→6. Bez promocji. |
 | S10aw · zakończony pilot | Konkurencyjne geometrie w kontekście wieloelementowym | [Raport](docs/S10aw/README.md): 8109 hipotez, 5026 z kontekstem; color top3 14→10. Bez promocji. |
 | S10ax · pilot częściowy | Walidacja pionowych styków | [Raport](docs/S10ax/README.md): 9 par zaostrzonych, top4→50 ID 1→4/18, XY 0→2. Brak pełnego niezależnego klucza i regresji, bez promocji. |
-| S10ay · następny | Nowy generator krótkich krawędzi | Równy budżet orientacji, komplementarność obrysów, lokalne głosowanie i kolor; uzupełnić kontrolę referencji. P5 zachowany. |
+| S10ay · pilot | Nowy generator krótkich krawędzi | [Raport](docs/S10ay/README.md): XY top50 2→8/18, 2→10/38; utrata P4, bez promocji. Referencje odzyskane. |
+| S10az · następny | Retencja i łączenie generatorów | Przy budżecie 200 orientacji ochronić stare i nowe trafienia, kontrola P4. P5 zachowany. |
 | S10d · następna bramka, oczekuje na skany | Fizyczna próba S10a | [Kryteria i procedura](docs/S10v/GATE.md); niezależny klucz, zamrożone predykcje przed oceną. |
 | S10 · walidacja fizyczna, wcześniej S09 | Czy wyniki utrzymują się na prawdziwych ścinkach krzyżowych z oryginałami i zweryfikowanym kluczem? | Wynik końcowy, czas od przygotowania do weryfikacji, decyzja produktowa. |
 
