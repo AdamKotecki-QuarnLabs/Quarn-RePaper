@@ -2,6 +2,8 @@
 
 Projekt badawczy QuarnLabs. Badamy, jak odtwarzać dokumenty z fragmentów papieru i jak wskazać, które części wyniku da się potwierdzić na skanach. Każde połączenie powinno dać się sprawdzić w materiale źródłowym. Brakująca treść pozostaje luką.
 
+**S10bb5 · v0.10.86 · 19 grudnia 2026.** [Niepewność rejestracji](docs/S10bb5/README.md). 15 archiwalnych par, 360 podstawień; P4 średnia pozycja 13,17→11,17, MRR 0,10984→0,10454, top3 0/6. Bez promocji; 666/666 testów. Następnie nowe etykiety i sygnały komplementarne.
+
 **S10bb4 · v0.10.85 · 19 grudnia 2026.** [Niezależny audyt geometrii](docs/S10bb4/README.md). Dwa świeże agenty: 2/5 P5 i 15/19 P2–P4 wizualnie potwierdzone. Kontrola cyfrowa: 99→165/180 dokładnych położeń, 117→80/1080 błędnych przesunięć dla maska+kolizja, lecz oba potwierdzenia P5 odrzucone przez 2%. 658/658; brak promocji.
 
 **S10bb3 · v0.10.84 · 19 grudnia 2026.** [Poszukiwanie referencyjne](docs/S10bb3/README.md). 6233 regiony, 583 propozycje, 7 nowych lokalizacji (61 łącznie), 0 par zamrożonego klucza; 4/5 diagnostycznych przypadków spełnia progi maski mimo odrzucenia przez prostokąt. 654/654 testów. Priorytety zatwierdzone; [roadmapa](ROADMAP.md).
